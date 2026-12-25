@@ -11,6 +11,8 @@ yearAccuracy: approx
 yearNote: 年份取建武元年（317），即晋室立足建康、南渡大局底定之年（按中国纪年）。南渡本为持续数年的过程：永嘉元年（307）司马睿移镇建康后士民陆续南渡，永嘉五年（311）洛京倾覆后成高潮，至 317 前后大局底定，非一日之事。
 place: 中原→江左
 placeNow: 黄河中下游至长江中下游（建康今江苏南京）
+placeIds:
+  - nanjing
 polity:
   - jin
 people:

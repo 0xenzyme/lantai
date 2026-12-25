@@ -12,6 +12,8 @@ yearAccuracy: exact
 yearNote: 1927年9月9日秋收起义军分三路攻长沙，文家市退兵后转向井冈山，10月建农村革命根据地。
 place: 长沙
 placeNow: 今湖南长沙
+placeIds:
+  - changsha
 polity:
   - minguo
 result: 文家市退兵，转向井冈山建立根据地

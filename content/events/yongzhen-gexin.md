@@ -9,6 +9,8 @@ importance: 3
 year: 805
 yearAccuracy: exact
 place: 长安
+placeIds:
+  - changan
 polity:
   - tang
 people:

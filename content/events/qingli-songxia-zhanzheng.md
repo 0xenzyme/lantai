@@ -17,6 +17,13 @@ endYearAccuracy: exact
 belligerents:
   - song
   - xixia
+commanders:
+  - id: li-yuanhao
+    side: xixia
+  - id: fan-zhongyan
+    side: song
+  - id: han-qi
+    side: song
 people:
   - li-yuanhao
   - zhao-zhen

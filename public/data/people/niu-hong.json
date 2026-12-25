@@ -156,11 +156,30 @@
       "topicIds": [
         "sui"
       ]
+    },
+    {
+      "source": "liu-xuan-sui",
+      "target": "niu-hong",
+      "type": "peer",
+      "directed": false,
+      "since": 607,
+      "notes": [
+        "大业初牛弘引刘炫修《大业律》，尝问省官省事之理，甚善其言。（《隋书》卷七十五·刘炫传）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
     }
   ],
   "events": [
     {
       "id": "kaihuang-lv",
+      "roles": [
+        "person"
+      ]
+    },
+    {
+      "id": "niuhong-gouqiu-yishu",
       "roles": [
         "person"
       ]
@@ -195,8 +214,15 @@
           "work": "资治通鉴",
           "part": "卷175·陈纪九 至德元年",
           "kind": "classic"
+        },
+        {
+          "work": "隋书",
+          "part": "卷49·牛弘传",
+          "kind": "classic"
         }
-      ]
+      ],
+      "year": 583,
+      "yearAccuracy": "exact"
     },
     {
       "id": "mingtang-yi",

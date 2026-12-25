@@ -18,6 +18,7 @@ people:
   - wei-wenhou
   - zhao-liehou
   - han-jinghou
+result: 周威烈王命韩赵魏为诸侯，战国七雄格局正式确立
 causes:
   - jinyang-zhizhan
 aliases:

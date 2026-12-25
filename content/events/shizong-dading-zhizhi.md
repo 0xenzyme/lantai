@@ -21,6 +21,7 @@ polity:
 people:
   - wanyan-yong
   - heshilie-liangbi
+result: 金世宗整顿吏治与猛安谋克生计，形成“家给人足”的大定盛世
 causes:
   - jin-shizong-jiwei
 sources:

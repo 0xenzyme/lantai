@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 1917年7月1日张勋等拥溥仪复位，改民国六年为宣统九年，7月12日复辟失败。
 place: 北京
 placeNow: 今北京
+placeIds:
+  - beijing
 polity:
   - minguo
   - qing

@@ -13,6 +13,8 @@ endYear: 451
 endYearAccuracy: exact
 place: 瓜步
 placeNow: 今江苏南京六合
+placeIds:
+  - nanjing
 belligerents:
   - nan
   - bei
@@ -38,6 +40,10 @@ aliases:
 sources:
   - work: 宋书
     part: 索虏传
+    kind: classic
+  - work: 资治通鉴
+    part: 卷一百二十五·宋纪七
+    note: 元嘉二十七年十二月魏太武帝南下至瓜步，声言渡江，建康戒严
     kind: classic
 ---
 

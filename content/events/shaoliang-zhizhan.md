@@ -15,6 +15,9 @@ placeNow: 陕西韩城西南
 belligerents:
   - qin
   - wei-zhanguo
+commanders:
+  - id: ying-shixi
+    side: qin
 people:
   - ying-shixi
 result: 秦魏大战于少梁，魏将公叔痤被虏

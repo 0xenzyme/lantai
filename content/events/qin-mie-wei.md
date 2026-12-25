@@ -18,6 +18,9 @@ placeIds:
 belligerents:
   - qin
   - wei-zhanguo
+commanders:
+  - id: wang-ben
+    side: qin
 people:
   - ying-zheng
 result: 王贲引河沟灌大梁，三月城坏，魏王假降，魏亡

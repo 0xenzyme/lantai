@@ -18,6 +18,9 @@ placeIds:
 belligerents:
   - nantang
   - min
+commanders:
+  - id: wang-yanzheng
+    side: min
 people:
   - li-jing-916
 result: 王延政降，闽亡；建、汀、泉、漳入南唐，福州寻附吴越。

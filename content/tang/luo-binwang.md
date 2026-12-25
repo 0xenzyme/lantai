@@ -64,6 +64,11 @@ works:
       - work: 新唐书
         part: 卷201·文艺上·王勃附骆宾王
         kind: classic
+      - work: 资治通鉴
+        part: 卷203·唐纪十九·光宅元年
+        kind: classic
+    year: 684
+    yearAccuracy: exact
   - id: luo-binwang-dijing
     title: 帝京篇
     kind: poetry

@@ -13,6 +13,7 @@ polity:
   - chu
 people:
   - qu-yuan
+result: 屈原闻郢都陷落怀石沉汨罗江而死，其楚辞作品影响后世文学与民俗
 aliases:
   - 屈原自沉汨罗
   - 怀石沉江

@@ -21,6 +21,7 @@ people:
   - li-renxiao
   - ren-dejing
   - wanyan-yong
+result: 夏仁宗拒绝割让分国并诛杀权相任得敬，保全了西夏政权统一
 sources:
   - work: 金史
     part: 卷134·外國上·夏國

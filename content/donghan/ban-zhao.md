@@ -48,6 +48,9 @@ works:
       - work: 后汉书
         part: 列女传
         kind: classic
+    year: 92
+    yearAccuracy: approx
+    yearNote: 《后汉书·卷84》载兄班固卒后，和帝诏班昭就东观臧书阁续成《汉书》八表及天文志。
   - id: nv-jie
     title: 女诫
     kind: book

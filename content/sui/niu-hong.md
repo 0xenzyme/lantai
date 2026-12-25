@@ -52,6 +52,11 @@ works:
       - work: 资治通鉴
         part: 卷175·陈纪九 至德元年
         kind: classic
+      - work: 隋书
+        part: 卷49·牛弘传
+        kind: classic
+    year: 583
+    yearAccuracy: exact
   - id: mingtang-yi
     title: 明堂议
     kind: prose

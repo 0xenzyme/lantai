@@ -33,6 +33,25 @@ sources:
   - work: 新唐书
     part: 卷5·本纪第五 玄宗
     kind: classic
+works:
+  - id: ji-taishan-ming
+    title: 纪泰山铭
+    kind: calligraphy
+    year: 725
+    yearAccuracy: exact
+    note: 开元十三年东封泰山，玄宗亲制《纪泰山铭》，御书勒于山顶石壁之上。
+    sources:
+      - work: 旧唐书
+        part: 卷23·礼仪三
+        kind: classic
+  - id: lizhi-xiang
+    title: 荔枝香
+    kind: music
+    note: 唐玄宗通音律，尝命小部张乐长生殿奏新曲，适南海进荔枝至，因名曲曰《荔枝香》。
+    sources:
+      - work: 新唐书
+        part: 卷22·礼乐志十二
+        kind: classic
 experiences:
   - id: tanglong-zhibian
     label: 发动唐隆政变，立为皇太子

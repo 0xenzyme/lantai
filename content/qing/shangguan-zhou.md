@@ -23,4 +23,15 @@ sources:
     part: 乾隆癸亥上官周自题
     note: 哈佛燕京藏本：https://commons.wikimedia.org/wiki/File:Harvard_drs_26478654_晚笑堂竹莊画傳_v.1.pdf
     kind: classic
+works:
+  - id: wanxiaotang-zhuzhuang-huazhuan
+    title: 晚笑堂竹庄画传
+    kind: painting
+    year: 1743
+    yearAccuracy: exact
+    note: 乾隆八年（癸亥）暮春，上官周七十九岁自题刊刻历代人物画谱。
+    sources:
+      - work: 晚笑堂竹庄画传
+        part: 上官周自题
+        kind: classic
 ---

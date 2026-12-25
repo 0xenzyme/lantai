@@ -82,6 +82,7 @@ views:
   - timeline
   - relations
   - events
+  - works
 defaultView: overview
 path:
   - label: 荀悦：奉诏编《汉纪》三十篇

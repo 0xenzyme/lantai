@@ -14,6 +14,8 @@ birthAccuracy: unknown
 birthNote: 传无岁数，不编生年。
 death: 297
 deathAccuracy: exact
+activePlaces:
+  - suzhou
 title: 改过除三害，六陌力战而没
 tags:
   - 晋
@@ -61,6 +63,7 @@ experiences:
       - work: 资治通鉴
         part: 卷八十二
         kind: classic
+    personalActivity: true
 ---
 
 周处字子隐，义兴阳羡人，父周鲂曾任吴鄱阳太守。周处自幼丧父，未及成年便以膂力过人、好田猎而放纵粗疏闻名，乡里把他与南山虎、长桥蛟并称“三害”。他听从乡老的话进山射杀猛虎，再投水追杀蛟龙三日三夜；回乡后见村人因他未死而相庆，才知道大家早把他也视作祸害，于是赴吴寻访陆机、陆云求教。陆云劝他立志不晚，周处由此改过自勉，刻苦读书，言行忠信、约束自己，一年后州府相继征辟。

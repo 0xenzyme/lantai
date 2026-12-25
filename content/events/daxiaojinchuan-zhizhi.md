@@ -17,6 +17,13 @@ endYearAccuracy: exact
 belligerents:
   - qing
   - jinchuan
+commanders:
+  - id: fu-heng
+    side: qing
+  - id: a-gui
+    side: qing
+  - id: yue-zhong-qi
+    side: qing
 people:
   - qian-long
   - fu-heng

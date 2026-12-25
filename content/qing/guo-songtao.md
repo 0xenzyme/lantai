@@ -21,6 +21,15 @@ sources:
   - work: 清史稿
     part: 卷446·郭嵩焘传
     kind: classic
+works:
+  - id: shixi-jicheng
+    title: 使西纪程
+    kind: book
+    note: 光绪年间出使英法途中所撰行程日记，记述沿途见闻与西洋政俗。
+    sources:
+      - work: 清史稿
+        part: 卷146·艺文二·地理类
+        kind: classic
 experiences:
   - id: guo-songtao-lizan-zeng-guofan
     label: 力赞曾国藩出治军、献编练水师议

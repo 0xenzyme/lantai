@@ -12,6 +12,8 @@ year: 1644
 yearAccuracy: exact
 yearNote: 顺治元年四月己卯。
 place: 山海关
+placeIds:
+  - shanhaiguan
 belligerents:
   - qing
   - minbian

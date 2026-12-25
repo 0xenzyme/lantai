@@ -16,6 +16,7 @@ polity:
   - qin
 people:
   - ying-zheng
+result: 秦灭六国建立统一帝国，推行郡县制与车同轨、书同文
 partOf:
   - id: qin-mie-liuguo
     note: 秦统一六国是秦灭六国战争中的重要组成战事。

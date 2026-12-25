@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 焚书之明年，卢生、侯生亡去，始皇怒，诸生犯禁者四百六十余人皆坑之咸阳。见《史记·秦始皇本纪》三十五年，即公元前212年。
 place: 咸阳
 placeNow: 今陕西咸阳
+placeIds:
+  - xianyang
 polity:
   - qin
 people:

@@ -18,6 +18,10 @@ placeIds:
   - changsha
 polity:
   - qing
+commanders:
+  - id: wu-sangui
+  - id: geng-jing-zhong
+  - id: shang-zhi-xin
 people:
   - wu-sangui
   - kang-xi

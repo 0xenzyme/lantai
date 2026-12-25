@@ -962,6 +962,34 @@
     {
       "id": "zhong-sicheng",
       "lane": "literati"
+    },
+    {
+      "id": "bo-er-shu",
+      "lane": "general"
+    },
+    {
+      "id": "bo-er-hu",
+      "lane": "general"
+    },
+    {
+      "id": "zhen-hai",
+      "lane": "chancellor"
+    },
+    {
+      "id": "shu-chi",
+      "lane": "kin"
+    },
+    {
+      "id": "cha-he-tai",
+      "lane": "kin"
+    },
+    {
+      "id": "ba-du",
+      "lane": "kin"
+    },
+    {
+      "id": "zhe-bie",
+      "lane": "general"
     }
   ],
   "relationTypes": [
@@ -3398,6 +3426,101 @@
       "target": "a-li-hai-ya",
       "type": "peer",
       "note": "至元十一年阿老瓦丁从阿里海牙军破潭州、静江诸郡，悉赖其造炮之力。（《元史·卷二百三·阿老瓦丁传》）"
+    },
+    {
+      "source": "tie-mu-zhen",
+      "target": "bo-er-shu",
+      "type": "ruler-subject",
+      "since": 1206,
+      "note": "太祖称博尔术与木华黎为「车之有辕，身之有臂」，丙寅即位首命为右万户，世领第二怯薛。（《元史·卷一百一十九·博尔朮传》）"
+    },
+    {
+      "source": "bo-er-shu",
+      "target": "mu-huali",
+      "type": "peer",
+      "note": "同列太祖四杰（掇里班曲律），曾于大雪中张毡裘立护太祖达旦，丙寅分领左右万户。（《元史·卷一百一十九·木华黎、博尔朮传》）"
+    },
+    {
+      "source": "bo-er-shu",
+      "target": "cha-he-tai",
+      "type": "mentor",
+      "note": "皇子察合台出镇西域，奉太祖旨从博尔术受教。（《元史·卷一百一十九·博尔朮传》）"
+    },
+    {
+      "source": "tie-mu-zhen",
+      "target": "bo-er-hu",
+      "type": "ruler-subject",
+      "note": "事太祖为第一千户，列四杰，领第一怯薛宿卫，后殁于敌。（《元史·卷九十九·兵志、卷一百一十九·博尔忽传》）"
+    },
+    {
+      "source": "bo-er-hu",
+      "target": "bo-er-shu",
+      "type": "peer",
+      "note": "同列太祖四杰与四怯薛长，曾奉遣共救汪罕败乃蛮。（《元史·卷一·太祖本纪、卷九十九·兵志》）"
+    },
+    {
+      "source": "wo-kuo-tai",
+      "target": "zhen-hai",
+      "type": "ruler-subject",
+      "since": 1231,
+      "note": "太宗三年辛卯八月始立中书省，以镇海为右丞相，至定宗朝仍任之。（《元史·卷二·太宗本纪、卷一百二十·镇海传》）"
+    },
+    {
+      "source": "yelv-chucai",
+      "target": "zhen-hai",
+      "type": "peer",
+      "note": "耶律楚材举镇海与粘合重山同事中书省，后在奥都剌合蛮扑买课税事上政见相左。（《元史·卷一百四十六·耶律楚材传》）"
+    },
+    {
+      "source": "tie-mu-zhen",
+      "target": "shu-chi",
+      "type": "kin",
+      "note": "父子。术赤为太祖长子，随征金与西域，分封西北。（《元史·卷一百一十七·朮赤传》）"
+    },
+    {
+      "source": "shu-chi",
+      "target": "ba-du",
+      "type": "kin",
+      "note": "父子。术赤薨，子拔都嗣其位。（《元史·卷一百一十七·朮赤传》）"
+    },
+    {
+      "source": "tie-mu-zhen",
+      "target": "cha-he-tai",
+      "type": "kin",
+      "note": "父子。察合台为太祖次子，从征金与西域，出镇西域。（《元史·卷一·太祖本纪、卷一百七·宗室世系表》）"
+    },
+    {
+      "source": "cha-he-tai",
+      "target": "wo-kuo-tai",
+      "type": "kin",
+      "note": "兄弟。太宗窝阔台己丑即位，察合台率皇族拜帐下定朝仪。（《元史·卷二·太宗本纪》）"
+    },
+    {
+      "source": "ba-du",
+      "target": "su-butai",
+      "type": "peer",
+      "since": 1236,
+      "note": "太宗命拔都西征，速不台为先锋、督战，协破八赤蛮、也烈班与马茶城。（《元史·卷一百二十一·速不台传》）"
+    },
+    {
+      "source": "ba-du",
+      "target": "meng-ge",
+      "type": "kin",
+      "since": 1248,
+      "note": "堂兄弟。定宗崩后诸王议未决，拔都首建议推戴蒙哥即大汗位。（《元史·卷三·宪宗本纪》）"
+    },
+    {
+      "source": "tie-mu-zhen",
+      "target": "zhe-bie",
+      "type": "ruler-subject",
+      "note": "泰赤乌部降附太祖，累任前锋破乃蛮、取居庸、平西辽与西征。（《元史·卷一·太祖本纪、卷一百二十·曷思麦里传》）"
+    },
+    {
+      "source": "zhe-bie",
+      "target": "su-butai",
+      "type": "peer",
+      "since": 1222,
+      "note": "太祖壬午征回回国，命速不台与哲别追其主至灰里河。（《元史·卷一百二十一·速不台传》）"
     }
   ],
   "events": [

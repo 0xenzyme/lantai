@@ -48,6 +48,31 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "liang-taihou-1099",
+      "target": "liang-yibu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "梁氏外戚强臣，元祐元年幼主乾顺初立时与梁氏母党共擅夏政（《续资治通鉴》卷80）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "liang-taihou-1099",
+      "target": "weiming-amai",
+      "type": "peer",
+      "directed": false,
+      "since": 1098,
+      "notes": [
+        "元符元年平夏城之战阿埋与国母梁氏同在军前抗宋，被擒后母党遂渐蹙（《宋史》卷328、486）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [],
@@ -124,6 +149,12 @@
       "work": "宋史",
       "part": "卷18·哲宗本纪",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "嵬名阿埋",
+      "personId": "weiming-amai"
     }
   ],
   "proseLinks": {

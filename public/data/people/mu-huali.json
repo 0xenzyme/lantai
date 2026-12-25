@@ -71,6 +71,18 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "bo-er-shu",
+      "target": "mu-huali",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同列太祖四杰（掇里班曲律），曾于大雪中张毡裘立护太祖达旦，丙寅分领左右万户。（《元史·卷一百一十九·木华黎、博尔朮传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [
@@ -99,7 +111,15 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "博尔术",
+            "personId": "bo-er-shu"
+          }
+        ]
+      }
     },
     {
       "id": "mu-huali-yehuling",
@@ -161,6 +181,12 @@
       "work": "元史",
       "part": "木华黎传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "博尔术",
+      "personId": "bo-er-shu"
     }
   ],
   "proseLinks": {

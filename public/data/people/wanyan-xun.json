@@ -37,6 +37,70 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "wanyan-xun",
+      "target": "wanyan-yungong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "金宣宗完颜珣之父（《金史》卷14、19）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "heshilie-zhizhong",
+      "target": "wanyan-xun",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1213,
+      "notes": [
+        "执中弑卫绍王后迎立宣宗，自拜太师、尚书令、泽王，专擅朝政（《金史》卷132）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-xun",
+      "target": "wanyan-chenghui",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1214,
+      "notes": [
+        "贞祐二年宣宗南迁汴京，拜承晖右丞相兼都元帅留守中都，城破仰药殉国（《金史》卷101）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-xun",
+      "target": "zhuhu-gaoqi",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1213,
+      "notes": [
+        "宣宗以高琪杀胡沙虎赦其罪、拜尚书右丞相，兴定三年十二月因其奸恶专杀诛之（《金史》卷15、106）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "ning-zining",
+      "target": "wanyan-xun",
+      "type": "rival",
+      "directed": false,
+      "since": 1219,
+      "notes": [
+        "金宣宗兴定年间金夏交兵，子宁率二十万夏师联宋围攻金巩州（《宋史》卷486、《金史》卷134）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
@@ -85,6 +149,12 @@
       "work": "金史",
       "part": "宣宗本纪",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "胡沙虎",
+      "personId": "heshilie-zhizhong"
     }
   ]
 }

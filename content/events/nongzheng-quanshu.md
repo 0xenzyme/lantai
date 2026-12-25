@@ -16,6 +16,7 @@ polity:
   - ming
 people:
   - chen-zilong
+result: 《农政全书》经徐骥进呈及陈子龙等编定刊行，成为明末农学集大成之作
 sources:
   - work: 明史
     part: 卷二百五十一·徐光启传

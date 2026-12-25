@@ -71,3 +71,7 @@
 | [tian-shi](qin/tian-shi.md) | 田市 | 田市 | full |
 | [zang-tu](qin/zang-tu.md) | 臧荼 | 臧荼 | full |
 | [kong-fu](qin/kong-fu.md) | 孔鲋 | 孔鲋 | full |
+| [li-you-qin](qin/li-you-qin.md) | 李由 | 李由 | full |
+| [chun-yu-yue](qin/chun-yu-yue.md) | 淳于越 | 淳于越 | full |
+| [ren-xiao](qin/ren-xiao.md) | 任嚣 | 任嚣 | full |
+| [feng-jie](qin/feng-jie.md) | 冯劫 | 冯劫 | full |

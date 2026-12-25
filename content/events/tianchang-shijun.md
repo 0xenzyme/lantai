@@ -16,6 +16,7 @@ polity:
   - qi
 people:
   - qi-jiangong
+result: 田常弑齐简公并专断齐政，为田氏代齐奠定权柄
 aliases:
   - 陈恒弑君
   - 田氏专齐之始

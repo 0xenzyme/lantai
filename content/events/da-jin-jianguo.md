@@ -12,6 +12,8 @@ yearAccuracy: exact
 yearNote: 金史太祖本纪系收国元年（1115）正月即皇帝位，国号大金，改元收国，都会宁；辽史天祚皇帝纪系天庆五年。
 place: 会宁
 placeNow: 今黑龙江哈尔滨阿城区
+placeIds:
+  - huining
 polity:
   - jin-chao
 people:

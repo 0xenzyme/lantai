@@ -14,9 +14,16 @@ endYear: 529
 endYearAccuracy: exact
 place: 洛阳
 placeNow: 今河南洛阳
+placeIds:
+  - luoyang
 belligerents:
   - nan
   - bei
+commanders:
+  - id: chen-qingzhi
+    side: nan
+  - id: erzhu-rong
+    side: bei
 people:
   - chen-qingzhi
   - xiao-yan

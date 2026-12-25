@@ -19,6 +19,7 @@ polity:
 people:
   - zhou-nanwang
   - ying-ji
+result: 西周君献城降秦、周赧王卒、九鼎入秦，周室法统彻底终结
 causes:
   - yique-zhizhan
 consequences:

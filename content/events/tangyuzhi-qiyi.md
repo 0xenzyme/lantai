@@ -15,6 +15,8 @@ endYearAccuracy: approx
 endYearNote: 败亡在永明四年（486）。
 place: 富阳
 placeNow: 今浙江杭州富阳区
+placeIds:
+  - hangzhou
 polity:
   - nan
 people:

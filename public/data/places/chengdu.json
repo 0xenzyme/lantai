@@ -71,6 +71,12 @@
         "shu-guo",
         "ba-guo"
       ],
+      "commanders": [
+        {
+          "id": "sima-cuo",
+          "side": "qin"
+        }
+      ],
       "people": [
         "ying-si",
         "sima-cuo",
@@ -144,6 +150,7 @@
         "li-bing",
         "ying-ji"
       ],
+      "result": "成都平原消除水患、灌溉万顷，使巴蜀成为富庶沃野",
       "aliases": [
         "离碓",
         "穿二江",
@@ -174,6 +181,13 @@
             "text": "李冰",
             "personId": "li-bing"
           },
+          {
+            "text": "成都",
+            "kind": "place",
+            "id": "chengdu"
+          }
+        ],
+        "result": [
           {
             "text": "成都",
             "kind": "place",
@@ -674,6 +688,14 @@
       "polity": [
         "jin"
       ],
+      "commanders": [
+        {
+          "id": "li-te"
+        },
+        {
+          "id": "li-xiong"
+        }
+      ],
       "people": [
         "li-te",
         "li-xiong"
@@ -980,6 +1002,20 @@
       ],
       "polity": [
         "tang"
+      ],
+      "commanders": [
+        {
+          "id": "an-lu-shan"
+        },
+        {
+          "id": "shi-si-ming"
+        },
+        {
+          "id": "guo-zi-yi"
+        },
+        {
+          "id": "li-guang-bi"
+        }
       ],
       "people": [
         "an-lu-shan",
@@ -1461,6 +1497,16 @@
         "nantang",
         "beihan"
       ],
+      "commanders": [
+        {
+          "id": "zhao-kuangyin",
+          "side": "song"
+        },
+        {
+          "id": "zhao-guangyi",
+          "side": "song"
+        }
+      ],
       "people": [
         "zhao-kuangyin",
         "zhao-guangyi"
@@ -1541,6 +1587,16 @@
       "belligerents": [
         "song",
         "houshu"
+      ],
+      "commanders": [
+        {
+          "id": "cao-bin",
+          "side": "song"
+        },
+        {
+          "id": "meng-chang",
+          "side": "houshu"
+        }
       ],
       "people": [
         "zhao-kuangyin",
@@ -1632,6 +1688,14 @@
       "polity": [
         "song"
       ],
+      "commanders": [
+        {
+          "id": "wang-xiaobo"
+        },
+        {
+          "id": "li-shun"
+        }
+      ],
       "people": [
         "wang-xiaobo",
         "li-shun"
@@ -1693,6 +1757,7 @@
       "people": [
         "zhao-zhen"
       ],
+      "result": "北宋收归官营并置益州交子务，世界上最早的官办纸币制度正式定型",
       "aliases": [
         "官交子",
         "交子"
@@ -2986,7 +3051,8 @@
         "birthPlaceId": "suzhou",
         "activePlaces": [
           "chengdu",
-          "nanchang"
+          "nanchang",
+          "suzhou"
         ],
         "lane": ""
       },

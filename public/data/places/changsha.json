@@ -240,6 +240,12 @@
         "nantang",
         "machu"
       ],
+      "commanders": [
+        {
+          "id": "ma-xichong",
+          "side": "machu"
+        }
+      ],
       "people": [
         "li-jing-916"
       ],
@@ -265,7 +271,17 @@
         }
       ],
       "proseLinks": {
+        "desc": [
+          {
+            "text": "马希崇",
+            "personId": "ma-xichong"
+          }
+        ],
         "result": [
+          {
+            "text": "马希崇",
+            "personId": "ma-xichong"
+          },
           {
             "text": "长沙",
             "kind": "place",
@@ -297,6 +313,17 @@
       ],
       "polity": [
         "qing"
+      ],
+      "commanders": [
+        {
+          "id": "wu-sangui"
+        },
+        {
+          "id": "geng-jing-zhong"
+        },
+        {
+          "id": "shang-zhi-xin"
+        }
       ],
       "people": [
         "wu-sangui",
@@ -1603,6 +1630,7 @@
         "liao"
       ],
       "roles": [
+        "event",
         "experience",
         "active"
       ],
@@ -2789,7 +2817,8 @@
         "overview",
         "members",
         "timeline",
-        "events"
+        "events",
+        "works"
       ],
       "listType": "curated",
       "dynasties": [

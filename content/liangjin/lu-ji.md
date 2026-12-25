@@ -15,10 +15,12 @@ primary: literature
 birth: 261
 birthAccuracy: approx
 birthNote: 《晋书》只记“年二十而吴灭”；《晋书》卷3记孙皓于太康元年（280）三月降。按虚岁上推，280－20＋1＝261；这是推算，保留原年份而将准确度降为 approx。
+birthPlaceId: suzhou
 death: 303
 deathAccuracy: exact
 activePlaces:
   - luoyang
+  - suzhou
 title: 平原内史，《文赋》作者，死于八王之乱
 tags:
   - 西晋
@@ -45,6 +47,21 @@ works:
       - work: 晋书
         part: 卷54·陆机传
         kind: classic
+experiences:
+  - id: lu-ji-tai-an-beifa
+    label: 参大将军军事，督诸军讨长沙王乂败没
+    year: 303
+    yearAccuracy: exact
+    place: 洛阳
+    note: 太安二年成都王颖与河间王颙起兵讨长沙王乂，假陆机后将军、河北大都督督师二十余万，战败于鹿苑／建春门，遭孟玖诬构遇害。
+    sources:
+      - work: 晋书
+        part: 卷54·陆机传
+        kind: classic
+      - work: 资治通鉴
+        part: 卷085·晋纪七·太安二年
+        kind: classic
+    personalActivity: true
 ---
 
 陆机字士衡，吴郡人，祖父陆逊为吴丞相，父亲陆抗任吴大司马。陆机少有异才，伏膺儒术，非礼不动；陆抗去世后，他领父兵任牙门将。年二十时吴亡，陆机退居旧里，闭门勤学十年。他因吴亡追论孙吴兴亡、追述祖父功业，写成《辩亡论》二篇；《文赋》也是他的作品。

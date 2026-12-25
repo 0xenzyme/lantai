@@ -16,6 +16,7 @@ people:
   - ji-fucha
   - jin-dinggong
   - tai-zai-pi
+result: 吴王夫差争霸获胜但越师趁虚破吴，吴国国势由此由盛转衰
 causes:
   - wuyue-zhanzheng
   - ailing-zhizhan

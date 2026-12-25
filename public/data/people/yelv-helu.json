@@ -64,6 +64,18 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "xiao-dilu",
+      "target": "yelv-helu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "太祖二十一功臣，偕总宿卫、腹心部，共讨平诸弟之乱（《辽史》卷73）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [],
@@ -93,6 +105,10 @@
       ],
       "proseLinks": {
         "note": [
+          {
+            "text": "萧敌鲁",
+            "personId": "xiao-dilu"
+          },
           {
             "text": "诸弟之乱",
             "kind": "event",
@@ -140,6 +156,12 @@
       "work": "辽史",
       "part": "卷1·本纪第一·太祖上",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "萧敌鲁",
+      "personId": "xiao-dilu"
     }
   ],
   "proseLinks": {

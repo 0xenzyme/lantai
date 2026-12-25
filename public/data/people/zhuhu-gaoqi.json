@@ -1,0 +1,168 @@
+{
+  "id": "zhuhu-gaoqi",
+  "name": "术虎高琪",
+  "display": "术虎高琪",
+  "birthAccuracy": "unknown",
+  "death": 1220,
+  "deathAccuracy": "exact",
+  "birthNote": "《金史》卷106本传未载生年及享年。",
+  "deathNote": "《金史》卷15《宣宗纪中》与卷106本传均记兴定三年十二月诛高琪，合公历1220年1月。",
+  "title": "杀胡沙虎起家、在汴京专权误国的金尚书右丞相",
+  "bio": "术虎高琪（或作高乞），西北路猛安人。大定二十七年充护卫，泰和六年（1206）伐宋时在巩州、秦州一带击败宋将李孝义，曾任吴曦封册使，以治军果悍著名。\n\n贞祐元年（1213）任元帅右监军守卫中都，因出战屡败，被专权的纥石烈执中（胡沙虎）警告再败即按军法处死；十月辛亥高琪再次败归，遂率所部颭军先发制人，围第斩杀执中，持其首级诣阙请罪。宣宗既惧且愧，不仅赦之，反拜为左副元帅、平章政事。\n\n宣宗南迁汴京后，高琪累拜尚书右丞相，结近侍、与高汝砺相表里，专权固宠：先忌完颜承晖致中都不救，复置河北州郡于不顾，专留精兵屯河南以自保；既兴筑汴京里城，又力阻许古、胥鼎的对宋议和，转而大举南侵南宋，使金朝在蒙、夏、宋三面夹击下国势益竭。兴定三年十一月因使奴杀妻嫁祸灭口事发下狱，十二月（1220年1月）被宣宗诛杀。",
+  "tags": [
+    "金",
+    "尚书右丞相",
+    "专权"
+  ],
+  "categories": [
+    "regent",
+    "chancellor",
+    "general"
+  ],
+  "primary": "regent",
+  "polity": [
+    "jin-chao"
+  ],
+  "gender": "male",
+  "activePlaces": [
+    "beijing",
+    "kaifeng"
+  ],
+  "contractVersion": 1,
+  "profile": "full",
+  "topics": [
+    {
+      "id": "song",
+      "title": "宋",
+      "lane": "rival"
+    }
+  ],
+  "relations": [
+    {
+      "source": "heshilie-zhizhong",
+      "target": "zhuhu-gaoqi",
+      "type": "rival",
+      "directed": false,
+      "since": 1213,
+      "notes": [
+        "执中责高琪再败当以军法诛，高琪战败惧死，遂于十月辛亥率颭军围第斩杀执中（《金史》卷106、132）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-chenghui",
+      "target": "zhuhu-gaoqi",
+      "type": "rival",
+      "directed": false,
+      "since": 1215,
+      "notes": [
+        "高琪忌承晖成功致中都无援；承晖临终遗表痛陈「高琪包藏祸心，终害国家」（《金史》卷101）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-xun",
+      "target": "zhuhu-gaoqi",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1213,
+      "notes": [
+        "宣宗以高琪杀胡沙虎赦其罪、拜尚书右丞相，兴定三年十二月因其奸恶专杀诛之（《金史》卷15、106）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
+  "events": [],
+  "collections": [],
+  "aliases": [
+    "高乞"
+  ],
+  "experiences": [
+    {
+      "id": "sha-hushahu",
+      "label": "贞祐元年十月杀纥石烈执中，迁左副元帅",
+      "year": 1213,
+      "yearAccuracy": "exact",
+      "note": "连战不利惧执中以军法诛己，十月辛亥率颭军围杀执中，持首诣阙待罪，宣宗赦之并拜左副元帅，旋拜平章政事。",
+      "sources": [
+        {
+          "work": "金史",
+          "part": "卷106·术虎高琪传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    },
+    {
+      "id": "xingding-beizhu",
+      "label": "力主南伐置河北不顾，兴定三年十二月坐罪被诛",
+      "year": 1220,
+      "yearAccuracy": "exact",
+      "note": "宣宗朝任尚书右丞相与高汝砺相唱和，筑汴京里城，阻对宋和议，兴定三年十一月下狱，十二月（1220年1月）被诛。",
+      "sources": [
+        {
+          "work": "金史",
+          "part": "卷15·宣宗纪中",
+          "kind": "classic"
+        },
+        {
+          "work": "金史",
+          "part": "卷106·术虎高琪传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "汴京",
+            "kind": "place",
+            "id": "kaifeng"
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "work": "金史",
+      "part": "卷106·术虎高琪传",
+      "kind": "classic"
+    },
+    {
+      "work": "金史",
+      "part": "卷15·宣宗纪中",
+      "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "纥石烈执中",
+      "personId": "heshilie-zhizhong"
+    },
+    {
+      "text": "完颜承晖",
+      "personId": "wanyan-chenghui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "汴京",
+        "kind": "place",
+        "id": "kaifeng"
+      },
+      {
+        "text": "金朝",
+        "kind": "era",
+        "id": "jin-chao"
+      }
+    ]
+  }
+}

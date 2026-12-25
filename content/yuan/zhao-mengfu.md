@@ -49,6 +49,11 @@ works:
       - work: 元史
         part: 卷172·赵孟頫传
         kind: classic
+      - work: 元史
+        part: 卷172·赵孟頫传·至治元年
+        kind: classic
+    year: 1321
+    yearAccuracy: exact
   - id: zhao-mengfu-jiahe
     title: 河间嘉禾图
     kind: painting
@@ -57,10 +62,23 @@ works:
       - work: 元史
         part: 卷24·仁宗本纪一
         kind: classic
+      - work: 元史
+        part: 卷50·五行志·至大三年
+        kind: classic
+    year: 1310
+    yearAccuracy: exact
   - id: zhao-mengfu-yueyuan
     title: 乐原
     kind: book
     note: 本传与《琴原》并举，称二书得律吕之妙。
+    sources:
+      - work: 元史
+        part: 卷172·赵孟頫传
+        kind: classic
+  - id: jinzi-zangjing
+    title: 金字藏经
+    kind: calligraphy
+    note: 元成宗大德年间有旨命赵孟頫书写金字藏经，既成除集贤直学士。
     sources:
       - work: 元史
         part: 卷172·赵孟頫传

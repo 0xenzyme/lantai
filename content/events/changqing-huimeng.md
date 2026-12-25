@@ -12,6 +12,8 @@ yearNote: 长庆元年（821）十月十日盟于长安西郊；二年（822）�
 endYear: 822
 endYearAccuracy: exact
 place: 长安西郊
+placeIds:
+  - changan
 polity:
   - tang
   - tubo

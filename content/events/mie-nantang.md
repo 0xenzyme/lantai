@@ -20,6 +20,13 @@ placeIds:
 belligerents:
   - song
   - nantang
+commanders:
+  - id: cao-bin
+    side: song
+  - id: pan-mei
+    side: song
+  - id: li-yu-937
+    side: nantang
 people:
   - zhao-kuangyin
   - cao-bin
@@ -46,6 +53,10 @@ aliases:
 sources:
   - work: 宋史
     part: 卷3
+    kind: classic
+  - work: 续资治通鉴
+    part: 卷八
+    note: 开宝七年曹彬、潘美伐江南，破采石、白鹭洲，次年克金陵
     kind: classic
 ---
 

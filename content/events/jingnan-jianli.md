@@ -10,6 +10,8 @@ year: 924
 yearAccuracy: exact
 yearNote: 通鉴系后唐同光二年高季兴进封南平王。同光二年公历924。
 place: 江陵
+placeIds:
+  - jiangling
 polity:
   - jingnan
 people:

@@ -15,6 +15,9 @@ placeIds:
   - linzi
 polity:
   - han
+commanders:
+  - id: zhou-yafu
+  - id: liu-pi
 people:
   - liu-qi
   - chao-cuo

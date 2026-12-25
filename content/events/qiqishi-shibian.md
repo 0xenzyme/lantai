@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 1937年7月7日夜日军在卢沟桥附近挑衅并进攻宛平城，7月底平津失守。
 place: 卢沟桥
 placeNow: 今北京丰台
+placeIds:
+  - beijing
 belligerents:
   - minguo
   - riben

@@ -18,6 +18,11 @@ placeIds:
 belligerents:
   - qi
   - song-guo
+commanders:
+  - id: tian-di
+    side: qi
+  - id: song-kangwang
+    side: song-guo
 people:
   - tian-di
 result: 齐灭宋并其地，势极盛而「桀宋」之名招致诸侯共愤

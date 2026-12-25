@@ -19,6 +19,9 @@ placeIds:
   - chengdu
 polity:
   - jin
+commanders:
+  - id: li-te
+  - id: li-xiong
 people:
   - li-te
   - li-xiong

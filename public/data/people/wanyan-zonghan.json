@@ -184,11 +184,43 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "wanyan-yinshuke",
+      "target": "wanyan-zonghan",
+      "type": "peer",
+      "directed": false,
+      "since": 1125,
+      "notes": [
+        "从宗翰伐宋，独留兵久围太原，破宋援军而克太原（《金史》卷72）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "han-qixian",
+      "target": "wanyan-zonghan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "天会初宗翰表署西京留守，后共主朝政，宗翰、宗干雅敬重之（《金史》卷78）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
     {
       "id": "jingkang-zhibian",
+      "roles": [
+        "person",
+        "commander"
+      ]
+    },
+    {
+      "id": "jinxia-tianhui-heyi",
       "roles": [
         "person"
       ]

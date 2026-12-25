@@ -53,6 +53,7 @@ experiences:
         work: 三国志
         part: 蜀书·先主传
         kind: classic
+    personalActivity: true
   - id: yizhou-zhizhan
     label: 益州之战
     yearAccuracy: unknown
@@ -60,6 +61,7 @@ experiences:
     note: 法正迎入益州，围成都，璋出降，复领益州牧。
     sources:
       - *a1
+    personalActivity: true
   - id: hanzhong-zhizhan
     label: 汉中之战
     yearAccuracy: unknown
@@ -67,6 +69,7 @@ experiences:
     note: 定军山命黄忠斩夏侯渊，遂有汉中，群下上汉中王。
     sources:
       - *a1
+    personalActivity: true
   - id: liubei-chengdi
     label: 刘备称帝于成都
     yearAccuracy: unknown
@@ -74,6 +77,7 @@ experiences:
     note: 即皇帝位于武担之南，大赦改年，以诸葛亮为丞相。
     sources:
       - *a1
+    personalActivity: true
   - id: yiling-zhizhan
     label: 夷陵之战
     yearAccuracy: unknown
@@ -81,6 +85,7 @@ experiences:
     note: 帅诸军伐吴，陆议破之于猇亭，步道还鱼复。
     sources:
       - *a1
+    personalActivity: true
 ---
 
 刘备字玄德，涿郡涿县人，汉景帝子中山靖王胜之后。胜子贞，元狩六年封涿县陆城亭侯，坐酎金失侯，因家焉。少孤，与母贩履织席为业。少时与宗中诸小儿于树下戏，言：「吾必当乘此羽葆盖车。」叔父子敬谓曰：「汝勿妄语，灭吾门也！」年十五，与公孙瓒俱事故九江太守卢植。张世平、苏双多与金财。灵帝末从邹靖讨黄巾有功，除安喜尉，杖督邮二百，弃官亡命。后奔公孙瓒，为别部司马，领平原相。

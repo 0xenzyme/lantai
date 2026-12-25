@@ -12,6 +12,8 @@ yearAccuracy: exact
 yearNote: 1927年8月1日南昌起义爆发，8日起义军退出南昌南下；此日后为建军节。
 place: 南昌
 placeNow: 今江西南昌
+placeIds:
+  - nanchang
 polity:
   - minguo
 result: 起义军占南昌后南下，转入游击与根据地建设

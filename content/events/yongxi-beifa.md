@@ -12,9 +12,20 @@ year: 986
 yearAccuracy: exact
 yearNote: 雍熙三年正月庚寅出师，二月潘美、杨业出雁门，五月庚午岐沟关溃败，同月杨业被擒。都在986。辽史记杨继业死于七月。
 place: 幽州
+placeIds:
+  - beijing
 belligerents:
   - song
   - liao
+commanders:
+  - id: cao-bin
+    side: song
+  - id: pan-mei
+    side: song
+  - id: yang-ye
+    side: song
+  - id: yelv-xiuge
+    side: liao
 people:
   - zhao-guangyi
   - cao-bin

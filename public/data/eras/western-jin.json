@@ -47,8 +47,8 @@
   "contractVersion": 1,
   "summary": "从司马炎代魏到愍帝出降，西晋历公元 265—316 年；太康短暂统一之后，八王之乱与永嘉之祸使王朝走向覆亡。",
   "group": "weijin-nanbei",
-  "personCount": 75,
-  "eventCount": 19,
+  "personCount": 79,
+  "eventCount": 22,
   "body": "司马炎受魏禅称帝；羊祜都督荆州、筹划灭吴，杜预、王濬接着率军顺江而下，孙皓出降，天下重归一统。统一没有维持多久：贾后矫诏废太后，诸王相攻，成了八王之乱；永嘉以后洛阳、长安相继陷落，晋室南渡。",
   "capitals": [
     {
@@ -94,7 +94,7 @@
   "sharedTopic": {
     "id": "liangjin",
     "title": "两晋 · 十六国",
-    "personCount": 271
+    "personCount": 280
   },
   "otherPeople": [
     {
@@ -332,6 +332,22 @@
     {
       "id": "du-tao",
       "display": "杜弢"
+    },
+    {
+      "id": "fu-xuan",
+      "display": "傅玄"
+    },
+    {
+      "id": "zuo-si",
+      "display": "左思"
+    },
+    {
+      "id": "zhou-jun",
+      "display": "周浚"
+    },
+    {
+      "id": "ji-shao",
+      "display": "嵇绍"
     },
     {
       "id": "pan-yue",
@@ -964,6 +980,12 @@
           "work": "晋书",
           "part": "卷五·帝纪第五",
           "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷八十七·晋纪九",
+          "note": "永嘉五年四月石勒歼晋军于苦县宁平城，六月刘曜、王弥陷洛阳，迁怀帝于平阳",
+          "kind": "classic"
         }
       ],
       "proseLinks": {
@@ -1078,6 +1100,12 @@
         {
           "work": "晋书",
           "part": "卷五·帝纪第五",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷八十九·晋纪十一",
+          "note": "建兴四年十一月乙未愍帝乘羊车、肉袒衔璧出东门降刘曜",
           "kind": "classic"
         }
       ],
@@ -3781,6 +3809,10 @@
           ],
           "gender": "male",
           "birthPlaceId": "suzhou",
+          "activePlaces": [
+            "shaoxing",
+            "nanjing"
+          ],
           "lane": ""
         },
         {
@@ -3896,7 +3928,8 @@
         "members",
         "timeline",
         "relations",
-        "events"
+        "events",
+        "works"
       ],
       "listType": "curated",
       "dynasties": [
@@ -4014,8 +4047,10 @@
             "jin"
           ],
           "gender": "male",
+          "birthPlaceId": "suzhou",
           "activePlaces": [
-            "luoyang"
+            "luoyang",
+            "suzhou"
           ],
           "lane": ""
         }
@@ -4162,7 +4197,8 @@
           "birthPlaceId": "suzhou",
           "activePlaces": [
             "chengdu",
-            "nanchang"
+            "nanchang",
+            "suzhou"
           ],
           "lane": ""
         },
@@ -4474,7 +4510,8 @@
         "members",
         "timeline",
         "relations",
-        "events"
+        "events",
+        "works"
       ],
       "listType": "curated",
       "dynasties": [
@@ -4712,6 +4749,9 @@
             "jin"
           ],
           "gender": "male",
+          "activePlaces": [
+            "suzhou"
+          ],
           "lane": ""
         },
         {
@@ -4731,6 +4771,9 @@
             "jin"
           ],
           "gender": "male",
+          "activePlaces": [
+            "nanjing"
+          ],
           "lane": ""
         },
         {

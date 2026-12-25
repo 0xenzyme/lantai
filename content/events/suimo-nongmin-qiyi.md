@@ -15,6 +15,12 @@ place: 长白山
 placeNow: 今山东邹平南
 polity:
   - sui
+commanders:
+  - id: wang-bo
+  - id: zhai-rang
+  - id: dou-jian-de
+  - id: li-mi
+  - id: zhang-xu-tuo
 people:
   - wang-bo
   - zhai-rang

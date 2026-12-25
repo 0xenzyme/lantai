@@ -17,6 +17,9 @@ placeNow: 今辽宁辽阳一带
 belligerents:
   - sui
   - gaogouli
+commanders:
+  - id: yang-guang
+    side: sui
 people:
   - yang-guang
 result: 诏百僚议伐高丽，数日无敢言者。

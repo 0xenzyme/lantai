@@ -106,6 +106,8 @@ works:
       - work: 旧唐书
         part: 卷190上·文苑上·王勃
         kind: classic
+    year: 675
+    yearAccuracy: exact
   - id: wang-bo-zhouyi-fahui
     title: 周易发挥
     kind: book

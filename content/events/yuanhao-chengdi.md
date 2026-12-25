@@ -16,6 +16,7 @@ polity:
 people:
   - li-yuanhao
   - zhao-zhen
+result: 西夏正式立国称帝，西北形成宋夏长期并立格局
 causes:
   - xixia-fanshu
 consequences:

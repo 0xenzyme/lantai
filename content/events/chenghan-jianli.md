@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 太安二年（303）李特败死（《晋书·惠帝纪》：太安二年三月宋岱击斩李特），李雄继领其众；永兴元年（304）十月李雄取成都称成都王，建国之始。国号大成，史称成汉；即皇帝位在 306 年。
 place: 成都
 placeNow: 今四川成都
+placeIds:
+  - chengdu
 polity:
   - chenghan
 people:

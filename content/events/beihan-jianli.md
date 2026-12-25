@@ -10,6 +10,8 @@ year: 951
 yearAccuracy: exact
 yearNote: 通鉴系广顺元年正月刘崇即皇帝位于太原，与郭威称帝同月。
 place: 太原
+placeIds:
+  - taiyuan
 polity:
   - beihan
 people:

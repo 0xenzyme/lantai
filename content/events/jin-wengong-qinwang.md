@@ -21,6 +21,7 @@ people:
   - hu-yan
   - ji-zheng
   - jin-huaigong
+result: 重耳入立为晋文公并独力纳周襄王平定王室，获赐阳樊之地以奠霸业
 causes:
   - liji-zhiluan
   - hanyuan-zhizhan

@@ -199,9 +199,64 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "wanyan-yong",
+      "target": "wanyan-zongfu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "金世宗完颜雍之父，宗辅薨后世宗继位追尊为睿宗（《金史》卷19）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-yong",
+      "target": "wanyan-yungong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "世宗第二子，大定二年立为皇太子，二十四年留守中都监国，先世宗而卒（《金史》卷19）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-yong",
+      "target": "yila-lv",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1173,
+      "notes": [
+        "世宗朝任国史院编修、礼部郎中，议定女直策论进士科（《金史》卷95）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-yong",
+      "target": "wanyan-yongji",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "金世宗第七子，泰和八年受章宗遗诏即位，史称卫绍王（《金史》卷13）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
+    {
+      "id": "jin-yijingsuo-yijing",
+      "roles": [
+        "person"
+      ]
+    },
     {
       "id": "mengan-mouke-zhi",
       "roles": [

@@ -16,6 +16,7 @@ polity:
 people:
   - hu-bi-lie
   - wang-wentong
+result: 元廷发行中统元宝交钞并通行诸路，确立元代纸币流通体系
 consequences:
   - chaofa-baihuai
 sources:

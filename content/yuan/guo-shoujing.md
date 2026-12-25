@@ -33,6 +33,11 @@ works:
       - work: 元史
         part: 列传第五十一·王恂
         kind: classic
+      - work: 元史
+        part: 卷52·历志一·至元十七年
+        kind: classic
+    year: 1280
+    yearAccuracy: exact
   - id: guo-shoujing-tuibu
     title: 推步
     kind: book

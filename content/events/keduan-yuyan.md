@@ -15,6 +15,7 @@ polity:
   - zheng
 people:
   - ji-wusheng
+result: 郑庄公击败共叔段，维护了郑国君权与国都安定
 aliases:
   - 克段于鄢
   - 庄公克共叔段

@@ -17,6 +17,7 @@ deathAccuracy: unknown
 deathNote: 《晋书·虞潭传》仅载咸康中进卫将军，后拜光禄大夫、开府仪同三司，「年七十九，卒于位」，未直载卒年。
 activePlaces:
   - nanjing
+  - shaoxing
 title: 东晋卫将军、开府仪同三司，虞翻之孙，屡起义师讨陈敏、沈充、苏峻
 tags:
   - 两晋
@@ -57,6 +58,7 @@ experiences:
       - work: 资治通鉴
         part: 卷九十三·晋纪十五
         kind: classic
+    personalActivity: true
   - id: yutan-sujun-328
     label: 任吴兴太守督三吴诸郡讨苏峻
     year: 328
@@ -71,6 +73,7 @@ experiences:
       - work: 晋书
         part: 卷七·成帝纪
         kind: classic
+    personalActivity: true
 ---
 
 虞潭字思奥，会稽余姚人，吴骑都尉虞翻之孙；父虞忠为吴宜都太守，晋军灭吴时坚守宜道不下而死节。虞潭外貌和弱而内秉刚正有胆决，初仕晋为祁乡令、醴陵令，张昌之乱中独起兵斩昌别帅邓穆，又讨陈敏弟陈赞于江州、平陈恢、破杜弢，以军功累迁南康太守、东乡侯。

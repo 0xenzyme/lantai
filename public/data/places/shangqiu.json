@@ -150,6 +150,7 @@
         "xiong-shen",
         "song-gonggong"
       ],
+      "result": "晋楚首次订立弭兵盟约，中原短暂休兵",
       "consequences": [
         "xiangxu-mibing"
       ],
@@ -224,6 +225,7 @@
         "zhao-wu",
         "song-pinggong"
       ],
+      "result": "晋楚偕主十四国盟于宋，中原大战偃息约四十年",
       "causes": [
         "jin-daogong-fuba",
         "huayuan-mibing"
@@ -274,6 +276,16 @@
         "qi",
         "song-guo"
       ],
+      "commanders": [
+        {
+          "id": "tian-di",
+          "side": "qi"
+        },
+        {
+          "id": "song-kangwang",
+          "side": "song-guo"
+        }
+      ],
       "people": [
         "tian-di"
       ],
@@ -306,6 +318,10 @@
           {
             "text": "齐湣王",
             "personId": "tian-di"
+          },
+          {
+            "text": "宋康王",
+            "personId": "song-kangwang"
           }
         ]
       }
@@ -330,6 +346,14 @@
       ],
       "polity": [
         "han"
+      ],
+      "commanders": [
+        {
+          "id": "zhou-yafu"
+        },
+        {
+          "id": "liu-pi"
+        }
       ],
       "people": [
         "liu-qi",
@@ -408,6 +432,20 @@
       ],
       "polity": [
         "tang"
+      ],
+      "commanders": [
+        {
+          "id": "an-lu-shan"
+        },
+        {
+          "id": "shi-si-ming"
+        },
+        {
+          "id": "guo-zi-yi"
+        },
+        {
+          "id": "li-guang-bi"
+        }
       ],
       "people": [
         "an-lu-shan",
@@ -1786,8 +1824,11 @@
         "王偃"
       ],
       "roles": [
+        "event",
         "active"
-      ]
+      ],
+      "sampleNote": "齐灭宋",
+      "sampleYear": -286
     },
     {
       "person": {

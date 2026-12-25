@@ -835,7 +835,7 @@ export function compileTimelinePeopleIndex(data: PipelineData, topics: Topic[]):
       const row: TimelinePersonRecord = {
         id: person.id,
         name: person.name,
-        display: person.display,
+        ...(person.display !== person.name ? { display: person.display } : {}),
         birthAccuracy: person.birthAccuracy,
         deathAccuracy: person.deathAccuracy,
         topicId: topic.meta.id,
@@ -879,7 +879,7 @@ export function compileTimelineEventIndex(events: EventRecord[]): TimelineEventR
     const row: TimelineEventRecord = {
       id: event.id,
       name: event.name,
-      display: event.display,
+      ...(event.display !== event.name ? { display: event.display } : {}),
       year: event.year,
       type: event.type,
       importance: event.importance,

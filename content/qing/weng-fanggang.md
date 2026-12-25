@@ -19,6 +19,15 @@ sources:
   - work: 清史稿
     part: 卷485·文苑传二·翁方纲
     kind: classic
+works:
+  - id: lin-wen-zhengming-tiaoyuan
+    title: 临文徵明「眺远」二字
+    kind: calligraphy
+    note: 应黄易（未谷）之嘱临摹文徵明「眺远」二字并题诗记事。
+    sources:
+      - work: 复初斋诗集
+        part: 未谷属摹
+        kind: classic
 ---
 
 翁方纲，号覃溪，大兴人。乾隆壬申进士，选庶吉士，授编修，后擢司业，累官内阁学士；先后主持江西、湖北、顺天乡试，督广东、江西、山东学政。嘉庆元年，他参加千叟宴；四年左迁鸿胪寺卿；十二年重宴鹿鸣，赐三品衔；十九年再宴恩荣，加二品卿，时年八十二；又过四年去世。

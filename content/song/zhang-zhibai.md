@@ -41,6 +41,9 @@ works:
       - work: 宋史
         part: 卷三百一十·列传第六十九·张知白
         kind: classic
+    year: 998
+    yearAccuracy: approx
+    yearNote: 《宋史·卷310》载咸平中上疏召试，献《凤扆箴》。
 experiences:
   - id: zhang-zhibai-yanlun
     label: 咸平中上疏言要务获真宗赏识，献《凤扆箴》出知剑州

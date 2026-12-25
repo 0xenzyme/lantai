@@ -12,6 +12,8 @@ year: 1644
 yearAccuracy: exact
 yearNote: 崇祯十七年三月丁未。
 place: 北京
+placeIds:
+  - beijing
 belligerents:
   - ming
   - minbian

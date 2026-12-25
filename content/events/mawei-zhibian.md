@@ -8,6 +8,8 @@ catalogs:
 importance: 3
 year: 756
 yearAccuracy: exact
+placeIds:
+  - shiping
 polity:
   - tang
 people:

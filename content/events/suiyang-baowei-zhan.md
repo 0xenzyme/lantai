@@ -12,6 +12,8 @@ year: 757
 yearAccuracy: exact
 place: 睢阳
 placeNow: 今河南商丘
+placeIds:
+  - shangqiu
 belligerents:
   - tang
   - anshi

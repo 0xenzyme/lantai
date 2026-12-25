@@ -52,6 +52,9 @@ works:
       - work: 宋史
         part: 卷四百三十七·魏了翁传
         kind: classic
+    year: 1225
+    yearAccuracy: approx
+    yearNote: 《宋史·卷437》载宝庆元年（1225）谪靖州期间手编《九经要义》。
 experiences:
   - id: wei-liaoweng-jinshi
     label: 庆元五年弱冠举进士考列甲科，迁秘书省正字直言不阿

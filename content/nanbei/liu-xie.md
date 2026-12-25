@@ -37,6 +37,9 @@ works:
       - work: 梁书
         part: 刘勰传
         kind: classic
+    year: 501
+    yearAccuracy: approx
+    yearNote: 《梁书·卷50》载刘勰于齐末梁初依定林寺僧祐十余年之际撰《文心雕龙》五十篇。
   - id: erjiao-jianji-biao
     title: 请改二郊祭品表
     kind: prose

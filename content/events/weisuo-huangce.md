@@ -13,6 +13,8 @@ endYear: 1381
 endYearAccuracy: exact
 place: 南京
 placeNow: 今江苏南京
+placeIds:
+  - nanjing
 polity:
   - ming
 people:

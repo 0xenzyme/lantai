@@ -11,12 +11,15 @@ year: 727
 yearAccuracy: exact
 endYear: 728
 endYearAccuracy: exact
+placeIds:
+  - changan
 polity:
   - tang
 people:
   - yi-xing
   - zhang-shuo
   - li-long-ji
+result: 《大衍历》编成并于开元十七年颁行，显著提升交食与五星推算精度
 sources:
   - work: 新唐书
     part: 卷二十七上·历志

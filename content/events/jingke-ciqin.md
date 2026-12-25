@@ -16,6 +16,7 @@ polity:
 people:
   - taizi-dan
   - ying-zheng
+result: 荆轲行刺失败被杀，直接触发秦国大举攻燕
 partOf:
   - id: qin-mie-liuguo
     note: 荆轲刺秦王是秦灭六国战争中的重要组成战事。

@@ -15,6 +15,10 @@ placeIds:
   - luoyang
 polity:
   - sui
+commanders:
+  - id: yang-xuan-gan
+  - id: yu-wen-shu
+  - id: qutu-tong
 people:
   - yang-xuan-gan
   - yang-guang

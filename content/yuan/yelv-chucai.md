@@ -26,6 +26,17 @@ sources:
   - work: 元史
     part: 耶律楚材传
     kind: classic
+works:
+  - id: xizheng-gengwu-yuanli
+    title: 西征庚午元历
+    kind: book
+    year: 1220
+    yearAccuracy: exact
+    note: 庚辰岁（1220）随太祖西征，因《大明历》后天而创里差法并撰《西征庚午元历》表上。
+    sources:
+      - work: 元史
+        part: 卷52·历志一
+        kind: classic
 experiences:
   - id: yelv-zhaojian
     label: 太祖定燕召见

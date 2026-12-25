@@ -13,6 +13,7 @@ polity:
   - wei-zhanguo
 people:
   - wei-huiwang
+result: 魏韩赵燕中山五国互相承认王号以抗秦齐，战国称王彻底泛化
 aliases:
   - 犀首五国相王
   - 魏韩赵燕中山相王

@@ -11,6 +11,8 @@ year: 572
 yearAccuracy: exact
 place: 长安
 placeNow: 今陕西西安
+placeIds:
+  - changan
 polity:
   - bei
 people:

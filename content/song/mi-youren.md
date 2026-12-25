@@ -34,6 +34,16 @@ works:
       - work: 宋史
         part: 卷四百四十四·米芾传
         kind: classic
+  - id: daoshan-tang-bang
+    title: 道山堂榜
+    kind: calligraphy
+    year: 1144
+    yearAccuracy: exact
+    note: 绍兴十四年新建秘书省，命将作监米友仁书写道山堂匾额。
+    sources:
+      - work: 续资治通鉴
+        part: 卷126·宋纪一百二十六
+        kind: classic
 ---
 
 米友仁字元晖，是米芾之子。他勤学、嗜古，也擅长书法和绘画，世称“小米”；官至兵部侍郎、敷文阁直学士。父亲米芾后来奉召为书画学博士，得在便殿奏对，把米友仁所作《楚山清晓图》呈给皇帝；随后米芾擢礼部员外郎，出知淮阳军。这幅作品让米友仁的书画才能进入宫廷视野，也在父亲的仕履中留下画名。

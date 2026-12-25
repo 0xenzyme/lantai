@@ -1086,8 +1086,16 @@
           "personId": "yuchi-jiong"
         },
         {
+          "text": "韦孝宽",
+          "personId": "wei-xiaokuan"
+        },
+        {
           "text": "高颎",
           "personId": "gao-jiong"
+        },
+        {
+          "text": "李德林",
+          "personId": "li-de-lin"
         },
         {
           "text": "启民可汗",
@@ -1837,6 +1845,10 @@
           "personId": "fan-zhongyan"
         },
         {
+          "text": "野利旺荣",
+          "personId": "yeli-wangrong"
+        },
+        {
           "text": "庞籍",
           "personId": "pang-ji"
         },
@@ -2405,6 +2417,16 @@
         "nantang",
         "beihan"
       ],
+      "commanders": [
+        {
+          "id": "zhao-kuangyin",
+          "side": "song"
+        },
+        {
+          "id": "zhao-guangyi",
+          "side": "song"
+        }
+      ],
       "people": [
         "zhao-kuangyin",
         "zhao-guangyi"
@@ -2944,6 +2966,9 @@
       "year": 1616,
       "yearAccuracy": "exact",
       "yearNote": "天命元年正月。公历 1616。国号是金，一六三六年才称大清。",
+      "placeIds": [
+        "hetuala"
+      ],
       "polity": [
         "qing"
       ],
@@ -3015,6 +3040,7 @@
       "people": [
         "ying-zheng"
       ],
+      "result": "秦灭六国建立统一帝国，推行郡县制与车同轨、书同文",
       "partOf": [
         {
           "id": "qin-mie-liuguo",
@@ -3073,6 +3099,13 @@
           {
             "text": "秦王政",
             "personId": "ying-zheng"
+          }
+        ],
+        "result": [
+          {
+            "text": "郡县制",
+            "kind": "concept",
+            "id": "junxian-zhi"
           }
         ]
       }

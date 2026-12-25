@@ -18,6 +18,7 @@ polity:
 people:
   - lv-buwei
   - ying-zheng
+result: 吕不韦被免相并终饮鸩自尽，秦王政完成统一前朝廷权力集中
 causes:
   - liaoai-zhiluan
 aliases:

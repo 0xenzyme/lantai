@@ -408,6 +408,26 @@
       "polity": [
         "wei"
       ],
+      "commanders": [
+        {
+          "id": "wang-ling"
+        },
+        {
+          "id": "guanqiu-jian"
+        },
+        {
+          "id": "zhuge-dan"
+        },
+        {
+          "id": "sima-yi"
+        },
+        {
+          "id": "sima-shi"
+        },
+        {
+          "id": "sima-zhao"
+        }
+      ],
       "people": [
         "wang-ling",
         "guanqiu-jian",
@@ -634,6 +654,17 @@
       "polity": [
         "nan"
       ],
+      "commanders": [
+        {
+          "id": "hou-jing"
+        },
+        {
+          "id": "chen-ba-xian"
+        },
+        {
+          "id": "wang-sengbian"
+        }
+      ],
       "people": [
         "hou-jing",
         "xiao-yan",
@@ -726,6 +757,12 @@
         "nan",
         "bei"
       ],
+      "commanders": [
+        {
+          "id": "chen-xu",
+          "side": "nan"
+        }
+      ],
       "people": [
         "chen-xu"
       ],
@@ -789,6 +826,20 @@
       "belligerents": [
         "hou-zhou",
         "nantang"
+      ],
+      "commanders": [
+        {
+          "id": "chai-rong",
+          "side": "hou-zhou"
+        },
+        {
+          "id": "zhao-kuangyin",
+          "side": "hou-zhou"
+        },
+        {
+          "id": "li-jing-916",
+          "side": "nantang"
+        }
       ],
       "people": [
         "chai-rong",
@@ -2203,7 +2254,8 @@
         ],
         "gender": "male",
         "activePlaces": [
-          "changan"
+          "changan",
+          "feishui"
         ],
         "lane": ""
       },
@@ -4257,6 +4309,10 @@
           ],
           "gender": "male",
           "birthPlaceId": "suzhou",
+          "activePlaces": [
+            "shaoxing",
+            "nanjing"
+          ],
           "lane": ""
         },
         {

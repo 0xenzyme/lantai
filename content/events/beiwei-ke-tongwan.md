@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 《资治通鉴》卷一二〇记始光四年魏克统万，赫连定闻统万已破而奔上邽；始光四年即427年。
 place: 统万城
 placeNow: 今陕西靖边县白城子（统万城遗址）
+placeIds:
+  - tongwancheng
 belligerents:
   - bei
   - huxia

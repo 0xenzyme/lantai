@@ -19,6 +19,13 @@ placeIds:
 belligerents:
   - song
   - jin-chao
+commanders:
+  - id: zhang-jun
+    side: song
+  - id: li-xianzhong
+    side: song
+  - id: heshilie-zhining
+    side: jin-chao
 people:
   - zhao-shen
   - zhang-jun

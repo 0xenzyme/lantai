@@ -72,6 +72,8 @@ works:
       - work: 旧唐书
         part: 卷191·方伎·孙思邈
         kind: classic
+    year: 673
+    yearAccuracy: exact
   - id: lu-zhaolin-man-zuo
     title: 漫作
     kind: poetry

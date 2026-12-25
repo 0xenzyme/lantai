@@ -36,6 +36,9 @@ works:
       - work: 梁书
         part: 昭明太子传
         kind: classic
+    year: 526
+    yearAccuracy: approx
+    yearNote: 梁普通至大通年间萧统主持东宫文士编集，约成于526年前后。
   - id: wenzhang-yinghua
     title: 文章英华
     kind: book

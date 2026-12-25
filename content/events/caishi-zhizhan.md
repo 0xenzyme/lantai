@@ -17,6 +17,11 @@ placeIds:
 belligerents:
   - song
   - jin-chao
+commanders:
+  - id: yu-yunwen
+    side: song
+  - id: wanyan-liang
+    side: jin-chao
 people:
   - yu-yunwen
   - wanyan-liang

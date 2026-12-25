@@ -26,6 +26,12 @@
     "shiliuguo"
   ],
   "gender": "male",
+  "activePlaces": [
+    "taiyuan",
+    "luoyang",
+    "xiangguo",
+    "yecheng"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -205,23 +211,51 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "shi-le",
+      "target": "zhang-bin",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 312,
+      "notes": [
+        "石勒引为谋主，据襄国建基业；称赵王后拜右长史、大执法，封濮阳侯，呼曰「右侯」而不名。（《晋书》卷一百〇五·张宾传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
     {
       "id": "liu-yuan-jian-han",
+      "activityDate": {
+        "year": 304,
+        "yearAccuracy": "exact",
+        "yearNote": "永兴元年（304）。《晋书·刘元海载记》：「永興元年，元海乃為壇於南郊，僭即漢王位……年號元熙」；《惠帝纪》系于冬十一月，《十六国春秋》作十月，月份小异而年份无异。国号汉，史家后称汉赵/前赵（319 年刘曜徙都长安改号赵）。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "shile-jian-houzhao",
+      "activityDate": {
+        "year": 319,
+        "yearAccuracy": "exact",
+        "yearNote": "永嘉三年（319）十一月，石勒自称大将军、大单于、赵王，定都襄国，纪元年为赵王元年，史称后赵。「338 年灭前赵」为误说：正史所记为 328 年石勒亲征洛阳生擒刘曜，翌年杀曜、长安降，前赵亡。刘曜被杀年份 328 与 329 两说并存，此处只记建后赵之年。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "yongjia-zhiluan",
+      "activityDate": {
+        "year": 311,
+        "yearAccuracy": "exact",
+        "yearNote": "永嘉五年六月丁酉（311 年 7 月中旬）刘曜、王弥入京师洛阳，怀帝出逃被追及、蒙尘平阳。"
+      },
       "roles": [
         "person",
         "commander"
@@ -260,6 +294,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -287,6 +322,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -328,6 +364,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -335,8 +372,17 @@
             "personId": "wang-mi"
           },
           {
+            "text": "张宾",
+            "personId": "zhang-bin"
+          },
+          {
             "text": "刘曜",
             "personId": "liu-yao"
+          },
+          {
+            "text": "襄国",
+            "kind": "place",
+            "id": "xiangguo"
           }
         ]
       }
@@ -360,6 +406,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -408,6 +455,10 @@
       "personId": "liu-yuan"
     },
     {
+      "text": "张宾",
+      "personId": "zhang-bin"
+    },
+    {
       "text": "东海王",
       "personId": "sima-yue-donghai"
     },
@@ -429,8 +480,12 @@
       {
         "text": "洛阳",
         "kind": "place",
-        "id": "luoyang",
-        "occurrence": 4
+        "id": "luoyang"
+      },
+      {
+        "text": "襄国",
+        "kind": "place",
+        "id": "xiangguo"
       }
     ]
   }

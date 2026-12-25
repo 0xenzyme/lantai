@@ -17,6 +17,7 @@ polity:
   - song
 people:
   - zhu-xi
+result: 朱熹重兴白鹿洞书院并制定《白鹿洞书院揭示》，确立后世书院学规典范
 sources:
   - work: 宋史
     part: 卷四百二十九·朱熹传

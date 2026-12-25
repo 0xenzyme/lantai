@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 1921年7月23日第一次全国代表大会在上海开幕，末次会议移至浙江嘉兴南湖；7月1日系后来确定的建党纪念日。
 place: 上海
 placeNow: 今上海
+placeIds:
+  - shanghai
 polity:
   - minguo
 result: 中国共产党成立，中国革命有了新纲领

@@ -46,6 +46,9 @@ works:
       - work: 宋史
         part: 卷四百三十八·李心传传
         kind: classic
+    year: 1216
+    yearAccuracy: approx
+    yearNote: 《宋史·卷438》载李心传闭户二十五年于嘉定中撰成，约在1216年前后。
   - id: jianyan-chaoye-zaji
     title: 建炎以来朝野杂记
     kind: book

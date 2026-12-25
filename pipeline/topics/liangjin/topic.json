@@ -1125,6 +1125,42 @@
     {
       "id": "zhang-ping",
       "lane": "wen"
+    },
+    {
+      "id": "zhang-bin",
+      "lane": "shiliuguo"
+    },
+    {
+      "id": "yao-yi-zhong",
+      "lane": "shiliuguo"
+    },
+    {
+      "id": "qifu-chipan",
+      "lane": "shiliuguo"
+    },
+    {
+      "id": "duan-pi-di",
+      "lane": "shiliuguo"
+    },
+    {
+      "id": "murong-han",
+      "lane": "shiliuguo"
+    },
+    {
+      "id": "fu-xuan",
+      "lane": "xijin"
+    },
+    {
+      "id": "zuo-si",
+      "lane": "xijin"
+    },
+    {
+      "id": "zhou-jun",
+      "lane": "xijin"
+    },
+    {
+      "id": "ji-shao",
+      "lane": "xijin"
     }
   ],
   "relationTypes": [
@@ -4767,6 +4803,138 @@
       "target": "zhang-ping",
       "type": "ruler-subject",
       "note": "刘惔荐张凭于抚军将军司马昱，昱叹为「张凭勃窣为理窟」，历博士、吏部郎、御史中丞。（《晋书》卷七十五·张凭传）"
+    },
+    {
+      "source": "shi-le",
+      "target": "zhang-bin",
+      "type": "ruler-subject",
+      "since": 312,
+      "note": "石勒引为谋主，据襄国建基业；称赵王后拜右长史、大执法，封濮阳侯，呼曰「右侯」而不名。（《晋书》卷一百〇五·张宾传）"
+    },
+    {
+      "source": "zhang-bin",
+      "target": "shi-hu",
+      "type": "peer",
+      "since": 319,
+      "note": "石勒称赵王之际，张宾与石虎同为后赵核心重臣，宾专总朝政、虎典禁卫。（《资治通鉴》卷九十一）"
+    },
+    {
+      "source": "shi-hu",
+      "target": "yao-yi-zhong",
+      "type": "ruler-subject",
+      "since": 333,
+      "note": "石虎用弋仲之言徙秦雍豪杰，后拜弋仲西羌大都督、征西大将军讨灭梁犊；弋仲亦尝面折虎篡逆。（《晋书》卷一百一十六·姚弋仲载记）"
+    },
+    {
+      "source": "yao-yi-zhong",
+      "target": "yao-chang",
+      "type": "kin",
+      "note": "父子。姚苌为弋仲第二十四子，建后秦后追谥弋仲景元皇帝、庙号始祖。（《晋书》卷一百一十六·姚弋仲载记）"
+    },
+    {
+      "source": "qifu-qiangui",
+      "target": "qifu-chipan",
+      "type": "kin",
+      "note": "父子。炽磐为乾归长子，乾归遇弑后平定乞伏公府袭秦王位。（《晋书》卷一百二十五·乞伏炽磐载记）"
+    },
+    {
+      "source": "qifu-chipan",
+      "target": "tufa-nutan",
+      "type": "rival",
+      "since": 414,
+      "note": "永康三年炽磐趁秃发傉檀西征乙弗袭克乐都，灭南凉，署傉檀为左南公；亦立傉檀女为王后。（《晋书》卷一百二十五·乞伏炽磐载记）"
+    },
+    {
+      "source": "liu-kun",
+      "target": "duan-pi-di",
+      "type": "rival",
+      "since": 318,
+      "note": "初结盟讨石勒，后太兴元年段匹磾败于段末杯，惧刘琨图己而害之，幽并晋人由是离散。（《晋书》卷六十三·段匹磾传）"
+    },
+    {
+      "source": "shi-hu",
+      "target": "duan-pi-di",
+      "type": "rival",
+      "since": 321,
+      "note": "太兴四年石虎攻拔厌次俘段匹磾送襄国，匹磾不为勒礼，逾年遇害。（《晋书》卷六十三·段匹磾传）"
+    },
+    {
+      "source": "murong-hui",
+      "target": "murong-han",
+      "type": "kin",
+      "note": "父子。慕容翰为廆庶长子，廆委以折冲之任，镇辽东使高句丽不敢为寇。（《晋书》卷一百〇九·慕容翰传）"
+    },
+    {
+      "source": "murong-huang",
+      "target": "murong-han",
+      "type": "rival",
+      "since": 333,
+      "note": "兄长。翰惧皝猜忌而外奔段氏、宇文氏，后逃归助皝破高句丽、宇文部，建元二年遭谗复为皝赐死。（《晋书》卷一百〇九·慕容翰传）"
+    },
+    {
+      "source": "sima-yan",
+      "target": "fu-xuan",
+      "type": "ruler-subject",
+      "since": 265,
+      "note": "晋武帝受禅以傅玄为散骑常侍掌谏职，嘉纳便宜五事，累迁御史中丞、太仆、司隶校尉。（《晋书》卷四十七·傅玄传）"
+    },
+    {
+      "source": "fu-xuan",
+      "target": "yang-hu",
+      "type": "peer",
+      "note": "泰始初武帝服丧之际，中军将军羊祜尝与傅玄共论三年之丧旧礼。（《资治通鉴》卷七十九）"
+    },
+    {
+      "source": "zhang-hua",
+      "target": "zuo-si",
+      "type": "mentor",
+      "note": "左思成《三都赋》初未为人重，司空张华见而叹为「班张之流」，于是洛阳纸贵。（《晋书》卷九十二·左思传）"
+    },
+    {
+      "source": "zuo-si",
+      "target": "zhang-zai-jin",
+      "type": "peer",
+      "note": "左思诣著作郎张载访岷邛之事以赋蜀都，张载复为之注《魏都赋》。（《晋书》卷九十二·左思传）"
+    },
+    {
+      "source": "zuo-si",
+      "target": "lu-ji",
+      "type": "peer",
+      "note": "陆机初笑左思作《三都赋》，及赋出乃绝叹伏，自以不能加而辍笔。（《晋书》卷九十二·左思传）"
+    },
+    {
+      "source": "sima-yan",
+      "target": "zhou-jun",
+      "type": "ruler-subject",
+      "since": 280,
+      "note": "太康元年伐吴破张悌，周浚受孙皓降，进封成武侯，后入为侍中、少府改营宗庙。（《晋书》卷六十一·周浚传）"
+    },
+    {
+      "source": "wang-hun",
+      "target": "zhou-jun",
+      "type": "peer",
+      "since": 280,
+      "note": "周浚随王浑伐吴破张悌，孙皓降于浚，浑恨而与浚争功。（《晋书》卷六十一·周浚传）"
+    },
+    {
+      "source": "shan-tao",
+      "target": "ji-shao",
+      "type": "mentor",
+      "since": 279,
+      "note": "嵇康死后山涛领选，引《康诰》「父子罪不相及」启武帝荐嵇绍起家秘书丞。（《晋书》卷八十九·嵇绍传）"
+    },
+    {
+      "source": "sima-zhong",
+      "target": "ji-shao",
+      "type": "ruler-subject",
+      "since": 304,
+      "note": "永安元年荡阴之战六军败绩，侍中嵇绍端冕以身卫惠帝被害，血溅御服，帝敕勿浣。（《晋书》卷八十九·嵇绍传）"
+    },
+    {
+      "source": "ji-shao",
+      "target": "pei-wei",
+      "type": "peer",
+      "note": "尚书左仆射裴頠深器嵇绍，每谓使延祖为吏部尚书可使天下无复遗才。（《晋书》卷八十九·嵇绍传）"
     }
   ],
   "events": [

@@ -234,6 +234,7 @@
         "qin-xianggong",
         "ji-chou"
       ],
+      "result": "周室东迁洛邑后王权衰微，秦晋始大，春秋方伯政治由此展开",
       "causes": [
         "quanrong-gong-youwang"
       ],
@@ -311,6 +312,7 @@
         "gongzi-jiu",
         "gongsun-wuzhi"
       ],
+      "result": "齐桓公即位并任管仲为相，开启春秋首霸政局",
       "causes": [
         "quwo-daiyi"
       ],
@@ -353,6 +355,16 @@
           {
             "text": "公子纠",
             "personId": "gongzi-jiu"
+          },
+          {
+            "text": "管仲",
+            "personId": "guan-zhong"
+          }
+        ],
+        "result": [
+          {
+            "text": "齐桓公",
+            "personId": "jiang-xiaobai"
           },
           {
             "text": "管仲",
@@ -478,6 +490,7 @@
         "mi-lv",
         "ji-yu"
       ],
+      "result": "王孙满以“在德不在鼎”折服楚庄王，楚师乃还而周鼎名分未坠",
       "consequences": [
         "bi-zhizhan"
       ],
@@ -525,6 +538,12 @@
             "text": "楚庄王",
             "personId": "mi-lv"
           }
+        ],
+        "result": [
+          {
+            "text": "楚庄王",
+            "personId": "mi-lv"
+          }
         ]
       }
     },
@@ -541,12 +560,16 @@
       "year": -594,
       "yearAccuracy": "exact",
       "yearNote": "春秋经宣公十五年（前594）「初稅畝」；左传「初稅畝，非禮也。穀出不過藉，以豐財也」。经传一致，年份无争议。",
+      "placeIds": [
+        "qufu"
+      ],
       "polity": [
         "lu"
       ],
       "people": [
         "lu-xuangong"
       ],
+      "result": "鲁国承认私田并按亩征税，成为春秋赋税制度变革的起点",
       "aliases": [
         "鲁宣公十五年初税亩",
         "履亩而税",

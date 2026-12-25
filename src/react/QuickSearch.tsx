@@ -153,7 +153,7 @@ export function searchHits(query: string, index: QuickIndex): QuickHit[] {
   const people = topMatches(
     index.people,
     MAX_PEOPLE_HITS,
-    (record) => searchScore(needle, [record.name, record.display, ...(record.aliases ?? [])], []),
+    (record) => searchScore(needle, [record.name, record.display ?? record.name, ...(record.aliases ?? [])], []),
     (record) => ({
       kind: 'person',
       id: record.id,
@@ -164,7 +164,7 @@ export function searchHits(query: string, index: QuickIndex): QuickHit[] {
   const events = topMatches(
     index.events,
     MAX_EVENT_HITS,
-    (record) => searchScore(needle, [record.name, record.display, ...(record.aliases ?? [])], []),
+    (record) => searchScore(needle, [record.name, record.display ?? record.name, ...(record.aliases ?? [])], []),
     (record) => ({
       kind: 'event',
       id: record.id,

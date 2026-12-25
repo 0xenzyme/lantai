@@ -34,6 +34,11 @@ works:
       - work: 明史
         part: 卷176·列传第六十四·李贤传
         kind: classic
+      - work: 明史
+        part: 卷176·李贤传·景泰二年
+        kind: classic
+    year: 1451
+    yearAccuracy: exact
 experiences:
   - id: cheng-jinshi
     label: 宣德八年成进士

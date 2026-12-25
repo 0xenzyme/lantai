@@ -19,6 +19,7 @@ polity:
 people:
   - shang-yang
   - ying-quliang
+result: 秦国富强军兴，为此后并吞六国奠定制度基础
 causes:
   - likui-bianfa
 consequences:

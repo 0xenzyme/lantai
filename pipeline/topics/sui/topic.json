@@ -348,6 +348,26 @@
     {
       "id": "zhu-can",
       "lane": "mowei"
+    },
+    {
+      "id": "yu-wen-xin",
+      "lane": "general"
+    },
+    {
+      "id": "li-de-lin",
+      "lane": "minister"
+    },
+    {
+      "id": "lu-si-dao",
+      "lane": "minister"
+    },
+    {
+      "id": "he-chou",
+      "lane": "craft"
+    },
+    {
+      "id": "liu-xuan-sui",
+      "lane": "minister"
     }
   ],
   "relationTypes": [
@@ -2076,6 +2096,77 @@
       "target": "yang-yong",
       "type": "kin",
       "note": "族兄。废勇之际广阳门外答诏称大庆"
+    },
+    {
+      "source": "yang-jian",
+      "target": "yu-wen-xin",
+      "type": "ruler-subject",
+      "since": 580,
+      "note": "讨尉迟迥封英国公，开皇五年拜右领军大将军，六年因与梁士彦谋反伏诛。（《隋书》卷四十·宇文忻传）"
+    },
+    {
+      "source": "yu-wen-xin",
+      "target": "gao-jiong",
+      "type": "peer",
+      "since": 580,
+      "note": "平尉迟迥共破邺城；后高颎言忻有异志不可委以大兵，忻由是见忌。（《隋书》卷四十·宇文忻传）"
+    },
+    {
+      "source": "yu-wen-xin",
+      "target": "yu-wen-kai",
+      "type": "kin",
+      "note": "兄弟。宇文恺为宇文忻弟，俱周大司马宇文贵之子。（《隋书》卷四十·宇文忻传）"
+    },
+    {
+      "source": "yang-jian",
+      "target": "li-de-lin",
+      "type": "ruler-subject",
+      "since": 580,
+      "note": "佐杨坚总百揆、草禅代诏策，受禅授内史令，后因忤旨出刺湖、怀二州。（《隋书》卷四十二·李德林传）"
+    },
+    {
+      "source": "li-de-lin",
+      "target": "su-wei",
+      "type": "rival",
+      "note": "开皇格令颁行后数与苏威在乡正、废郡诸议相持，威复奏劾德林请高阿那肱市店事。（《隋书》卷四十二·李德林传）"
+    },
+    {
+      "source": "yang-jian",
+      "target": "lu-si-dao",
+      "type": "ruler-subject",
+      "note": "开皇中征卢思道为散骑侍郎、奏内史侍郎事，嘉纳其谏留大理寺及免朝臣杖罚之奏。（《隋书》卷五十七·卢思道传）"
+    },
+    {
+      "source": "lu-si-dao",
+      "target": "xue-daoheng",
+      "type": "peer",
+      "note": "北齐待诏文林馆，与李德林、薛道衡齐名友善，同为北朝入隋文士。（《隋书》卷五十七·卢思道、薛道衡传）"
+    },
+    {
+      "source": "yang-guang",
+      "target": "he-chou",
+      "type": "ruler-subject",
+      "since": 605,
+      "note": "大业中任太府卿兼少府监，督造黄麾仗、舆服羽仪，征辽东二日造辽水桥并立六合城。（《隋书》卷六十八·何稠传）"
+    },
+    {
+      "source": "yu-wen-kai",
+      "target": "he-chou",
+      "type": "peer",
+      "note": "仁寿初共典文献皇后山陵制度；征辽东时宇文恺造桥不成，何稠二日而就。（《隋书》卷六十八·何稠传）"
+    },
+    {
+      "source": "liu-zhuo",
+      "target": "liu-xuan-sui",
+      "type": "peer",
+      "note": "少结盟为友，共读书十年，并称「二刘」，同考定洛阳石经；焯卒后炫为请谥。（《隋书》卷七十五·刘焯、刘炫传）"
+    },
+    {
+      "source": "niu-hong",
+      "target": "liu-xuan-sui",
+      "type": "peer",
+      "since": 607,
+      "note": "大业初牛弘引刘炫修《大业律》，尝问省官省事之理，甚善其言。（《隋书》卷七十五·刘炫传）"
     }
   ],
   "events": [

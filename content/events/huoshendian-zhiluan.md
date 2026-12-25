@@ -16,6 +16,7 @@ people:
   - yelv-ruan
   - yelv-wuzhi
   - yelv-jing-931
+result: 诸将诛杀泰宁王察割并拥立辽穆宗耶律璟，辽廷政变平定
 sources:
   - work: 資治通鑑
     part: 卷290·后周广顺元年

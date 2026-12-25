@@ -12,6 +12,8 @@ primary: general
 birthAccuracy: unknown
 death: 313
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 东晋义兴周氏，三定江南
 sources:
   - work: 晋书
@@ -36,6 +38,7 @@ experiences:
       - work: 晋书
         part: 卷058·周处附子玘
         kind: classic
+    personalActivity: true
   - id: zhouqi-pingbing-304
     label: 合攻石冰于建康扬徐平
     year: 304
@@ -45,6 +48,7 @@ experiences:
       - work: 资治通鉴
         part: 卷085·晋纪七·公元304年
         kind: classic
+    personalActivity: true
   - id: zhouqi-neiying-307
     label: 为内应平陈敏之乱
     year: 307
@@ -57,6 +61,7 @@ experiences:
       - work: 晋书
         part: 卷058·周处附子玘
         kind: classic
+    personalActivity: true
   - id: zhouqi-qianhui-310
     label: 讨钱璯三定江南置义兴郡
     year: 310
@@ -69,6 +74,7 @@ experiences:
       - work: 晋书
         part: 卷005·孝怀帝纪
         kind: classic
+    personalActivity: true
   - id: zhouqi-zu-313
     label: 谋诛执政事泄忧愤而卒
     year: 313

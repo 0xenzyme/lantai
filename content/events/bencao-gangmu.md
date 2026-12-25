@@ -14,6 +14,7 @@ placeIds:
   - beijing
 polity:
   - ming
+result: 《本草纲目》获朝廷刊行天下，成为明清本草学集大成之作
 sources:
   - work: 明史
     part: 卷二百九十九·方伎传·李时珍

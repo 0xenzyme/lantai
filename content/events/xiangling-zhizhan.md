@@ -18,6 +18,9 @@ belligerents:
   - qi
   - song-guo
   - wei-guo
+commanders:
+  - id: wei-huiwang
+    side: wei-zhanguo
 result: 魏以韩师败诸侯之师于襄陵，稳住中原局面
 aliases:
   - 魏韩败齐宋卫于襄陵

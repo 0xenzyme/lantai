@@ -17,6 +17,13 @@ placeIds:
 belligerents:
   - song
   - yuan
+commanders:
+  - id: jia-sidao
+    side: song
+  - id: bo-yan
+    side: yuan
+  - id: zhang-hongfan
+    side: yuan
 people:
   - jia-sidao
   - bo-yan

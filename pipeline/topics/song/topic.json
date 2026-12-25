@@ -1989,6 +1989,142 @@
     {
       "id": "kong-yanzhou",
       "lane": "general"
+    },
+    {
+      "id": "xiao-dilu",
+      "lane": "rival"
+    },
+    {
+      "id": "yelv-longqing",
+      "lane": "rival"
+    },
+    {
+      "id": "yelv-nugua",
+      "lane": "rival"
+    },
+    {
+      "id": "yelv-zhao",
+      "lane": "rival"
+    },
+    {
+      "id": "zhang-jian-liao",
+      "lane": "rival"
+    },
+    {
+      "id": "xiao-hanjianu",
+      "lane": "rival"
+    },
+    {
+      "id": "xiao-ala",
+      "lane": "rival"
+    },
+    {
+      "id": "yelv-chongyuan",
+      "lane": "rival"
+    },
+    {
+      "id": "yelv-liang",
+      "lane": "rival"
+    },
+    {
+      "id": "yang-xi-liao",
+      "lane": "rival"
+    },
+    {
+      "id": "yelv-mengjian",
+      "lane": "rival"
+    },
+    {
+      "id": "yelv-wotela",
+      "lane": "rival"
+    },
+    {
+      "id": "xiao-wuna",
+      "lane": "rival"
+    },
+    {
+      "id": "yelv-chun",
+      "lane": "rival"
+    },
+    {
+      "id": "yelv-yudu",
+      "lane": "rival"
+    },
+    {
+      "id": "wanyan-yinshuke",
+      "lane": "rival"
+    },
+    {
+      "id": "wanyan-zongfu",
+      "lane": "rival"
+    },
+    {
+      "id": "han-qixian",
+      "lane": "rival"
+    },
+    {
+      "id": "yuwen-xuzhong",
+      "lane": "rival"
+    },
+    {
+      "id": "cai-songnian",
+      "lane": "rival"
+    },
+    {
+      "id": "wanyan-yungong",
+      "lane": "rival"
+    },
+    {
+      "id": "yila-lv",
+      "lane": "rival"
+    },
+    {
+      "id": "wang-tingyun",
+      "lane": "rival"
+    },
+    {
+      "id": "wanyan-yongji",
+      "lane": "rival"
+    },
+    {
+      "id": "heshilie-zhizhong",
+      "lane": "rival"
+    },
+    {
+      "id": "wanyan-chenghui",
+      "lane": "rival"
+    },
+    {
+      "id": "zhuhu-gaoqi",
+      "lane": "rival"
+    },
+    {
+      "id": "wanyan-zhongde",
+      "lane": "rival"
+    },
+    {
+      "id": "yeli-wangrong",
+      "lane": "rival"
+    },
+    {
+      "id": "liang-yimai",
+      "lane": "rival"
+    },
+    {
+      "id": "liang-yibu",
+      "lane": "rival"
+    },
+    {
+      "id": "weiming-amai",
+      "lane": "rival"
+    },
+    {
+      "id": "weiming-chage",
+      "lane": "rival"
+    },
+    {
+      "id": "ning-zining",
+      "lane": "rival"
     }
   ],
   "relationTypes": [
@@ -10883,6 +11019,541 @@
       "target": "qin-hui",
       "type": "peer",
       "note": "万俟卨迎合秦桧意旨主审岳飞冤狱，后入参知政事。（《宋史·万俟卨传》《岳飞传》）"
+    },
+    {
+      "source": "xiao-dilu",
+      "target": "shulv-ping",
+      "type": "kin",
+      "note": "异母兄妹，太祖即位后敌鲁与曷鲁偕总宿卫、拜北府宰相（《辽史》卷73）"
+    },
+    {
+      "source": "yelv-abaoji",
+      "target": "xiao-dilu",
+      "type": "ruler-subject",
+      "since": 907,
+      "note": "太祖潜藩时日侍左右，即位后拜北府宰相、总宿卫，追擒剌葛（《辽史》卷73）"
+    },
+    {
+      "source": "xiao-dilu",
+      "target": "yelv-helu",
+      "type": "peer",
+      "note": "太祖二十一功臣，偕总宿卫、腹心部，共讨平诸弟之乱（《辽史》卷73）"
+    },
+    {
+      "source": "yelv-longqing",
+      "target": "yelv-longxu",
+      "type": "kin",
+      "note": "景宗与睿智皇后萧绰所生同母兄弟，隆庆为圣宗母弟、秦晋国王（《辽史》卷64）"
+    },
+    {
+      "source": "yelv-longqing",
+      "target": "xiao-chuo",
+      "type": "kin",
+      "note": "睿智皇后萧绰次子，统和十七年从母后及圣宗南伐为先锋（《辽史》卷14、64）"
+    },
+    {
+      "source": "yelv-longxu",
+      "target": "yelv-nugua",
+      "type": "ruler-subject",
+      "since": 1001,
+      "note": "统和十九年拜南府宰相，二十一年望都擒宋将王继忠，开泰初加尚父（《辽史》卷85）"
+    },
+    {
+      "source": "yelv-nugua",
+      "target": "yelv-xiezhen",
+      "type": "peer",
+      "since": 986,
+      "note": "统和四年奴瓜为黄皮室糺都监，从斜轸击退杨继业收复山西诸州（《辽史》卷85）"
+    },
+    {
+      "source": "yelv-zhao",
+      "target": "xiao-talin",
+      "type": "contact",
+      "note": "统和中耶律昭流西北部，萧挞凛奏免其役、礼致门下并问边策，昭以书陈安边方略（《辽史》卷104）"
+    },
+    {
+      "source": "yelv-longxu",
+      "target": "yelv-zhao",
+      "type": "ruler-subject",
+      "since": 997,
+      "note": "圣宗赐诗嘉挞凛平阻卜之功，命林牙耶律昭作赋述其功（《辽史》卷85、104）"
+    },
+    {
+      "source": "yelv-longxu",
+      "target": "zhang-jian-liao",
+      "type": "ruler-subject",
+      "since": 996,
+      "note": "统和十四年举进士第一，圣宗猎云中召见赏识，太平六年拜左丞相，崩前遗诏辅立兴宗（《辽史》卷80）"
+    },
+    {
+      "source": "yelv-zongzhen",
+      "target": "zhang-jian-liao",
+      "type": "ruler-subject",
+      "since": 1031,
+      "note": "受遗诏辅立兴宗，在相位二十余年，劝止兴宗因宋书失礼亲征（《辽史》卷80）"
+    },
+    {
+      "source": "yelv-zongzhen",
+      "target": "xiao-hanjianu",
+      "type": "ruler-subject",
+      "since": 1035,
+      "note": "兴宗命为诗友，擢翰林都林牙兼修国史，奉诏撰《实录》《礼典》并屡直谏畋猎（《辽史》卷103）"
+    },
+    {
+      "source": "yelv-longxu",
+      "target": "xiao-hanjianu",
+      "type": "ruler-subject",
+      "since": 996,
+      "note": "统和十四年始仕，二十八年为右通进典南京栗园（《辽史》卷103）"
+    },
+    {
+      "source": "xiao-ala",
+      "target": "xiao-xiaomu",
+      "type": "kin",
+      "note": "北院枢密使萧孝穆之子，受遗诏拜北府宰相，以贤著称（《辽史》卷87、90）"
+    },
+    {
+      "source": "yelv-hongji",
+      "target": "xiao-ala",
+      "type": "ruler-subject",
+      "since": 1055,
+      "note": "清宁初受兴宗遗诏拜北府宰相、北院枢密使，清宁七年进谏遭萧革中伤被缢杀（《辽史》卷21、90）"
+    },
+    {
+      "source": "yelv-chongyuan",
+      "target": "yelv-longxu",
+      "type": "kin",
+      "note": "圣宗次子，封秦国王（《辽史》卷64、112）"
+    },
+    {
+      "source": "yelv-chongyuan",
+      "target": "yelv-zongzhen",
+      "type": "kin",
+      "note": "兴宗同母弟，以白钦哀太后密谋立为皇太弟（《辽史》卷64、112）"
+    },
+    {
+      "source": "yelv-chongyuan",
+      "target": "yelv-hongji",
+      "type": "rival",
+      "since": 1063,
+      "note": "道宗皇太叔，清宁九年与子涅鲁古举兵犯滦河行宫，败走自杀（《辽史》卷22、112）"
+    },
+    {
+      "source": "yelv-chongyuan",
+      "target": "yelv-renxian",
+      "type": "rival",
+      "since": 1063,
+      "note": "清宁九年重元犯行宫，仁先率宿卫击溃之（《辽史》卷22、96）"
+    },
+    {
+      "source": "yelv-hongji",
+      "target": "yelv-liang",
+      "type": "ruler-subject",
+      "since": 1055,
+      "note": "自潜藩侍道宗，清宁中编《清宁集》，清宁九年密告重元之乱迁汉人行宫都部署（《辽史》卷96）"
+    },
+    {
+      "source": "yelv-liang",
+      "target": "yelv-chongyuan",
+      "type": "rival",
+      "since": 1063,
+      "note": "清宁九年耶律良密告太后揭发重元父子谋逆，使叛军失期败灭（《辽史》卷96、112）"
+    },
+    {
+      "source": "yelv-hongji",
+      "target": "yang-xi-liao",
+      "type": "ruler-subject",
+      "since": 1055,
+      "note": "清宁初知南院枢密使与姚景行同总朝政，咸雍初拜枢密使、封赵王（《辽史》卷89）"
+    },
+    {
+      "source": "yelv-zongzhen",
+      "target": "yang-xi-liao",
+      "type": "ruler-subject",
+      "since": 1043,
+      "note": "重熙十二年知枢密院副使事，登对称旨（《辽史》卷47、89）"
+    },
+    {
+      "source": "yelv-mengjian",
+      "target": "yelv-wuzhi",
+      "type": "kin",
+      "note": "于越耶律屋质五世孙，大康中亲编曷鲁、屋质、休哥三人行事进呈请修国史（《辽史》卷104）"
+    },
+    {
+      "source": "yelv-mengjian",
+      "target": "yelv-yixin",
+      "type": "rival",
+      "since": 1076,
+      "note": "大康二年表贺乙辛出守，乙辛复柄后遭贬逐，闻太子被害作《放怀诗》痛之（《辽史》卷104）"
+    },
+    {
+      "source": "yelv-hongji",
+      "target": "yelv-wotela",
+      "type": "ruler-subject",
+      "since": 1088,
+      "note": "大安中知北院枢密使事，平定北阻卜、寿隆六年擒磨古斯献阙加守太保（《辽史》卷26、97）"
+    },
+    {
+      "source": "yelv-yanxi",
+      "target": "yelv-wotela",
+      "type": "ruler-subject",
+      "since": 1101,
+      "note": "道宗朝曾傅导燕国王延禧，乾统初任北院枢密使、加守太师（《辽史》卷26、97）"
+    },
+    {
+      "source": "yelv-hongji",
+      "target": "xiao-wuna",
+      "type": "ruler-subject",
+      "since": 1079,
+      "note": "大康五年力谏留皇孙延禧并护其从猎，由此道宗始疑乙辛，寿隆元年拜北府宰相（《辽史》卷98）"
+    },
+    {
+      "source": "yelv-yanxi",
+      "target": "xiao-wuna",
+      "type": "ruler-subject",
+      "since": 1101,
+      "note": "幼时赖兀纳保护免于乙辛之害，天祚即位反疏斥外放，屡谏备女直不听（《辽史》卷98）"
+    },
+    {
+      "source": "xiao-wuna",
+      "target": "yelv-yixin",
+      "type": "rival",
+      "since": 1079,
+      "note": "谏阻乙辛立淳之议并护皇孙从猎，揭破乙辛奸谋（《辽史》卷98、110）"
+    },
+    {
+      "source": "yelv-chun",
+      "target": "yelv-yanxi",
+      "type": "rival",
+      "since": 1122,
+      "note": "保大二年天祚播迁夹山，淳于燕京称帝建立北辽，遥降天祚为湘阴王（《辽史》卷29、30）"
+    },
+    {
+      "source": "yelv-chun",
+      "target": "yelv-dashi",
+      "type": "ruler-subject",
+      "since": 1122,
+      "note": "保大二年耶律大石等共立淳称帝，淳以军旅之事悉委大石（《辽史》卷29、30）"
+    },
+    {
+      "source": "yelv-yudu",
+      "target": "yelv-yanxi",
+      "type": "rival",
+      "since": 1121,
+      "note": "保大元年遭萧奉先诬告叛辽降金，引金兵长驱逼走天祚，致天祚杀晋王敖卢斡（《辽史》卷29、102）"
+    },
+    {
+      "source": "yelv-yudu",
+      "target": "xiao-fengxian",
+      "type": "rival",
+      "since": 1121,
+      "note": "萧奉先惧秦王不得立，诬余睹结驸马萧昱谋立晋王，迫使余睹叛辽入女直（《辽史》卷102）"
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "yelv-yudu",
+      "type": "ruler-subject",
+      "since": 1121,
+      "note": "天辅五年余睹降金，太祖抚慰班同宰相，命以旧官领所部作辽兵前锋（《金史》卷133）"
+    },
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-yinshuke",
+      "type": "ruler-subject",
+      "since": 1115,
+      "note": "使辽归陈可伐之状，达鲁古城之战冲辽军中坚九陷阵大败辽军（《金史》卷72）"
+    },
+    {
+      "source": "wanyan-yinshuke",
+      "target": "wanyan-loushi",
+      "type": "peer",
+      "since": 1115,
+      "note": "达鲁古城、黄龙府及山西太原之战屡次并肩破敌，同为金初开国名将（《金史》卷72）"
+    },
+    {
+      "source": "wanyan-yinshuke",
+      "target": "wanyan-zonghan",
+      "type": "peer",
+      "since": 1125,
+      "note": "从宗翰伐宋，独留兵久围太原，破宋援军而克太原（《金史》卷72）"
+    },
+    {
+      "source": "wanyan-zongfu",
+      "target": "wanyan-aguda",
+      "type": "kin",
+      "note": "太祖子，金睿宗，平定陕西五路，世宗即位追尊庙号睿宗（《金史》卷19）"
+    },
+    {
+      "source": "wanyan-zongfu",
+      "target": "wanyan-yong",
+      "type": "kin",
+      "note": "金世宗完颜雍之父，宗辅薨后世宗继位追尊为睿宗（《金史》卷19）"
+    },
+    {
+      "source": "wanyan-zongfu",
+      "target": "wanyan-zongbi",
+      "type": "kin",
+      "note": "同为太祖诸子，天会八年富平之战宗辅为主帅、宗弼为右翼破张浚（《金史》卷19）"
+    },
+    {
+      "source": "wanyan-sheng",
+      "target": "han-qixian",
+      "type": "ruler-subject",
+      "since": 1134,
+      "note": "天会十二年拜尚书右丞相，召至上京议礼定官制，太宗惊谓曾梦此人（《金史》卷78）"
+    },
+    {
+      "source": "han-qixian",
+      "target": "han-zhigu",
+      "type": "kin",
+      "note": "辽开国中书令韩知古九世孙，继世宦之风入相金初（《金史》卷78）"
+    },
+    {
+      "source": "han-qixian",
+      "target": "wanyan-zonghan",
+      "type": "peer",
+      "note": "天会初宗翰表署西京留守，后共主朝政，宗翰、宗干雅敬重之（《金史》卷78）"
+    },
+    {
+      "source": "wanyan-sheng",
+      "target": "yuwen-xuzhong",
+      "type": "ruler-subject",
+      "since": 1128,
+      "note": "天会六年使金被留，金廷爱其才艺授官掌词命（《金史》卷79）"
+    },
+    {
+      "source": "zhao-gou",
+      "target": "yuwen-xuzhong",
+      "type": "ruler-subject",
+      "since": 1128,
+      "note": "建炎二年高宗命复资政殿大学士充祈请使赴金，遂留金不返（《金史》卷79）"
+    },
+    {
+      "source": "wanyan-liang",
+      "target": "cai-songnian",
+      "type": "ruler-subject",
+      "since": 1149,
+      "note": "海陵为宗弼部将时即与松年相善，即位后擢拜尚书右丞相，用其钞引法（《金史》卷125）"
+    },
+    {
+      "source": "wanyan-zongbi",
+      "target": "cai-songnian",
+      "type": "peer",
+      "since": 1140,
+      "note": "松年在汴行台从宗弼伐宋总六部事，宗弼入相荐为刑部员外郎（《金史》卷125）"
+    },
+    {
+      "source": "wanyan-yungong",
+      "target": "wanyan-yong",
+      "type": "kin",
+      "note": "世宗第二子，大定二年立为皇太子，二十四年留守中都监国，先世宗而卒（《金史》卷19）"
+    },
+    {
+      "source": "wanyan-yungong",
+      "target": "wanyan-jing",
+      "type": "kin",
+      "note": "金章宗完颜璟之父，章宗即位追尊庙号显宗（《金史》卷19）"
+    },
+    {
+      "source": "wanyan-yungong",
+      "target": "wanyan-xun",
+      "type": "kin",
+      "note": "金宣宗完颜珣之父（《金史》卷14、19）"
+    },
+    {
+      "source": "wanyan-yong",
+      "target": "yila-lv",
+      "type": "ruler-subject",
+      "since": 1173,
+      "note": "世宗朝任国史院编修、礼部郎中，议定女直策论进士科（《金史》卷95）"
+    },
+    {
+      "source": "wanyan-jing",
+      "target": "yila-lv",
+      "type": "ruler-subject",
+      "since": 1189,
+      "note": "章宗在金源郡王邸时即召履质经疑，即位后拜尚书右丞、提控刊修《辽史》（《金史》卷95）"
+    },
+    {
+      "source": "yila-lv",
+      "target": "yelv-bei",
+      "type": "kin",
+      "note": "《金史》卷95明载移剌履为辽东丹王突欲（耶律倍）七世孙"
+    },
+    {
+      "source": "wanyan-jing",
+      "target": "wang-tingyun",
+      "type": "ruler-subject",
+      "since": 1192,
+      "note": "明昌三年召为应奉翰林文字、品第书画，五年迁修撰，卒后赐钱并求遗稿藏秘阁（《金史》卷126）"
+    },
+    {
+      "source": "wang-tingyun",
+      "target": "zhao-bingwen",
+      "type": "peer",
+      "note": "庭筠荐引赵秉文，承安元年因秉文上书事受牵连被贬，又同为金代文坛书画名家（《金史》卷126）"
+    },
+    {
+      "source": "wanyan-yongji",
+      "target": "wanyan-yong",
+      "type": "kin",
+      "note": "金世宗第七子，泰和八年受章宗遗诏即位，史称卫绍王（《金史》卷13）"
+    },
+    {
+      "source": "wanyan-yongji",
+      "target": "wanyan-jing",
+      "type": "kin",
+      "note": "世宗诸子中永济为章宗之叔，泰和八年章宗崩前留永济入朝拟传位（《金史》卷13）"
+    },
+    {
+      "source": "wanyan-yongji",
+      "target": "heshilie-zhizhong",
+      "type": "rival",
+      "since": 1213,
+      "note": "至宁元年八月纥石烈执中率武卫军入宫逼出永济并遣李思中弑之（《金史》卷13、132）"
+    },
+    {
+      "source": "heshilie-zhizhong",
+      "target": "wanyan-xun",
+      "type": "ruler-subject",
+      "since": 1213,
+      "note": "执中弑卫绍王后迎立宣宗，自拜太师、尚书令、泽王，专擅朝政（《金史》卷132）"
+    },
+    {
+      "source": "heshilie-zhizhong",
+      "target": "zhuhu-gaoqi",
+      "type": "rival",
+      "since": 1213,
+      "note": "执中责高琪再败当以军法诛，高琪战败惧死，遂于十月辛亥率颭军围第斩杀执中（《金史》卷106、132）"
+    },
+    {
+      "source": "wanyan-xun",
+      "target": "wanyan-chenghui",
+      "type": "ruler-subject",
+      "since": 1214,
+      "note": "贞祐二年宣宗南迁汴京，拜承晖右丞相兼都元帅留守中都，城破仰药殉国（《金史》卷101）"
+    },
+    {
+      "source": "wanyan-chenghui",
+      "target": "zhuhu-gaoqi",
+      "type": "rival",
+      "since": 1215,
+      "note": "高琪忌承晖成功致中都无援；承晖临终遗表痛陈「高琪包藏祸心，终害国家」（《金史》卷101）"
+    },
+    {
+      "source": "wanyan-xun",
+      "target": "zhuhu-gaoqi",
+      "type": "ruler-subject",
+      "since": 1213,
+      "note": "宣宗以高琪杀胡沙虎赦其罪、拜尚书右丞相，兴定三年十二月因其奸恶专杀诛之（《金史》卷15、106）"
+    },
+    {
+      "source": "wanyan-shouxu",
+      "target": "wanyan-zhongde",
+      "type": "ruler-subject",
+      "since": 1232,
+      "note": "哀宗朝仲德间关赴汴援驾、赞助迁蔡，拜尚书右丞领省院，蔡州破从死汝水（《金史》卷119）"
+    },
+    {
+      "source": "wanyan-zhongde",
+      "target": "wanyan-chenglin",
+      "type": "peer",
+      "since": 1234,
+      "note": "天兴三年正月共守蔡州孤城，哀宗传位承麟自缢后，仲德率五百余人赴汝水殉国（《金史》卷18、119）"
+    },
+    {
+      "source": "li-yuanhao",
+      "target": "yeli-wangrong",
+      "type": "ruler-subject",
+      "since": 1038,
+      "note": "元昊亲信大将兼妻兄，主持庆历议和通信；元昊称臣后因废后怨望谋杀元昊被诛（《宋史》卷485、《续资治通鉴》卷50）"
+    },
+    {
+      "source": "yeli-wangrong",
+      "target": "yeli-yuqi",
+      "type": "kin",
+      "note": "同为元昊手下号大王之野利氏重臣（《宋史》卷335、485）"
+    },
+    {
+      "source": "yeli-wangrong",
+      "target": "fan-zhongyan",
+      "type": "rival",
+      "since": 1041,
+      "note": "庆历元年范仲淹致书元昊陈祸福，旺荣代为复书辞犹嫚（《宋史》卷485）"
+    },
+    {
+      "source": "yeli-wangrong",
+      "target": "pang-ji",
+      "type": "contact",
+      "since": 1042,
+      "note": "延州帅庞籍令刘拯谕旺荣，旺荣遣李文贵至青涧城与庞籍往复议和，促成庆历誓表（《宋史》卷311、485）"
+    },
+    {
+      "source": "liang-yimai",
+      "target": "liang-taihou",
+      "type": "kin",
+      "note": "夏惠宗母梁太后之弟，号「统军国母弟梁大王」，执兵抵御元丰五路伐夏（《宋史》卷486、《续资治通鉴》卷76）"
+    },
+    {
+      "source": "li-liangzuo",
+      "target": "liang-yimai",
+      "type": "ruler-subject",
+      "since": 1067,
+      "note": "毅宗梁后之弟，在秉常、乾顺初期长期掌兵擅政（《宋史》卷332、486）"
+    },
+    {
+      "source": "liang-yibu",
+      "target": "liang-taihou-1099",
+      "type": "kin",
+      "note": "梁氏外戚强臣，元祐元年幼主乾顺初立时与梁氏母党共擅夏政（《续资治通鉴》卷80）"
+    },
+    {
+      "source": "li-qianshun",
+      "target": "liang-yibu",
+      "type": "ruler-subject",
+      "since": 1086,
+      "note": "元祐元年乾顺三岁即位，强臣梁乙逋等擅权逆命（《续资治通鉴》卷80）"
+    },
+    {
+      "source": "li-qianshun",
+      "target": "weiming-amai",
+      "type": "ruler-subject",
+      "since": 1098,
+      "note": "崇宗朝西寿统军，元符元年十二月为宋将折可适夜袭被擒（《宋史》卷328、486）"
+    },
+    {
+      "source": "weiming-amai",
+      "target": "liang-taihou-1099",
+      "type": "peer",
+      "since": 1098,
+      "note": "元符元年平夏城之战阿埋与国母梁氏同在军前抗宋，被擒后母党遂渐蹙（《宋史》卷328、486）"
+    },
+    {
+      "source": "weiming-chage",
+      "target": "li-qianshun",
+      "type": "kin",
+      "note": "夏崇宗李乾顺之弟「察哥郎君」，宣和元年统安城大破刘法十万宋师（《宋史》卷486）"
+    },
+    {
+      "source": "weiming-chage",
+      "target": "tong-guan",
+      "type": "rival",
+      "since": 1119,
+      "note": "宣和元年童贯逼刘法取朔方，察哥大破之于统安城并围震武军而去，挫败宋西征（《宋史》卷486）"
+    },
+    {
+      "source": "li-zunxu",
+      "target": "ning-zining",
+      "type": "ruler-subject",
+      "since": 1219,
+      "note": "神宗朝枢密使、都招讨，嘉定十二至十三年奉命约宋并率二十万众围金巩州（《宋史》卷402、486）"
+    },
+    {
+      "source": "ning-zining",
+      "target": "wanyan-xun",
+      "type": "rival",
+      "since": 1219,
+      "note": "金宣宗兴定年间金夏交兵，子宁率二十万夏师联宋围攻金巩州（《宋史》卷486、《金史》卷134）"
     }
   ],
   "events": [

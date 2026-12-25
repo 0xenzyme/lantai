@@ -23,9 +23,11 @@
     "jin"
   ],
   "gender": "male",
+  "birthPlaceId": "yanling",
   "activePlaces": [
     "wuchang",
-    "xiangyang"
+    "xiangyang",
+    "nanjing"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -82,6 +84,72 @@
   "aliases": [
     "庾翼",
     "庾稚恭"
+  ],
+  "experiences": [
+    {
+      "id": "yuyi-shou-shitou-327",
+      "label": "苏峻之乱起，白衣率众守石头城",
+      "year": 327,
+      "yearAccuracy": "exact",
+      "place": "建康",
+      "note": "咸和二年苏峻反，庾翼年二十二，以白衣奉兄庾亮命领数百人守石头城。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷073·庾翼传",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷007·成帝纪·咸和二年",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "庾亮",
+            "personId": "yu-liang"
+          }
+        ]
+      }
+    },
+    {
+      "id": "yuyi-yizhen-xiangyang-343",
+      "label": "任征讨大都督，率军迁镇襄阳谋北伐",
+      "year": 343,
+      "yearAccuracy": "exact",
+      "place": "襄阳",
+      "note": "康帝建元元年，庾翼谋北伐石虎，加征讨大都督，率四万军自武昌迁镇襄阳。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷007·康帝纪·建元元年",
+          "kind": "classic"
+        },
+        {
+          "work": "晋书",
+          "part": "卷073·庾翼传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "武昌",
+            "kind": "place",
+            "id": "wuchang"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
+    }
   ],
   "sources": [
     {

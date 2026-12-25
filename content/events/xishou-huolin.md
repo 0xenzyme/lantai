@@ -14,6 +14,7 @@ polity:
 people:
   - kong-zi
   - lu-aigong
+result: 鲁哀公西狩获麟，《春秋》纪事绝笔于此年
 aliases:
   - 获麟绝笔
   - 春秋绝笔于获麟

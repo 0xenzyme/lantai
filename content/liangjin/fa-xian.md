@@ -20,6 +20,10 @@ activePlaces:
   - changan
   - nanjing
   - jiangling
+  - zhongtianzhu
+  - shiziguo
+  - qingzhou
+  - laoshan
 title: 西行求法僧，《佛国记》的作者
 tags:
   - 晋
@@ -61,6 +65,25 @@ works:
       - work: 隋书
         part: 卷35·经籍志四
         kind: classic
+experiences:
+  - id: faxian-guihai-412
+    label: 自长安西行天竺，泛海东归登牢山
+    year: 412
+    yearAccuracy: disputed
+    yearNote: 《高僧传》《佛国记》系法显泛海还登青州长广郡牢山于义熙八年（412）；《魏书·卷114·释老志》系于神瑞二年（415）。今从主线义熙八年。
+    place: 青州牢山
+    note: 隆安三年自长安西行求法，历天竺、师子国十余年，泛海东下至青州长广郡牢山登岸，旋南下建康与佛驮跋陀罗译出《僧祇律》。
+    sources:
+      - work: 魏书
+        part: 卷114·释老志
+        kind: classic
+      - work: 高僧传
+        part: 法显传
+        kind: classic
+      - work: 佛国记
+        part: 法显自撰求法行记
+        kind: classic
+    personalActivity: true
 ---
 
 平阳武阳人，俗姓龚。晋末与慧景、道整、慧应、慧嵬等结伴西行，隆安三年（399，弘始元年岁在己亥）发长安，历西域、葱岭、北天竺、中天竺，深入师子国求取律藏，前后十余年。义熙八年（412）浮海归国，登陆青州长广郡牢山（今山东青岛崂山），留青州一冬一夏；次年（413）南造京师，于道场寺从外国禅师佛驮跋陀罗译出《摩诃僧祇律》《方等泥洹经》《杂阿毗昙心》，垂一百余万言。其所记游历见《佛国记》，是中土第一部亲身行程记。传末仅记其卒于荆州辛寺，春秋八十有六。

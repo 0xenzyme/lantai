@@ -11,6 +11,8 @@ year: 543
 yearAccuracy: exact
 place: 邙山
 placeNow: 今河南洛阳北
+placeIds:
+  - luoyang
 belligerents:
   - dongwei
   - xiwei

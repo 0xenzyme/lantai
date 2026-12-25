@@ -40,6 +40,9 @@ works:
       - work: 梁书
         part: 卷33·刘孝绰传
         kind: classic
+    year: 502
+    yearAccuracy: approx
+    yearNote: 《梁书·卷33》载天监初起家著作佐郎，作《归沐诗》赠任昉。
 experiences:
   - id: liu-xiaochuo-shenyin
     label: 七岁能文称神童

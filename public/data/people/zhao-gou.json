@@ -578,6 +578,19 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "zhao-gou",
+      "target": "yuwen-xuzhong",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1128,
+      "notes": [
+        "建炎二年高宗命复资政殿大学士充祈请使赴金，遂留金不返（《金史》卷79）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
@@ -661,6 +674,38 @@
     "宋高宗",
     "康王赵构",
     "德寿太上皇"
+  ],
+  "works": [
+    {
+      "id": "yushu-youwendian-mige-bang",
+      "title": "御书右文殿、秘阁榜",
+      "kind": "calligraphy",
+      "year": 1144,
+      "yearAccuracy": "exact",
+      "note": "绍兴十四年重建秘书省，宋高宗亲书右文殿、秘阁二榜赐之。",
+      "sources": [
+        {
+          "work": "续资治通鉴",
+          "part": "卷126·宋纪一百二十六",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "yushu-shengzhu-dexianchen-song",
+      "title": "御书《圣主得贤臣颂》",
+      "kind": "calligraphy",
+      "year": 1167,
+      "yearAccuracy": "approx",
+      "yearNote": "《宋史·卷383》系于乾道三年（1167）孝宗赐虞允文之时，高宗书写略早于赐年。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷383·虞允文传",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "experiences": [
     {

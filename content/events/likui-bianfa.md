@@ -16,6 +16,7 @@ polity:
   - wei-zhanguo
 people:
   - wei-wenhou
+result: 魏国率先推行尽地力、平籴法与《法经》，成为战国初期首强
 consequences:
   - shangyang-bianfa
 aliases:

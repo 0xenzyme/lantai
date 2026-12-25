@@ -24,8 +24,10 @@
     "jin"
   ],
   "gender": "male",
+  "birthPlaceId": "suzhou",
   "activePlaces": [
-    "luoyang"
+    "luoyang",
+    "suzhou"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -75,6 +77,18 @@
     },
     {
       "source": "lu-ji",
+      "target": "zuo-si",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "陆机初笑左思作《三都赋》，及赋出乃绝叹伏，自以不能加而辍笔。（《晋书》卷九十二·左思传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "lu-ji",
       "target": "lu-kang",
       "type": "kin",
       "directed": false,
@@ -105,6 +119,29 @@
           "kind": "classic"
         }
       ]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "lu-ji-tai-an-beifa",
+      "label": "参大将军军事，督诸军讨长沙王乂败没",
+      "year": 303,
+      "yearAccuracy": "exact",
+      "place": "洛阳",
+      "note": "太安二年成都王颖与河间王颙起兵讨长沙王乂，假陆机后将军、河北大都督督师二十余万，战败于鹿苑／建春门，遭孟玖诬构遇害。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷54·陆机传",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷085·晋纪七·太安二年",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

@@ -16,6 +16,7 @@ polity:
   - song
 people:
   - shen-kuo
+result: 沈括晚年撰成《梦溪笔谈》，保存了大量宋代掌故与科技实录
 sources:
   - work: 宋史
     part: 卷三百三十一·沈括传

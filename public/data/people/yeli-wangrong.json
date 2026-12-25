@@ -1,0 +1,175 @@
+{
+  "id": "yeli-wangrong",
+  "name": "野利旺荣",
+  "display": "野利旺荣",
+  "birthAccuracy": "unknown",
+  "death": 1046,
+  "deathAccuracy": "approx",
+  "birthNote": "《宋史》与《续资治通鉴》未载生年及享年。",
+  "deathNote": "《续资治通鉴》卷50记庞籍疏言「元昊既称臣后二年，旺荣谋杀元昊，事觉被诛」；庆历四年（1044）元昊称臣，据此推约在1046年前后。",
+  "title": "主持庆历宋夏议和通书的元昊亲信大将",
+  "bio": "野利旺荣是李元昊称帝前后的核心重臣，也是宪成皇后野利氏之兄，总握灵州、夏州重兵。好水川之战后，夏军虽屡胜而国中财力困乏，庆历元年（1041）知延州范仲淹致书元昊陈说祸福，元昊即令亲信野利旺荣复书。\n\n旺荣既掌夏廷对宋军政，宋边臣庞籍、种世衡乃以策招诱离间：庞籍令刘拯致书许以西平茅土，种世衡又遣僧王嵩持枣与画龟蜡丸相遗。旺荣不为所动，笑曰「种使君亦长矣，何为此儿戏耶」，将王嵩囚于地窖岁余；待定川之战后夏境益困，始出王嵩并遣教练使李文贵至青涧城与庞籍往复议和。宋廷初欲在复书中称旺荣为太尉，庞籍虑其僭上，改从西夏官名「宁令」相称，最终促成庆历四年（1044）元昊上誓表称臣。\n\n据《续资治通鉴》卷50所引庞籍奏疏，元昊称臣后其妹野利皇后被黜，旺荣兄弟由此怨望；约庆历六年（1046）旺荣谋杀元昊事发被诛。",
+  "tags": [
+    "西夏",
+    "庆历和议",
+    "反间计"
+  ],
+  "categories": [
+    "general",
+    "royal-kin",
+    "diplomat"
+  ],
+  "primary": "general",
+  "polity": [
+    "xixia"
+  ],
+  "gender": "male",
+  "activePlaces": [
+    "xingqing",
+    "lingwu"
+  ],
+  "contractVersion": 1,
+  "profile": "full",
+  "topics": [
+    {
+      "id": "song",
+      "title": "宋",
+      "lane": "rival"
+    }
+  ],
+  "relations": [
+    {
+      "source": "li-yuanhao",
+      "target": "yeli-wangrong",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1038,
+      "notes": [
+        "元昊亲信大将兼妻兄，主持庆历议和通信；元昊称臣后因废后怨望谋杀元昊被诛（《宋史》卷485、《续资治通鉴》卷50）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yeli-wangrong",
+      "target": "yeli-yuqi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "同为元昊手下号大王之野利氏重臣（《宋史》卷335、485）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "fan-zhongyan",
+      "target": "yeli-wangrong",
+      "type": "rival",
+      "directed": false,
+      "since": 1041,
+      "notes": [
+        "庆历元年范仲淹致书元昊陈祸福，旺荣代为复书辞犹嫚（《宋史》卷485）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "pang-ji",
+      "target": "yeli-wangrong",
+      "type": "contact",
+      "directed": false,
+      "since": 1042,
+      "notes": [
+        "延州帅庞籍令刘拯谕旺荣，旺荣遣李文贵至青涧城与庞籍往复议和，促成庆历誓表（《宋史》卷311、485）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
+  "events": [],
+  "collections": [],
+  "experiences": [
+    {
+      "id": "qingli-yihe-shuxin",
+      "label": "奉元昊命复范仲淹书并遣李文贵议和",
+      "year": 1042,
+      "yearAccuracy": "exact",
+      "note": "庆历间握灵夏重兵，奉命复范仲淹书，又囚种世衡遣使王嵩岁余，后遣李文贵偕嵩至青涧城议和，开启庆历和议。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷485·夏国上",
+          "kind": "classic"
+        },
+        {
+          "work": "续资治通鉴",
+          "part": "卷45·宋纪四十五",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "范仲淹",
+            "personId": "fan-zhongyan"
+          },
+          {
+            "text": "庆历和议",
+            "kind": "event",
+            "id": "qingli-heyi"
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "part": "卷485·夏国上",
+      "kind": "classic"
+    },
+    {
+      "work": "宋史",
+      "part": "卷311·庞籍传",
+      "kind": "classic"
+    },
+    {
+      "work": "续资治通鉴",
+      "part": "卷43、45、50",
+      "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "李元昊",
+      "personId": "li-yuanhao"
+    },
+    {
+      "text": "范仲淹",
+      "personId": "fan-zhongyan"
+    },
+    {
+      "text": "庞籍",
+      "personId": "pang-ji"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "好水川之战",
+        "kind": "event",
+        "id": "haoshuichuan-zhizhan"
+      },
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      }
+    ]
+  }
+}

@@ -13,6 +13,8 @@ year: 751
 yearAccuracy: exact
 place: 怛罗斯
 placeNow: 今哈萨克斯坦江布尔附近
+placeIds:
+  - talas
 belligerents:
   - tang
   - xiyu

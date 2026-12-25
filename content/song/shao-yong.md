@@ -48,6 +48,9 @@ works:
       - work: 宋史
         part: 卷四百二十七·邵雍传
         kind: classic
+    year: 1065
+    yearAccuracy: approx
+    yearNote: 《宋史·卷427》载邵雍居洛阳安乐窝期间（治平前后）著成《皇极经世》。
   - id: yichuan-jirang-ji
     title: 伊川击壤集
     kind: book

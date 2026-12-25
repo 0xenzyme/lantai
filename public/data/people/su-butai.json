@@ -58,6 +58,32 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "ba-du",
+      "target": "su-butai",
+      "type": "peer",
+      "directed": false,
+      "since": 1236,
+      "notes": [
+        "太宗命拔都西征，速不台为先锋、督战，协破八赤蛮、也烈班与马茶城。（《元史·卷一百二十一·速不台传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "su-butai",
+      "target": "zhe-bie",
+      "type": "peer",
+      "directed": false,
+      "since": 1222,
+      "notes": [
+        "太祖壬午征回回国，命速不台与哲别追其主至灰里河。（《元史·卷一百二十一·速不台传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [
@@ -190,6 +216,10 @@
       "proseLinks": {
         "note": [
           {
+            "text": "拔都",
+            "personId": "ba-du"
+          },
+          {
             "text": "拔都西征",
             "kind": "event",
             "id": "badu-xi-zheng"
@@ -217,6 +247,12 @@
       "work": "元史",
       "part": "速不台传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "拔都",
+      "personId": "ba-du"
     }
   ],
   "proseLinks": {

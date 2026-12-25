@@ -18,6 +18,7 @@ polity:
   - chu
 people:
   - wu-qi
+result: 楚国一时富强并南平百越、北却三晋，但楚悼王死后吴起被害、变法旋废
 aliases:
   - 吴起相楚
   - 楚悼王用吴起

@@ -56,6 +56,12 @@ works:
       - work: 宋史
         part: 卷三百三十六·司马光传
         kind: classic
+      - work: 续资治通鉴
+        part: 卷078·宋纪七十八
+        kind: classic
+    year: 1084
+    yearAccuracy: disputed
+    yearNote: 《续资治通鉴·卷078》系司马光进呈《资治通鉴》于元丰七年十二月戊辰（1085年初），传统多作1084年。
   - id: jigu-lu
     title: 稽古录
     kind: book

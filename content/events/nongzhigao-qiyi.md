@@ -16,6 +16,9 @@ placeIds:
   - guangzhou
 polity:
   - song
+commanders:
+  - id: nong-zhigao
+  - id: di-qing
 people:
   - nong-zhigao
   - di-qing

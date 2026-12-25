@@ -19,6 +19,9 @@ placeNow: 河北定州
 belligerents:
   - wei-zhanguo
   - zhongshan
+commanders:
+  - id: yue-yang
+    side: wei-zhanguo
 people:
   - wei-wenhou
   - yue-yang

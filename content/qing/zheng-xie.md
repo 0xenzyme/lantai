@@ -62,6 +62,24 @@ works:
         part: 附录年谱引石壁丛兰轴款
         note: https://zh.wikisource.org/w/index.php?oldid=2630132
         kind: classic
+  - id: huashi-sanfu
+    title: 画石三幅
+    kind: painting
+    note: 郑燮任朝城知县时日绘石三幅，分寄高凤翰、图清格与李鱓，寄寓石交之谊。
+    sources:
+      - work: 郑板桥集
+        part: 题画石
+        kind: classic
+  - id: qianlong-jimao-runge
+    title: 乾隆己卯手书润格
+    kind: calligraphy
+    year: 1759
+    yearAccuracy: exact
+    note: 乾隆二十四年（己卯）拙公和尚属书谢客，郑燮亲笔书立《润格》条约。
+    sources:
+      - work: 郑板桥集
+        part: 年表润格题画摘录
+        kind: classic
 experiences:
   - id: zheng-xie-cheng-jinshi
     personalActivity: true

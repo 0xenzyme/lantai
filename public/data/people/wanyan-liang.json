@@ -201,13 +201,27 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "wanyan-liang",
+      "target": "cai-songnian",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1149,
+      "notes": [
+        "海陵为宗弼部将时即与松年相善，即位后擢拜尚书右丞相，用其钞引法（《金史》卷125）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
     {
       "id": "caishi-zhizhan",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     },
     {

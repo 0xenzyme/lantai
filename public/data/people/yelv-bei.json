@@ -78,6 +78,18 @@
     },
     {
       "source": "yelv-bei",
+      "target": "yila-lv",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "《金史》卷95明载移剌履为辽东丹王突欲（耶律倍）七世孙"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-bei",
       "target": "yelv-chucai",
       "type": "kin",
       "directed": false,
@@ -106,6 +118,47 @@
     "李赞华",
     "东丹慕华",
     "义宗"
+  ],
+  "works": [
+    {
+      "id": "she-qi-tu",
+      "title": "射骑图",
+      "kind": "painting",
+      "note": "耶律倍善画契丹本国人物，《射骑》与《猎雪骑》《千鹿图》并入北宋秘府。",
+      "sources": [
+        {
+          "work": "辽史",
+          "part": "卷72·列传第二·义宗倍",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "lie-xue-qi-tu",
+      "title": "猎雪骑图",
+      "kind": "painting",
+      "note": "耶律倍所绘契丹雪猎人物画，后入北宋秘府。",
+      "sources": [
+        {
+          "work": "辽史",
+          "part": "卷72·列传第二·义宗倍",
+          "kind": "classic"
+        }
+      ]
+    },
+    {
+      "id": "qian-lu-tu",
+      "title": "千鹿图",
+      "kind": "painting",
+      "note": "耶律倍画本国群鹿图，后与《射骑》《猎雪骑》同入北宋秘府。",
+      "sources": [
+        {
+          "work": "辽史",
+          "part": "卷72·列传第二·义宗倍",
+          "kind": "classic"
+        }
+      ]
+    }
   ],
   "experiences": [
     {

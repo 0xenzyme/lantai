@@ -18,6 +18,9 @@ placeIds:
 belligerents:
   - song
   - liao
+commanders:
+  - id: tong-guan
+    side: song
 people:
   - zhao-ji
   - tong-guan
@@ -31,6 +34,10 @@ aliases:
 sources:
   - work: 宋史
     part: 卷二十二
+    kind: classic
+  - work: 续资治通鉴
+    part: 卷九十五
+    note: 宣和五年四月金人交割燕京及涿易等州，宋命王安中作《复燕云碑》
     kind: classic
 ---
 

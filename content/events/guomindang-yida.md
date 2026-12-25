@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 1924年1月20日至30日中国国民党第一次全国代表大会在广州召开，宣言确立联俄、容共、扶助农工。
 place: 广州
 placeNow: 今广东广州
+placeIds:
+  - guangzhou
 polity:
   - minguo
 result: 国民党改组，第一次国共合作形成

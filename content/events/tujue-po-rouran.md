@@ -14,6 +14,11 @@ placeNow: 今河北张北以北
 belligerents:
   - tujue
   - rouran
+commanders:
+  - id: tu-men
+    side: tujue
+  - id: a-na-gui
+    side: rouran
 people:
   - a-na-gui
 result: 柔然可汗阿那瓌自杀，土门建突厥汗国，草原霸权易手

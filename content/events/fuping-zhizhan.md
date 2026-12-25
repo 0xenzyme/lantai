@@ -17,6 +17,11 @@ placeIds:
 belligerents:
   - song
   - jin-chao
+commanders:
+  - id: zhang-jun
+    side: song
+  - id: wanyan-loushi
+    side: jin-chao
 people:
   - zhang-jun
   - wanyan-loushi

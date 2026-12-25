@@ -82,7 +82,8 @@
     "overview",
     "members",
     "timeline",
-    "events"
+    "events",
+    "works"
   ],
   "defaultView": "overview",
   "path": [
@@ -365,6 +366,17 @@
       "polity": [
         "qing"
       ],
+      "commanders": [
+        {
+          "id": "wu-sangui"
+        },
+        {
+          "id": "geng-jing-zhong"
+        },
+        {
+          "id": "shang-zhi-xin"
+        }
+      ],
       "people": [
         "wu-sangui",
         "kang-xi",
@@ -460,6 +472,12 @@
         "qing",
         "eluosi"
       ],
+      "commanders": [
+        {
+          "id": "kang-xi",
+          "side": "qing"
+        }
+      ],
       "people": [
         "kang-xi"
       ],
@@ -531,6 +549,20 @@
         "qing",
         "mongol"
       ],
+      "commanders": [
+        {
+          "id": "zhao-hui",
+          "side": "qing"
+        },
+        {
+          "id": "da-wa-qi",
+          "side": "mongol"
+        },
+        {
+          "id": "a-mu-er-sa-na",
+          "side": "mongol"
+        }
+      ],
       "people": [
         "qian-long"
       ],
@@ -568,7 +600,25 @@
           "note": "厄魯特舊分四部：曰和碩特，姓博爾濟吉特；曰準噶爾",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "达瓦齐",
+            "personId": "da-wa-qi"
+          },
+          {
+            "text": "阿睦尔撒纳",
+            "personId": "a-mu-er-sa-na"
+          }
+        ],
+        "result": [
+          {
+            "text": "达瓦齐",
+            "personId": "da-wa-qi"
+          }
+        ]
+      }
     }
   ]
 }

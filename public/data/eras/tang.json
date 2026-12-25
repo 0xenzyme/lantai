@@ -522,6 +522,20 @@
       "polity": [
         "tang"
       ],
+      "commanders": [
+        {
+          "id": "an-lu-shan"
+        },
+        {
+          "id": "shi-si-ming"
+        },
+        {
+          "id": "guo-zi-yi"
+        },
+        {
+          "id": "li-guang-bi"
+        }
+      ],
       "people": [
         "an-lu-shan",
         "shi-si-ming",
@@ -639,6 +653,14 @@
       ],
       "polity": [
         "tang"
+      ],
+      "commanders": [
+        {
+          "id": "huang-chao"
+        },
+        {
+          "id": "li-ke-yong"
+        }
       ],
       "people": [
         "huang-chao",
@@ -2024,7 +2046,11 @@
           "activePlaces": [
             "changan",
             "nanjing",
-            "jiangling"
+            "jiangling",
+            "zhongtianzhu",
+            "shiziguo",
+            "qingzhou",
+            "laoshan"
           ],
           "lane": ""
         },
@@ -3040,7 +3066,8 @@
           "gender": "male",
           "birthPlaceId": "shaoxing",
           "activePlaces": [
-            "nanjing"
+            "nanjing",
+            "shaoxing"
           ],
           "lane": ""
         },
@@ -8391,7 +8418,8 @@
           "birthPlaceId": "suzhou",
           "activePlaces": [
             "chengdu",
-            "nanchang"
+            "nanchang",
+            "suzhou"
           ],
           "lane": ""
         },
@@ -8736,7 +8764,11 @@
           "activePlaces": [
             "changan",
             "nanjing",
-            "jiangling"
+            "jiangling",
+            "zhongtianzhu",
+            "shiziguo",
+            "qingzhou",
+            "laoshan"
           ],
           "lane": ""
         },

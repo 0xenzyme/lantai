@@ -11,6 +11,8 @@ year: 485
 yearAccuracy: exact
 endYear: 486
 endYearAccuracy: exact
+placeIds:
+  - datong
 polity:
   - bei
 people:

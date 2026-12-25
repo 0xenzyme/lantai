@@ -58,6 +58,7 @@ experiences:
       - work: 晋书
         part: 卷六十八·顾荣传
         kind: classic
+    personalActivity: true
   - id: gurong-simarui
     label: 辅佐司马睿镇建业，引荐江南名士
     year: 307
@@ -72,6 +73,7 @@ experiences:
       - work: 资治通鉴
         part: 卷八十八·晋纪十
         kind: classic
+    personalActivity: true
 ---
 
 顾荣字彦先，吴国吴人，吴丞相顾雍之孙，父顾穆为吴宜都太守。弱冠仕吴为黄门侍郎、太子辅义都尉。吴亡后，顾荣与陆机、陆云同入洛阳，时人号为「三俊」，历任尚书郎、廷尉正。

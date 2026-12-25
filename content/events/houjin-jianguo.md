@@ -9,6 +9,8 @@ importance: 2
 year: 1616
 yearAccuracy: exact
 yearNote: 天命元年正月。公历 1616。国号是金，一六三六年才称大清。
+placeIds:
+  - hetuala
 polity:
   - qing
 people:

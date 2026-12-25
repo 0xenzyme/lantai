@@ -22,6 +22,7 @@ people:
   - jin-hou-min
   - ji-hu-qi
   - shi-fu
+result: 曲沃武公灭晋侯缗并获周室策命，晋国公室宗支完成更替
 consequences:
   - qihuangong-jiwei
 aliases:

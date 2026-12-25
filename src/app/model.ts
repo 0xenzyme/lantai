@@ -180,7 +180,7 @@ function indexEventRecord(record: TimelineEventRecord): EventRecord {
   const event: EventRecord = {
     id: record.id,
     name: record.name,
-    display: record.display,
+    display: record.display ?? record.name,
     kind: record.endYear === undefined ? 'point' : 'span',
     type: record.type,
     importance: record.importance,

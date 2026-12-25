@@ -9,6 +9,8 @@ importance: 2
 year: -926
 yearAccuracy: approx
 yearNote: 《今本竹书纪年》系于穆王五十一年，为辑编者据《吕刑》「王享国百年」推排；穆王在位约前976—前922（断代工程），五十一年约当前926。另有共王说等异说。
+placeIds:
+  - changan
 polity:
   - zhou
 result: 确立墨、劓、剕、宫、大辟五刑与赎刑体系，刑罚走向规范化。

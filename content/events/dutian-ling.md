@@ -8,6 +8,8 @@ catalogs:
 importance: 2
 year: 39
 yearAccuracy: exact
+placeIds:
+  - luoyang
 polity:
   - han
 people:

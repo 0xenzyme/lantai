@@ -43,6 +43,9 @@ works:
       - work: 晋书
         part: 卷九十二·文苑·张翰传
         kind: classic
+    year: 302
+    yearAccuracy: approx
+    yearNote: 《晋书·卷92》《资治通鉴·卷84》系张翰因秋风思吴作《首丘赋》南归于太安元年（302）秋。
 experiences:
   - id: zhanghan-chunlu-302
     label: 辟齐王冏东曹掾，因秋风莼鲈之思辞官南归
@@ -58,6 +61,7 @@ experiences:
       - work: 资治通鉴
         part: 卷八十四·晋纪六
         kind: classic
+    personalActivity: true
 ---
 
 张翰字季鹰，吴郡吴人，父张俨为吴大鸿胪。翰少有清才，善属文而纵任不拘，时人比之阮籍，号为「江东步兵」。会稽贺循赴洛经过吴门，在船中弹琴，张翰素未相识便登舟言谈，甚相钦悦，遂不告家人而随循同船北上洛阳。

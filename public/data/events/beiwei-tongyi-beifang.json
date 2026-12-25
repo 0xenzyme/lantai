@@ -24,6 +24,16 @@
     "bei",
     "shiliuguo"
   ],
+  "commanders": [
+    {
+      "id": "tuoba-tao",
+      "side": "bei"
+    },
+    {
+      "id": "juqu-muqian",
+      "side": "shiliuguo"
+    }
+  ],
   "people": [
     "tuoba-tao",
     "juqu-muqian"
@@ -268,6 +278,12 @@
             "work": "魏书",
             "part": "世祖纪上",
             "kind": "classic"
+          },
+          {
+            "work": "资治通鉴",
+            "part": "卷一百二十·宋纪二",
+            "note": "元嘉四年五月魏太武帝轻骑袭统万，夏主赫连昌败走，遂克统万城",
+            "kind": "classic"
           }
         ],
         "proseLinks": {
@@ -321,6 +337,12 @@
           "bei",
           "huxia"
         ],
+        "commanders": [
+          {
+            "id": "xi-jin",
+            "side": "bei"
+          }
+        ],
         "result": "奚斤、安颉等擒赫连昌，送于京师；其余众立昌弟定为主。",
         "partOf": [
           {
@@ -365,7 +387,21 @@
             "part": "卷106上 地形志",
             "kind": "classic"
           }
-        ]
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "奚斤",
+              "personId": "xi-jin"
+            }
+          ],
+          "result": [
+            {
+              "text": "奚斤",
+              "personId": "xi-jin"
+            }
+          ]
+        }
       }
     },
     {
@@ -396,6 +432,9 @@
         "year": 431,
         "yearAccuracy": "exact",
         "yearNote": "《魏书·吐谷浑传》记世祖时慕璝讨禽赫连定送之京师；事在神䴥四年，即431年。",
+        "placeIds": [
+          "datong"
+        ],
         "polity": [
           "huxia"
         ],
@@ -619,6 +658,12 @@
           {
             "work": "魏书",
             "part": "世祖纪下",
+            "kind": "classic"
+          },
+          {
+            "work": "资治通鉴",
+            "part": "卷一百二十三·宋纪五",
+            "note": "元嘉十六年魏主围姑臧，沮渠牧犍降，徙其宗族及吏民三万户于平城",
             "kind": "classic"
           }
         ],

@@ -19,6 +19,15 @@ sources:
   - work: 清史稿
     part: 卷413·列传二百（刘坤一传）
     kind: classic
+works:
+  - id: anhui-tongzhi
+    title: 安徽通志
+    kind: book
+    note: 刘坤一领衔纂修三百五十卷本《安徽通志》。
+    sources:
+      - work: 清史稿
+        part: 卷146·艺文二·地理类
+        kind: classic
 experiences:
   - id: liu-kunyi-xianfeng-6-nian-yuan-gan
     label: 从刘长佑援江西复袁州

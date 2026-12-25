@@ -20,6 +20,7 @@ deathNote: 《三国志·张温传》载斥还本郡「后六年，温病卒」�
 activePlaces:
   - chengdu
   - nanchang
+  - suzhou
 title: 孙吴使蜀重臣、太子太傅，因暨艳案获罪斥还
 tags:
   - 三国
@@ -49,6 +50,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十·魏纪二
         kind: classic
+    personalActivity: true
   - id: zhangwen-jiyan-225
     label: 因推荐暨艳与盛名见忌，斥还吴郡
     year: 225
@@ -60,6 +62,7 @@ experiences:
       - work: 三国志
         part: 卷五十七·吴书·张温传；卷四十七·吴主传
         kind: classic
+    personalActivity: true
 ---
 
 张温字惠恕，吴郡吴人，父张允为孙权东曹掾。温少修节操，容貌奇伟。孙权尝问公卿温当今与谁为比，太常顾雍称「温当今无辈」；及延见占对，张昭亦执其手托以朝意，由是拜议郎、选曹尚书，迁太子太傅，甚见信重。

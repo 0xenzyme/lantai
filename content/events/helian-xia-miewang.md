@@ -9,6 +9,8 @@ importance: 2
 year: 431
 yearAccuracy: exact
 yearNote: 《魏书·吐谷浑传》记世祖时慕璝讨禽赫连定送之京师；事在神䴥四年，即431年。
+placeIds:
+  - datong
 polity:
   - huxia
 result: 吐谷浑慕璝讨擒赫连定，送于魏京师，夏亡；世祖策拜慕璝为大将军、西秦王。

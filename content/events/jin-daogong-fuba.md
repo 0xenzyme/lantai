@@ -21,6 +21,7 @@ people:
   - jin-daogong
   - xun-yan
   - zhao-wu
+result: 郑国归附晋国而楚不敢争，晋悼公复兴霸业
 causes:
   - yanling-zhizhan
 consequences:

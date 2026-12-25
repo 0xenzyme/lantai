@@ -56,8 +56,8 @@
   ],
   "summary": "从刘渊建汉到北魏统一北方，胡族政权在公元 304—439 年间更迭于华北；胡汉杂糅的制度与文化为北朝奠定基础。",
   "group": "weijin-nanbei",
-  "personCount": 78,
-  "eventCount": 52,
+  "personCount": 83,
+  "eventCount": 56,
   "body": "匈奴人刘渊起兵，建国号汉；永嘉之乱，洛阳、长安相继陷落，西晋覆亡。此后石勒的后赵、慕容氏的燕、苻坚的前秦先后称雄北方；苻坚在淝水败于东晋，北方再度分裂。到北魏兵临姑臧、北凉出降，十六国的局面收场。",
   "founderRecords": [
     {
@@ -84,6 +84,10 @@
         "shiliuguo"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang",
+        "taiyuan"
+      ],
       "lane": ""
     }
   ],
@@ -93,7 +97,7 @@
   "sharedTopic": {
     "id": "liangjin",
     "title": "两晋 · 十六国",
-    "personCount": 271
+    "personCount": 280
   },
   "otherPeople": [
     {
@@ -373,6 +377,26 @@
       "display": "张骏"
     },
     {
+      "id": "zhang-bin",
+      "display": "张宾"
+    },
+    {
+      "id": "yao-yi-zhong",
+      "display": "姚弋仲"
+    },
+    {
+      "id": "qifu-chipan",
+      "display": "乞伏炽磐"
+    },
+    {
+      "id": "duan-pi-di",
+      "display": "段匹磾"
+    },
+    {
+      "id": "murong-han",
+      "display": "慕容翰"
+    },
+    {
       "id": "dao-an",
       "display": "道安"
     },
@@ -410,6 +434,10 @@
         "shiliuguo"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang",
+        "taiyuan"
+      ],
       "lane": ""
     },
     {
@@ -440,6 +468,12 @@
         "shiliuguo"
       ],
       "gender": "male",
+      "activePlaces": [
+        "taiyuan",
+        "luoyang",
+        "xiangguo",
+        "yecheng"
+      ],
       "lane": ""
     },
     {
@@ -469,7 +503,8 @@
       ],
       "gender": "male",
       "activePlaces": [
-        "changan"
+        "changan",
+        "feishui"
       ],
       "lane": ""
     },
@@ -756,6 +791,12 @@
           "work": "晋书",
           "part": "卷五·帝纪第五",
           "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷八十七·晋纪九",
+          "note": "永嘉五年四月石勒歼晋军于苦县宁平城，六月刘曜、王弥陷洛阳，迁怀帝于平阳",
+          "kind": "classic"
         }
       ],
       "proseLinks": {
@@ -870,6 +911,12 @@
         {
           "work": "晋书",
           "part": "卷五·帝纪第五",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷八十九·晋纪十一",
+          "note": "建兴四年十一月乙未愍帝乘羊车、肉袒衔璧出东门降刘曜",
           "kind": "classic"
         }
       ],
@@ -1269,6 +1316,10 @@
             "shiliuguo"
           ],
           "gender": "male",
+          "activePlaces": [
+            "luoyang",
+            "taiyuan"
+          ],
           "lane": ""
         },
         {
@@ -1299,6 +1350,12 @@
             "shiliuguo"
           ],
           "gender": "male",
+          "activePlaces": [
+            "taiyuan",
+            "luoyang",
+            "xiangguo",
+            "yecheng"
+          ],
           "lane": ""
         },
         {
@@ -1328,7 +1385,8 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "changan"
+            "changan",
+            "feishui"
           ],
           "lane": ""
         }
@@ -1424,7 +1482,11 @@
           "activePlaces": [
             "changan",
             "nanjing",
-            "jiangling"
+            "jiangling",
+            "zhongtianzhu",
+            "shiziguo",
+            "qingzhou",
+            "laoshan"
           ],
           "lane": ""
         },

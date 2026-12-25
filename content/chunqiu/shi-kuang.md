@@ -44,6 +44,23 @@ sources:
   - work: 史記
     part: 晉世家
     kind: classic
+works:
+  - id: qing-zheng
+    title: 清徵
+    kind: music
+    note: 晋平公问于师旷「清角」之外何音最悲，师旷言「清徵」且不可轻奏，终应请鼓之而玄鹤飞集。
+    sources:
+      - work: 韩非子
+        part: 十过
+        kind: classic
+  - id: qing-jue
+    title: 清角
+    kind: music
+    note: 师旷奏《清角》致风雨骤至、晋国大旱，以音律感通示人君修德之戒。
+    sources:
+      - work: 韩非子
+        part: 十过
+        kind: classic
 experiences:
   - id: shi-kuang-wei-ruler
     label: 论卫人逐君

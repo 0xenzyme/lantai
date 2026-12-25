@@ -18,6 +18,10 @@ placeIds:
   - changan
 polity:
   - tang
+commanders:
+  - id: zhu-ci
+  - id: li-sheng
+  - id: hun-jian
 people:
   - li-kuo
   - hun-jian

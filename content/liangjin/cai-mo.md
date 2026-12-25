@@ -28,6 +28,15 @@ sources:
   - work: 晋书
     part: 蔡谟传
     kind: classic
+works:
+  - id: hanshu-jijie
+    title: 汉书集解
+    kind: book
+    note: 蔡谟博学精史，汇总应劭以来诸家注班固《汉书》之说为《汉书集解》。
+    sources:
+      - work: 晋书
+        part: 卷77·蔡谟传
+        kind: classic
 experiences:
   - id: su-jun-uprising
     label: 苏峻之乱起兵迎庾冰

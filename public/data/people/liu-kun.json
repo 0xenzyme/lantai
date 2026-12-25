@@ -58,6 +58,19 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "duan-pi-di",
+      "target": "liu-kun",
+      "type": "rival",
+      "directed": false,
+      "since": 318,
+      "notes": [
+        "初结盟讨石勒，后太兴元年段匹磾败于段末杯，惧刘琨图己而害之，幽并晋人由是离散。（《晋书》卷六十三·段匹磾传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -85,7 +98,15 @@
           "part": "卷62·刘琨传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "段匹磾",
+            "personId": "duan-pi-di"
+          }
+        ]
+      }
     }
   ],
   "experiences": [
@@ -177,7 +198,15 @@
           "part": "卷九十",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "段匹磾",
+            "personId": "duan-pi-di"
+          }
+        ]
+      }
     },
     {
       "id": "liu-kun-death",
@@ -191,7 +220,15 @@
           "part": "元帝纪、刘琨传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "段匹磾",
+            "personId": "duan-pi-di"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -213,6 +250,10 @@
     {
       "text": "石勒",
       "personId": "shi-le"
+    },
+    {
+      "text": "段匹磾",
+      "personId": "duan-pi-di"
     }
   ],
   "proseLinks": {

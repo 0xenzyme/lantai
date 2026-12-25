@@ -284,13 +284,39 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "wanyan-zongbi",
+      "target": "wanyan-zongfu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "同为太祖诸子，天会八年富平之战宗辅为主帅、宗弼为右翼破张浚（《金史》卷19）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "cai-songnian",
+      "target": "wanyan-zongbi",
+      "type": "peer",
+      "directed": false,
+      "since": 1140,
+      "notes": [
+        "松年在汴行台从宗弼伐宋总六部事，宗弼入相荐为刑部员外郎（《金史》卷125）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
     {
       "id": "heshangyuan-zhizhan",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     },
     {
@@ -303,7 +329,8 @@
     {
       "id": "jinjun-dujiang",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     },
     {
@@ -315,7 +342,8 @@
     {
       "id": "shunchang-zhizhan",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     },
     {
@@ -327,13 +355,15 @@
     {
       "id": "xianrenguan-zhizhan",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     },
     {
       "id": "yancheng-zhizhan",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     }
   ],

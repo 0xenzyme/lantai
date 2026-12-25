@@ -45,6 +45,11 @@ works:
       - work: 宋史
         part: 卷三百一十二·曾公亮传
         kind: classic
+      - work: 宋史
+        part: 卷312·曾公亮传
+        kind: classic
+    year: 1044
+    yearAccuracy: exact
 experiences:
   - id: zeng-gongliang-jinshi
     label: 天圣二年登进士第，历任知县通判，修明政教廉明断狱

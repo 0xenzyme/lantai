@@ -19,6 +19,15 @@ sources:
   - work: 梁书
     part: 卷035·萧子云
     kind: classic
+works:
+  - id: mingqingsi-chanzhai-shi
+    title: 明庆寺禅斋诗书迹
+    kind: calligraphy
+    note: 姚察官陈时至钟山明庆寺，见梁国子祭酒萧子云手书禅斋诗壁迹，因用萧韵述怀。
+    sources:
+      - work: 陈书
+        part: 卷27·姚察传
+        kind: classic
 experiences:
   - id: xiao-ziyun-jin
     label: 撰晋书上奏

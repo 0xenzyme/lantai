@@ -13,6 +13,8 @@ year: 663
 yearAccuracy: exact
 place: 白江口
 placeNow: 今韩国锦江入海口一带
+placeIds:
+  - baijiangkou
 belligerents:
   - tang
   - baiji

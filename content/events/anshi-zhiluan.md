@@ -23,6 +23,11 @@ placeIds:
   - chengdu
 polity:
   - tang
+commanders:
+  - id: an-lu-shan
+  - id: shi-si-ming
+  - id: guo-zi-yi
+  - id: li-guang-bi
 people:
   - an-lu-shan
   - shi-si-ming

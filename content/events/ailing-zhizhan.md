@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 《春秋·哀公十一年》「甲戌，齊國書帥師及吳戰于艾陵，齊師敗績，獲齊國書」。哀公十一年＝前484（周敬王三十六年、吴夫差十二年、齐简公元年）。
 place: 艾陵（齊地）
 placeNow: 今山东省济南市莱芜区东北（苗山镇一带，一说莱芜东南）
+placeIds:
+  - jinan
 belligerents:
   - wu-guo
   - qi
@@ -27,6 +29,10 @@ consequences:
 sources:
   - work: 春秋左傳正義
     part: 卷58（哀公十一年經傳）
+    kind: classic
+  - work: 史记
+    part: 卷三十一·吴太伯世家
+    note: 吴王夫差北伐齐，败齐师于艾陵；参卷四十一《越王句践世家》
     kind: classic
 ---
 

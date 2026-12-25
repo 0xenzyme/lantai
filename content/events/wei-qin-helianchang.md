@@ -16,6 +16,9 @@ placeNow: 今甘肃天水市
 belligerents:
   - bei
   - huxia
+commanders:
+  - id: xi-jin
+    side: bei
 result: 奚斤、安颉等擒赫连昌，送于京师；其余众立昌弟定为主。
 partOf:
   - id: beiwei-tongyi-beifang

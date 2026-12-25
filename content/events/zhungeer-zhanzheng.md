@@ -16,6 +16,13 @@ endYearAccuracy: exact
 belligerents:
   - qing
   - mongol
+commanders:
+  - id: zhao-hui
+    side: qing
+  - id: da-wa-qi
+    side: mongol
+  - id: a-mu-er-sa-na
+    side: mongol
 people:
   - qian-long
 result: 获达瓦齐，准部平

@@ -12,9 +12,14 @@ year: 951
 yearAccuracy: exact
 yearNote: 通鉴系后周广顺元年、南唐保大九年，边镐入长沙，马希崇降；公历951。
 place: 长沙
+placeIds:
+  - changsha
 belligerents:
   - nantang
   - machu
+commanders:
+  - id: ma-xichong
+    side: machu
 people:
   - li-jing-916
 result: 边镐取长沙，马希崇降，马楚亡；湖南旋为武平诸将所据。

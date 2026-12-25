@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 光绪三十一年，袁世凯、张之洞等奏请立停科举以广学校，诏自丙午科始停止乡会试。见《清德宗实录》。
 place: 北京
 placeNow: 今北京
+placeIds:
+  - beijing
 polity:
   - qing
 people:

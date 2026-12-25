@@ -232,19 +232,34 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "li-yuanhao",
+      "target": "yeli-wangrong",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1038,
+      "notes": [
+        "元昊亲信大将兼妻兄，主持庆历议和通信；元昊称臣后因废后怨望谋杀元昊被诛（《宋史》卷485、《续资治通鉴》卷50）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
     {
       "id": "dingchuanzhai-zhizhan",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     },
     {
       "id": "haoshuichuan-zhizhan",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     },
     {
@@ -256,13 +271,15 @@
     {
       "id": "qingli-songxia-zhanzheng",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     },
     {
       "id": "sanchuankou-zhizhan",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     },
     {
@@ -463,6 +480,10 @@
     {
       "text": "范仲淹",
       "personId": "fan-zhongyan"
+    },
+    {
+      "text": "野利旺荣",
+      "personId": "yeli-wangrong"
     },
     {
       "text": "庞籍",

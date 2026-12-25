@@ -9,10 +9,13 @@ importance: 3
 year: -594
 yearAccuracy: exact
 yearNote: 春秋经宣公十五年（前594）「初稅畝」；左传「初稅畝，非禮也。穀出不過藉，以豐財也」。经传一致，年份无争议。
+placeIds:
+  - qufu
 polity:
   - lu
 people:
   - lu-xuangong
+result: 鲁国承认私田并按亩征税，成为春秋赋税制度变革的起点
 aliases:
   - 鲁宣公十五年初税亩
   - 履亩而税

@@ -14,6 +14,8 @@ endYearAccuracy: exact
 endYearNote: 乾隆五十八年《钦定藏内善后章程》定为常制，故以1793为定制之终。
 place: 拉萨
 placeNow: 今西藏拉萨
+placeIds:
+  - lhasa
 polity:
   - qing
 people:

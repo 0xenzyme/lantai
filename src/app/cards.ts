@@ -67,7 +67,7 @@ export function resolvePerson(ctx: CardContext, id: string): PersonView | null {
   return {
     id: record.id,
     name: record.name,
-    display: record.display,
+    display: record.display ?? record.name,
     tags: record.tags,
     birth: record.birth,
     death: record.death,

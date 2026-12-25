@@ -51,6 +51,17 @@ sources:
     part: 卷八十
     note: 泰始九年为大司马、荆州牧，泰始十年卒，年下注明公元二七三、二七四年。
     kind: classic
+works:
+  - id: lu-kang-xiling-fangwu-shu
+    title: 疾笃上疏言西陵防务
+    kind: prose
+    year: 274
+    yearAccuracy: exact
+    note: 凤凰三年夏，陆抗病笃上疏力陈西陵、建平为吴西门安危所系，请简阅增兵。
+    sources:
+      - work: 三国志
+        part: 卷58·陆抗传
+        kind: classic
 experiences:
   - id: ling-zhong
     label: 领父众为建武校尉

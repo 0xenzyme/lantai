@@ -16,6 +16,7 @@ polity:
 people:
   - ying-ji
   - tian-di
+result: 齐称东帝二日即废，秦亦去西帝之号，秦齐合谋快速破产
 aliases:
   - 秦昭王称西帝
   - 齐湣王称东帝

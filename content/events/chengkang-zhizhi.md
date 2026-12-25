@@ -20,6 +20,7 @@ polity:
   - zhou
 people:
   - zhou-cheng-wang
+result: 西周政局安定，成康年间刑措四十余年不用
 causes:
   - zhou-gong-dong-zheng
 sources:

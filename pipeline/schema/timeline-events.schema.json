@@ -13,7 +13,7 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "name", "display", "year", "type", "importance", "catalogs"],
+        "required": ["id", "name", "year", "type", "importance", "catalogs"],
         "properties": {
           "id": { "type": "string", "minLength": 1 },
           "name": { "type": "string", "minLength": 1 },

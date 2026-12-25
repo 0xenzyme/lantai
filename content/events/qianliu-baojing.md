@@ -16,6 +16,7 @@ polity:
   - wuyue
 people:
   - qian-liu
+result: 钱镠筑钱塘捍海石塘并扩建杭州城，奠定杭城防潮与城市格局
 causes:
   - wuyue-jianli
 sources:

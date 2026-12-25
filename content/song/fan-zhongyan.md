@@ -55,6 +55,11 @@ works:
       - work: 宋史
         part: 卷三百一十四·范仲淹传
         kind: classic
+      - work: 续资治通鉴长编
+        part: 卷118·景祐三年
+        kind: classic
+    year: 1036
+    yearAccuracy: exact
   - id: fan-zhong-yan-ji
     title: 范仲淹集
     kind: book

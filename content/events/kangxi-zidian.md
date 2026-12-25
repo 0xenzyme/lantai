@@ -19,6 +19,7 @@ polity:
 people:
   - kang-xi
   - zhang-yushu
+result: 张玉书等奉敕编成《康熙字典》四十二卷，成为清代官修汉字工具书定本
 sources:
   - work: 清史稿
     part: 卷八·圣祖本纪

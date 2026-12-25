@@ -43,6 +43,8 @@ works:
       - work: 旧唐书
         part: 卷189上·儒学上·欧阳询
         kind: classic
+    year: 624
+    yearAccuracy: exact
   - id: kaiyuan-tongbao
     title: 开元通宝钱文
     kind: calligraphy

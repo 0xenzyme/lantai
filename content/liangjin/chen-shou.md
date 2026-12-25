@@ -39,6 +39,9 @@ works:
       - work: 隋书
         part: 卷33·经籍志二
         kind: classic
+    year: 280
+    yearAccuracy: approx
+    yearNote: 《晋书·卷82》载陈寿撰魏、吴、蜀《三国志》约成于太康平吴之际（280年前后）。
   - id: chen-shou-yi-bu-qi-jiu-zhuan
     title: 益部耆旧传
     kind: book

@@ -14,6 +14,8 @@ endYearAccuracy: approx
 endYearNote: 终止年代无定说，一说五四以后转入政治运动，一说以1923年人生观论战为收束。
 place: 北京
 placeNow: 今北京
+placeIds:
+  - beijing
 polity:
   - minguo
 result: 文学革命与思想启蒙，为马克思主义传播开门

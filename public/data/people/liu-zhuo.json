@@ -94,6 +94,18 @@
       "topicIds": [
         "sui"
       ]
+    },
+    {
+      "source": "liu-xuan-sui",
+      "target": "liu-zhuo",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "少结盟为友，共读书十年，并称「二刘」，同考定洛阳石经；焯卒后炫为请谥。（《隋书》卷七十五·刘焯、刘炫传）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
     }
   ],
   "events": [],
@@ -131,8 +143,15 @@
           "work": "隋书",
           "part": "卷十九·天文志",
           "kind": "classic"
+        },
+        {
+          "work": "隋书",
+          "part": "卷75·儒林·刘焯传",
+          "kind": "classic"
         }
-      ]
+      ],
+      "year": 604,
+      "yearAccuracy": "exact"
     },
     {
       "id": "wu-jing-shu-yi",
@@ -161,7 +180,15 @@
           "part": "卷七十五·列传第四十·儒林·刘焯",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘炫",
+            "personId": "liu-xuan-sui"
+          }
+        ]
+      }
     },
     {
       "id": "guozi-lunyi",
@@ -189,6 +216,10 @@
           {
             "text": "苏威",
             "personId": "su-wei"
+          },
+          {
+            "text": "刘炫",
+            "personId": "liu-xuan-sui"
           }
         ]
       }
@@ -258,7 +289,15 @@
           "part": "卷十八·律历志",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘炫",
+            "personId": "liu-xuan-sui"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -284,6 +323,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "刘炫",
+      "personId": "liu-xuan-sui"
+    },
     {
       "text": "杨素",
       "personId": "yang-su"

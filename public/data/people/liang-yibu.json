@@ -1,0 +1,88 @@
+{
+  "id": "liang-yibu",
+  "name": "梁乙逋",
+  "display": "梁乙逋",
+  "birthAccuracy": "unknown",
+  "deathAccuracy": "unknown",
+  "birthNote": "《续资治通鉴》卷80未载其生年及享年。",
+  "deathNote": "《续资治通鉴》卷80未载卒年。",
+  "title": "乾顺幼主初立时擅权逆命的西夏强臣",
+  "tags": [
+    "西夏",
+    "母党擅权"
+  ],
+  "categories": [
+    "regent",
+    "consort-kin"
+  ],
+  "primary": "regent",
+  "polity": [
+    "xixia"
+  ],
+  "gender": "male",
+  "activePlaces": [
+    "xingqing"
+  ],
+  "contractVersion": 1,
+  "profile": "brief",
+  "topics": [
+    {
+      "id": "song",
+      "title": "宋",
+      "lane": "rival"
+    }
+  ],
+  "relations": [
+    {
+      "source": "liang-taihou-1099",
+      "target": "liang-yibu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "梁氏外戚强臣，元祐元年幼主乾顺初立时与梁氏母党共擅夏政（《续资治通鉴》卷80）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "li-qianshun",
+      "target": "liang-yibu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1086,
+      "notes": [
+        "元祐元年乾顺三岁即位，强臣梁乙逋等擅权逆命（《续资治通鉴》卷80）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
+  "events": [],
+  "collections": [],
+  "experiences": [
+    {
+      "id": "yuanyou-shanquan",
+      "label": "元祐元年主幼国乱，梁乙逋擅权逆命",
+      "year": 1086,
+      "yearAccuracy": "exact",
+      "note": "元祐元年七月夏主秉常卒、三岁幼子乾顺嗣立；八月癸巳宋廷以夏国政乱主幼、强臣梁乙逋等擅权逆命，诏诸路严兵备之。",
+      "sources": [
+        {
+          "work": "续资治通鉴",
+          "part": "卷80·宋纪八十",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    }
+  ],
+  "sources": [
+    {
+      "work": "续资治通鉴",
+      "part": "卷80·宋纪八十",
+      "kind": "classic"
+    }
+  ]
+}

@@ -17,6 +17,9 @@ placeNow: 丹阳今河南淅川一带（丹水之阳说）；蓝田今陕西省�
 belligerents:
   - qin
   - chu
+commanders:
+  - id: xiong-huai
+    side: chu
 people:
   - xiong-huai
   - zhang-yi

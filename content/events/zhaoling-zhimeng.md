@@ -20,6 +20,7 @@ people:
   - jiang-xiaobai
   - guan-zhong
   - xiong-yun
+result: 齐率诸侯与楚盟于召陵，楚承认尊周贡包茅之礼，双方未战而退
 causes:
   - qihuangong-jiwei
 consequences:

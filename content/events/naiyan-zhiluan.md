@@ -14,6 +14,9 @@ placeIds:
   - beijing
 polity:
   - yuan
+commanders:
+  - id: nai-yan
+  - id: hu-bi-lie
 people:
   - nai-yan
   - hu-bi-lie

@@ -91,6 +91,84 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "yelv-hongji",
+      "target": "xiao-ala",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1055,
+      "notes": [
+        "清宁初受兴宗遗诏拜北府宰相、北院枢密使，清宁七年进谏遭萧革中伤被缢杀（《辽史》卷21、90）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-chongyuan",
+      "target": "yelv-hongji",
+      "type": "rival",
+      "directed": false,
+      "since": 1063,
+      "notes": [
+        "道宗皇太叔，清宁九年与子涅鲁古举兵犯滦河行宫，败走自杀（《辽史》卷22、112）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-hongji",
+      "target": "yelv-liang",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1055,
+      "notes": [
+        "自潜藩侍道宗，清宁中编《清宁集》，清宁九年密告重元之乱迁汉人行宫都部署（《辽史》卷96）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-hongji",
+      "target": "yang-xi-liao",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1055,
+      "notes": [
+        "清宁初知南院枢密使与姚景行同总朝政，咸雍初拜枢密使、封赵王（《辽史》卷89）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-hongji",
+      "target": "yelv-wotela",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1088,
+      "notes": [
+        "大安中知北院枢密使事，平定北阻卜、寿隆六年擒磨古斯献阙加守太保（《辽史》卷26、97）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-hongji",
+      "target": "xiao-wuna",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1079,
+      "notes": [
+        "大康五年力谏留皇孙延禧并护其从猎，由此道宗始疑乙辛，寿隆元年拜北府宰相（《辽史》卷98）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
@@ -101,6 +179,12 @@
         "yearAccuracy": "exact",
         "yearNote": "辽史道宗本纪系咸雍九年（1063）秋，涅鲁古伏诛，重元出走死。"
       },
+      "roles": [
+        "person"
+      ]
+    },
+    {
+      "id": "liao-wujing-kongmiao",
       "roles": [
         "person"
       ]

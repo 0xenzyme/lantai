@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 通鉴系清泰三年五月敬瑭起兵晋阳，九月契丹自雁门入，十一月废帝自焚；公历并在936。
 place: 晋阳
 placeNow: 今山西太原
+placeIds:
+  - taiyuan
 belligerents:
   - hou-jin
   - liao

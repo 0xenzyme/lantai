@@ -15,6 +15,8 @@ endYearAccuracy: exact
 endYearNote: 开成三年、日本承和五年（838）藤原常嗣使唐，是为遣唐使之末批，归国在明年（839）。宽平六年（894）菅原道真奏罢遣唐使，其议得寝，而行自此绝，已在遣唐使终结之后。
 place: 长安
 placeNow: 今陕西西安
+placeIds:
+  - changan
 polity:
   - tang
   - riben

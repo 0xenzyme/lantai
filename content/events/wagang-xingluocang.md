@@ -16,6 +16,9 @@ placeIds:
   - luoyang
 polity:
   - sui
+commanders:
+  - id: li-mi
+  - id: zhai-rang
 people:
   - li-mi
   - zhai-rang

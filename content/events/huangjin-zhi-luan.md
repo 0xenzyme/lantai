@@ -17,6 +17,10 @@ placeIds:
   - luoyang
 polity:
   - han
+commanders:
+  - id: zhang-jiao
+  - id: huangfu-song
+  - id: zhu-jun
 people:
   - zhang-jiao
   - huangfu-song

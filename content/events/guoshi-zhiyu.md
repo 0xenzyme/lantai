@@ -10,6 +10,8 @@ year: 450
 yearAccuracy: exact
 place: 平城
 placeNow: 今山西大同
+placeIds:
+  - datong
 polity:
   - bei
 people:

@@ -14,6 +14,8 @@ endYearAccuracy: approx
 endYearNote: 止于1922年陈炯明炮击总统府；相关军事行动延续至1923年。
 place: 广州
 placeNow: 今广东广州
+placeIds:
+  - guangzhou
 polity:
   - minguo
 result: 护法军政府与北京政府对峙，约法与法统之争未决

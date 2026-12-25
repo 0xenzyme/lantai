@@ -17,6 +17,7 @@ polity:
 people:
   - sima-guang
   - zhao-xu
+result: 司马光进呈《资治通鉴》，成为中国编年体通史定本
 aliases:
   - 资治通鉴
   - 通鉴进呈

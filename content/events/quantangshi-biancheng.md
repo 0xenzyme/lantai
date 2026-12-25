@@ -16,6 +16,7 @@ polity:
   - qing
 people:
   - kang-xi
+result: 彭定求等奉敕校编成《全唐诗》九百卷并由扬州诗局刊行，集唐诗文献之大成
 sources:
   - work: 清史稿
     part: 卷一百四十八·艺文志

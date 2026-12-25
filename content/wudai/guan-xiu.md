@@ -49,6 +49,22 @@ works:
       - work: 禅月集
         part: 补遗·献钱尚父
         kind: classic
+  - id: luohan-shiliu-zhen
+    title: 罗汉十六帧
+    kind: painting
+    note: 贯休入蜀后所绘水墨罗汉十六帧，庞眉大目、奇古清瘦，太宗太平兴国初由程羽进呈。
+    sources:
+      - work: 益州名画录
+        part: 卷下·禅月大师
+        kind: classic
+  - id: shijia-shidizi-tu
+    title: 释迦十弟子图
+    kind: painting
+    note: 贯休所绘释迦十弟子像，笔墨奇逸如其十六罗汉。
+    sources:
+      - work: 益州名画录
+        part: 卷下·禅月大师
+        kind: classic
 experiences:
   - id: joins-heyansi
     label: 入和安寺拜圆贞为师

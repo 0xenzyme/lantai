@@ -34,6 +34,9 @@ works:
       - work: 元史
         part: 卷167·列传第五十四 王恽
         kind: classic
+    year: 1280
+    yearAccuracy: approx
+    yearNote: 《元史·卷167》载至元中东宫进《承华事略》二十篇。
   - id: xiang-jian
     title: 相鉴
     kind: prose

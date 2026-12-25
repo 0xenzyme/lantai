@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 1924年1月20日至30日中国国民党第一次全国代表大会召开，为合作正式形成之标志；1927年四一二、七一五后合作破裂。
 place: 广州
 placeNow: 广东省广州市
+placeIds:
+  - guangzhou
 polity:
   - minguo
 result: 国民党改组，苏联援助与共产党人加入形成国民革命联合阵线，为北伐奠定组织基础

@@ -67,6 +67,11 @@
       "polity": [
         "bei"
       ],
+      "commanders": [
+        {
+          "id": "poluohan-baling"
+        }
+      ],
       "people": [
         "a-na-gui"
       ],
@@ -94,6 +99,10 @@
       ],
       "proseLinks": {
         "desc": [
+          {
+            "text": "破六韩拔陵",
+            "personId": "poluohan-baling"
+          },
           {
             "text": "阿那瓌",
             "personId": "a-na-gui"
@@ -182,9 +191,12 @@
         "northern-southern"
       ],
       "roles": [
+        "event",
         "active",
         "origin"
-      ]
+      ],
+      "sampleNote": "六镇之乱",
+      "sampleYear": 524
     }
   ],
   "collections": [],

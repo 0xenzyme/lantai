@@ -118,6 +118,7 @@ views:
   - timeline
   - relations
   - events
+  - works
 defaultView: overview
 path:
   - label: 马援南征交趾：老将军如何请行

@@ -12,6 +12,8 @@ yearAccuracy: exact
 yearNote: 建昭三年冬。《汉书·元帝纪》「秋，使护西域骑都尉甘延寿、副校尉陈汤挢发戊己校尉屯田吏士及西域胡兵攻郅支单于。冬，斩其首，传诣京师，县蛮夷邸门」。
 place: 郅支城
 placeNow: 今哈萨克斯坦塔拉兹（江布尔）一带，地望诸说不一
+placeIds:
+  - zhizhicheng
 belligerents:
   - han
   - xiongnu

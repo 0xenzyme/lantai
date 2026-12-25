@@ -18,6 +18,11 @@ placeIds:
 belligerents:
   - shang
   - xia
+commanders:
+  - id: cheng-tang
+    side: shang
+  - id: yi-yin
+    side: shang
 people:
   - cheng-tang
   - yi-yin

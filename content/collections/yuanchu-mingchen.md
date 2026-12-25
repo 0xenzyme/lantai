@@ -89,6 +89,7 @@ views:
   - timeline
   - relations
   - events
+  - works
 defaultView: overview
 path:
   - label: 耶律楚材：开国制度的奠基

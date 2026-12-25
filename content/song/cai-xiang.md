@@ -73,6 +73,14 @@ works:
       - work: 四库全书总目提要
         part: 卷一百五十二·集部
         kind: classic
+  - id: yuping-wuyi-pian
+    title: 御屏无逸篇
+    kind: calligraphy
+    note: 宋仁宗命翰林学士王洙以隶书、蔡襄以真书分别书《无逸》篇于御屏。
+    sources:
+      - work: 宋史
+        part: 卷294·王洙传
+        kind: classic
 experiences:
   - id: cai-xiang-jinshi
     label: 天圣八年登进士甲科，庆历作四贤一不肖诗声震朝野

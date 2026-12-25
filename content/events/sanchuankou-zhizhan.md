@@ -15,6 +15,9 @@ place: 三川口
 belligerents:
   - song
   - xixia
+commanders:
+  - id: li-yuanhao
+    side: xixia
 people:
   - li-yuanhao
 result: 宋军败，刘平、石元孙被执，延州围解但关中震动。

@@ -122,13 +122,27 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "tong-guan",
+      "target": "weiming-chage",
+      "type": "rival",
+      "directed": false,
+      "since": 1119,
+      "notes": [
+        "宣和元年童贯逼刘法取朔方，察哥大破之于统安城并围震武军而去，挫败宋西征（《宋史》卷486）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
     {
       "id": "fang-la-qiyi",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     },
     {
@@ -140,7 +154,8 @@
     {
       "id": "shou-yanyun",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     }
   ],

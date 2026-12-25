@@ -10,6 +10,8 @@ year: 902
 yearAccuracy: exact
 yearNote: 通鉴系唐天复二年三月杨行密进封吴王。天复二年公历902。
 place: 扬州
+placeIds:
+  - yangzhou
 polity:
   - yangwu
 people:

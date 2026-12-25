@@ -17,6 +17,7 @@ polity:
   - zhou
 people:
   - zhou-gong-dan
+result: 西周宗法与礼乐制度确立，周公还政成王
 causes:
   - zhou-gong-dong-zheng
 sources:

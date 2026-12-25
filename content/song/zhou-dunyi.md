@@ -63,6 +63,9 @@ works:
       - work: 宋史
         part: 卷四百二十七·周敦颐传
         kind: classic
+    year: 1071
+    yearAccuracy: approx
+    yearNote: 《宋史·卷427》及本传事迹系周敦颐知南康军凿池种莲作《爱莲说》于熙宁四年（1071）前后。
 experiences:
   - id: zhou-dunyi-nanan
     label: 宝元康定间任南安军司理参军，程珦深折其德遣二子颢颐从受业

@@ -20,6 +20,9 @@ placeIds:
   - nanjing
 polity:
   - jin
+commanders:
+  - id: wang-dun
+  - id: wen-qiao
 people:
   - wang-dun
   - sima-shao

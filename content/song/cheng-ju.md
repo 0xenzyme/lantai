@@ -55,6 +55,11 @@ works:
       - work: 宋史
         part: 卷二百〇三·艺文志
         kind: classic
+      - work: 宋史
+        part: 卷445·程俱传·绍兴初
+        kind: classic
+    year: 1132
+    yearAccuracy: exact
   - id: cheng-ju-ji
     title: 程俱集
     kind: book

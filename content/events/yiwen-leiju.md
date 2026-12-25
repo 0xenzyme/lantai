@@ -17,6 +17,7 @@ people:
   - ouyang-xun
   - chen-shu-da
   - li-yuan
+result: 欧阳询等修成《艺文类聚》百卷并进呈，确立唐代类书编纂范式
 sources:
   - work: 旧唐书
     part: 卷一百八十九上·儒学传·欧阳询

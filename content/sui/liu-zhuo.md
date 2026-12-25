@@ -58,6 +58,11 @@ works:
       - work: 隋书
         part: 卷十九·天文志
         kind: classic
+      - work: 隋书
+        part: 卷75·儒林·刘焯传
+        kind: classic
+    year: 604
+    yearAccuracy: exact
   - id: wu-jing-shu-yi
     title: 五经述议
     kind: book

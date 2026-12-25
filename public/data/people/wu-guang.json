@@ -79,13 +79,27 @@
       "topicIds": [
         "qin"
       ]
+    },
+    {
+      "source": "li-you-qin",
+      "target": "wu-guang",
+      "type": "rival",
+      "directed": false,
+      "since": -209,
+      "notes": [
+        "二世元年吴广围荥阳，三川守李由坚守拒之，吴广弗能下。（《史记》卷四十八·陈涉世家）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
     }
   ],
   "events": [
     {
       "id": "daizexiang-qiyi",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     }
   ],
@@ -145,6 +159,10 @@
       "proseLinks": {
         "note": [
           {
+            "text": "李由",
+            "personId": "li-you-qin"
+          },
+          {
             "text": "荥阳",
             "kind": "place",
             "id": "xingyang"
@@ -200,6 +218,10 @@
     {
       "text": "陈胜",
       "personId": "chen-sheng"
+    },
+    {
+      "text": "李由",
+      "personId": "li-you-qin"
     },
     {
       "text": "章邯",

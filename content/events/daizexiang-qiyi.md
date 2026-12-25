@@ -15,6 +15,9 @@ placeIds:
   - dazexiang
 polity:
   - qin
+commanders:
+  - id: chen-sheng
+  - id: wu-guang
 people:
   - chen-sheng
   - wu-guang

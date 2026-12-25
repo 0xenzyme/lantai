@@ -670,7 +670,8 @@ export interface TimelinePersonRecord {
   activityPoints?: PersonActivityPoint[];
   id: string;
   name: string;
-  display: string;
+  /** 与 name 相同时在首包 JSON 中省略，加载期回退为 name。 */
+  display?: string;
   aliases?: string[];
   tags?: string[];
   gender?: Gender;
@@ -689,7 +690,8 @@ export interface TimelinePersonRecord {
 export interface TimelineEventRecord {
   id: string;
   name: string;
-  display: string;
+  /** 与 name 相同时在首包 JSON 中省略，加载期回退为 name。 */
+  display?: string;
   aliases?: string[];
   year: number;
   endYear?: number;

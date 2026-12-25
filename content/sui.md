@@ -73,3 +73,8 @@
 | [xue-rengao](sui/xue-rengao.md) | 薛仁杲 | 薛仁杲 | full |
 | [zhang-shanan](sui/zhang-shanan.md) | 张善安 | 张善安 | full |
 | [zhu-can](sui/zhu-can.md) | 朱粲 | 朱粲 | full |
+| [yu-wen-xin](sui/yu-wen-xin.md) | 宇文忻 | 宇文忻 | full |
+| [li-de-lin](sui/li-de-lin.md) | 李德林 | 李德林 | full |
+| [lu-si-dao](sui/lu-si-dao.md) | 卢思道 | 卢思道 | full |
+| [he-chou](sui/he-chou.md) | 何稠 | 何稠 | full |
+| [liu-xuan-sui](sui/liu-xuan-sui.md) | 刘炫 | 刘炫 | full |

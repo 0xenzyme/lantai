@@ -49,6 +49,11 @@ works:
     sources:
       - work: 宋史·儒林传二
         kind: classic
+      - work: 宋史
+        part: 卷432·石介传·庆历三年
+        kind: classic
+    year: 1043
+    yearAccuracy: exact
 experiences:
   - id: jinshi
     label: 天圣八年登进士第，历任郓州及南京留守推官

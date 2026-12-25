@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 《史记·秦始皇本纪》系于二十八年南登琅琊，即前219年。
 place: 琅琊台
 placeNow: 今山东青岛黄岛区琅琊台
+placeIds:
+  - jiaozhouwan
 polity:
   - qin
 people:

@@ -24,6 +24,20 @@ sources:
   - work: 元史
     part: 张养浩传
     kind: classic
+works:
+  - id: jian-yuanxi-zhangdeng-shu
+    title: 谏元夕张灯疏
+    kind: prose
+    year: 1321
+    yearAccuracy: exact
+    note: 至治元年正月，英宗欲于内庭张灯为鳌山，参议张养浩上疏力谏，帝悦而罢之。
+    sources:
+      - work: 元史
+        part: 卷175·张养浩传
+        kind: classic
+      - work: 元史
+        part: 卷136·拜住传
+        kind: classic
 experiences:
   - id: zhang-yanghao-tangyi
     label: 任堂邑县尹毁淫祠

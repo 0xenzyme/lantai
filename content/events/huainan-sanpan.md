@@ -18,6 +18,13 @@ placeIds:
   - shouchun
 polity:
   - wei
+commanders:
+  - id: wang-ling
+  - id: guanqiu-jian
+  - id: zhuge-dan
+  - id: sima-yi
+  - id: sima-shi
+  - id: sima-zhao
 people:
   - wang-ling
   - guanqiu-jian

@@ -1,0 +1,130 @@
+{
+  "id": "ning-zining",
+  "name": "甯子宁",
+  "display": "甯子宁",
+  "birthAccuracy": "unknown",
+  "deathAccuracy": "unknown",
+  "birthNote": "《宋史》与《续资治通鉴》未载其生年及享年。",
+  "deathNote": "《宋史》卷486记嘉定十三年（1220）攻巩州不克后率众归国，其后无载。",
+  "title": "率二十万众联宋安丙夹攻金秦巩的西夏枢密使",
+  "bio": "甯子宁是西夏神宗李遵顼朝的枢密使、都招讨。贞祐、兴定年间金夏连兵不解，金军重兵驻守巩州并议西徙长安，夏廷畏其逼迫，遂谋联结南宋四川军政夹攻金之秦州、巩州。\n\n嘉定十二年（1219）三月，夏主遣甯子宁与忠翼赴四川宣抚使司约期出兵；因宣抚使聂子述寻罢、利西安抚丁焴持重不敢轻动，十二月子宁复遣使重申前约并责宋师失期。适值安丙再开宣抚之幕，遂许其约，命利州副都统制程信统筹配合。\n\n嘉定十三年（1220）八至九月，甯子宁率西夏军二十余万南下围攻巩州，约定夏兵野战、宋军攻城。宋将王仕信、程信等虽引兵会于巩州城下，却因攻城不克且诸将观望，夏军攻安远寨退师后拒绝程信再攻秦州之邀，子宁乃与嵬名公辅率众归国。",
+  "tags": [
+    "西夏",
+    "联宋攻金",
+    "巩州"
+  ],
+  "categories": [
+    "general"
+  ],
+  "primary": "general",
+  "polity": [
+    "xixia"
+  ],
+  "gender": "male",
+  "activePlaces": [
+    "xingqing"
+  ],
+  "contractVersion": 1,
+  "profile": "full",
+  "topics": [
+    {
+      "id": "song",
+      "title": "宋",
+      "lane": "rival"
+    }
+  ],
+  "relations": [
+    {
+      "source": "li-zunxu",
+      "target": "ning-zining",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1219,
+      "notes": [
+        "神宗朝枢密使、都招讨，嘉定十二至十三年奉命约宋并率二十万众围金巩州（《宋史》卷402、486）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "ning-zining",
+      "target": "wanyan-xun",
+      "type": "rival",
+      "directed": false,
+      "since": 1219,
+      "notes": [
+        "金宣宗兴定年间金夏交兵，子宁率二十万夏师联宋围攻金巩州（《宋史》卷486、《金史》卷134）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
+  "events": [],
+  "collections": [],
+  "experiences": [
+    {
+      "id": "lian-song-gong-gongzhou",
+      "label": "嘉定十二至十三年遣使赴蜀议会师，率众二十万夹攻金巩州",
+      "year": 1220,
+      "yearAccuracy": "exact",
+      "note": "嘉定十二年（1219）三月、十二月两次赴蜀阃约宋夹攻秦、巩；十三年（1220）八月至九月率夏兵二十万围巩州与宋将程信会师，攻城不克乃还。",
+      "sources": [
+        {
+          "work": "宋史",
+          "part": "卷486·夏国下",
+          "kind": "classic"
+        },
+        {
+          "work": "宋史",
+          "part": "卷402·安丙传",
+          "kind": "classic"
+        },
+        {
+          "work": "续资治通鉴",
+          "part": "卷161·宋纪一百六十一",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    }
+  ],
+  "sources": [
+    {
+      "work": "宋史",
+      "part": "卷486·夏国下",
+      "kind": "classic"
+    },
+    {
+      "work": "宋史",
+      "part": "卷402·安丙传",
+      "kind": "classic"
+    },
+    {
+      "work": "续资治通鉴",
+      "part": "卷161·宋纪一百六十一",
+      "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "李遵顼",
+      "personId": "li-zunxu"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "西夏",
+        "kind": "era",
+        "id": "xixia"
+      },
+      {
+        "text": "长安",
+        "kind": "place",
+        "id": "changan"
+      }
+    ]
+  }
+}

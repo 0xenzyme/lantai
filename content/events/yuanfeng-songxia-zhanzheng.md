@@ -19,6 +19,11 @@ placeIds:
 belligerents:
   - song
   - xixia
+commanders:
+  - id: zhao-xu
+    side: song
+  - id: shen-kuo
+    side: song
 people:
   - zhao-xu
   - shen-kuo

@@ -43,6 +43,9 @@ works:
       - work: 宋书
         part: 范晔传
         kind: classic
+    year: 445
+    yearAccuracy: approx
+    yearNote: 《宋书·卷69》载范晔自元嘉中在宣城起撰，至元嘉二十二年（445）伏诛前已成纪传。
   - id: hexiang-fang
     title: 和香方
     kind: prose

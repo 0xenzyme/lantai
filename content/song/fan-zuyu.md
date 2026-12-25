@@ -50,6 +50,9 @@ works:
       - work: 四库全书总目提要
         part: 卷四十七·史部
         kind: classic
+    year: 1086
+    yearAccuracy: approx
+    yearNote: 《宋史·卷337》载元祐初范祖禹充经筵侍讲时撰呈《唐鉴》十二卷。
   - id: di-xue
     title: 帝学
     kind: book

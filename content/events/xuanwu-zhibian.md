@@ -11,6 +11,8 @@ year: 626
 yearAccuracy: exact
 place: 长安玄武门
 placeNow: 今西安城内唐长安宫城北门一带
+placeIds:
+  - changan
 polity:
   - tang
 people:

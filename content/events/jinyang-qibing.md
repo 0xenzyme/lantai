@@ -12,6 +12,8 @@ year: 617
 yearAccuracy: exact
 place: 晋阳
 placeNow: 今山西太原西南
+placeIds:
+  - taiyuan
 belligerents:
   - tang
   - sui

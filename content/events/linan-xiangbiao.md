@@ -11,6 +11,8 @@ importance: 3
 year: 1276
 yearAccuracy: exact
 place: 皋亭山
+placeIds:
+  - hangzhou
 belligerents:
   - yuan
   - song

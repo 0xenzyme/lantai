@@ -172,6 +172,82 @@
       ]
     },
     {
+      "source": "yelv-longqing",
+      "target": "yelv-longxu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "景宗与睿智皇后萧绰所生同母兄弟，隆庆为圣宗母弟、秦晋国王（《辽史》卷64）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-longxu",
+      "target": "yelv-nugua",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1001,
+      "notes": [
+        "统和十九年拜南府宰相，二十一年望都擒宋将王继忠，开泰初加尚父（《辽史》卷85）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-longxu",
+      "target": "yelv-zhao",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 997,
+      "notes": [
+        "圣宗赐诗嘉挞凛平阻卜之功，命林牙耶律昭作赋述其功（《辽史》卷85、104）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-longxu",
+      "target": "zhang-jian-liao",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 996,
+      "notes": [
+        "统和十四年举进士第一，圣宗猎云中召见赏识，太平六年拜左丞相，崩前遗诏辅立兴宗（《辽史》卷80）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-longxu",
+      "target": "xiao-hanjianu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 996,
+      "notes": [
+        "统和十四年始仕，二十八年为右通进典南京栗园（《辽史》卷103）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "yelv-chongyuan",
+      "target": "yelv-longxu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "圣宗次子，封秦国王（《辽史》卷64、112）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
       "source": "xiao-siwen",
       "target": "yelv-longxu",
       "type": "kin",
@@ -185,6 +261,12 @@
   "events": [
     {
       "id": "chanyuan-zhimeng",
+      "roles": [
+        "person"
+      ]
+    },
+    {
+      "id": "liao-gaoli-chengfan-cefeng",
       "roles": [
         "person"
       ]

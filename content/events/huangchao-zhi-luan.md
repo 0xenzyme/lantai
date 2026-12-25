@@ -17,6 +17,9 @@ placeIds:
   - changan
 polity:
   - tang
+commanders:
+  - id: huang-chao
+  - id: li-ke-yong
 people:
   - huang-chao
   - zhu-wen

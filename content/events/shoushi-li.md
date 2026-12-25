@@ -20,6 +20,7 @@ people:
   - guo-shoujing
   - xu-heng
   - hu-bi-lie
+result: 《授时历》颁行天下，成为中国古代精度最高的实测历法之一
 sources:
   - work: 元史
     part: 卷五十二·历志

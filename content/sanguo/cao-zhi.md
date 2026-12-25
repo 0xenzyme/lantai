@@ -122,6 +122,11 @@ works:
       - work: 三国志
         part: 卷19·陈思王植传
         kind: classic
+      - work: 三国志
+        part: 卷19·陈思王植传·太和二年
+        kind: classic
+    year: 228
+    yearAccuracy: exact
   - id: cao-zhi-qiu-tong-qin-qin-biao
     title: 求通亲亲表
     kind: prose

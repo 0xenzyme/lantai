@@ -18,6 +18,9 @@ place: 殷东部与东方诸国
 belligerents:
   - zhou
   - shang
+commanders:
+  - id: zhou-gong-dan
+    side: zhou
 people:
   - zhou-gong-dan
   - zhou-cheng-wang

@@ -16,6 +16,9 @@ placeIds:
   - hangzhou
 polity:
   - song
+commanders:
+  - id: fang-la
+  - id: tong-guan
 people:
   - fang-la
   - tong-guan

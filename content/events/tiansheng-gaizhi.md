@@ -19,6 +19,7 @@ polity:
   - xixia
 people:
   - li-renxiao
+result: 西夏推行科举殿试、兴办学校并颁行《天盛律令》，典章制度趋于完备
 sources:
   - work: 宋史
     part: 卷486·夏國下

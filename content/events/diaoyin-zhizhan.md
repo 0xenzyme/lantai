@@ -16,6 +16,9 @@ placeNow: 今陕西省甘泉县南一带
 belligerents:
   - qin
   - wei-zhanguo
+commanders:
+  - id: gongsun-yan
+    side: qin
 people:
   - gongsun-yan
 result: 秦大败魏军于雕阴、俘龙贾，魏尽献河西之地

@@ -111,6 +111,30 @@
       "topicIds": [
         "sui"
       ]
+    },
+    {
+      "source": "yu-wen-kai",
+      "target": "yu-wen-xin",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄弟。宇文恺为宇文忻弟，俱周大司马宇文贵之子。（《隋书》卷四十·宇文忻传）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
+    },
+    {
+      "source": "he-chou",
+      "target": "yu-wen-kai",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "仁寿初共典文献皇后山陵制度；征辽东时宇文恺造桥不成，何稠二日而就。（《隋书》卷六十八·何稠传）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
     }
   ],
   "events": [
@@ -363,6 +387,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "宇文忻",
+      "personId": "yu-wen-xin"
+    },
     {
       "text": "杨坚",
       "personId": "yang-jian"

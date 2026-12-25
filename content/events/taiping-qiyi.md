@@ -16,6 +16,9 @@ placeIds:
   - nanjing
 polity:
   - qing
+commanders:
+  - id: hong-xiuquan
+  - id: li-xiu-cheng
 people:
   - hong-xiuquan
   - li-xiu-cheng

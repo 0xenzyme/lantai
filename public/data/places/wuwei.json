@@ -269,6 +269,16 @@
         "bei",
         "shiliuguo"
       ],
+      "commanders": [
+        {
+          "id": "tuoba-tao",
+          "side": "bei"
+        },
+        {
+          "id": "juqu-muqian",
+          "side": "shiliuguo"
+        }
+      ],
       "people": [
         "tuoba-tao",
         "juqu-muqian"
@@ -469,6 +479,12 @@
         {
           "work": "魏书",
           "part": "世祖纪下",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷一百二十三·宋纪五",
+          "note": "元嘉十六年魏主围姑臧，沮渠牧犍降，徙其宗族及吏民三万户于平城",
           "kind": "classic"
         }
       ],
@@ -884,7 +900,8 @@
         ],
         "gender": "male",
         "activePlaces": [
-          "changan"
+          "changan",
+          "feishui"
         ],
         "lane": ""
       },
@@ -2117,7 +2134,11 @@
           "activePlaces": [
             "changan",
             "nanjing",
-            "jiangling"
+            "jiangling",
+            "zhongtianzhu",
+            "shiziguo",
+            "qingzhou",
+            "laoshan"
           ],
           "lane": ""
         },

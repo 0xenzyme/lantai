@@ -9,6 +9,8 @@ importance: 2
 year: -106
 yearAccuracy: exact
 yearNote: 元封五年。《汉书·武帝纪》「初置刺史部十三州」；《汉书·百官公卿表》「武帝元封五年初置部刺史，掌奉诏条察州」。
+placeIds:
+  - changan
 polity:
   - han
 people:

@@ -17,6 +17,11 @@ placeIds:
 belligerents:
   - mongol
   - xixia
+commanders:
+  - id: tie-mu-zhen
+    side: mongol
+  - id: li-xian-1227
+    side: xixia
 people:
   - li-xian-1227
   - tie-mu-zhen

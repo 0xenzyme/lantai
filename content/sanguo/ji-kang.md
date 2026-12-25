@@ -111,6 +111,14 @@ works:
       - work: 隋书
         part: 经籍四
         kind: classic
+  - id: guangling-san
+    title: 广陵散
+    kind: music
+    note: 嵇康临刑东市顾视日影，索琴弹之，叹「《广陵散》于今绝矣」。
+    sources:
+      - work: 三国志
+        part: 卷21·王粲传附嵇康注引康别传
+        kind: classic
 experiences:
   - id: zhongsan
     label: 与魏宗室婚，拜中散大夫

@@ -13,7 +13,7 @@
     36.8259
   ],
   "summary": "西周至战国齐国都城，稷下学宫与东方工商都会所在。",
-  "eventCount": 13,
+  "eventCount": 14,
   "personCount": 93,
   "dynasties": [
     "shang",
@@ -159,6 +159,7 @@
         "gongzi-jiu",
         "gongsun-wuzhi"
       ],
+      "result": "齐桓公即位并任管仲为相，开启春秋首霸政局",
       "causes": [
         "quwo-daiyi"
       ],
@@ -206,6 +207,16 @@
             "text": "管仲",
             "personId": "guan-zhong"
           }
+        ],
+        "result": [
+          {
+            "text": "齐桓公",
+            "personId": "jiang-xiaobai"
+          },
+          {
+            "text": "管仲",
+            "personId": "guan-zhong"
+          }
         ]
       }
     },
@@ -235,6 +246,7 @@
         "guan-zhong",
         "jiang-xiaobai"
       ],
+      "result": "齐国实行军政合一与盐铁之利，国力骤强以成霸业",
       "causes": [
         "qihuangong-jiwei"
       ],
@@ -300,6 +312,7 @@
         "qi-xiaogong",
         "zi-zifu"
       ],
+      "result": "宋襄公帅师击败四公子之徒，立太子昭为齐孝公，齐国内乱暂息",
       "aliases": [
         "五公子争立",
         "桓公尸虫出于户",
@@ -350,6 +363,16 @@
             "text": "齐孝公",
             "personId": "qi-xiaogong"
           }
+        ],
+        "result": [
+          {
+            "text": "宋襄公",
+            "personId": "zi-zifu"
+          },
+          {
+            "text": "齐孝公",
+            "personId": "qi-xiaogong"
+          }
         ]
       }
     },
@@ -376,6 +399,7 @@
       "people": [
         "qi-jiangong"
       ],
+      "result": "田常弑齐简公并专断齐政，为田氏代齐奠定权柄",
       "aliases": [
         "陈恒弑君",
         "田氏专齐之始",
@@ -418,6 +442,71 @@
             "text": "齐简公",
             "personId": "qi-jiangong"
           }
+        ],
+        "result": [
+          {
+            "text": "齐简公",
+            "personId": "qi-jiangong"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tianshi-daiqi",
+      "name": "田氏代齐",
+      "display": "田氏代齐",
+      "kind": "point",
+      "type": "political",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 2,
+      "year": -386,
+      "yearAccuracy": "exact",
+      "yearNote": "周安王十六年（前386）初命齐大夫田和为诸侯（《资治通鉴》卷一）。此前前391田和迁齐康公于海上、前388会魏文侯于浊泽求为诸侯为前奏。",
+      "placeIds": [
+        "linzi"
+      ],
+      "polity": [
+        "qi"
+      ],
+      "people": [
+        "tian-he"
+      ],
+      "result": "周安王命田和为诸侯，田氏正式取代姜氏统治齐国",
+      "aliases": [
+        "田和列为诸侯",
+        "田齐代姜齐"
+      ],
+      "dynasties": [
+        "warring-states"
+      ],
+      "desc": "田氏专齐政历十世经营，前391年迁齐康公于海上，前386年周安王命田和为诸侯，姜齐公室至此法理终结。政权更替与三家分晋同被视为战国礼崩乐坏的标志。",
+      "sources": [
+        {
+          "work": "资治通鉴",
+          "part": "卷一",
+          "kind": "classic"
+        },
+        {
+          "work": "史記",
+          "part": "卷046 田敬仲完世家",
+          "note": "太公與魏文侯會濁澤求爲諸侯，周天子許之；康公之十九年田和立爲齊侯，列於周室",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "田和",
+            "personId": "tian-he"
+          }
+        ],
+        "result": [
+          {
+            "text": "田和",
+            "personId": "tian-he"
+          }
         ]
       }
     },
@@ -445,6 +534,7 @@
         "zou-yan",
         "chunyu-kun"
       ],
+      "result": "齐国稷下汇集诸子百家著书议政，推动战国学术思想繁荣",
       "dynasties": [
         "warring-states"
       ],
@@ -511,6 +601,7 @@
         "ying-ji",
         "tian-di"
       ],
+      "result": "齐称东帝二日即废，秦亦去西帝之号，秦齐合谋快速破产",
       "aliases": [
         "秦昭王称西帝",
         "齐湣王称东帝"
@@ -855,6 +946,7 @@
       "people": [
         "ying-zheng"
       ],
+      "result": "秦灭六国建立统一帝国，推行郡县制与车同轨、书同文",
       "partOf": [
         {
           "id": "qin-mie-liuguo",
@@ -913,6 +1005,13 @@
           {
             "text": "秦王政",
             "personId": "ying-zheng"
+          }
+        ],
+        "result": [
+          {
+            "text": "郡县制",
+            "kind": "concept",
+            "id": "junxian-zhi"
           }
         ]
       }
@@ -1013,6 +1112,14 @@
       ],
       "polity": [
         "han"
+      ],
+      "commanders": [
+        {
+          "id": "zhou-yafu"
+        },
+        {
+          "id": "liu-pi"
+        }
       ],
       "people": [
         "liu-qi",
@@ -2455,8 +2562,12 @@
         "齐太公（田齐）"
       ],
       "roles": [
+        "event",
+        "experience",
         "active"
-      ]
+      ],
+      "sampleNote": "田氏代齐",
+      "sampleYear": -386
     },
     {
       "person": {
@@ -5739,7 +5850,7 @@
     {
       "eraId": "warring-states",
       "eraName": "战国",
-      "eventCount": 6
+      "eventCount": 7
     },
     {
       "eraId": "qin",

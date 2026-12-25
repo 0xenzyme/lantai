@@ -10,6 +10,8 @@ importance: 2
 year: 445
 yearAccuracy: approx
 yearNote: 范晔于宋文帝元嘉年间奉诏撰《后汉书》，元嘉二十二年（445）因罪被诛，此年为该书定型的下限，并非确切的成书之年。
+placeIds:
+  - nanjing
 polity:
   - nan
 people:

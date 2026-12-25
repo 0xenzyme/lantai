@@ -44,6 +44,11 @@ works:
       - work: 宋史
         part: 卷165·职官志
         kind: classic
+      - work: 宋史
+        part: 卷165·职官志·元祐七年
+        kind: classic
+    year: 1092
+    yearAccuracy: exact
   - id: xinji-mushu
     title: 新集木书
     kind: book

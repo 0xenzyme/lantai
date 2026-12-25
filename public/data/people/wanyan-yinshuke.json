@@ -1,0 +1,151 @@
+{
+  "id": "wanyan-yinshuke",
+  "name": "完颜银术可",
+  "display": "完颜银术可",
+  "birth": 1073,
+  "birthAccuracy": "approx",
+  "death": 1140,
+  "deathAccuracy": "exact",
+  "birthNote": "《金史》卷72本传记天眷三年（1140）薨，年六十八，据此逆推约生于1073年。",
+  "deathNote": "《金史》卷72本传记天眷三年（1140）薨，年六十八，后赠金源郡王、配享太祖庙廷。",
+  "title": "促太祖决意伐辽、久围攻克太原的金初开国名将",
+  "bio": "完颜银术可，金朝宗室子。太祖完颜阿骨打嗣位初年，遣其与习古乃往辽国索取叛人阿疏，银术可归后具言辽主荒政、上下解体之状，陈说辽国可伐，太祖决意伐辽实自此发端。\n\n天辅以前达鲁古城之役，辽都统耶律讹里朵率二十余万兵迎战，银术可与完颜娄室率众直冲辽军中坚，九陷敌阵而力战突出，大败辽师；后从克黄龙府、中京，并在天祚帝西奔天德时以兵断其退路，促成辽主被俘。\n\n天会年间从完颜宗翰伐宋，当宗翰南下泽州又还驻西京时，银术可独自留军围攻太原，先后击破宋将种师中、姚古诸路援军，终克太原，并与完颜希尹同赐铁券。随后从克汴京，又南取邓州。天会十年任燕京留守，十三年致仕封蜀王，天眷三年（1140）薨，年六十八，大定十五年改配享太祖庙廷，谥武襄。",
+  "tags": [
+    "金",
+    "开国功臣",
+    "太原之围"
+  ],
+  "categories": [
+    "general",
+    "founding"
+  ],
+  "primary": "general",
+  "polity": [
+    "jin-chao"
+  ],
+  "gender": "male",
+  "activePlaces": [
+    "huining",
+    "taiyuan",
+    "kaifeng"
+  ],
+  "contractVersion": 1,
+  "profile": "full",
+  "topics": [
+    {
+      "id": "song",
+      "title": "宋",
+      "lane": "rival"
+    }
+  ],
+  "relations": [
+    {
+      "source": "wanyan-aguda",
+      "target": "wanyan-yinshuke",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1115,
+      "notes": [
+        "使辽归陈可伐之状，达鲁古城之战冲辽军中坚九陷阵大败辽军（《金史》卷72）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-loushi",
+      "target": "wanyan-yinshuke",
+      "type": "peer",
+      "directed": false,
+      "since": 1115,
+      "notes": [
+        "达鲁古城、黄龙府及山西太原之战屡次并肩破敌，同为金初开国名将（《金史》卷72）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-yinshuke",
+      "target": "wanyan-zonghan",
+      "type": "peer",
+      "directed": false,
+      "since": 1125,
+      "notes": [
+        "从宗翰伐宋，独留兵久围太原，破宋援军而克太原（《金史》卷72）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    }
+  ],
+  "events": [],
+  "collections": [],
+  "experiences": [
+    {
+      "id": "daluguchen-poliao",
+      "label": "达鲁古城之战与娄室九陷阵大破辽军",
+      "year": 1115,
+      "yearAccuracy": "exact",
+      "note": "先使辽归奏辽主荒政、可伐之状；及太祖战耶律讹里朵二十余万众于达鲁古城，银术可与娄室冲其中坚，大败辽军。",
+      "sources": [
+        {
+          "work": "金史",
+          "part": "卷72·银术可传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    },
+    {
+      "id": "wei-taiyuan",
+      "label": "留兵久围太原，破宋援军并从克汴京",
+      "year": 1126,
+      "yearAccuracy": "exact",
+      "note": "天会三年从宗翰伐宋围太原，宗翰还西京时银术可独留围守，屡败种师中、姚古等宋援军，攻克太原并会兵破汴。",
+      "sources": [
+        {
+          "work": "金史",
+          "part": "卷72·银术可传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    }
+  ],
+  "sources": [
+    {
+      "work": "金史",
+      "part": "卷72·银术可传",
+      "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "完颜阿骨打",
+      "personId": "wanyan-aguda"
+    },
+    {
+      "text": "完颜娄室",
+      "personId": "wanyan-loushi"
+    },
+    {
+      "text": "完颜宗翰",
+      "personId": "wanyan-zonghan"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "金朝",
+        "kind": "era",
+        "id": "jin-chao"
+      },
+      {
+        "text": "汴京",
+        "kind": "place",
+        "id": "kaifeng"
+      }
+    ]
+  }
+}

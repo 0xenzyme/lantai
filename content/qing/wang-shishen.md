@@ -64,6 +64,16 @@ works:
         part: 墨梅图卷·本幅题款
         note: 故宫博物院藏品：https://www.dpm.org.cn/collection/paint/229705.html
         kind: classic
+  - id: hezuo-huahui-tuzhou
+    title: 合作花卉图轴
+    kind: painting
+    year: 1747
+    yearAccuracy: exact
+    note: 乾隆十二年（丁卯）秋，汪士慎画梅，李鱓补佛手、石菖蒲，李方膺添月季，郑燮题诗。
+    sources:
+      - work: 郑板桥集
+        part: 题合作花卉图轴
+        kind: classic
 ---
 
 汪士慎字近人，号巢林，祖籍歙县，久居扬州。李斗的《扬州画舫录》以很短的几句把他的八分书与花卉画并提。金农说自己在广陵有两位画梅的朋友，一位用繁枝，一位用疏枝，前者就是汪士慎，后者是高翔。时人的眼光并不只在画上数花多花少；同样以淡墨写梅，有人让数枝错落穿插，有人以单枝留出大片空处，两种安排都可以从题款清楚的作品看起。

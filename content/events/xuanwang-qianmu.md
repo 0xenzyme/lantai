@@ -16,6 +16,9 @@ place: 千亩
 belligerents:
   - zhou
   - xirong
+commanders:
+  - id: ji-jing
+    side: zhou
 people:
   - ji-jing
   - zhong-shanfu

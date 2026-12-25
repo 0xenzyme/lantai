@@ -12,6 +12,8 @@ year: 763
 yearAccuracy: exact
 place: 长安
 placeNow: 今陕西西安
+placeIds:
+  - changan
 belligerents:
   - tang
   - tubo

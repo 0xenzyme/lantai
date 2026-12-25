@@ -35,6 +35,7 @@ views:
   - members
   - timeline
   - events
+  - works
 defaultView: overview
 path:
   - label: 康熙撤藩：吴三桂起兵与三藩平定

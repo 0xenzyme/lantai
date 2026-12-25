@@ -15,6 +15,8 @@ endYear: 1940
 endYearAccuracy: exact
 place: 正太铁路
 placeNow: 今河北石家庄至山西太原一带
+placeIds:
+  - taiyuan
 belligerents:
   - minguo
   - riben

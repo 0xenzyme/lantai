@@ -405,6 +405,31 @@
       "topicIds": [
         "qin"
       ]
+    },
+    {
+      "source": "ying-zheng",
+      "target": "chun-yu-yue",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": -213,
+      "notes": [
+        "始皇三十四年咸阳宫置酒，博士淳于越进谏封子弟功臣，始皇下其议。（《史记》卷六·秦始皇本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "ying-zheng",
+      "target": "ren-xiao",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "秦并岭南置南海郡，任嚣为南海尉镇番禺，用赵佗为龙川令。（《史记》卷一百一十三·南越列传）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
     }
   ],
   "events": [
@@ -552,6 +577,12 @@
       ]
     },
     {
+      "id": "qinhuang-kuaiji-keshi",
+      "roles": [
+        "person"
+      ]
+    },
+    {
       "id": "shihuang-cheng-huangdi",
       "activityDate": {
         "year": -221,
@@ -569,6 +600,12 @@
     },
     {
       "id": "shutongwen",
+      "roles": [
+        "person"
+      ]
+    },
+    {
+      "id": "xufu-dongdu",
       "roles": [
         "person"
       ]

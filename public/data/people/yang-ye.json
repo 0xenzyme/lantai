@@ -143,7 +143,8 @@
     {
       "id": "yongxi-beifa",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     }
   ],
@@ -190,7 +191,15 @@
           "part": "卷二百七十二·列传第三十一·杨业",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘继元",
+            "personId": "liu-jiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "yanmen-dajie",
@@ -257,6 +266,10 @@
     {
       "text": "宋太宗",
       "personId": "zhao-guangyi"
+    },
+    {
+      "text": "刘继元",
+      "personId": "liu-jiyuan"
     },
     {
       "text": "潘美",

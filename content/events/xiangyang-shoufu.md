@@ -14,9 +14,14 @@ yearNote: 绍兴四年五月甲寅复郢州，丙寅取襄阳，七月复邓、�
 endYear: 1134
 endYearAccuracy: exact
 place: 襄阳
+placeIds:
+  - xiangyang
 belligerents:
   - song
   - jin-chao
+commanders:
+  - id: yue-fei
+    side: song
 people:
   - yue-fei
 result: 宋从伪齐和金军手里收回襄汉六郡，并设襄阳府路。唐、邓后来在绍兴和议中割走，襄阳仍在宋。

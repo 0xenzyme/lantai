@@ -12,6 +12,9 @@ yearAccuracy: exact
 endYear: 1329
 endYearAccuracy: exact
 place: 大都、上都
+placeIds:
+  - beijing
+  - shangdu-yuan
 polity:
   - yuan
 people:

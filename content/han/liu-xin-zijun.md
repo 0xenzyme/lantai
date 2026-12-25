@@ -50,6 +50,9 @@ works:
       - work: 资治通鉴
         part: 卷033
         kind: classic
+    year: -7
+    yearAccuracy: approx
+    yearNote: 《汉书·卷36》载哀帝初即位，刘歆卒父前业，总群书而奏《七略》。
   - id: san-tong-li-pu
     title: 三统历谱
     kind: book

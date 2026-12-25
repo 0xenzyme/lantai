@@ -18,6 +18,7 @@ polity:
 people:
   - zhao-wu
   - song-pinggong
+result: 晋楚偕主十四国盟于宋，中原大战偃息约四十年
 causes:
   - jin-daogong-fuba
   - huayuan-mibing

@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 1919年5月4日北京学生游行示威，6月28日中国代表拒签凡尔赛和约。
 place: 北京
 placeNow: 今北京
+placeIds:
+  - beijing
 polity:
   - minguo
 result: 拒签和约，曹汝霖、陆宗舆等免职

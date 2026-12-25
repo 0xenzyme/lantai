@@ -44,6 +44,11 @@ works:
       - work: 宋史
         part: 卷二百六十五·李昉传
         kind: classic
+      - work: 宋史
+        part: 卷265·李昉传·太平兴国八年
+        kind: classic
+    year: 983
+    yearAccuracy: exact
   - id: taiping-guangji
     title: 太平广记
     kind: book
@@ -51,6 +56,11 @@ works:
       - work: 宋史
         part: 卷二百六十五·李昉传
         kind: classic
+      - work: 宋史
+        part: 卷265·李昉传·太平兴国八年
+        kind: classic
+    year: 983
+    yearAccuracy: exact
   - id: wenyuan-yinghua
     title: 文苑英华
     kind: book

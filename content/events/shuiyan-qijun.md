@@ -12,6 +12,8 @@ year: 219
 yearAccuracy: exact
 place: 樊城
 placeNow: 今湖北襄阳樊城一带
+placeIds:
+  - xiangyang
 belligerents:
   - shu
   - wei

@@ -75,9 +75,54 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "li-qianshun",
+      "target": "liang-yibu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1086,
+      "notes": [
+        "元祐元年乾顺三岁即位，强臣梁乙逋等擅权逆命（《续资治通鉴》卷80）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "li-qianshun",
+      "target": "weiming-amai",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1098,
+      "notes": [
+        "崇宗朝西寿统军，元符元年十二月为宋将折可适夜袭被擒（《宋史》卷328、486）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "li-qianshun",
+      "target": "weiming-chage",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "夏崇宗李乾顺之弟「察哥郎君」，宣和元年统安城大破刘法十万宋师（《宋史》卷486）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "jinxia-tianhui-heyi",
+      "roles": [
+        "person"
+      ]
+    }
+  ],
   "collections": [],
   "sources": [
     {

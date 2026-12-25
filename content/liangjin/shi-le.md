@@ -18,6 +18,11 @@ birthNote: 本传不载生年，仅记咸和七年或八年卒时年六十。以
 death: 333
 deathAccuracy: disputed
 deathNote: 卒年有两说。晋书载记作「以咸和七年死，时年六十，在位十五年」即 332；资治通鉴系于咸和八年七月戊辰（333），十六国春秋作建平四年七月薨（333）。原稿取 333，今标 disputed 并存两说，不取其一假装精确。
+activePlaces:
+  - taiyuan
+  - luoyang
+  - xiangguo
+  - yecheng
 title: 后赵之主，起自奴隶而兼河北
 tags:
   - 十六国
@@ -52,6 +57,7 @@ experiences:
       - work: 十六國春秋
         part: 卷二·後趙錄·石勒
         kind: classic
+    personalActivity: true
   - id: yongjia-zhiluan
     label: 追灭东海王越之众，洛阳陷而不取
     yearAccuracy: unknown
@@ -61,6 +67,7 @@ experiences:
       - work: 晋书
         part: 卷一百四·载记第四·石勒上
         kind: classic
+    personalActivity: true
   - id: shile-jian-houzhao
     label: 斩王弥、据襄国、袭幽州，别建赵国
     yearAccuracy: unknown
@@ -76,6 +83,7 @@ experiences:
       - work: 十六國春秋
         part: 卷二·後趙錄·石勒
         kind: classic
+    personalActivity: true
   - id: shile-chengdi
     label: 擒刘曜，僭号改元建平
     year: 330
@@ -89,6 +97,7 @@ experiences:
       - work: 十六國春秋
         part: 卷二·後趙錄·石勒
         kind: classic
+    personalActivity: true
 ---
 
 石勒字世龙，初名㔨，上党武乡羯人，其先匈奴别部羌渠之胄，祖耶奕于、父周曷朱并为部落小率。年十四随邑人行贩洛阳，倚啸上东门，王衍见而异之，谓左右曰：「向者胡雏，吾观其声视有奇志，恐将为天下之患。」驰遣收之，会勒已去。长而壮健有胆力，雄武好骑射。太安中并州饥乱，勒与诸小胡亡散，被执卖与茌平人师欢为奴；懽家邻于马牧，勒以能相马自托于牧率汲桑。永兴二年，阳平人公师籓起兵赵魏，勒与汲桑帅牧人乘苑马数百骑赴之，桑始命以石为姓、勒为名。桑败，勒亡奔乐平，胡部大张㔨督等拥众上党，勒说以兵马当归刘单于，遂单骑归刘渊。

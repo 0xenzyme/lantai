@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 1928年12月29日张学良通电东北改悬青天白日满地红旗，奉天省改称辽宁省。
 place: 奉天
 placeNow: 今辽宁沈阳
+placeIds:
+  - shenyang
 polity:
   - minguo
 result: 东北改旗易帜，南京国民政府形式上统一全国

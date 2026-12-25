@@ -15,6 +15,8 @@ endYear: 1937
 endYearAccuracy: exact
 place: 上海
 placeNow: 今上海
+placeIds:
+  - shanghai
 belligerents:
   - minguo
   - riben

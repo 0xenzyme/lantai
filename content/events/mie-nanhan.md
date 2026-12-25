@@ -14,9 +14,16 @@ yearNote: 开宝三年九月己亥朔出师，在970。开宝四年二月己丑�
 endYear: 971
 endYearAccuracy: exact
 place: 广州
+placeIds:
+  - guangzhou
 belligerents:
   - song
   - nanhan
+commanders:
+  - id: pan-mei
+    side: song
+  - id: liu-chang
+    side: nanhan
 people:
   - zhao-kuangyin
   - pan-mei

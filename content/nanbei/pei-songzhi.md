@@ -43,6 +43,11 @@ works:
       - work: 宋书
         part: 裴松之传
         kind: classic
+      - work: 宋书
+        part: 卷64·裴松之传
+        kind: classic
+    year: 429
+    yearAccuracy: exact
 experiences:
   - id: pei-songzhi-xunxing
     label: 元嘉三年巡行湘州

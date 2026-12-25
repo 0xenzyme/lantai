@@ -19,6 +19,7 @@ people:
   - jin-ligong
   - xiong-shen
   - song-gonggong
+result: 晋楚首次订立弭兵盟约，中原短暂休兵
 consequences:
   - xiangxu-mibing
 aliases:

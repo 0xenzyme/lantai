@@ -35,12 +35,17 @@ works:
   - id: qin-fu-yin
     title: 秦妇吟
     kind: poetry
-    yearAccuracy: unknown
+    yearAccuracy: approx
     note: 黄巢入长安时作，本传记其诗句及“秦妇吟秀才”之称。
     sources:
       - work: 十国春秋
         part: 卷40·韦庄
         kind: classic
+      - work: 资治通鉴
+        part: 卷254·广明元年
+        kind: classic
+    year: 880
+    yearNote: 《十国春秋·卷40》载韦庄诗写中和年间长安黄巢兵乱。
   - id: huan-hua-ji
     title: 浣花集
     kind: book

@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 1937年12月13日南京陷落，日军入城后对军人与平民实施大规模屠杀与暴行。
 place: 南京
 placeNow: 今江苏南京
+placeIds:
+  - nanjing
 belligerents:
   - minguo
   - riben

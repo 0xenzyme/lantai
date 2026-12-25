@@ -18,6 +18,15 @@ placeIds:
 belligerents:
   - song
   - jin-chao
+commanders:
+  - id: wanyan-zonghan
+    side: jin-chao
+  - id: wanyan-zongwang
+    side: jin-chao
+  - id: li-gang
+    side: song
+  - id: chong-shidao
+    side: song
 people:
   - zhao-ji
   - zhao-huan

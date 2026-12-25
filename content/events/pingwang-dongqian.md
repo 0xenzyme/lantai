@@ -19,6 +19,7 @@ people:
   - ji-yijiu
   - qin-xianggong
   - ji-chou
+result: 周室东迁洛邑后王权衰微，秦晋始大，春秋方伯政治由此展开
 causes:
   - quanrong-gong-youwang
 aliases:

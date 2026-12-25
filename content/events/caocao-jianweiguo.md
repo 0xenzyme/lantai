@@ -13,6 +13,8 @@ endYear: 216
 endYearAccuracy: exact
 place: 邺
 placeNow: 今河北临漳西南邺镇
+placeIds:
+  - yecheng
 polity:
   - han
 people:

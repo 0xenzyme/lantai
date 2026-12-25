@@ -69,6 +69,12 @@
         "qin",
         "baiyue"
       ],
+      "commanders": [
+        {
+          "id": "zhao-tuo",
+          "side": "qin"
+        }
+      ],
       "people": [
         "ying-zheng"
       ],
@@ -89,6 +95,12 @@
         {
           "work": "史記",
           "part": "卷006 秦始皇本紀",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷七·秦纪二",
+          "note": "始皇帝三十三年略取南越陆梁地，置桂林、南海、象郡",
           "kind": "classic"
         }
       ]
@@ -144,6 +156,12 @@
           "part": "卷六 武帝紀",
           "note": "元鼎五年四月吕嘉反、六年得吕嘉首定越地置九郡",
           "kind": "classic"
+        },
+        {
+          "work": "史记",
+          "part": "卷一百一十三·南越列传",
+          "note": "元鼎五年遣路博德、杨仆等讨南越，六年克番禺诛吕嘉，平定越地",
+          "kind": "classic"
         }
       ],
       "proseLinks": {
@@ -182,6 +200,20 @@
       ],
       "polity": [
         "jin"
+      ],
+      "commanders": [
+        {
+          "id": "sun-en"
+        },
+        {
+          "id": "lu-xun-yuxian"
+        },
+        {
+          "id": "liu-yu"
+        },
+        {
+          "id": "liu-laozhi"
+        }
       ],
       "people": [
         "sun-en",
@@ -366,6 +398,14 @@
       "polity": [
         "tang"
       ],
+      "commanders": [
+        {
+          "id": "huang-chao"
+        },
+        {
+          "id": "li-ke-yong"
+        }
+      ],
       "people": [
         "huang-chao",
         "zhu-wen",
@@ -520,6 +560,16 @@
         "nantang",
         "beihan"
       ],
+      "commanders": [
+        {
+          "id": "zhao-kuangyin",
+          "side": "song"
+        },
+        {
+          "id": "zhao-guangyi",
+          "side": "song"
+        }
+      ],
       "people": [
         "zhao-kuangyin",
         "zhao-guangyi"
@@ -600,6 +650,16 @@
       "belligerents": [
         "song",
         "nanhan"
+      ],
+      "commanders": [
+        {
+          "id": "pan-mei",
+          "side": "song"
+        },
+        {
+          "id": "liu-chang",
+          "side": "nanhan"
+        }
       ],
       "people": [
         "zhao-kuangyin",
@@ -707,6 +767,14 @@
       "polity": [
         "song"
       ],
+      "commanders": [
+        {
+          "id": "nong-zhigao"
+        },
+        {
+          "id": "di-qing"
+        }
+      ],
       "people": [
         "nong-zhigao",
         "di-qing",
@@ -782,6 +850,17 @@
       ],
       "polity": [
         "qing"
+      ],
+      "commanders": [
+        {
+          "id": "wu-sangui"
+        },
+        {
+          "id": "geng-jing-zhong"
+        },
+        {
+          "id": "shang-zhi-xin"
+        }
       ],
       "people": [
         "wu-sangui",
@@ -1500,6 +1579,7 @@
         "lane": ""
       },
       "eraIds": [
+        "qin",
         "western-han"
       ],
       "aliases": [
@@ -1508,6 +1588,7 @@
         "尉佗"
       ],
       "roles": [
+        "event",
         "experience",
         "active"
       ],
@@ -4206,7 +4287,11 @@
           "activePlaces": [
             "changan",
             "nanjing",
-            "jiangling"
+            "jiangling",
+            "zhongtianzhu",
+            "shiziguo",
+            "qingzhou",
+            "laoshan"
           ],
           "lane": ""
         },
@@ -4302,7 +4387,8 @@
         "overview",
         "members",
         "timeline",
-        "events"
+        "events",
+        "works"
       ],
       "listType": "curated",
       "dynasties": [

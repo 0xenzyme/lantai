@@ -43,6 +43,11 @@ works:
       - work: 清史稿
         part: 卷84·礼志·先师孔子
         kind: classic
+      - work: 清史稿
+        part: 卷84·礼志·康熙二十二年
+        kind: classic
+    year: 1683
+    yearAccuracy: exact
   - id: kang-xi-yiluntang
     title: 彝伦堂
     kind: calligraphy
@@ -51,6 +56,11 @@ works:
       - work: 清史稿
         part: 卷8·圣祖本纪
         kind: classic
+      - work: 清史稿
+        part: 卷8·圣祖本纪·康熙四十四年
+        kind: classic
+    year: 1705
+    yearAccuracy: exact
 experiences:
   - id: kang-xi-jiwei-banian
     label: 八岁即位四大臣辅政

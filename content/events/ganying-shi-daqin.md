@@ -10,6 +10,8 @@ importance: 2
 year: 97
 yearAccuracy: exact
 place: 条支海滨
+placeIds:
+  - tiaozhi
 polity:
   - han
 people:

@@ -20,6 +20,17 @@ placeIds:
 belligerents:
   - mongol
   - song
+commanders:
+  - id: wo-kuo-tai
+    side: mongol
+  - id: meng-ge
+    side: mongol
+  - id: hu-bi-lie
+    side: mongol
+  - id: bo-yan
+    side: mongol
+  - id: zhang-hongfan
+    side: mongol
 result: 宋亡，南北对峙结束
 causes:
   - duanping-rulu

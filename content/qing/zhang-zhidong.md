@@ -24,6 +24,17 @@ sources:
   - work: 清史稿
     part: 张之洞传
     kind: classic
+works:
+  - id: quanxue-pian
+    title: 劝学篇
+    kind: book
+    year: 1898
+    yearAccuracy: exact
+    note: 光绪二十四年戊戌间张之洞著《劝学篇》，倡「中学为体，西学为用」。
+    sources:
+      - work: 清史稿
+        part: 卷437·张之洞传
+        kind: classic
 experiences:
   - id: feikeju
     label: 废科举

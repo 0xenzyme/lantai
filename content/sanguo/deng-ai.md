@@ -49,6 +49,11 @@ works:
       - work: 三国志
         part: 魏书·王毌丘诸葛邓钟传
         kind: classic
+      - work: 三国志
+        part: 卷28·邓艾传
+        kind: classic
+    year: 241
+    yearAccuracy: exact
 experiences:
   - id: kai-guangcao
     label: 开广漕渠

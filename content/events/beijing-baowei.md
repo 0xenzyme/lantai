@@ -12,6 +12,8 @@ year: 1449
 yearAccuracy: exact
 yearNote: 正统十四年十月戊午至壬戌。与土木之变同年。
 place: 北京
+placeIds:
+  - beijing
 belligerents:
   - ming
   - mongol

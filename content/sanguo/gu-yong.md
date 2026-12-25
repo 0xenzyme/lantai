@@ -17,6 +17,9 @@ birthPlaceId: suzhou
 death: 243
 deathAccuracy: exact
 deathNote: 本传只书赤乌六年卒，不书月日，谥肃侯。吴主传系同年冬十一月，不书谥。通鉴正始四年年题公元二四三年，十一月后书卒，不书谥。
+activePlaces:
+  - shaoxing
+  - nanjing
 title: 吴丞相，为相十九年
 tags:
   - 三国
@@ -66,6 +69,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十·魏纪二
         kind: classic
+    personalActivity: true
   - id: lu-yi-trial
     label: 廷尉断吕壹狱
     year: 238
@@ -82,6 +86,7 @@ experiences:
       - work: 资治通鉴
         part: 卷七十四·魏纪六
         kind: classic
+    personalActivity: true
   - id: death-chiwu
     label: 赤乌六年卒
     year: 243

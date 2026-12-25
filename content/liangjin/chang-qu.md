@@ -43,6 +43,9 @@ works:
       - work: 隋书
         part: 卷三十三·经籍志二
         kind: classic
+    year: 348
+    yearAccuracy: approx
+    yearNote: 永和三年（347）桓温平蜀后常璩入晋撰成，约在348年前后。
 experiences:
   - id: quan-li-shi-xiang
     label: 桓温兵临成都，劝李势出降

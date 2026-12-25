@@ -21,6 +21,13 @@ placeIds:
 belligerents:
   - song
   - jin-chao
+commanders:
+  - id: han-tuozhou
+    side: song
+  - id: bi-zaiyu
+    side: song
+  - id: wu-xi
+    side: song
 people:
   - zhao-kuo
   - han-tuozhou

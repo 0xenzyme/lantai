@@ -88,13 +88,27 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "wanyan-loushi",
+      "target": "wanyan-yinshuke",
+      "type": "peer",
+      "directed": false,
+      "since": 1115,
+      "notes": [
+        "达鲁古城、黄龙府及山西太原之战屡次并肩破敌，同为金初开国名将（《金史》卷72）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
     {
       "id": "fuping-zhizhan",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     }
   ],

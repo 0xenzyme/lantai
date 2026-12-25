@@ -15,6 +15,9 @@ place: 永乐城
 belligerents:
   - song
   - xixia
+commanders:
+  - id: shen-kuo
+    side: song
 people:
   - shen-kuo
   - zhao-xu

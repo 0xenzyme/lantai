@@ -18,6 +18,7 @@ people:
   - ban-gu
   - ban-zhao
   - liu-zhao
+result: 《汉书》全书完稿，开创纪传体断代史体例
 sources:
   - work: 后汉书
     part: 卷四十上·班彪列传

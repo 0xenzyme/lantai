@@ -61,6 +61,11 @@ works:
       - work: 宋史
         part: 卷三百三十一·列传第九十
         kind: classic
+      - work: 宋史
+        part: 卷331·沈括传·熙宁八年
+        kind: classic
+    year: 1075
+    yearAccuracy: exact
   - id: bitan
     title: 笔谈
     kind: book
@@ -68,6 +73,14 @@ works:
     sources:
       - work: 宋史
         part: 卷三百三十一·列传第九十
+        kind: classic
+  - id: san-yue-pu
+    title: 三乐谱
+    kind: music
+    note: 《宋史·艺文一》著录沈括《三乐谱》一卷。
+    sources:
+      - work: 宋史
+        part: 卷202·艺文一·乐类
         kind: classic
 experiences:
   - id: sitianjian-sanyi

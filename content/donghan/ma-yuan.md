@@ -32,6 +32,18 @@ sources:
   - work: 资治通鉴
     part: 汉纪三十六
     kind: classic
+works:
+  - id: jie-xiongzi-yandun-shu
+    title: 诫兄子严敦书
+    kind: prose
+    year: 44
+    yearAccuracy: approx
+    yearNote: 《后汉书·卷24》记马援「前在交阯，还书诫之」；建武十九至二十年（43–44）平交趾还。
+    note: 马援在交趾还书诫兄子严、敦，举龙伯高之厚重与杜季良之豪侠为戒，「画虎不成反类狗」即出此书。
+    sources:
+      - work: 后汉书
+        part: 卷24·马援传
+        kind: classic
 experiences:
   - id: jumi-dinglong
     label: 聚米为山，西征定陇

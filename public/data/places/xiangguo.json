@@ -11,7 +11,7 @@
   ],
   "summary": "石勒据襄国建后赵，为后赵都城；后赵末年迁邺。",
   "eventCount": 1,
-  "personCount": 7,
+  "personCount": 8,
   "dynasties": [
     "eastern-jin",
     "shiliuguo"
@@ -248,6 +248,50 @@
     },
     {
       "person": {
+        "id": "zhang-bin",
+        "name": "张宾",
+        "display": "张宾",
+        "birthAccuracy": "unknown",
+        "death": 322,
+        "deathAccuracy": "exact",
+        "title": "后赵石勒首席谋主，人称右侯",
+        "bio": "张宾，字孟孙，赵郡中丘人，父瑶为中山太守。宾少好学，博涉经史而不为章句，常自言智算鉴识不后张良，但未遇高祖。曾任中丘王帐下都督，辞疾去职。\n\n永嘉大乱，石勒为汉赵辅汉将军与诸将下山东，张宾谓所亲曰「独胡将军可与共成大事」，乃提剑诣军门大呼请见。勒初未之奇，及宾屡进规画，说勒舍流寇之势而进据邯郸、襄国，依山凭险以图王业，勒深异之，引为谋主。自是机不虚发、算无遗策，成勒基业皆宾之功。\n\n大兴二年（319）张宾与诸长史司马劝勒称王，勒即赵王位，拜宾为右长史、大执法，封濮阳侯，专总朝政，又令宾领选举，初定五品、后更定九品。张宾任遇冠绝一时，而谦虚敬慎，开襟下士，肃清百僚，屏绝私昵，入则格言、出则归美；石勒甚重之，每朝常为之正容貌、简辞令，呼曰「右侯」而不名。永昌元年（322）十二月卒，勒亲临哭之，送葬正阳门望之流涕，叹「天欲不成吾事邪，何奪吾右侯之早也」；后每与继任右长史程遐议不合，辄流涕思宾。",
+        "tags": [
+          "十六国",
+          "后赵"
+        ],
+        "categories": [
+          "strategist",
+          "chancellor"
+        ],
+        "primary": "strategist",
+        "polity": [
+          "shiliuguo"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xiangguo"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "western-jin",
+        "eastern-jin",
+        "shiliuguo"
+      ],
+      "aliases": [
+        "张孟孙",
+        "右侯"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "投石勒为谋主，说据襄国",
+      "sampleYear": 312
+    },
+    {
+      "person": {
         "id": "liu-yao",
         "name": "刘曜",
         "display": "刘曜",
@@ -318,6 +362,12 @@
           "shiliuguo"
         ],
         "gender": "male",
+        "activePlaces": [
+          "taiyuan",
+          "luoyang",
+          "xiangguo",
+          "yecheng"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -332,7 +382,8 @@
       ],
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "斩王弥、据襄国、袭幽州，别建赵国",
       "sampleYear": 319

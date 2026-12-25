@@ -35,6 +35,14 @@ works:
       - work: 清史稿
         part: 卷504·艺术三·高凤翰
         kind: classic
+  - id: yiheming-tu
+    title: 瘗鹤铭图
+    kind: painting
+    note: 高凤翰登焦山观《瘗鹤铭》，亲扫积藓燃烛扪拓，以败笔清墨绘成此图，时称杰作。
+    sources:
+      - work: 清史稿
+        part: 卷504·艺术三·高凤翰
+        kind: classic
 experiences:
   - id: gao-fenghan-yongzheng-guan
     personalActivity: true

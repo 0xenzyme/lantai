@@ -20,6 +20,9 @@ placeIds:
 belligerents:
   - nan
   - bei
+commanders:
+  - id: chen-xu
+    side: nan
 people:
   - chen-xu
 result: 先复淮南，后吕梁兵败吴明彻被俘，淮南得而复失

@@ -14,6 +14,10 @@ placeIds:
   - beijing
 polity:
   - qing
+commanders:
+  - id: lin-qing
+  - id: li-wen-cheng
+  - id: yang-yu-chun
 people:
   - jia-qing
   - lin-qing

@@ -26,6 +26,20 @@ sources:
   - work: 元史
     part: 脱脱传
     kind: classic
+works:
+  - id: tuotuo-liaoshi
+    title: 辽史
+    kind: book
+    year: 1344
+    yearAccuracy: exact
+    note: 脱脱任都总裁官领衔修撰辽、金、宋三史，至正三年四月诏修，四年三月《辽史》先成。
+    sources:
+      - work: 元史
+        part: 卷138·脱脱传
+        kind: classic
+      - work: 辽史
+        part: 卷00·总页提要
+        kind: classic
 experiences:
   - id: tuotuo-zhuboyan
     label: 夜逐伯颜

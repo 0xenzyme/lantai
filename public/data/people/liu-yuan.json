@@ -22,6 +22,10 @@
     "shiliuguo"
   ],
   "gender": "male",
+  "activePlaces": [
+    "luoyang",
+    "taiyuan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -109,6 +113,11 @@
   "events": [
     {
       "id": "liu-yuan-jian-han",
+      "activityDate": {
+        "year": 304,
+        "yearAccuracy": "exact",
+        "yearNote": "永兴元年（304）。《晋书·刘元海载记》：「永興元年，元海乃為壇於南郊，僭即漢王位……年號元熙」；《惠帝纪》系于冬十一月，《十六国春秋》作十月，月份小异而年份无异。国号汉，史家后称汉赵/前赵（319 年刘曜徙都长安改号赵）。"
+      },
       "roles": [
         "person"
       ]
@@ -147,6 +156,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -180,7 +190,8 @@
           "part": "卷005·帝纪第五·孝怀帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "qian-du-pingyang",
@@ -200,7 +211,8 @@
           "part": "卷101·载记第一·刘元海载记",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "kou-luoyang-yishan",
@@ -221,6 +233,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -230,8 +243,7 @@
           {
             "text": "洛阳",
             "kind": "place",
-            "id": "luoyang",
-            "occurrence": 1
+            "id": "luoyang"
           }
         ]
       }

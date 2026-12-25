@@ -44,6 +44,9 @@ works:
       - work: 旧唐书
         part: 卷165·柳公权传
         kind: classic
+    year: 836
+    yearAccuracy: approx
+    yearNote: 《旧唐书·卷165》载文宗夏日与学士联句，令公权题于殿壁；开成元年（836）前后。
 experiences:
   - id: mizong-bi-jian
     label: 穆宗问笔法，以笔谏

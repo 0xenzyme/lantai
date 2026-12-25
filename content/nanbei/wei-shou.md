@@ -42,6 +42,11 @@ works:
       - work: 北齐书
         part: 魏收传
         kind: classic
+      - work: 北齐书
+        part: 卷37·魏收传·天保五年
+        kind: classic
+    year: 554
+    yearAccuracy: exact
 experiences:
   - id: wei-shou-zou-weishu
     label: 奉敕撰《魏书》

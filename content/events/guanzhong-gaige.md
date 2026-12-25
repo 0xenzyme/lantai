@@ -19,6 +19,7 @@ polity:
 people:
   - guan-zhong
   - jiang-xiaobai
+result: 齐国实行军政合一与盐铁之利，国力骤强以成霸业
 causes:
   - qihuangong-jiwei
 aliases:

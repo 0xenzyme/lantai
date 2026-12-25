@@ -18,6 +18,9 @@ placeIds:
 belligerents:
   - zhao
   - qin
+commanders:
+  - id: zhao-she
+    side: zhao
 people:
   - zhao-she
 result: 赵奢疾趋救阏与大破秦军，破秦军不可胜的神话

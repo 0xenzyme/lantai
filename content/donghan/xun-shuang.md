@@ -26,4 +26,13 @@ sources:
   - work: 三国志
     part: 卷十·荀彧传
     kind: classic
+works:
+  - id: xun-shuang-hanyu
+    title: 汉语
+    kind: book
+    note: 荀爽采辑两汉兴衰成败足资鉴戒之事成《汉语》，又著《易传》《诗传》等百余篇。
+    sources:
+      - work: 后汉书
+        part: 卷62·荀爽传
+        kind: classic
 ---

@@ -11,6 +11,8 @@ year: 1272
 yearAccuracy: exact
 yearNote: 至元九年二月壬辰。刘秉忠传把改大都并进八年，本纪和续资都系于九年二月。
 place: 大都
+placeIds:
+  - beijing
 polity:
   - yuan
 people:

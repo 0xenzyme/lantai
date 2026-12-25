@@ -19,6 +19,9 @@ placeIds:
 belligerents:
   - qing
   - eluosi
+commanders:
+  - id: kang-xi
+    side: qing
 people:
   - kang-xi
 result: 两度围攻雅克萨，斩额里克舍，察罕汗请解围、清撤师，战事止于尼布楚谈判

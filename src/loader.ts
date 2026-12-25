@@ -211,7 +211,7 @@ export async function loadTimelinePeopleIndex(url: string): Promise<TimelinePers
     if (seen.has(record?.id)) continue;
     if (!record || !timelinePersonIsUsable(record)) continue;
     seen.add(record.id);
-    rows.push(record);
+    rows.push({ ...record, display: record.display ?? record.name });
   }
   return rows;
 }
@@ -244,7 +244,7 @@ export async function loadTimelineEventIndex(url: string): Promise<TimelineEvent
     if (seen.has(record?.id)) continue;
     if (!record || !timelineEventIsUsable(record)) continue;
     seen.add(record.id);
-    rows.push(record);
+    rows.push({ ...record, display: record.display ?? record.name });
   }
   return rows;
 }

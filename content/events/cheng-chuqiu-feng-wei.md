@@ -17,6 +17,7 @@ polity:
 people:
   - jiang-xiaobai
   - wei-wengong
+result: 齐桓公率诸侯筑楚丘城安置卫国遗民，卫国得以复存
 causes:
   - di-ru-wei
 sources:

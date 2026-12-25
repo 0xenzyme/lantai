@@ -544,6 +544,20 @@
         "hou-zhou",
         "nantang"
       ],
+      "commanders": [
+        {
+          "id": "chai-rong",
+          "side": "hou-zhou"
+        },
+        {
+          "id": "zhao-kuangyin",
+          "side": "hou-zhou"
+        },
+        {
+          "id": "li-jing-916",
+          "side": "nantang"
+        }
+      ],
       "people": [
         "chai-rong",
         "li-jing-916",
@@ -803,6 +817,7 @@
       "people": [
         "kang-xi"
       ],
+      "result": "彭定求等奉敕校编成《全唐诗》九百卷并由扬州诗局刊行，集唐诗文献之大成",
       "dynasties": [
         "qing"
       ],
@@ -821,6 +836,13 @@
       ],
       "proseLinks": {
         "desc": [
+          {
+            "text": "扬州",
+            "kind": "place",
+            "id": "yangzhou"
+          }
+        ],
+        "result": [
           {
             "text": "扬州",
             "kind": "place",
@@ -6181,7 +6203,11 @@
           "activePlaces": [
             "changan",
             "nanjing",
-            "jiangling"
+            "jiangling",
+            "zhongtianzhu",
+            "shiziguo",
+            "qingzhou",
+            "laoshan"
           ],
           "lane": ""
         },
@@ -6970,7 +6996,8 @@
           "gender": "male",
           "birthPlaceId": "shaoxing",
           "activePlaces": [
-            "nanjing"
+            "nanjing",
+            "shaoxing"
           ],
           "lane": ""
         },

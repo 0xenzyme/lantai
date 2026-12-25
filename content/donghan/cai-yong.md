@@ -113,6 +113,27 @@ works:
       - work: 后汉书
         part: 卷60下·蔡邕列传
         kind: classic
+  - id: xiping-shijing-calligraphy
+    title: 熹平石经
+    kind: calligraphy
+    year: 175
+    yearAccuracy: exact
+    note: 熹平四年奏求正定六经文字，灵帝许之，蔡邕乃自书丹于碑，立于太学门外。
+    sources:
+      - work: 后汉书
+        part: 卷60下·蔡邕传
+        kind: classic
+      - work: 宋史
+        part: 卷244
+        kind: classic
+  - id: qin-cao
+    title: 琴操
+    kind: music
+    note: 《清史稿·艺文二》著录「汉蔡邕《琴操》一卷」，辑述古琴曲名义与本事。
+    sources:
+      - work: 清史稿
+        part: 卷145·艺文二·乐类
+        kind: classic
 experiences:
   - id: xiping-shijing
     label: 熹平石经刊刻

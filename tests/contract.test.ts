@@ -164,6 +164,9 @@ test('年表人物瘦索引通过校验并拒绝缺检索字段的记录', () =>
     ],
   };
   assert.deepEqual(validateTimelinePeopleIndex(good), []);
+  // display 与 name 相同时允许在首包 JSON 中省略；显式空串仍须拒绝。
+  const { display: _omitted, ...withoutDisplay } = good.people[0];
+  assert.deepEqual(validateTimelinePeopleIndex({ contractVersion: CONTRACT_VERSION, people: [withoutDisplay] }), []);
   const problems = validateTimelinePeopleIndex({
     contractVersion: CONTRACT_VERSION,
     people: [
@@ -175,6 +178,7 @@ test('年表人物瘦索引通过校验并拒绝缺检索字段的记录', () =>
   });
   assert.ok(problems.some((item) => item.includes('li-bai 缺少 topicId')));
   assert.ok(problems.some((item) => item.includes('li-bai id 重复')));
+  assert.ok(problems.some((item) => item.includes('li-bai display 无效')));
   assert.ok(problems.some((item) => item.includes('bad-year birth 无效')));
   assert.ok(problems.some((item) => item.includes('bad-gender gender 无效')));
 });

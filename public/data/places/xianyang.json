@@ -14,7 +14,7 @@
   ],
   "summary": "战国商鞅变法后秦都与大一统秦帝国首都，渭水北岸咸阳宫所在。",
   "eventCount": 19,
-  "personCount": 56,
+  "personCount": 58,
   "dynasties": [
     "warring-states",
     "qin",
@@ -77,6 +77,7 @@
         "shang-yang",
         "ying-quliang"
       ],
+      "result": "秦国富强军兴，为此后并吞六国奠定制度基础",
       "causes": [
         "likui-bianfa"
       ],
@@ -294,6 +295,7 @@
       "people": [
         "lv-buwei"
       ],
+      "result": "吕不韦主持门客编成《吕氏春秋》并布于咸阳市门，集先秦杂家思想大成",
       "aliases": [
         "吕览",
         "一字千金"
@@ -317,6 +319,17 @@
       ],
       "proseLinks": {
         "desc": [
+          {
+            "text": "吕不韦",
+            "personId": "lv-buwei"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ],
+        "result": [
           {
             "text": "吕不韦",
             "personId": "lv-buwei"
@@ -355,6 +368,7 @@
         "ying-zheng",
         "changping-jun"
       ],
+      "result": "嫪毐败走被诛、车裂灭宗，秦王政平定内乱并亲掌朝政大权",
       "consequences": [
         "lvbuwei-baxiang"
       ],
@@ -398,6 +412,16 @@
             "kind": "place",
             "id": "xianyang"
           }
+        ],
+        "result": [
+          {
+            "text": "嫪毐",
+            "personId": "lao-ai"
+          },
+          {
+            "text": "秦王政",
+            "personId": "ying-zheng"
+          }
         ]
       }
     },
@@ -426,6 +450,7 @@
         "lv-buwei",
         "ying-zheng"
       ],
+      "result": "吕不韦被免相并终饮鸩自尽，秦王政完成统一前朝廷权力集中",
       "causes": [
         "liaoai-zhiluan"
       ],
@@ -465,6 +490,16 @@
             "kind": "event",
             "id": "liaoai-zhiluan"
           }
+        ],
+        "result": [
+          {
+            "text": "吕不韦",
+            "personId": "lv-buwei"
+          },
+          {
+            "text": "秦王政",
+            "personId": "ying-zheng"
+          }
         ]
       }
     },
@@ -491,6 +526,7 @@
         "taizi-dan",
         "ying-zheng"
       ],
+      "result": "荆轲行刺失败被杀，直接触发秦国大举攻燕",
       "partOf": [
         {
           "id": "qin-mie-liuguo",
@@ -641,6 +677,7 @@
       "people": [
         "ying-zheng"
       ],
+      "result": "秦灭六国建立统一帝国，推行郡县制与车同轨、书同文",
       "partOf": [
         {
           "id": "qin-mie-liuguo",
@@ -699,6 +736,13 @@
           {
             "text": "秦王政",
             "personId": "ying-zheng"
+          }
+        ],
+        "result": [
+          {
+            "text": "郡县制",
+            "kind": "concept",
+            "id": "junxian-zhi"
           }
         ]
       }
@@ -2310,6 +2354,44 @@
     },
     {
       "person": {
+        "id": "chun-yu-yue",
+        "name": "淳于越",
+        "display": "淳于越",
+        "birthAccuracy": "unknown",
+        "deathAccuracy": "unknown",
+        "title": "秦博士，咸阳宫议封建",
+        "bio": "淳于越，齐人，秦朝博士，博通古制。始皇三十四年（前213），始皇置酒咸阳宫，博士七十人前为寿。仆射周青臣进颂，赞美始皇以诸侯为郡县、威德胜于上古，始皇悦。\n\n淳于越乃进言曰：「臣闻殷周之王千余岁，封子弟功臣，自为枝辅。今陛下有海内，而子弟为匹夫，卒有田常、六卿之臣，无辅拂，何以相救哉？事不师古而能长久者，非所闻也。今青臣又面谀以重陛下之过，非忠臣。」\n\n始皇下其议于群臣。丞相李斯因上书反驳，谓五帝不相复、三代不相袭，淳于越所言乃三代之事不足法，今诸生不师今而学古，以古非今、惑乱黔首；遂请史官非秦记皆烧之，非博士官所职有藏《诗》《书》百家语者悉诣守尉杂烧之，有敢以古非今者族。始皇制可，遂成秦焚书之令。淳于越此后行事与卒年，《史记》不载。",
+        "tags": [
+          "秦朝",
+          "博士",
+          "焚书坑儒"
+        ],
+        "categories": [
+          "scholar-official",
+          "confucian"
+        ],
+        "primary": "scholar-official",
+        "polity": [
+          "qin"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xianyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qin"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "咸阳宫请复封建，引焚书之议",
+      "sampleYear": -213
+    },
+    {
+      "person": {
         "id": "ying-fusu",
         "name": "嬴扶苏",
         "display": "扶苏",
@@ -2466,6 +2548,44 @@
       ],
       "sampleNote": "秦二世时待诏博士，谀言群盗而亡去",
       "sampleYear": -209
+    },
+    {
+      "person": {
+        "id": "feng-jie",
+        "name": "冯劫",
+        "display": "冯劫",
+        "birthAccuracy": "unknown",
+        "death": -208,
+        "deathAccuracy": "exact",
+        "title": "秦将军，谏止阿房宫役自杀",
+        "bio": "冯劫，秦二世时将军。秦二世即位后，用赵高计深居禁中决事，公卿稀得朝见；又复作阿房宫，徵发关中卒东击群盗毋已，百姓苦于戍漕转作与重赋。\n\n二世二年（前208），关东群盗并起，秦发兵诛击所杀亡甚众而盗犹不止。将军冯劫遂与右丞相冯去疾、左丞相李斯联名进谏曰：「关东群盗并起，秦发兵诛击，所杀亡甚众，然犹不止。盗多，皆以戍漕转作事苦，赋税大也。请且止阿房宫作者，减省四边戍转。」\n\n二世大怒，引韩子之言自比帝王当肆意极欲，斥三人不能禁盗反欲罢先帝所为，上毋以报先帝、次不为朕尽忠力，乃下冯去疾、李斯、冯劫于吏，案责他罪。冯劫与冯去疾叹曰「将相不辱」，遂皆自杀；唯李斯受囚终就五刑。",
+        "tags": [
+          "秦朝",
+          "二世朝"
+        ],
+        "categories": [
+          "general",
+          "minister"
+        ],
+        "primary": "general",
+        "polity": [
+          "qin"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xianyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qin"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "与二丞相谏止阿房役，下吏自杀",
+      "sampleYear": -208
     },
     {
       "person": {

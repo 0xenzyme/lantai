@@ -10,6 +10,8 @@ year: 926
 yearAccuracy: exact
 yearNote: 通鉴系同光四年四月，从马直军乱，郭从谦焚兴教门，庄宗中流矢殂；公历926。
 place: 洛阳
+placeIds:
+  - luoyang
 polity:
   - hou-tang
 people:

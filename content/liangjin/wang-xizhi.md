@@ -49,6 +49,14 @@ works:
       - work: 晋书
         part: 卷80·王羲之传
         kind: classic
+  - id: ti-jishan-laolao-zhushan
+    title: 题蕺山老姥六角竹扇
+    kind: calligraphy
+    note: 王羲之尝于蕺山见老姥卖六角竹扇，为书其扇各五字，人竞以百钱买之。
+    sources:
+      - work: 晋书
+        part: 卷80·王羲之传
+        kind: classic
 experiences:
   - id: wangxizhi-lanting
     label: 兰亭修禊，自为之序

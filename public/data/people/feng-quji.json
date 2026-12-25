@@ -70,6 +70,19 @@
       "topicIds": [
         "qin"
       ]
+    },
+    {
+      "source": "feng-jie",
+      "target": "feng-quji",
+      "type": "peer",
+      "directed": false,
+      "since": -208,
+      "notes": [
+        "二世二年以将军与右丞相冯去疾、左丞相李斯联名谏止阿房宫役及戍转，同言「将相不辱」自杀。（《史记》卷六·秦始皇本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
     }
   ],
   "events": [],
@@ -152,6 +165,10 @@
           {
             "text": "李斯",
             "personId": "li-si"
+          },
+          {
+            "text": "冯劫",
+            "personId": "feng-jie"
           }
         ]
       }
@@ -186,6 +203,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "冯劫",
+      "personId": "feng-jie"
+    },
     {
       "text": "李斯",
       "personId": "li-si"

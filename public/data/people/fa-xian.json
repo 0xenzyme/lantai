@@ -28,7 +28,11 @@
   "activePlaces": [
     "changan",
     "nanjing",
-    "jiangling"
+    "jiangling",
+    "zhongtianzhu",
+    "shiziguo",
+    "qingzhou",
+    "laoshan"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -100,6 +104,59 @@
       ]
     }
   ],
+  "experiences": [
+    {
+      "id": "faxian-guihai-412",
+      "label": "自长安西行天竺，泛海东归登牢山",
+      "year": 412,
+      "yearAccuracy": "disputed",
+      "yearNote": "《高僧传》《佛国记》系法显泛海还登青州长广郡牢山于义熙八年（412）；《魏书·卷114·释老志》系于神瑞二年（415）。今从主线义熙八年。",
+      "place": "青州牢山",
+      "note": "隆安三年自长安西行求法，历天竺、师子国十余年，泛海东下至青州长广郡牢山登岸，旋南下建康与佛驮跋陀罗译出《僧祇律》。",
+      "sources": [
+        {
+          "work": "魏书",
+          "part": "卷114·释老志",
+          "kind": "classic"
+        },
+        {
+          "work": "高僧传",
+          "part": "法显传",
+          "kind": "classic"
+        },
+        {
+          "work": "佛国记",
+          "part": "法显自撰求法行记",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长安",
+            "kind": "place",
+            "id": "changan"
+          },
+          {
+            "text": "师子国",
+            "kind": "place",
+            "id": "shiziguo"
+          },
+          {
+            "text": "青州",
+            "kind": "place",
+            "id": "qingzhou"
+          },
+          {
+            "text": "牢山",
+            "kind": "place",
+            "id": "laoshan"
+          }
+        ]
+      }
+    }
+  ],
   "sources": [
     {
       "work": "高僧传",
@@ -127,6 +184,11 @@
         "id": "shiziguo"
       },
       {
+        "text": "青州",
+        "kind": "place",
+        "id": "qingzhou"
+      },
+      {
         "text": "牢山",
         "kind": "place",
         "id": "laoshan"
@@ -136,12 +198,6 @@
         "kind": "place",
         "id": "changan",
         "occurrence": 1
-      },
-      {
-        "text": "青州",
-        "kind": "place",
-        "id": "qingzhou",
-        "occurrence": 2
       },
       {
         "text": "金陵",

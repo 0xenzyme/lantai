@@ -18,6 +18,7 @@ people:
   - ji-wusheng
   - ji-yijiu
   - zheng-zhaogong
+result: 周郑交质交恶，周天子与列国卿士的尊卑秩序严重动摇
 consequences:
   - xuge-zhizhan
 aliases:

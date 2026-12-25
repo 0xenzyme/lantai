@@ -54,6 +54,9 @@ works:
       - work: 汉书
         part: 卷057·司马相如传
         kind: classic
+    year: -138
+    yearAccuracy: approx
+    yearNote: 《汉书·卷57》载武帝初即位读《子虚赋》召见，相如乃奏《上林赋》。
   - id: fengshan-wen
     title: 封禅文
     kind: prose

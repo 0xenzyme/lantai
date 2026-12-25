@@ -19,6 +19,13 @@ placeIds:
 belligerents:
   - han
   - xiongnu
+commanders:
+  - id: wei-qing
+    side: han
+  - id: huo-qubing
+    side: han
+  - id: li-guang
+    side: han
 people:
   - li-guang
   - wei-qing

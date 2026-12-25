@@ -14,9 +14,16 @@ yearNote: 端平元年夏入汴、洛，八月自洛阳退师，九月朝廷确�
 endYear: 1234
 endYearAccuracy: exact
 place: 洛阳
+placeIds:
+  - luoyang
 belligerents:
   - song
   - mongol
+commanders:
+  - id: zhao-kui
+    side: song
+  - id: wo-kuo-tai
+    side: mongol
 people:
   - li-zong
   - wo-kuo-tai

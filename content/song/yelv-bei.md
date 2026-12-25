@@ -40,6 +40,31 @@ sources:
   - work: 辽史
     part: 卷2·本纪第二·太祖下
     kind: classic
+works:
+  - id: she-qi-tu
+    title: 射骑图
+    kind: painting
+    note: 耶律倍善画契丹本国人物，《射骑》与《猎雪骑》《千鹿图》并入北宋秘府。
+    sources:
+      - work: 辽史
+        part: 卷72·列传第二·义宗倍
+        kind: classic
+  - id: lie-xue-qi-tu
+    title: 猎雪骑图
+    kind: painting
+    note: 耶律倍所绘契丹雪猎人物画，后入北宋秘府。
+    sources:
+      - work: 辽史
+        part: 卷72·列传第二·义宗倍
+        kind: classic
+  - id: qian-lu-tu
+    title: 千鹿图
+    kind: painting
+    note: 耶律倍画本国群鹿图，后与《射骑》《猎雪骑》同入北宋秘府。
+    sources:
+      - work: 辽史
+        part: 卷72·列传第二·义宗倍
+        kind: classic
 experiences:
   - id: li-huangtaizi
     label: 神册元年立为皇太子，请先祀孔子

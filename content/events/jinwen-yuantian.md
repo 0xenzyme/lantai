@@ -16,6 +16,7 @@ people:
   - ji-chonger
   - xi-hu
   - xian-zhen
+result: 晋文公在被庐建立三军体制，为城濮救宋及称霸提供军事组织保障
 consequences:
   - chengpu-zhizhan
 sources:

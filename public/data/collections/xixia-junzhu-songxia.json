@@ -643,6 +643,10 @@
           "personId": "fan-zhongyan"
         },
         {
+          "text": "野利旺荣",
+          "personId": "yeli-wangrong"
+        },
+        {
           "text": "庞籍",
           "personId": "pang-ji"
         },
@@ -780,6 +784,10 @@
       ],
       "lane": "",
       "bioLinks": [
+        {
+          "text": "梁大王",
+          "personId": "liang-yimai"
+        },
         {
           "text": "李秉常",
           "personId": "li-bingchang"
@@ -1571,6 +1579,20 @@
         "song",
         "xixia"
       ],
+      "commanders": [
+        {
+          "id": "li-yuanhao",
+          "side": "xixia"
+        },
+        {
+          "id": "fan-zhongyan",
+          "side": "song"
+        },
+        {
+          "id": "han-qi",
+          "side": "song"
+        }
+      ],
       "people": [
         "li-yuanhao",
         "zhao-zhen",
@@ -1637,6 +1659,7 @@
         "li-yuanhao",
         "zhao-zhen"
       ],
+      "result": "西夏正式立国称帝，西北形成宋夏长期并立格局",
       "causes": [
         "xixia-fanshu"
       ],
@@ -1681,6 +1704,13 @@
             "text": "宋夏战争",
             "kind": "event",
             "id": "qingli-songxia-zhanzheng"
+          }
+        ],
+        "result": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
           }
         ]
       }

@@ -15,6 +15,9 @@ place: 定川寨
 belligerents:
   - song
   - xixia
+commanders:
+  - id: li-yuanhao
+    side: xixia
 people:
   - li-yuanhao
 result: 葛怀敏战死，元昊大掠渭州。

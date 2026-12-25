@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 1924年5月陆军军官学校成立于广州黄埔，6月16日举行开学典礼，年份从建校之月。
 place: 黄埔
 placeNow: 今广东广州黄埔区
+placeIds:
+  - guangzhou
 polity:
   - minguo
 result: 军官学校成立，国民革命军有了自己的军官来源

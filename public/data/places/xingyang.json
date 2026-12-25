@@ -16,7 +16,7 @@
   ],
   "summary": "黄河出洛口入华北平原咽喉，楚汉成皋相持及唐初虎牢之战决胜要隘。",
   "eventCount": 8,
-  "personCount": 64,
+  "personCount": 66,
   "dynasties": [
     "spring-autumn",
     "western-han",
@@ -75,6 +75,7 @@
       "people": [
         "ji-wusheng"
       ],
+      "result": "郑庄公击败共叔段，维护了郑国君权与国都安定",
       "aliases": [
         "克段于鄢",
         "庄公克共叔段",
@@ -107,6 +108,12 @@
             "text": "郑庄公",
             "personId": "ji-wusheng"
           }
+        ],
+        "result": [
+          {
+            "text": "郑庄公",
+            "personId": "ji-wusheng"
+          }
         ]
       }
     },
@@ -134,6 +141,12 @@
         "wei-guo",
         "di"
       ],
+      "commanders": [
+        {
+          "id": "wei-yigong",
+          "side": "wei-guo"
+        }
+      ],
       "people": [
         "wei-yigong",
         "wei-wengong"
@@ -150,6 +163,12 @@
         {
           "work": "春秋左傳正義",
           "part": "卷10",
+          "kind": "classic"
+        },
+        {
+          "work": "史记",
+          "part": "卷三十七·卫康叔世家",
+          "note": "卫懿公九年翟伐卫，入杀懿公，立戴公",
           "kind": "classic"
         }
       ],
@@ -188,6 +207,7 @@
         "ji-chonger",
         "ji-zheng"
       ],
+      "result": "周襄王策命晋文公为侯伯，晋文霸业获王室正式确认",
       "causes": [
         "chengpu-zhizhan"
       ],
@@ -222,6 +242,16 @@
           {
             "text": "周襄王",
             "personId": "ji-zheng"
+          }
+        ],
+        "result": [
+          {
+            "text": "周襄王",
+            "personId": "ji-zheng"
+          },
+          {
+            "text": "晋文公",
+            "personId": "ji-chonger"
           }
         ]
       }
@@ -330,6 +360,7 @@
         "xun-yan",
         "zhao-wu"
       ],
+      "result": "郑国归附晋国而楚不敢争，晋悼公复兴霸业",
       "causes": [
         "yanling-zhizhan"
       ],
@@ -360,7 +391,15 @@
           "part": "卷33（襄公十六年經傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "result": [
+          {
+            "text": "晋悼公",
+            "personId": "jin-daogong"
+          }
+        ]
+      }
     },
     {
       "id": "murongchui-jian-houyan",
@@ -470,6 +509,20 @@
         "nan",
         "bei"
       ],
+      "commanders": [
+        {
+          "id": "dao-yanzhi",
+          "side": "nan"
+        },
+        {
+          "id": "tan-daoji",
+          "side": "nan"
+        },
+        {
+          "id": "tuoba-tao",
+          "side": "bei"
+        }
+      ],
       "people": [
         "liu-yilong",
         "tan-daoji",
@@ -508,6 +561,10 @@
           {
             "text": "宋文帝刘义隆",
             "personId": "liu-yilong"
+          },
+          {
+            "text": "到彦之",
+            "personId": "dao-yanzhi"
           },
           {
             "text": "太武帝",
@@ -1082,6 +1139,44 @@
       "roles": [
         "active"
       ]
+    },
+    {
+      "person": {
+        "id": "li-you-qin",
+        "name": "李由",
+        "display": "李由",
+        "birthAccuracy": "unknown",
+        "death": -208,
+        "deathAccuracy": "exact",
+        "title": "秦三川郡守，李斯长子",
+        "bio": "李由，秦左丞相李斯长子，官至三川郡守。秦始皇时李斯位极人臣，李由亦出守中原要郡三川，治所在洛阳、荥阳一带。\n\n二世元年（前209）七月，陈胜、吴广起兵大泽乡，假王吴广率重兵西围荥阳，李由据城坚守，吴广久攻弗能下；及章邯破逐周章、吴广之师，二世乃遣使覆案三川郡，誚责李斯居三公之位而盗贼西侵。\n\n二世二年（前208），李斯欲谏止阿房宫役而屡见阻于赵高，赵高遂向二世进谗，言三川守李由与楚盗陈胜等为同乡旁县之子，以故楚盗公行过三川而城守不肯击，闻有文书往来。二世大疑，遣使案验李由与盗通状。及项梁遣刘邦、项羽西略地至雍丘（《曹相国世家》亦记曹参击李由军），大破秦军，斩李由。使者案问未至而李由已死，赵高乃尽诬李斯与子由谋反，李斯遂于是年七月腰斩咸阳，夷三族。",
+        "tags": [
+          "秦朝",
+          "三川守"
+        ],
+        "categories": [
+          "official",
+          "general"
+        ],
+        "primary": "official",
+        "polity": [
+          "qin"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xingyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qin"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "以三川守固守荥阳拒吴广",
+      "sampleYear": -209
     },
     {
       "person": {
@@ -2531,6 +2626,48 @@
       ],
       "sampleNote": "南征平兖豫",
       "sampleYear": 422
+    },
+    {
+      "person": {
+        "id": "dao-yanzhi",
+        "name": "到彦之",
+        "display": "到彦之",
+        "birthAccuracy": "unknown",
+        "death": 433,
+        "deathAccuracy": "exact",
+        "title": "刘宋北伐主将，丧师而还",
+        "bio": "到彦之字道豫，彭城武原人，自云楚大夫屈到之后。宋武帝讨孙恩，乡里乐从，每有战功。义旗将起时家在广陵，闻桓弘平驰归而仓卒晚渡，见武帝被责不自陈，故未加官。义熙六年与檀道济掩循辎重，战荀林败而免官，后以军功封佷山县子，为太尉中兵参军。驃骑道怜镇江陵，彦之辅佐近二十年，威信为士庶所怀。文帝入奉大统，羡之等惧其握兵，征为中领军；彦之谓不宜以兵前驱开嫌隙，会褚叔度卒乃权镇襄阳。至杨口步赴江陵深结谢晦，留马及利剑以安其心。\n\n元嘉三年讨晦，进镇军将军，战彭城洲不利，咸欲退夏口，彦之独不回，会檀道济至而大破晦。江陵平，监荆州州府事，改封建昌县公，秋迁南豫州、监六州镇历阳。帝恩厚欲加开府，先令立功，七年遣彦之督诸将北侵，自淮入泗，泗水渗日裁十里，至七月才到须昌，魏滑台、虎牢、洛阳守兵皆走。彦之留朱修之守滑台、尹冲守虎牢，魏军反攻，诸军溃散，彦之目疾大发又染疫疠，回军后焚舟步至彭城，府藏为空。帝命檀道济北救，收彦之下狱免官，明年夏起护军，九年辞还封邑，次年卒，谥忠公。\n\n到彦之撤军的决定，同行的王仲德两次表示过异议。宋军刚进入河南，一片欢喜，只有王仲德担心魏军退守另有打算。到十月，魏军向金墉、虎牢反攻，杜骥先走，尹冲的部众溃散。到彦之听说两城失守，便要烧船步走；王仲德说，洛阳一失，虎牢难以独存，本在意料中，但敌军尚远，朱修之在滑台仍有强兵，若现在舍船，士卒就会散去。他建议先沿济水进到马耳谷口，再看形势。宋军后来确实循济水撤退，终究还是在历城一带烧船弃甲。北伐时自四月至七月才行至须昌，归程已是河水快要结冰的时节。\n\n彦之练达行阵而骤失河南重镇，檀道济虽北救而势已不及，时人引王仲德先忧其必堕魏人之计之言为鉴。孝建三年诏与王华、王昙首配飨文帝庙庭，元嘉用兵之败由此与彦之名并传南史列传。",
+        "tags": [
+          "南北朝",
+          "刘宋"
+        ],
+        "categories": [
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "nan"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "jiangling",
+          "nanjing"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "shiliuguo",
+        "northern-southern"
+      ],
+      "aliases": [
+        "到彦之",
+        "到道豫"
+      ],
+      "roles": [
+        "event"
+      ],
+      "sampleNote": "元嘉北伐",
+      "sampleYear": 430
     },
     {
       "person": {

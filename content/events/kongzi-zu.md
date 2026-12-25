@@ -16,6 +16,7 @@ polity:
 people:
   - kong-zi
   - lu-aigong
+result: 孔子逝世，门弟子辑录遗言与六经传授，儒学学派得以延续
 aliases:
   - 孔丘卒
   - 孔子之卒（哀公十六年）

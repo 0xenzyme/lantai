@@ -27,6 +27,20 @@
   "polity": [
     "tang"
   ],
+  "commanders": [
+    {
+      "id": "an-lu-shan"
+    },
+    {
+      "id": "shi-si-ming"
+    },
+    {
+      "id": "guo-zi-yi"
+    },
+    {
+      "id": "li-guang-bi"
+    }
+  ],
   "people": [
     "an-lu-shan",
     "shi-si-ming",
@@ -151,6 +165,9 @@
         "importance": 3,
         "year": 756,
         "yearAccuracy": "exact",
+        "placeIds": [
+          "shiping"
+        ],
         "polity": [
           "tang"
         ],

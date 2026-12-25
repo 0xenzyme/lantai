@@ -44,6 +44,22 @@ works:
       - work: 新唐书
         part: 卷59·艺文三
         kind: classic
+  - id: mingjun-ru-xiongnu-tu
+    title: 明君入匈奴图
+    kind: painting
+    note: 《旧唐书》载刘知几论古今图画衣冠，举阎立本所画《明君入匈奴》，画中妇人著帷帽。
+    sources:
+      - work: 旧唐书
+        part: 卷102·刘子玄传
+        kind: classic
+  - id: yan-liben-zhigong-tu
+    title: 职贡图
+    kind: painting
+    note: 宋李廌《德隅斋画品》载阎立本所作《职贡图》，笔韵与梁元帝《番客入朝图》相近。
+    sources:
+      - work: 德隅斋画品
+        part: 全一卷·番客入朝图
+        kind: classic
 experiences:
   - id: zongzhang-1-yan-li-ben-youxiang
     label: 总章元年拜右相

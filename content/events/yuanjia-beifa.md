@@ -20,6 +20,13 @@ placeIds:
 belligerents:
   - nan
   - bei
+commanders:
+  - id: dao-yanzhi
+    side: nan
+  - id: tan-daoji
+    side: nan
+  - id: tuoba-tao
+    side: bei
 people:
   - liu-yilong
   - tan-daoji

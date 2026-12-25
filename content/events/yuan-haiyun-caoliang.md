@@ -21,6 +21,7 @@ polity:
   - yuan
 people:
   - bo-yan
+result: 元廷打通江南经海路直达直沽的漕运航线，成为大都粮食补给主道
 causes:
   - dadu-gaiming
 consequences:

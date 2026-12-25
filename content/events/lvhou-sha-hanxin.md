@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 汉十一年春正月。《汉书·高帝纪下》「淮阴侯韩信谋反长安，夷三族」。陈豨之叛起于汉十年（前197）八月，高祖自将往讨，至十一年正月仍在军中；《史记·淮阴侯列传》以「陈豨果反，上自将而往，信病不从」连类而书，故年份取诛信之年。
 place: 长乐宫
 placeNow: 今陕西西安西北汉长安城遗址内
+placeIds:
+  - changan
 polity:
   - han
 people:

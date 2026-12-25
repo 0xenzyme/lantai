@@ -16,6 +16,11 @@ endYearAccuracy: exact
 belligerents:
   - qing
   - riben
+commanders:
+  - id: li-hongzhang
+    side: qing
+  - id: deng-shichang
+    side: qing
 people:
   - guang-xu
 result: 下诏宣战，马关和约成

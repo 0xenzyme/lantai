@@ -26,6 +26,15 @@ sources:
   - work: 清史稿
     part: 李鸿章传
     kind: classic
+works:
+  - id: jifu-tongzhi
+    title: 畿辅通志
+    kind: book
+    note: 李鸿章督直隶时领衔纂修三百卷本《畿辅通志》。
+    sources:
+      - work: 清史稿
+        part: 卷146·艺文二·地理类
+        kind: classic
 experiences:
   - id: jiangnan-zhizaoju
     label: 江南制造总局

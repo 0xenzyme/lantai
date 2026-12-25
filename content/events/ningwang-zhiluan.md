@@ -15,6 +15,9 @@ placeIds:
   - nanchang
 polity:
   - ming
+commanders:
+  - id: zhu-chenhao
+  - id: wang-shouren
 people:
   - zhu-chenhao
   - wang-shouren

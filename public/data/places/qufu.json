@@ -14,7 +14,7 @@
     35.5809
   ],
   "summary": "周公封鲁故城与孔子讲学故里，儒家礼乐制度源流之地。",
-  "eventCount": 2,
+  "eventCount": 3,
   "personCount": 78,
   "dynasties": [
     "shang",
@@ -138,6 +138,59 @@
       }
     },
     {
+      "id": "chushuimu",
+      "name": "初税亩",
+      "display": "初税亩",
+      "kind": "point",
+      "type": "institutional",
+      "catalogs": [
+        "history"
+      ],
+      "importance": 3,
+      "year": -594,
+      "yearAccuracy": "exact",
+      "yearNote": "春秋经宣公十五年（前594）「初稅畝」；左传「初稅畝，非禮也。穀出不過藉，以豐財也」。经传一致，年份无争议。",
+      "placeIds": [
+        "qufu"
+      ],
+      "polity": [
+        "lu"
+      ],
+      "people": [
+        "lu-xuangong"
+      ],
+      "result": "鲁国承认私田并按亩征税，成为春秋赋税制度变革的起点",
+      "aliases": [
+        "鲁宣公十五年初税亩",
+        "履亩而税",
+        "废藉法"
+      ],
+      "dynasties": [
+        "spring-autumn"
+      ],
+      "desc": "鲁宣公十五年「初税亩」：公田藉法之外按亩征收实物税，认可并整理私田的既有现实。左传斥其非礼，而后世通史均以此为春秋赋税制度变革的起点。",
+      "sources": [
+        {
+          "work": "春秋經·宣公（維基文庫）",
+          "part": "宣公十五年經",
+          "kind": "classic"
+        },
+        {
+          "work": "春秋左傳正義 卷24（宣公十五年）",
+          "part": "宣公十五年經傳",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "鲁宣公",
+            "personId": "lu-xuangong"
+          }
+        ]
+      }
+    },
+    {
       "id": "kongzi-zu",
       "name": "孔子卒",
       "display": "孔子卒",
@@ -160,6 +213,7 @@
         "kong-zi",
         "lu-aigong"
       ],
+      "result": "孔子逝世，门弟子辑录遗言与六经传授，儒学学派得以延续",
       "aliases": [
         "孔丘卒",
         "孔子之卒（哀公十六年）",
@@ -190,6 +244,12 @@
           {
             "text": "鲁哀公",
             "personId": "lu-aigong"
+          }
+        ],
+        "result": [
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
           }
         ]
       }
@@ -997,8 +1057,11 @@
         "spring-autumn"
       ],
       "roles": [
+        "event",
         "active"
-      ]
+      ],
+      "sampleNote": "初税亩",
+      "sampleYear": -594
     },
     {
       "person": {
@@ -3288,7 +3351,7 @@
     {
       "eraId": "spring-autumn",
       "eraName": "春秋",
-      "eventCount": 1
+      "eventCount": 2
     },
     {
       "eraId": "warring-states",

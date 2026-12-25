@@ -40,6 +40,9 @@ works:
       - work: 晋书
         part: 裴秀传
         kind: classic
+    year: 268
+    yearAccuracy: approx
+    yearNote: 《晋书·卷35》记裴秀于泰始年间以职在地官作《禹贡地域图》十八篇。
 experiences:
   - id: zhuge-dan-campaign
     label: 随文帝参与平诸葛诞

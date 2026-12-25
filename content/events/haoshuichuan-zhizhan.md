@@ -15,6 +15,11 @@ place: 好水川
 belligerents:
   - song
   - xixia
+commanders:
+  - id: li-yuanhao
+    side: xixia
+  - id: han-qi
+    side: song
 people:
   - li-yuanhao
   - han-qi

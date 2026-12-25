@@ -56,6 +56,12 @@ works:
       - work: 明史
         part: 徐光启传
         kind: classic
+      - work: 明史
+        part: 卷251·徐光启传
+        kind: classic
+    year: 1639
+    yearAccuracy: approx
+    yearNote: 《明史·卷251》载崇祯间诏索遗书，子徐骥进呈《农政全书》六十卷，崇祯十二年（1639）刊行。
   - id: chongzhen-lishu
     title: 崇祯历书
     kind: book

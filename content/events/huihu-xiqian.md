@@ -18,6 +18,9 @@ placeIds:
 belligerents:
   - tang
   - huihu
+commanders:
+  - id: wujie-kehan
+    side: huihu
 people:
   - wujie-kehan
 result: 回鹘汗国瓦解部众西迁，南下部为唐所破

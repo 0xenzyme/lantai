@@ -17,6 +17,9 @@ placeIds:
 belligerents:
   - xin
   - minbian
+commanders:
+  - id: liu-xiu
+    side: minbian
 people:
   - liu-xiu
   - wang-mang

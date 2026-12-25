@@ -16,6 +16,11 @@ placeNow: 今山西潞城市东北（潞）一带
 belligerents:
   - jin-guo
   - chidi
+commanders:
+  - id: xun-linfu
+    side: jin-guo
+  - id: shi-hui
+    side: jin-guo
 people:
   - jin-jinggong
   - feng-shu

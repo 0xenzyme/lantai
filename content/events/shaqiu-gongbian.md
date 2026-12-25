@@ -13,6 +13,7 @@ polity:
   - zhao
 people:
   - zhao-yong
+result: 赵武灵王被围饿死沙丘宫，赵国强盛势头就此顿挫
 aliases:
   - 赵武灵王饿死沙丘
   - 公子章之乱

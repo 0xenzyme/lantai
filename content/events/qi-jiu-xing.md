@@ -22,6 +22,11 @@ belligerents:
   - song-guo
   - cao-guo
   - di
+commanders:
+  - id: jiang-xiaobai
+    side: qi
+  - id: guan-zhong
+    side: qi
 people:
   - jiang-xiaobai
   - guan-zhong

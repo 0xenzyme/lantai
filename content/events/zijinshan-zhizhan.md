@@ -13,6 +13,8 @@ yearAccuracy: exact
 yearNote: 通鉴系显德五年春，周师破紫金山，南唐援军大溃，遂请和；公历958。
 place: 紫金山
 placeNow: 今安徽寿县西北
+placeIds:
+  - shouchun
 belligerents:
   - hou-zhou
   - nantang

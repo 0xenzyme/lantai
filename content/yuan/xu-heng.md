@@ -36,6 +36,11 @@ works:
       - work: 元史
         part: 卷一百五十八·许衡传
         kind: classic
+      - work: 元史
+        part: 卷52·历志一·至元十七年
+        kind: classic
+    year: 1280
+    yearAccuracy: exact
 experiences:
   - id: xu-heng-guozi
     label: 任国子祭酒

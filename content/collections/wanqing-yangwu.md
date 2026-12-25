@@ -150,6 +150,7 @@ views:
   - timeline
   - relations
   - events
+  - works
 defaultView: overview
 path:
   - label: 总理衙门：奕䜣与文祥

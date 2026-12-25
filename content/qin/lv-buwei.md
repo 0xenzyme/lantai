@@ -46,6 +46,11 @@ works:
       - work: 史记
         part: 卷085·吕不韦列传
         kind: classic
+      - work: 吕氏春秋
+        part: 序意·维秦八年
+        kind: classic
+    year: -239
+    yearAccuracy: exact
 experiences:
   - id: yangdi-jia-han-dan
     label: 阳翟贾人，邯郸见子楚，许以千金西游

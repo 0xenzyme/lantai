@@ -11,6 +11,8 @@ year: 427
 yearAccuracy: exact
 place: 统万
 placeNow: 今陕西靖边白城子
+placeIds:
+  - tongwancheng
 belligerents:
   - bei
   - shiliuguo
@@ -33,6 +35,10 @@ aliases:
 sources:
   - work: 魏书
     part: 世祖纪上
+    kind: classic
+  - work: 资治通鉴
+    part: 卷一百二十·宋纪二
+    note: 元嘉四年五月魏太武帝轻骑袭统万，夏主赫连昌败走，遂克统万城
     kind: classic
 ---
 

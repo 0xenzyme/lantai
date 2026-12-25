@@ -218,7 +218,8 @@
     {
       "id": "kaixi-beifa",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     }
   ],
@@ -301,7 +302,15 @@
           "part": "卷三十八·宁宗纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴曦",
+            "personId": "wu-xi"
+          }
+        ]
+      }
     },
     {
       "id": "han-tuozhou-yujinyuan",
@@ -368,6 +377,10 @@
     {
       "text": "毕再遇",
       "personId": "bi-zaiyu"
+    },
+    {
+      "text": "吴曦",
+      "personId": "wu-xi"
     },
     {
       "text": "史弥远",

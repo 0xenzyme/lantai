@@ -13,11 +13,13 @@ primary: general
 birth: 305
 birthAccuracy: approx
 birthNote: 《晋书·成帝纪》系苏峻之反于咸和二年（327），本传称庾翼当时二十二岁，按虚岁推约生于306年；本传又载他永和元年（345）卒、年四十一，按虚岁推约生于305年。两项推算相差一年，暂据卒年与享年保留305年并标approx，尚不能确定确年。
+birthPlaceId: yanling
 death: 345
 deathAccuracy: exact
 activePlaces:
   - wuchang
   - xiangyang
+  - nanjing
 title: 庾亮之弟，代镇武昌而谋北伐
 tags:
   - 晋
@@ -33,6 +35,35 @@ sources:
   - work: 晋书
     part: 卷007·成帝纪·咸和二年
     kind: classic
+experiences:
+  - id: yuyi-shou-shitou-327
+    label: 苏峻之乱起，白衣率众守石头城
+    year: 327
+    yearAccuracy: exact
+    place: 建康
+    note: 咸和二年苏峻反，庾翼年二十二，以白衣奉兄庾亮命领数百人守石头城。
+    sources:
+      - work: 晋书
+        part: 卷073·庾翼传
+        kind: classic
+      - work: 晋书
+        part: 卷007·成帝纪·咸和二年
+        kind: classic
+    personalActivity: true
+  - id: yuyi-yizhen-xiangyang-343
+    label: 任征讨大都督，率军迁镇襄阳谋北伐
+    year: 343
+    yearAccuracy: exact
+    place: 襄阳
+    note: 康帝建元元年，庾翼谋北伐石虎，加征讨大都督，率四万军自武昌迁镇襄阳。
+    sources:
+      - work: 晋书
+        part: 卷007·康帝纪·建元元年
+        kind: classic
+      - work: 晋书
+        part: 卷073·庾翼传
+        kind: classic
+    personalActivity: true
 ---
 
 庾翼字稚恭，颍川鄢陵人。苏峻作乱时，庾翼年方二十二，以白衣身份奉兄庾亮之命领数百人守石头；乱平后入陶侃府，历参军、从事中郎，在公府从容议论。此后任鄱阳、西阳太守，抚和百姓，甚得欢心。邾城失守、石城被围时，庾翼屡设奇兵、暗送粮秣，石城因此保全。

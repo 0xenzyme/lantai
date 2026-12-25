@@ -20,6 +20,7 @@ people:
   - bao-shuya
   - gongzi-jiu
   - gongsun-wuzhi
+result: 齐桓公即位并任管仲为相，开启春秋首霸政局
 causes:
   - quwo-daiyi
 consequences:

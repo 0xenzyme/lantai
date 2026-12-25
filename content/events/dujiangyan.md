@@ -16,6 +16,7 @@ polity:
 people:
   - li-bing
   - ying-ji
+result: 成都平原消除水患、灌溉万顷，使巴蜀成为富庶沃野
 aliases:
   - 离碓
   - 穿二江

@@ -39,6 +39,25 @@ sources:
   - work: 东都事略
     part: 卷五至卷六·仁宗本纪
     kind: classic
+works:
+  - id: baowenge-feibaishu
+    title: 宝文阁飞白书
+    kind: calligraphy
+    year: 1062
+    yearAccuracy: exact
+    note: 嘉祐七年十二月丙申，宋仁宗幸宝文阁为飞白书，分赐从臣。
+    sources:
+      - work: 宋史
+        part: 卷12·仁宗纪四·嘉祐七年
+        kind: classic
+  - id: mingtang-xinqu-pu
+    title: 明堂新曲谱
+    kind: music
+    note: 《宋史·艺文一》著录宋仁宗《明堂新曲谱》一卷。
+    sources:
+      - work: 宋史
+        part: 卷202·艺文一·乐类
+        kind: classic
 experiences:
   - id: qianxing-dengji
     label: 乾兴元年十三岁即位，章献刘太后垂帘听政十一年后亲政

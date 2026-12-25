@@ -17,6 +17,9 @@ placeIds:
   - bozhou
 polity:
   - ming
+commanders:
+  - id: liu-ting
+  - id: yang-yinglong-1600
 people:
   - liu-ting
   - zhu-yijun

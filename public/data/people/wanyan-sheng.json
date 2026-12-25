@@ -76,9 +76,42 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "wanyan-sheng",
+      "target": "han-qixian",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1134,
+      "notes": [
+        "天会十二年拜尚书右丞相，召至上京议礼定官制，太宗惊谓曾梦此人（《金史》卷78）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "wanyan-sheng",
+      "target": "yuwen-xuzhong",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1128,
+      "notes": [
+        "天会六年使金被留，金廷爱其才艺授官掌词命（《金史》卷79）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "jinxia-tianhui-heyi",
+      "roles": [
+        "person"
+      ]
+    }
+  ],
   "collections": [
     "jin-chu-kaiguo-nanzheng"
   ],

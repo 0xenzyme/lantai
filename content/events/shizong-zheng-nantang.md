@@ -20,6 +20,13 @@ placeIds:
 belligerents:
   - hou-zhou
   - nantang
+commanders:
+  - id: chai-rong
+    side: hou-zhou
+  - id: zhao-kuangyin
+    side: hou-zhou
+  - id: li-jing-916
+    side: nantang
 people:
   - chai-rong
   - li-jing-916

@@ -15,6 +15,7 @@ polity:
   - zhao
 people:
   - zhao-yong
+result: 赵国建立强大骑兵并跃居北方军事强国，为灭中山奠基
 consequences:
   - zhao-mie-zhongshan
 aliases:

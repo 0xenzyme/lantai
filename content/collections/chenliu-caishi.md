@@ -68,6 +68,7 @@ views:
   - timeline
   - relations
   - events
+  - works
 defaultView: overview
 path:
   - label: 熹平石经刊刻：蔡邕如何奏求正定六经文字

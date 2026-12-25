@@ -14,6 +14,8 @@ endYearAccuracy: exact
 endYearNote: 大业二年（606）正月辛酉东京成，据《隋書》卷三 煬帝紀上。
 place: 东京洛阳
 placeNow: 今河南洛阳
+placeIds:
+  - luoyang
 polity:
   - sui
 people:

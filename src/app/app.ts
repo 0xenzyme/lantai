@@ -427,7 +427,7 @@ function rebuildLayout(): void {
               return {
                 id: record.id,
                 name: record.name,
-                display: record.display,
+                display: record.display ?? record.name,
                 lane: record.topicId,
                 activityPoints: record.activityPoints,
                 gender: record.gender,

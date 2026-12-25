@@ -8,11 +8,14 @@ catalogs:
 importance: 3
 year: -104
 yearAccuracy: exact
+placeIds:
+  - changan
 polity:
   - han
 people:
   - liu-che
   - sima-qian
+result: 汉廷颁行《太初历》并改以正月为岁首，确立后世夏正历法传统
 sources:
   - work: 汉书
     part: 卷六·武帝纪

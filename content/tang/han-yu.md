@@ -103,6 +103,11 @@ works:
       - work: 旧唐书
         part: 卷160·韩愈传
         kind: classic
+      - work: 旧唐书
+        part: 卷160·韩愈传·元和十二年
+        kind: classic
+    year: 817
+    yearAccuracy: exact
   - id: han-yu-hui-bian
     title: 讳辨
     kind: prose

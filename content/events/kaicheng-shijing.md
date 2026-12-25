@@ -15,6 +15,7 @@ polity:
 people:
   - zheng-tan
   - li-ang
+result: 唐廷将校正后的《石壁九经》刻石立于长安太学，为儒家经籍提供官定范本
 sources:
   - work: 旧唐书
     part: 卷十七下·文宗本纪

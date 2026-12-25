@@ -19,6 +19,7 @@ people:
   - lao-ai
   - ying-zheng
   - changping-jun
+result: 嫪毐败走被诛、车裂灭宗，秦王政平定内乱并亲掌朝政大权
 consequences:
   - lvbuwei-baxiang
 aliases:

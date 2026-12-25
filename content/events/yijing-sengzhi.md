@@ -15,6 +15,8 @@ endYearAccuracy: approx
 endYearNote: 真谛卒年通作太建元年（569），《续高僧传》所记与近人考订略有参差，一说 568；南朝译业以此为终局。
 place: 长安
 placeNow: 今陕西西安
+placeIds:
+  - changan
 polity:
   - jin
   - shiliuguo

@@ -226,3 +226,10 @@
 | [zhao-fang-chunqiu](yuan/zhao-fang-chunqiu.md) | 赵汸 | 赵汸 | brief |
 | [zheng-guangzu](yuan/zheng-guangzu.md) | 郑光祖 | 郑光祖 | full |
 | [zhong-sicheng](yuan/zhong-sicheng.md) | 钟嗣成 | 钟嗣成 | brief |
+| [bo-er-shu](yuan/bo-er-shu.md) | 博尔术 | 博尔术 | full |
+| [bo-er-hu](yuan/bo-er-hu.md) | 博尔忽 | 博尔忽 | full |
+| [zhen-hai](yuan/zhen-hai.md) | 镇海 | 镇海 | full |
+| [shu-chi](yuan/shu-chi.md) | 术赤 | 术赤 | full |
+| [cha-he-tai](yuan/cha-he-tai.md) | 察合台 | 察合台 | full |
+| [ba-du](yuan/ba-du.md) | 拔都 | 拔都 | full |
+| [zhe-bie](yuan/zhe-bie.md) | 哲别 | 哲别 | full |

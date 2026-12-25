@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 《史记·项羽本纪》系于汉元年十二月，即公元前206年。项伯、项庄、樊哙、范增之事并见本纪。
 place: 鸿门
 placeNow: 今陕西西安临潼东北
+placeIds:
+  - changan
 polity:
   - chu-han
 people:

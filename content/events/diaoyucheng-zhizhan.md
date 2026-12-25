@@ -17,6 +17,11 @@ placeIds:
 belligerents:
   - song
   - mongol
+commanders:
+  - id: meng-ge
+    side: mongol
+  - id: wang-jian-1264
+    side: song
 people:
   - meng-ge
   - wang-jian-1264

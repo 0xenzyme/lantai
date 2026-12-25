@@ -13,6 +13,8 @@ endYear: 1928
 endYearAccuracy: exact
 place: 广州
 placeNow: 今广东广州
+placeIds:
+  - guangzhou
 polity:
   - minguo
 result: 国民革命军克两湖、取京津，北洋政权结束

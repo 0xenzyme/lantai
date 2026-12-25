@@ -14,6 +14,8 @@ endYearAccuracy: exact
 endYearNote: 光绪元年三月授左宗棠钦差大臣督办新疆军务，四月分命沈葆桢督南洋海防、李鸿章督北洋海防，大议乃定。
 place: 北京
 placeNow: 今北京
+placeIds:
+  - beijing
 polity:
   - qing
 people:

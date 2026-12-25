@@ -13,6 +13,8 @@ year: 640
 yearAccuracy: exact
 place: 高昌
 placeNow: 今新疆吐鲁番一带
+placeIds:
+  - turpan
 belligerents:
   - tang
   - xiyu

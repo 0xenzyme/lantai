@@ -12,6 +12,8 @@ yearAccuracy: exact
 yearNote: 藏文史料系阴火羊年（1247）萨迦班智达赴凉州，与蒙古王子阔端定议，吐蕃诸部归附。
 place: 凉州
 placeNow: 今甘肃武威
+placeIds:
+  - wuwei
 polity:
   - mongol
 people:

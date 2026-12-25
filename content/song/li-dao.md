@@ -44,6 +44,11 @@ works:
       - work: 宋史
         part: 卷三百八十八·李焘传
         kind: classic
+      - work: 宋史
+        part: 卷388·李焘传·淳熙七年
+        kind: classic
+    year: 1180
+    yearAccuracy: exact
   - id: xunyan-ji
     title: 巽岩文集
     kind: book

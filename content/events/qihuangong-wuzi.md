@@ -20,6 +20,7 @@ people:
   - gongzi-wugui
   - qi-xiaogong
   - zi-zifu
+result: 宋襄公帅师击败四公子之徒，立太子昭为齐孝公，齐国内乱暂息
 aliases:
   - 五公子争立
   - 桓公尸虫出于户

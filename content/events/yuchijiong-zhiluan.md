@@ -11,8 +11,13 @@ year: 580
 yearAccuracy: exact
 place: 邺城
 placeNow: 今河北临漳
+placeIds:
+  - yecheng
 polity:
   - beizhou
+commanders:
+  - id: yuchi-jiong
+  - id: wei-xiaokuan
 people:
   - yuchi-jiong
   - yang-jian

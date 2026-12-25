@@ -32,6 +32,11 @@ works:
       - work: 元史
         part: 卷一百八十一·虞集传
         kind: classic
+      - work: 元史
+        part: 卷35·文宗纪四·至顺二年
+        kind: classic
+    year: 1331
+    yearAccuracy: exact
 experiences:
   - id: yu-ji-dade-jing
     label: 大德入京任学

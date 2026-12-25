@@ -14,9 +14,16 @@ yearNote: 乾德二年十一月甲戌出兵。该月癸酉朔在 964-12-07，甲
 endYear: 965
 endYearAccuracy: exact
 place: 成都
+placeIds:
+  - chengdu
 belligerents:
   - song
   - houshu
+commanders:
+  - id: cao-bin
+    side: song
+  - id: meng-chang
+    side: houshu
 people:
   - zhao-kuangyin
   - meng-chang

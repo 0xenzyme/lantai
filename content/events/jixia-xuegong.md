@@ -17,6 +17,7 @@ people:
   - tian-xuanwang
   - zou-yan
   - chunyu-kun
+result: 齐国稷下汇集诸子百家著书议政，推动战国学术思想繁荣
 sources:
   - work: 史记
     part: 卷四十六·田敬仲完世家

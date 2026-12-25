@@ -284,6 +284,20 @@
       "polity": [
         "jin"
       ],
+      "commanders": [
+        {
+          "id": "sun-en"
+        },
+        {
+          "id": "lu-xun-yuxian"
+        },
+        {
+          "id": "liu-yu"
+        },
+        {
+          "id": "liu-laozhi"
+        }
+      ],
       "people": [
         "sun-en",
         "lu-xun-yuxian",
@@ -590,6 +604,7 @@
       "people": [
         "shen-kuo"
       ],
+      "result": "沈括晚年撰成《梦溪笔谈》，保存了大量宋代掌故与科技实录",
       "dynasties": [
         "liao",
         "song",
@@ -610,6 +625,12 @@
       ],
       "proseLinks": {
         "desc": [
+          {
+            "text": "沈括",
+            "personId": "shen-kuo"
+          }
+        ],
+        "result": [
           {
             "text": "沈括",
             "personId": "shen-kuo"
@@ -643,6 +664,20 @@
       "belligerents": [
         "song",
         "jin-chao"
+      ],
+      "commanders": [
+        {
+          "id": "wanyan-zongbi",
+          "side": "jin-chao"
+        },
+        {
+          "id": "han-shizhong",
+          "side": "song"
+        },
+        {
+          "id": "zhang-jun-1086",
+          "side": "song"
+        }
       ],
       "people": [
         "zhao-gou",
@@ -1303,6 +1338,12 @@
           "shiliuguo"
         ],
         "gender": "male",
+        "activePlaces": [
+          "taiyuan",
+          "luoyang",
+          "xiangguo",
+          "yecheng"
+        ],
         "lane": ""
       },
       "eraIds": [

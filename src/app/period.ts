@@ -17,7 +17,7 @@ export function periodTimeline(dynasty: DynastyTerm, index: TimelinePersonRecord
         knownLifeOverlaps(record, dynasty.from, dynasty.to) ||
         record.activityPoints?.some((point) => point.year >= dynasty.from && point.year <= dynasty.to),
     )
-    .map((record) => ({ ...record, lane: 'contemporaries' }));
+    .map((record) => ({ ...record, display: record.display ?? record.name, lane: 'contemporaries' }));
   return {
     contractVersion: CONTRACT_VERSION,
     meta: { id: dynasty.id, title: dynasty.name, subtitle: '', range: [dynasty.from, dynasty.to] },

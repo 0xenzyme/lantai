@@ -76,6 +76,7 @@ experiences:
       - work: 三国志
         part: 卷五十七·吴书·虞翻传
         kind: classic
+    personalActivity: true
   - id: yufan-nanjun-219
     label: 随吕蒙西取南郡，急入城持管籥
     year: 219
@@ -86,6 +87,7 @@ experiences:
       - work: 三国志
         part: 卷五十七·吴书·虞翻传
         kind: classic
+    personalActivity: true
   - id: yufan-exile-jiaozhou
     label: 数犯颜直谏，徙居交州讲学不倦
     yearAccuracy: unknown

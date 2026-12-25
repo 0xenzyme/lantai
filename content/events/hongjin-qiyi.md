@@ -15,6 +15,10 @@ placeIds:
   - yingzhou
 polity:
   - yuan
+commanders:
+  - id: liu-futong
+  - id: han-shantong
+  - id: xu-shouhui
 people:
   - liu-futong
   - han-shantong

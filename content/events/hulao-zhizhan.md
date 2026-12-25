@@ -13,6 +13,8 @@ year: 621
 yearAccuracy: exact
 place: 虎牢
 placeNow: 今河南荥阳汜水一带
+placeIds:
+  - xingyang
 belligerents:
   - tang
   - minbian

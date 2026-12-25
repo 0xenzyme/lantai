@@ -18,6 +18,8 @@ placeIds:
   - woye-zhen
 polity:
   - bei
+commanders:
+  - id: poluohan-baling
 people:
   - a-na-gui
 result: 乱事虽平，北边军事集团崛起，北魏走向分裂

@@ -31,8 +31,8 @@
   ],
   "summary": "从元昊称帝到亡于蒙古，西夏历公元 1038—1227 年近一百九十年；与宋辽金鼎立，以河西河套为根基，自创文字与制度。",
   "group": "song-liao-jin-yuan",
-  "personCount": 17,
-  "eventCount": 72,
+  "personCount": 23,
+  "eventCount": 76,
   "body": "元昊称帝后，宋夏在西北边境交战。庆历和议中，他向宋称臣，受封夏国主；宋廷则交付岁赐，重开榷场。政治名分与边境上的买卖，一起构成和议的条件。此后西夏仍立国，直到蒙古军围中兴府。",
   "capitals": [
     {
@@ -108,6 +108,14 @@
       "display": "昭简文穆皇后"
     },
     {
+      "id": "liang-yibu",
+      "display": "梁乙逋"
+    },
+    {
+      "id": "liang-yimai",
+      "display": "梁乙埋"
+    },
+    {
       "id": "mocang-epang",
       "display": "没藏讹庞"
     },
@@ -116,12 +124,28 @@
       "display": "没藏太后"
     },
     {
+      "id": "ning-zining",
+      "display": "甯子宁"
+    },
+    {
       "id": "ren-dejing",
       "display": "任得敬"
     },
     {
+      "id": "weiming-amai",
+      "display": "嵬名阿埋"
+    },
+    {
+      "id": "weiming-chage",
+      "display": "嵬名察哥"
+    },
+    {
       "id": "weiming-shanyu",
       "display": "嵬名山遇"
+    },
+    {
+      "id": "yeli-wangrong",
+      "display": "野利旺荣"
     }
   ],
   "people": [
@@ -291,6 +315,7 @@
         "li-yuanhao",
         "zhao-zhen"
       ],
+      "result": "西夏正式立国称帝，西北形成宋夏长期并立格局",
       "causes": [
         "xixia-fanshu"
       ],
@@ -336,6 +361,13 @@
             "kind": "event",
             "id": "qingli-songxia-zhanzheng"
           }
+        ],
+        "result": [
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
+          }
         ]
       }
     },
@@ -359,6 +391,20 @@
       "belligerents": [
         "song",
         "xixia"
+      ],
+      "commanders": [
+        {
+          "id": "li-yuanhao",
+          "side": "xixia"
+        },
+        {
+          "id": "fan-zhongyan",
+          "side": "song"
+        },
+        {
+          "id": "han-qi",
+          "side": "song"
+        }
       ],
       "people": [
         "li-yuanhao",
@@ -495,6 +541,16 @@
       "belligerents": [
         "mongol",
         "xixia"
+      ],
+      "commanders": [
+        {
+          "id": "tie-mu-zhen",
+          "side": "mongol"
+        },
+        {
+          "id": "li-xian-1227",
+          "side": "xixia"
+        }
       ],
       "people": [
         "li-xian-1227",

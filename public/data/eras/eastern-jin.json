@@ -65,7 +65,7 @@
   "summary": "从司马睿建康即位到刘裕代晋，东晋历公元 317—420 年；门阀政治、屡兴北伐与淝水之战构成偏安江左的主线。",
   "group": "weijin-nanbei",
   "personCount": 114,
-  "eventCount": 28,
+  "eventCount": 32,
   "body": "西晋倾覆以后，司马睿在建康即位，靠王导等士族支撑，时人说是「王与马，共天下」。祖逖、桓温相继北伐，都没能恢复中原；淝水一战，谢玄等击溃了苻坚的大军。到恭帝禅位，东晋为刘裕所代。",
   "capitals": [
     {
@@ -110,7 +110,7 @@
   "sharedTopic": {
     "id": "liangjin",
     "title": "两晋 · 十六国",
-    "personCount": 271
+    "personCount": 280
   },
   "otherPeople": [
     {
@@ -1553,7 +1553,8 @@
         "members",
         "timeline",
         "relations",
-        "events"
+        "events",
+        "works"
       ],
       "listType": "curated",
       "dynasties": [
@@ -1920,7 +1921,11 @@
           "activePlaces": [
             "changan",
             "nanjing",
-            "jiangling"
+            "jiangling",
+            "zhongtianzhu",
+            "shiziguo",
+            "qingzhou",
+            "laoshan"
           ],
           "lane": ""
         },
@@ -2577,7 +2582,8 @@
           "gender": "male",
           "birthPlaceId": "shaoxing",
           "activePlaces": [
-            "nanjing"
+            "nanjing",
+            "shaoxing"
           ],
           "lane": ""
         },
@@ -4945,6 +4951,10 @@
           ],
           "gender": "male",
           "birthPlaceId": "suzhou",
+          "activePlaces": [
+            "shaoxing",
+            "nanjing"
+          ],
           "lane": ""
         },
         {
@@ -5060,7 +5070,8 @@
         "members",
         "timeline",
         "relations",
-        "events"
+        "events",
+        "works"
       ],
       "listType": "curated",
       "dynasties": [
@@ -5178,8 +5189,10 @@
             "jin"
           ],
           "gender": "male",
+          "birthPlaceId": "suzhou",
           "activePlaces": [
-            "luoyang"
+            "luoyang",
+            "suzhou"
           ],
           "lane": ""
         }
@@ -5326,7 +5339,8 @@
           "birthPlaceId": "suzhou",
           "activePlaces": [
             "chengdu",
-            "nanchang"
+            "nanchang",
+            "suzhou"
           ],
           "lane": ""
         },
@@ -5671,7 +5685,11 @@
           "activePlaces": [
             "changan",
             "nanjing",
-            "jiangling"
+            "jiangling",
+            "zhongtianzhu",
+            "shiziguo",
+            "qingzhou",
+            "laoshan"
           ],
           "lane": ""
         },
@@ -5996,9 +6014,11 @@
             "jin"
           ],
           "gender": "male",
+          "birthPlaceId": "yanling",
           "activePlaces": [
             "wuchang",
-            "xiangyang"
+            "xiangyang",
+            "nanjing"
           ],
           "lane": ""
         }
@@ -6121,6 +6141,9 @@
             "jin"
           ],
           "gender": "male",
+          "activePlaces": [
+            "suzhou"
+          ],
           "lane": ""
         },
         {
@@ -6140,6 +6163,9 @@
             "jin"
           ],
           "gender": "male",
+          "activePlaces": [
+            "nanjing"
+          ],
           "lane": ""
         },
         {

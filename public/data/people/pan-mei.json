@@ -148,19 +148,22 @@
     {
       "id": "mie-beihan",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     },
     {
       "id": "mie-nanhan",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     },
     {
       "id": "mie-nantang",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     },
     {
@@ -172,7 +175,8 @@
     {
       "id": "yongxi-beifa",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     }
   ],
@@ -271,7 +275,15 @@
           "part": "卷二百五十八·列传第十七·潘美",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘继元",
+            "personId": "liu-jiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "yongxi-beifa",
@@ -344,6 +356,10 @@
     {
       "text": "李煜",
       "personId": "li-yu-937"
+    },
+    {
+      "text": "刘继元",
+      "personId": "liu-jiyuan"
     },
     {
       "text": "宋太宗",

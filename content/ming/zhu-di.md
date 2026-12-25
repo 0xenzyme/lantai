@@ -37,6 +37,12 @@ works:
       - work: 明史
         part: 艺文志
         kind: classic
+      - work: 明史
+        part: 卷147·解缙传
+        kind: classic
+    year: 1408
+    yearAccuracy: approx
+    yearNote: 《明史·卷147》载永乐初诏修，约于永乐五年至六年（1407–1408）告成；库内事件以1403标始修。
   - id: sheng-xue-xin-fa
     title: 圣学心法
     kind: book

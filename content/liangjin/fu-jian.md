@@ -18,6 +18,7 @@ deathAccuracy: exact
 deathNote: 晉書·苻堅載記下記姚萇縊堅於新平佛寺「時年四十八」，「是歲太元十年也」；資治通鑑·卷106 繫太元十年（385）辛丑「萇遣人縊堅於新平佛寺」。太元十年即公元385年。
 activePlaces:
   - changan
+  - feishui
 title: 前秦天王，一统北方而败于淝水
 tags:
   - 十六国
@@ -56,6 +57,7 @@ experiences:
       - work: 晋书
         part: 卷113·载记第十三 苻坚上
         kind: classic
+    personalActivity: true
   - id: feishui-zhizhan
     label: 淝水之战
     yearAccuracy: unknown
@@ -68,6 +70,7 @@ experiences:
       - work: 资治通鉴
         part: 卷105·晋纪二十七
         kind: classic
+    personalActivity: true
   - id: wangmeng-zuozheng
     label: 任用王猛，整饬前秦
     year: 357
@@ -81,6 +84,7 @@ experiences:
       - work: 晋书
         part: 卷114·载记第十四 苻坚下
         kind: classic
+    personalActivity: true
 ---
 
 苻坚字永固，一名文玉，略阳临渭氐人，苻雄之子，苻洪之孙。母苟氏祈子于西门豹祠，梦与神交，十二月而生坚，有神光烛庭，背有赤文。年七岁聪敏好施，徐统遇之称「此儿有霸王之相」。八岁请师就学。健之入关，梦天神命拜坚为龙驤将军，为坛于曲沃授之。坚性至孝，博学多才艺，有经济大志，要结英豪，王猛、吕婆楼、强汪、梁平老等并有王佐才，为其羽翼。

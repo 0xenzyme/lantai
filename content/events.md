@@ -26,6 +26,7 @@
 | [xuanwang-jiwei](events/xuanwang-jiwei.md) | 宣王即位 | 宣王即位 | political | -827 |
 | [xuanwang-fa-xianyun](events/xuanwang-fa-xianyun.md) | 宣王伐玁狁 | 宣王伐玁狁 | military | -823 |
 | [luoshui-zhizhan](events/luoshui-zhizhan.md) | 洛水之战 | 洛水之战 | military | -816 |
+| [taishi-zhou-dazhuan](events/taishi-zhou-dazhuan.md) | 太史籀著大篆 | 太史籀著大篆 | cultural | -800 |
 | [xuanwang-qianmu](events/xuanwang-qianmu.md) | 千亩之战与料民太原 | 千亩之战 | military | -789 |
 | [youwang-feidi](events/youwang-feidi.md) | 幽王废申后与太子 | 幽王废申后与太子 | political | -774 |
 | [quanrong-gong-youwang](events/quanrong-gong-youwang.md) | 犬戎攻幽王 | 犬戎攻幽王 | military | -771 |
@@ -160,11 +161,13 @@
 | [shihuang-cheng-huangdi](events/shihuang-cheng-huangdi.md) | 秦始皇称皇帝，创皇帝制度 | 秦始皇称帝 | institutional | -221 |
 | [shutongwen](events/shutongwen.md) | 统一文字、度量衡与车轨 | 书同文 | institutional | -221 |
 | [langya-keshi](events/langya-keshi.md) | 琅琊刻石 | 琅琊刻石 | cultural | -219 |
+| [xufu-dongdu](events/xufu-dongdu.md) | 秦始皇遣徐福入海 | 徐福东渡 | diplomatic | -219 |
 | [mengtian-beiji-xiongnu](events/mengtian-beiji-xiongnu.md) | 蒙恬北击匈奴与修筑长城 | 蒙恬北击匈奴 | military | -215 |
 | [qin-nanzheng-baiyue](events/qin-nanzheng-baiyue.md) | 秦南征百越，置岭南三郡 | 秦南征百越 | military | -214 |
 | [fen-shu](events/fen-shu.md) | 焚书 | 焚书 | institutional | -213 |
 | [epang-gong-chidao](events/epang-gong-chidao.md) | 阿房宫与驰道兴修 | 阿房宫与驰道兴修 | institutional | -212 |
 | [keng-ru](events/keng-ru.md) | 坑儒 | 坑儒 | political | -212 |
+| [qinhuang-kuaiji-keshi](events/qinhuang-kuaiji-keshi.md) | 秦始皇会稽祭禹刻石 | 会稽刻石 | cultural | -210 |
 | [shiqiu-jiabeng](events/shiqiu-jiabeng.md) | 秦始皇崩于沙丘 | 秦始皇崩于沙丘 | political | -210 |
 | [daizexiang-qiyi](events/daizexiang-qiyi.md) | 大泽乡起义 | 大泽乡起义 | rebellion | -209 |
 | [li-si-bei-sha](events/li-si-bei-sha.md) | 李斯被杀 | 李斯被杀 | political | -208 |
@@ -208,7 +211,9 @@
 | [chen-tang-gong-zhizhi](events/chen-tang-gong-zhizhi.md) | 陈汤伐郅支单于 | 陈汤伐郅支单于 | military | -36 |
 | [zhaojun-chusai](events/zhaojun-chusai.md) | 王昭君出塞 | 王昭君出塞 | diplomatic | -33 |
 | [liuxiang-jiaoshu](events/liuxiang-jiaoshu.md) | 刘向校书中秘书 | 刘向校书中秘书 | cultural | -26 |
+| [liuxin-zhonglv-jialiang](events/liuxin-zhonglv-jialiang.md) | 刘歆典领钟律与考量嘉量 | 刘歆定钟律嘉量 | cultural | 9 |
 | [wangmang-daihan](events/wangmang-daihan.md) | 王莽代汉，建立新朝 | 王莽代汉 | political | 9 |
+| [wangmang-geng-chanyu-xi](events/wangmang-geng-chanyu-xi.md) | 王莽改易匈奴单于玺 | 改易单于玺 | diplomatic | 9 |
 | [lulin-chimei-qiyi](events/lulin-chimei-qiyi.md) | 绿林、赤眉军兴起 | 绿林、赤眉军兴起 | rebellion | 17 |
 | [kunyang-zhizhan](events/kunyang-zhizhan.md) | 昆阳之战 | 昆阳之战 | military | 23 |
 | [xin-mie](events/xin-mie.md) | 新朝灭亡 | 新朝灭亡 | political | 23 |
@@ -270,7 +275,10 @@
 | [jiuzhang-suanshu-zhu](events/jiuzhang-suanshu-zhu.md) | 刘徽注《九章算术》 | 刘徽注九章 | cultural | 263 |
 | [wei-mie-shu-zhizhan](events/wei-mie-shu-zhizhan.md) | 魏灭蜀之战 | 魏灭蜀之战 | military | 263 |
 | [jin-jian-guo](events/jin-jian-guo.md) | 司马炎代魏建晋 | 司马炎代魏建晋 | political | 265 |
+| [peixiu-yugong-diyutu](events/peixiu-yugong-diyutu.md) | 裴秀制《禹贡地域图》 | 禹贡地域图 | cultural | 268 |
+| [xijin-xianbei-shamohan-rugong](events/xijin-xianbei-shamohan-rugong.md) | 西晋咸宁鲜卑拓跋力微遣子入贡 | 拓跋沙漠汗入贡 | diplomatic | 275 |
 | [jin-mie-wu-zhizhan](events/jin-mie-wu-zhizhan.md) | 晋灭吴之战 | 晋灭吴之战 | military | 279 |
+| [chenshou-sanguozhi](events/chenshou-sanguozhi.md) | 陈寿撰《三国志》 | 陈寿三国志 | cultural | 280 |
 | [taikang-zhizhi](events/taikang-zhizhi.md) | 太康之治 | 太康之治 | political | 280 |
 | [zhantian-ketian](events/zhantian-ketian.md) | 西晋占田课田制 | 西晋占田课田制 | institutional | 280 |
 | [jizhong-zhushu](events/jizhong-zhushu.md) | 汲冢竹书出土 | 汲冢竹书出土 | cultural | 281 |
@@ -302,6 +310,7 @@
 | [mogaoku-kaizhuo](events/mogaoku-kaizhuo.md) | 敦煌莫高窟开凿 | 敦煌莫高窟开凿 | cultural | 366 |
 | [qianqin-tongyi-beifang](events/qianqin-tongyi-beifang.md) | 前秦统一北方 | 前秦统一北方 | military | 376 |
 | [yijing-sengzhi](events/yijing-sengzhi.md) | 南北朝译经与僧团制度 | 译经与僧制 | cultural | 379 |
+| [qianqin-fujian-tong-xiyu](events/qianqin-fujian-tong-xiyu.md) | 前秦苻坚遣吕光通西域 | 前秦通西域 | diplomatic | 382 |
 | [feishui-zhizhan](events/feishui-zhizhan.md) | 淝水之战 | 淝水之战 | military | 383 |
 | [maijishan-shiku](events/maijishan-shiku.md) | 麦积山石窟开凿 | 麦积山石窟 | cultural | 384 |
 | [murongchui-jian-houyan](events/murongchui-jian-houyan.md) | 慕容垂建后燕 | 慕容垂建后燕 | political | 384 |
@@ -310,9 +319,12 @@
 | [houliang-jianli](events/houliang-jianli.md) | 吕光建后凉 | 吕光建后凉 | political | 386 |
 | [canhepo-zhizhan](events/canhepo-zhizhan.md) | 参合陂之战 | 参合陂之战 | military | 395 |
 | [sunen-luxun-qiyi](events/sunen-luxun-qiyi.md) | 孙恩卢循起义 | 孙恩卢循起义 | rebellion | 399 |
+| [jiumoluoshi-changan-yijing](events/jiumoluoshi-changan-yijing.md) | 鸠摩罗什长安译经 | 罗什长安译经 | cultural | 401 |
 | [huanxuan-cuanwei](events/huanxuan-cuanwei.md) | 桓玄篡位 | 桓玄篡位 | political | 403 |
+| [taoyuanming-guiyin](events/taoyuanming-guiyin.md) | 陶渊明辞官归隐赋《归去来》 | 陶渊明归隐 | cultural | 405 |
 | [xia-jianguo](events/xia-jianguo.md) | 赫连勃勃建夏 | 赫连勃勃建夏 | political | 407 |
 | [liuyu-mie-nanyan](events/liuyu-mie-nanyan.md) | 刘裕灭南燕之战 | 刘裕灭南燕之战 | military | 409 |
+| [dongjin-cefeng-gaogouli-wanglian](events/dongjin-cefeng-gaogouli-wanglian.md) | 东晋义熙封高句丽王高琏 | 东晋封高句丽王 | diplomatic | 413 |
 | [liuyu-mie-houqin](events/liuyu-mie-houqin.md) | 刘裕灭后秦之战 | 刘裕灭后秦之战 | military | 416 |
 | [liu-yu-dai-jin](events/liu-yu-dai-jin.md) | 刘裕代晋 | 刘裕代晋 | political | 420 |
 | [beiliang-mie-xiliang](events/beiliang-mie-xiliang.md) | 北凉灭西凉 | 北凉灭西凉 | political | 421 |
@@ -335,6 +347,7 @@
 | [taiwu-miefo](events/taiwu-miefo.md) | 太武帝灭佛 | 太武帝灭佛 | institutional | 446 |
 | [guabu-zhiyi](events/guabu-zhiyi.md) | 瓜步之役 | 瓜步之役 | military | 450 |
 | [guoshi-zhiyu](events/guoshi-zhiyu.md) | 国史之狱 | 国史之狱 | political | 450 |
+| [songwei-pengcheng-jiaopin](events/songwei-pengcheng-jiaopin.md) | 宋魏彭城交聘 | 宋魏彭城交聘 | diplomatic | 450 |
 | [yuanxiong-zhiluan](events/yuanxiong-zhiluan.md) | 元凶之乱 | 元凶之乱 | political | 453 |
 | [yungang-shiku](events/yungang-shiku.md) | 云冈石窟开凿 | 云冈石窟开凿 | cultural | 460 |
 | [daming-li](events/daming-li.md) | 祖冲之上大明历 | 大明历 | cultural | 462 |
@@ -342,6 +355,7 @@
 | [yijia-zhiluan](events/yijia-zhiluan.md) | 义嘉之乱 | 义嘉之乱 | rebellion | 466 |
 | [xiao-daocheng-dai-song](events/xiao-daocheng-dai-song.md) | 萧道成代宋 | 萧道成代宋 | political | 479 |
 | [yongming-zhizhi](events/yongming-zhizhi.md) | 永明之治 | 永明之治 | institutional | 482 |
+| [shenyue-yongmingti-sisheng](events/shenyue-yongmingti-sisheng.md) | 沈约等创永明体与四声说 | 永明体与四声 | cultural | 483 |
 | [taihe-gaizhi](events/taihe-gaizhi.md) | 太和改制 | 太和改制 | institutional | 484 |
 | [sanchang-juntian](events/sanchang-juntian.md) | 北魏均田令与三长制 | 均田与三长制 | institutional | 485 |
 | [tangyuzhi-qiyi](events/tangyuzhi-qiyi.md) | 唐寓之起义 | 唐寓之起义 | rebellion | 485 |
@@ -353,6 +367,7 @@
 | [xiao-yan-dai-qi](events/xiao-yan-dai-qi.md) | 萧衍代齐建梁 | 萧衍代齐建梁 | political | 502 |
 | [shenmielun-zhizheng](events/shenmielun-zhizheng.md) | 神灭论之争 | 神灭论之争 | cultural | 507 |
 | [zhongli-zhizhan](events/zhongli-zhizhan.md) | 钟离之战 | 钟离之战 | military | 507 |
+| [beiwei-songyun-shi-xiyu](events/beiwei-songyun-shi-xiyu.md) | 北魏宋云、惠生使西域 | 宋云惠生使西域 | diplomatic | 518 |
 | [liuzhen-zhiluan](events/liuzhen-zhiluan.md) | 六镇之乱 | 六镇之乱 | rebellion | 524 |
 | [wenxuan](events/wenxuan.md) | 文选编成 | 文选 | cultural | 526 |
 | [sheshen-tongtaisi](events/sheshen-tongtaisi.md) | 梁武帝舍身同泰寺 | 舍身同泰寺 | political | 527 |
@@ -387,6 +402,7 @@
 | [kaihuang-lv](events/kaihuang-lv.md) | 开皇律 | 开皇律 | institutional | 581 |
 | [sansheng-liubu](events/sansheng-liubu.md) | 三省六部制确立 | 三省六部制确立 | institutional | 581 |
 | [yang-jian-dai-zhou](events/yang-jian-dai-zhou.md) | 杨坚代周 | 杨坚代周 | political | 581 |
+| [niuhong-gouqiu-yishu](events/niuhong-gouqiu-yishu.md) | 牛弘请购求天下遗书 | 牛弘请购遗书 | cultural | 583 |
 | [keju-kaishi](events/keju-kaishi.md) | 隋文帝设科举 | 隋文帝设科举 | institutional | 587 |
 | [sui-mie-chen](events/sui-mie-chen.md) | 隋灭陈 | 隋灭陈 | military | 588 |
 | [fenke-juren](events/fenke-juren.md) | 开皇分科举人 | 开皇分科举人 | institutional | 598 |
@@ -395,6 +411,8 @@
 | [yangdi-jiwei](events/yangdi-jiwei.md) | 隋炀帝即位 | 隋炀帝即位 | political | 604 |
 | [dayunhe-kaozhuo](events/dayunhe-kaozhuo.md) | 隋炀帝开凿大运河 | 开凿大运河 | cultural | 605 |
 | [yingjian-dongdu](events/yingjian-dongdu.md) | 营建东都洛阳 | 营建东都洛阳 | political | 605 |
+| [peiju-jinglve-xiyu](events/peiju-jinglve-xiyu.md) | 裴矩张掖招致西域诸胡与献《西域图记》 | 裴矩经略西域 | diplomatic | 607 |
+| [sui-peishizheng-shi-wo](events/sui-peishizheng-shi-wo.md) | 倭使来朝与裴世清使倭 | 隋倭互使 | diplomatic | 607 |
 | [yangdi-beixun](events/yangdi-beixun.md) | 隋炀帝北巡 | 隋炀帝北巡 | diplomatic | 607 |
 | [sui-ping-tuyuhun](events/sui-ping-tuyuhun.md) | 隋灭吐谷浑 | 隋灭吐谷浑 | political | 609 |
 | [suimo-nongmin-qiyi](events/suimo-nongmin-qiyi.md) | 隋末农民起义 | 隋末起义 | rebellion | 611 |
@@ -540,6 +558,7 @@
 | [wangxiaobo-li-shun-qiyi](events/wangxiaobo-li-shun-qiyi.md) | 王小波李顺起义 | 王小波李顺起义 | rebellion | 993 |
 | [chanyuan-zhimeng](events/chanyuan-zhimeng.md) | 澶渊之盟 | 澶渊之盟 | diplomatic | 1005 |
 | [fengshan-taishan](events/fengshan-taishan.md) | 泰山封禅 | 泰山封禅 | cultural | 1008 |
+| [liao-gaoli-chengfan-cefeng](events/liao-gaoli-chengfan-cefeng.md) | 辽圣宗允高丽称藩与册封复交 | 辽丽复通册封 | diplomatic | 1020 |
 | [yizhou-jiaozi](events/yizhou-jiaozi.md) | 置益州交子务 | 交子务 | institutional | 1024 |
 | [xixia-fanshu](events/xixia-fanshu.md) | 西夏蕃书创制 | 西夏蕃书创制 | institutional | 1036 |
 | [yuanhao-chengdi](events/yuanhao-chengdi.md) | 元昊称帝 | 元昊称帝 | political | 1038 |
@@ -552,6 +571,7 @@
 | [qingli-xinzheng](events/qingli-xinzheng.md) | 庆历新政 | 庆历新政 | institutional | 1043 |
 | [qingli-heyi](events/qingli-heyi.md) | 庆历和议 | 庆历和议 | diplomatic | 1044 |
 | [nongzhigao-qiyi](events/nongzhigao-qiyi.md) | 侬智高起义 | 侬智高起义 | rebellion | 1052 |
+| [liao-wujing-kongmiao](events/liao-wujing-kongmiao.md) | 辽建五京孔庙与颁行《五经》传疏 | 辽建孔庙颁五经 | cultural | 1060 |
 | [chongyuan-zhiluan](events/chongyuan-zhiluan.md) | 重元之乱 | 重元之乱 | political | 1063 |
 | [qingmiao-muyifa](events/qingmiao-muyifa.md) | 青苗法与免役法 | 青苗法与免役法 | institutional | 1069 |
 | [xining-bianfa](events/xining-bianfa.md) | 熙宁变法 | 熙宁变法 | institutional | 1069 |
@@ -573,6 +593,7 @@
 | [fang-la-qiyi](events/fang-la-qiyi.md) | 方腊起义 | 方腊起义 | rebellion | 1120 |
 | [haishang-zhi-meng](events/haishang-zhi-meng.md) | 海上之盟 | 海上之盟 | diplomatic | 1120 |
 | [shou-yanyun](events/shou-yanyun.md) | 收复燕云 | 收复燕云 | military | 1122 |
+| [jinxia-tianhui-heyi](events/jinxia-tianhui-heyi.md) | 金夏定盟和议（1124） | 金夏天会和议 | diplomatic | 1124 |
 | [jingkang-zhibian](events/jingkang-zhibian.md) | 靖康之变 | 靖康之变 | military | 1125 |
 | [nansong-jianli](events/nansong-jianli.md) | 南宋建立 | 南宋建立 | political | 1127 |
 | [jinjun-dujiang](events/jinjun-dujiang.md) | 金军渡江 | 金军渡江 | military | 1129 |
@@ -589,6 +610,7 @@
 | [shaoxing-heyi](events/shaoxing-heyi.md) | 绍兴和议 | 绍兴和议 | diplomatic | 1141 |
 | [shaoxing-shoubing](events/shaoxing-shoubing.md) | 绍兴收兵权 | 绍兴收兵权 | institutional | 1141 |
 | [yuefei-yunsi](events/yuefei-yunsi.md) | 岳飞遇害 | 岳飞遇害 | political | 1142 |
+| [xixia-dahan-taixue](events/xixia-dahan-taixue.md) | 西夏建太学尊孔子为文宣帝 | 西夏兴学尊孔 | cultural | 1145 |
 | [tiansheng-gaizhi](events/tiansheng-gaizhi.md) | 夏仁宗天盛改制 | 夏仁宗天盛改制 | institutional | 1147 |
 | [wanyan-liang-cuanwei](events/wanyan-liang-cuanwei.md) | 完颜亮篡位 | 海陵篡位 | political | 1149 |
 | [jin-qian-du-zhongdu](events/jin-qian-du-zhongdu.md) | 金迁都中都 | 迁都中都 | political | 1153 |
@@ -600,6 +622,7 @@
 | [ren-dejing-zhumie](events/ren-dejing-zhumie.md) | 任得敬谋分西夏伏诛 | 任得敬伏诛 | political | 1170 |
 | [ehu-zhihui](events/ehu-zhihui.md) | 鹅湖之会 | 鹅湖之会 | cultural | 1175 |
 | [bailudong-shuyuan](events/bailudong-shuyuan.md) | 朱熹复兴白鹿洞书院 | 白鹿洞书院 | cultural | 1179 |
+| [jin-yijingsuo-yijing](events/jin-yijingsuo-yijing.md) | 金译经所进女真字儒经 | 金译经所进经 | cultural | 1183 |
 | [damengguguo-jianguo](events/damengguguo-jianguo.md) | 成吉思汗即位 | 称汗 | political | 1206 |
 | [kaixi-beifa](events/kaixi-beifa.md) | 开禧北伐 | 开禧北伐 | military | 1206 |
 | [jiading-heyi](events/jiading-heyi.md) | 嘉定和议 | 嘉定和议 | diplomatic | 1208 |
@@ -634,6 +657,7 @@
 | [basiba-xinzi](events/basiba-xinzi.md) | 颁行八思巴蒙古新字 | 颁蒙古新字 | cultural | 1269 |
 | [dayuan-jianguo](events/dayuan-jianguo.md) | 建国号大元 | 建大元 | political | 1271 |
 | [makepoluo-laihua](events/makepoluo-laihua.md) | 马可波罗来华 | 马可波罗 | diplomatic | 1271 |
+| [yuan-dushizhong-shi-riben](events/yuan-dushizhong-shi-riben.md) | 元遣赵良弼、杜世忠出使日本 | 元遣使谕日本 | diplomatic | 1271 |
 | [dadu-gaiming](events/dadu-gaiming.md) | 改中都为大都 | 改大都 | political | 1272 |
 | [yuanri-zhanzheng](events/yuanri-zhanzheng.md) | 元日战争 | 元日战争 | military | 1274 |
 | [dingjiazhou-zhizhan](events/dingjiazhou-zhizhan.md) | 丁家洲之战 | 丁家洲之战 | military | 1275 |
@@ -655,6 +679,7 @@
 | [tianli-zhibian](events/tianli-zhibian.md) | 天历之变与两都之战 | 天历之变 | political | 1328 |
 | [jingshi-dadian-zuanxiu](events/jingshi-dadian-zuanxiu.md) | 《经世大典》纂修 | 《经世大典》纂修 | cultural | 1329 |
 | [yuanshundi-jiwei](events/yuanshundi-jiwei.md) | 元顺帝即位 | 元顺帝即位 | political | 1333 |
+| [tuotuo-songliaojin-sanshi](events/tuotuo-songliaojin-sanshi.md) | 脱脱等纂修辽金宋三史 | 纂修辽金宋三史 | cultural | 1343 |
 | [chaofa-baihuai](events/chaofa-baihuai.md) | 钞法败坏 | 钞法败坏 | institutional | 1350 |
 | [hongjin-qiyi](events/hongjin-qiyi.md) | 红巾起义 | 红巾起义 | rebellion | 1351 |
 | [jialu-zhihe](events/jialu-zhihe.md) | 贾鲁治河 | 贾鲁治河 | institutional | 1351 |

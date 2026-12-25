@@ -16,6 +16,7 @@ polity:
   - song
 people:
   - zhao-zhen
+result: 北宋收归官营并置益州交子务，世界上最早的官办纸币制度正式定型
 aliases:
   - 官交子
   - 交子

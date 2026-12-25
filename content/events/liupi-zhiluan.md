@@ -12,6 +12,8 @@ yearAccuracy: exact
 endYear: 807
 endYearAccuracy: exact
 place: 西川、梓州、成都
+placeIds:
+  - chengdu
 polity:
   - tang
 people:

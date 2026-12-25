@@ -23,6 +23,15 @@ sources:
   - work: 南齐书
     part: 卷033·王僧虔
     kind: classic
+works:
+  - id: shu-sushan
+    title: 书素扇
+    kind: calligraphy
+    note: 王僧虔弱冠善隶书，宋文帝见其书素扇，叹其「非唯迹逾子敬，方当器雅过之」。
+    sources:
+      - work: 南齐书
+        part: 卷33·王僧虔传
+        kind: classic
 experiences:
   - id: wang-sengqian-yueli
     label: 昇明奏正悬钟雅乐

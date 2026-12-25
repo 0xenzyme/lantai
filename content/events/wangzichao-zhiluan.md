@@ -20,6 +20,7 @@ people:
   - wang-zi-chao
   - ji-meng
   - ji-gai
+result: 王子朝携周室典籍奔楚，晋纳周敬王入王城，周室愈益依附晋国
 aliases:
   - 二王并立
   - 王子朝奔楚

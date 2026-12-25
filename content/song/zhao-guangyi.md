@@ -35,6 +35,35 @@ sources:
   - work: 东都事略
     part: 卷三·太宗本纪
     kind: classic
+works:
+  - id: yutang-zhi-shu-bang
+    title: 玉堂之署
+    kind: calligraphy
+    year: 991
+    yearAccuracy: exact
+    note: 淳化二年九月，宋太宗飞白书「玉堂之署」四字赐翰林学士苏易简。
+    sources:
+      - work: 宋史
+        part: 卷5·太宗纪二·淳化二年
+        kind: classic
+  - id: chunhua-yuanbao-qianwen
+    title: 淳化元宝三体钱文
+    kind: calligraphy
+    year: 990
+    yearAccuracy: approx
+    yearNote: 淳化元年（990）改元更铸，宋史卷180载太宗亲书真、行、草三体钱文。
+    sources:
+      - work: 宋史
+        part: 卷180·食货下二
+        kind: classic
+  - id: caoshu-qianziwen
+    title: 草书《千字文》
+    kind: calligraphy
+    note: 宋太宗临幸秘阁，出草书《千字文》赐秘书监李至勒石。
+    sources:
+      - work: 宋史
+        part: 卷266·李至传
+        kind: classic
 experiences:
   - id: chenqiao-dingce
     label: 参赞陈桥推戴兄长，尹开封十六载位居百官上

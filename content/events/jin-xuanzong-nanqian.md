@@ -12,6 +12,8 @@ yearAccuracy: exact
 yearNote: 金史宣宗本纪系贞祐二年（1214）五月迁都汴京；明年五月中都陷于蒙古。
 place: 汴京
 placeNow: 今河南开封
+placeIds:
+  - kaifeng
 polity:
   - jin-chao
   - mongol

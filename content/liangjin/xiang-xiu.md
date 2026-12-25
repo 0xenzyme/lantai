@@ -56,6 +56,9 @@ works:
       - work: 晋书
         part: 卷049·向秀传
         kind: classic
+    year: 263
+    yearAccuracy: approx
+    yearNote: 《晋书·卷49》载嵇康遇害（景元三年/四年之交）后，向秀入洛途经旧庐作《思旧赋》。
   - id: xiangxiu-ji
     title: 向秀集
     kind: book

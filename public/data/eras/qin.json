@@ -9,8 +9,8 @@
   ],
   "summary": "从始皇称帝到子婴出降，秦朝在公元前 221—前 207 年间完成统一又急速崩解；郡县、文字与度量衡的整合奠定此后两千年帝制框架。",
   "group": "qin-han",
-  "personCount": 69,
-  "eventCount": 19,
+  "personCount": 73,
+  "eventCount": 21,
   "proseLinks": {
     "body": [
       {
@@ -261,6 +261,7 @@
       "people": [
         "ying-zheng"
       ],
+      "result": "秦灭六国建立统一帝国，推行郡县制与车同轨、书同文",
       "partOf": [
         {
           "id": "qin-mie-liuguo",
@@ -319,6 +320,13 @@
           {
             "text": "秦王政",
             "personId": "ying-zheng"
+          }
+        ],
+        "result": [
+          {
+            "text": "郡县制",
+            "kind": "concept",
+            "id": "junxian-zhi"
           }
         ]
       }
@@ -464,6 +472,14 @@
       ],
       "polity": [
         "qin"
+      ],
+      "commanders": [
+        {
+          "id": "chen-sheng"
+        },
+        {
+          "id": "wu-guang"
+        }
       ],
       "people": [
         "chen-sheng",

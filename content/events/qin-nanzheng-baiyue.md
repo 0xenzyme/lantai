@@ -19,6 +19,9 @@ placeIds:
 belligerents:
   - qin
   - baiyue
+commanders:
+  - id: zhao-tuo
+    side: qin
 people:
   - ying-zheng
 result: 略取陆梁地，置桂林、象郡、南海三郡，以逋亡人、赘婿、贾人适戍。
@@ -31,6 +34,10 @@ aliases:
 sources:
   - work: 史記
     part: 卷006 秦始皇本紀
+    kind: classic
+  - work: 资治通鉴
+    part: 卷七·秦纪二
+    note: 始皇帝三十三年略取南越陆梁地，置桂林、南海、象郡
     kind: classic
 ---
 

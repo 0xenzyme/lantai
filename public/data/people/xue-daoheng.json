@@ -110,6 +110,18 @@
       "topicIds": [
         "sui"
       ]
+    },
+    {
+      "source": "lu-si-dao",
+      "target": "xue-daoheng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "北齐待诏文林馆，与李德林、薛道衡齐名友善，同为北朝入隋文士。（《隋书》卷五十七·卢思道、薛道衡传）"
+      ],
+      "topicIds": [
+        "sui"
+      ]
     }
   ],
   "events": [],
@@ -148,8 +160,15 @@
           "work": "资治通鉴",
           "part": "卷181·隋纪五",
           "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷181·隋纪五·大业五年",
+          "kind": "classic"
         }
-      ]
+      ],
+      "year": 609,
+      "yearAccuracy": "exact"
     },
     {
       "id": "xue-daoheng-ji",
@@ -340,6 +359,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "卢思道",
+      "personId": "lu-si-dao"
+    },
     {
       "text": "高颎",
       "personId": "gao-jiong"

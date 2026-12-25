@@ -12,6 +12,8 @@ year: 1368
 yearAccuracy: exact
 yearNote: 闰七月丙寅夜半北奔，八月庚午明军入城。元史八月原作庚申，校记改午，与明史庚午一致。
 place: 大都
+placeIds:
+  - beijing
 belligerents:
   - yuan
   - ming

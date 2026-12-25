@@ -14,9 +14,16 @@ endYear: 469
 endYearAccuracy: exact
 place: 彭城
 placeNow: 今江苏徐州
+placeIds:
+  - xuzhou
 belligerents:
   - nan
   - bei
+commanders:
+  - id: shen-youzhi
+    side: nan
+  - id: xue-andu
+    side: bei
 people:
   - shen-youzhi
   - xue-andu

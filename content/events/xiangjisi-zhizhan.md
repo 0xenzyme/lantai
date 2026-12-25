@@ -13,6 +13,8 @@ year: 757
 yearAccuracy: exact
 place: 香积寺
 placeNow: 今陕西西安南
+placeIds:
+  - changan
 belligerents:
   - tang
   - anshi

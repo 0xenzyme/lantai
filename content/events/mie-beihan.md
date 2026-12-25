@@ -12,9 +12,20 @@ year: 979
 yearAccuracy: exact
 yearNote: 太平兴国四年四月次太原，五月甲申刘继元降。五月在979年。辽史记在乾亨元年六月。
 place: 太原
+placeIds:
+  - taiyuan
 belligerents:
   - song
   - beihan
+commanders:
+  - id: zhao-guangyi
+    side: song
+  - id: pan-mei
+    side: song
+  - id: cao-bin
+    side: song
+  - id: liu-jiyuan
+    side: beihan
 people:
   - zhao-guangyi
   - pan-mei

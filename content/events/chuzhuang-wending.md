@@ -17,6 +17,7 @@ polity:
 people:
   - mi-lv
   - ji-yu
+result: 王孙满以“在德不在鼎”折服楚庄王，楚师乃还而周鼎名分未坠
 consequences:
   - bi-zhizhan
 aliases:

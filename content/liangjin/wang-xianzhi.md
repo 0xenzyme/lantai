@@ -49,6 +49,14 @@ works:
       - work: 晋书
         part: 卷80·王羲之传附献之
         kind: classic
+  - id: fangzhang-dazi-bishu
+    title: 方丈大字壁书
+    kind: calligraphy
+    note: 王献之尝书壁为方丈大字，父羲之甚以为能，观者数百人。
+    sources:
+      - work: 晋书
+        part: 卷80·王羲之传附献之
+        kind: classic
 experiences:
   - id: xueshu
     label: 七八岁从父学书

@@ -43,6 +43,26 @@ works:
         part: 故宫博物院藏芭蕉竹石图轴·郑燮题
         note: https://www.dpm.org.cn/collection/paint/229703.html
         kind: classic
+  - id: li-shan-hehua-tu
+    title: 荷花图
+    kind: painting
+    year: 1743
+    yearAccuracy: exact
+    note: 款署「乾隆八年前四月李鱓写」，墨晕写淤泥荷叶，清润绝俗。
+    sources:
+      - work: 李鱓画款
+        part: 荷花·乾隆八年前四月
+        kind: classic
+  - id: li-shan-mudan-zhou
+    title: 牡丹轴
+    kind: painting
+    year: 1756
+    yearAccuracy: exact
+    note: 款署「乾隆二十一年岁在丙子三月望日，复堂懊道人李鱓制于竹卥寓斋」。
+    sources:
+      - work: 李鱓画款
+        part: 牡丹·乾隆二十一年
+        kind: classic
 experiences:
   - id: li-shan-xinghua-ren
     label: 兴化人，与郑燮同县

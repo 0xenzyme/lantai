@@ -13,6 +13,8 @@ endYear: 1646
 endYearAccuracy: exact
 place: 成都
 placeNow: 今四川成都
+placeIds:
+  - chengdu
 polity:
   - ming
 people:

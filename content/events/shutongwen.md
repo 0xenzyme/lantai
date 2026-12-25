@@ -11,6 +11,8 @@ year: -221
 yearAccuracy: exact
 place: 全国（以咸阳为令出之地）
 placeNow: 全国范围
+placeIds:
+  - xianyang
 polity:
   - qin
 people:

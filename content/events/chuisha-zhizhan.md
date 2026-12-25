@@ -19,6 +19,9 @@ belligerents:
   - wei-zhanguo
   - qin
   - chu
+commanders:
+  - id: kuang-zhang
+    side: qi
 people:
   - kuang-zhang
 result: 齐韩魏联兵破楚于垂沙，唐昧战死，楚国内乱

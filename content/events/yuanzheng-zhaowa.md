@@ -16,6 +16,13 @@ placeNow: 今印度尼西亚爪哇岛
 belligerents:
   - yuan
   - zhaowa
+commanders:
+  - id: shi-bi
+    side: yuan
+  - id: gao-xing
+    side: yuan
+  - id: yi-hei-mi-shi
+    side: yuan
 people:
   - hu-bi-lie
 result: 元师克爪哇之葛当，为葛当之婿所袭，丧师而还

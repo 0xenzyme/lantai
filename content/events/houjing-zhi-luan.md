@@ -16,6 +16,10 @@ placeIds:
   - nanjing
 polity:
   - nan
+commanders:
+  - id: hou-jing
+  - id: chen-ba-xian
+  - id: wang-sengbian
 people:
   - hou-jing
   - xiao-yan

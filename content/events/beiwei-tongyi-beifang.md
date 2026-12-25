@@ -21,6 +21,11 @@ placeIds:
 belligerents:
   - bei
   - shiliuguo
+commanders:
+  - id: tuoba-tao
+    side: bei
+  - id: juqu-muqian
+    side: shiliuguo
 people:
   - tuoba-tao
   - juqu-muqian

@@ -17,6 +17,9 @@ place: 熙河
 belligerents:
   - song
   - tubo
+commanders:
+  - id: wang-shao
+    side: song
 people:
   - wang-shao
   - wang-anshi
@@ -30,6 +33,10 @@ aliases:
 sources:
   - work: 宋史
     part: 卷十五
+    kind: classic
+  - work: 续资治通鉴
+    part: 卷六十九
+    note: 熙宁五年十月置熙河路，以王韶为经略安抚使，六年复河州
     kind: classic
 ---
 

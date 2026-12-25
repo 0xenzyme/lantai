@@ -16,6 +16,7 @@ polity:
   - qin
 people:
   - ying-zheng
+result: 郑国渠灌溉关中四万余顷盐碱地，关中成为沃野，秦国国力大增
 consequences:
   - qin-yitong
 aliases:

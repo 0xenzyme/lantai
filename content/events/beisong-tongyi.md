@@ -28,6 +28,11 @@ belligerents:
   - nanhan
   - nantang
   - beihan
+commanders:
+  - id: zhao-kuangyin
+    side: song
+  - id: zhao-guangyi
+    side: song
 people:
   - zhao-kuangyin
   - zhao-guangyi

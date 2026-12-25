@@ -1534,6 +1534,7 @@
         "guan-zhong",
         "jiang-xiaobai"
       ],
+      "result": "齐国实行军政合一与盐铁之利，国力骤强以成霸业",
       "causes": [
         "qihuangong-jiwei"
       ],
@@ -1597,6 +1598,7 @@
         "zou-yan",
         "chunyu-kun"
       ],
+      "result": "齐国稷下汇集诸子百家著书议政，推动战国学术思想繁荣",
       "dynasties": [
         "warring-states"
       ],
@@ -1663,6 +1665,7 @@
         "kong-zi",
         "lu-aigong"
       ],
+      "result": "孔子逝世，门弟子辑录遗言与六经传授，儒学学派得以延续",
       "aliases": [
         "孔丘卒",
         "孔子之卒（哀公十六年）",
@@ -1694,6 +1697,12 @@
             "text": "鲁哀公",
             "personId": "lu-aigong"
           }
+        ],
+        "result": [
+          {
+            "text": "孔子",
+            "personId": "kong-zi"
+          }
         ]
       }
     },
@@ -1719,6 +1728,7 @@
       "people": [
         "lv-buwei"
       ],
+      "result": "吕不韦主持门客编成《吕氏春秋》并布于咸阳市门，集先秦杂家思想大成",
       "aliases": [
         "吕览",
         "一字千金"
@@ -1742,6 +1752,17 @@
       ],
       "proseLinks": {
         "desc": [
+          {
+            "text": "吕不韦",
+            "personId": "lv-buwei"
+          },
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ],
+        "result": [
           {
             "text": "吕不韦",
             "personId": "lv-buwei"
@@ -1878,6 +1899,7 @@
         "shang-yang",
         "ying-quliang"
       ],
+      "result": "秦国富强军兴，为此后并吞六国奠定制度基础",
       "causes": [
         "likui-bianfa"
       ],
@@ -1947,6 +1969,9 @@
       "endYear": -337,
       "endYearAccuracy": "approx",
       "endYearNote": "《史记·老子韩非列传》称申不害相韩「十五年，终申子之身」而未系绝对年份；学界通取申不害相韩约前351—前337。",
+      "placeIds": [
+        "xinzheng"
+      ],
       "polity": [
         "han-guo"
       ],
@@ -1954,6 +1979,7 @@
         "shen-buhai",
         "han-zhaohou"
       ],
+      "result": "申不害以术治相韩十五年，韩国国治兵强而无诸侯侵伐",
       "aliases": [
         "申不害变法",
         "内修政教"
@@ -1981,6 +2007,12 @@
             "text": "韩昭侯",
             "personId": "han-zhaohou"
           },
+          {
+            "text": "申不害",
+            "personId": "shen-buhai"
+          }
+        ],
+        "result": [
           {
             "text": "申不害",
             "personId": "shen-buhai"

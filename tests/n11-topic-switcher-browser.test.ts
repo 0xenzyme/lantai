@@ -403,7 +403,7 @@ test('朝政高亮保留选中的戴圣或战事，取消选择后恢复原高�
   assert.deepEqual(selected['戴圣（小戴）'], { bar: 1, text: 1 }, '选中人物的色条与姓名不能被朝政高亮淡化');
   assert.ok(selected['东方朔'].bar < 1, '未选人物的色条仍服从朝政高亮');
   assert.equal(selected['张骞通西域'].bar, 1);
-  assert.match(await page.locator('#highlight-result').innerText(), /18 条朝政纪事/);
+  assert.match(await page.locator('#highlight-result').innerText(), /19 条朝政纪事/);
 
   await page.locator('#card-close').click();
   const cleared = await readMarks();

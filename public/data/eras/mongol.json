@@ -43,8 +43,8 @@
   ],
   "summary": "从铁木真即大汗位到忽必烈建国号大元，大蒙古国历公元 1206—1271 年；西征与南伐并行，草原帝国走向中原王朝的转型。",
   "group": "song-liao-jin-yuan",
-  "personCount": 10,
-  "eventCount": 34,
+  "personCount": 17,
+  "eventCount": 35,
   "body": "从铁木真到窝阔台、贵由、蒙哥，汗位怎样传承？《元史》将几代大汗的事迹分别收入本纪。沿着他们的列传读到忽必烈，可以把西征、灭夏和蒙宋战事放回各自在位的时期。",
   "capitals": [
     {
@@ -101,12 +101,40 @@
       "display": "拖雷"
     },
     {
+      "id": "ba-du",
+      "display": "拔都"
+    },
+    {
+      "id": "bo-er-hu",
+      "display": "博尔忽"
+    },
+    {
+      "id": "bo-er-shu",
+      "display": "博尔术"
+    },
+    {
+      "id": "cha-he-tai",
+      "display": "察合台"
+    },
+    {
+      "id": "shu-chi",
+      "display": "术赤"
+    },
+    {
       "id": "suo-lu-he-tie-ni",
       "display": "唆鲁禾帖尼"
     },
     {
       "id": "tuo-lie-ge-na",
       "display": "脱列哥那"
+    },
+    {
+      "id": "zhe-bie",
+      "display": "哲别"
+    },
+    {
+      "id": "zhen-hai",
+      "display": "镇海"
     }
   ],
   "people": [
@@ -510,6 +538,12 @@
           "part": "卷一·太祖本纪",
           "note": "二十一年自将伐夏，二十二年六月李晛降，七月己丑崩于萨里川",
           "kind": "classic"
+        },
+        {
+          "work": "续资治通鉴",
+          "part": "卷一百六十四",
+          "note": "宝庆三年六月蒙古尽克夏城邑，夏国主睍力屈出降；七月己丑蒙古主殂于萨里川",
+          "kind": "classic"
         }
       ],
       "proseLinks": {
@@ -642,6 +676,16 @@
       "belligerents": [
         "song",
         "mongol"
+      ],
+      "commanders": [
+        {
+          "id": "meng-ge",
+          "side": "mongol"
+        },
+        {
+          "id": "wang-jian-1264",
+          "side": "song"
+        }
       ],
       "people": [
         "meng-ge",

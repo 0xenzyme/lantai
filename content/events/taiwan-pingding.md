@@ -12,6 +12,8 @@ yearAccuracy: exact
 yearNote: 康熙二十二年郑克塽迎降，台湾平。
 polity:
   - qing
+commanders:
+  - id: shi-lang
 people:
   - shi-lang
   - kang-xi

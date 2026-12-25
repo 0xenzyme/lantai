@@ -49,6 +49,22 @@ works:
       - work: 宋史
         part: 卷二百二·艺文志一·小学类
         kind: classic
+  - id: changdai-guanyin
+    title: 长带观音
+    kind: painting
+    note: 李公麟所作观音像，绅带长过身半，李廌《德隅斋画品》称其出奇玄异。
+    sources:
+      - work: 德隅斋画品
+        part: 全一卷·长带观音
+        kind: classic
+  - id: shishang-wo-guanyin
+    title: 石上卧观音像
+    kind: painting
+    note: 李公麟为吕吉甫所作石上卧观音像，李廌称前此未闻此样。
+    sources:
+      - work: 德隅斋画品
+        part: 全一卷·长带观音
+        kind: classic
 experiences:
   - id: jinshi-li-weiguan
     label: 登进士第，历南康长垣尉、泗州录事参军

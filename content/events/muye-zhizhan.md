@@ -18,6 +18,13 @@ placeIds:
 belligerents:
   - zhou
   - shang
+commanders:
+  - id: zhou-wu-wang
+    side: zhou
+  - id: jiang-shang
+    side: zhou
+  - id: di-xin
+    side: shang
 people:
   - zhou-wu-wang
   - zhou-gong-dan

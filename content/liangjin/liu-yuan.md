@@ -14,6 +14,9 @@ primary: monarch
 birthAccuracy: unknown
 death: 310
 deathAccuracy: exact
+activePlaces:
+  - luoyang
+  - taiyuan
 title: 汉赵之主，匈奴称汉，开十六国之局
 tags:
   - 十六国
@@ -36,6 +39,7 @@ experiences:
       - work: 晋书
         part: 卷101·载记第一·刘元海载记
         kind: classic
+    personalActivity: true
   - id: cheng-di-yongfeng
     label: 僭即皇帝位，改元永凤
     year: 308
@@ -49,6 +53,7 @@ experiences:
       - work: 晋书
         part: 卷005·帝纪第五·孝怀帝纪
         kind: classic
+    personalActivity: true
   - id: qian-du-pingyang
     label: 徙都平阳，改元河瑞
     year: 309
@@ -62,6 +67,7 @@ experiences:
       - work: 晋书
         part: 卷101·载记第一·刘元海载记
         kind: classic
+    personalActivity: true
   - id: kou-luoyang-yishan
     label: 两度遣兵进寇洛阳
     year: 309
@@ -75,6 +81,7 @@ experiences:
       - work: 晋书
         part: 卷101·载记第一·刘元海载记
         kind: classic
+    personalActivity: true
   - id: qinji-tuogu-er-zu
     label: 寝疾顾托，以永嘉四年卒
     year: 310

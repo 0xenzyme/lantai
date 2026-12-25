@@ -66,6 +66,11 @@ works:
       - work: 资治通鉴
         part: 卷181·隋纪五
         kind: classic
+      - work: 资治通鉴
+        part: 卷181·隋纪五·大业五年
+        kind: classic
+    year: 609
+    yearAccuracy: exact
   - id: xue-daoheng-ji
     title: 薛道衡集
     kind: book

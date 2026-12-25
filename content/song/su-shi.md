@@ -75,6 +75,14 @@ works:
       - work: 宋史
         part: 卷三百三十八·列传第九十七·苏轼
         kind: classic
+  - id: zuiwengting-bei
+    title: 醉翁亭碑
+    kind: calligraphy
+    note: 王诏知滁州时请苏轼手书欧阳修《醉翁亭记》勒碑，崇宁中言者犹以此事坐王诏。
+    sources:
+      - work: 宋史
+        part: 卷266·王诏传
+        kind: classic
 experiences:
   - id: jiayou-zhike
     label: 嘉祐二年进士及第惊动欧阳修，制策入三等名振京师

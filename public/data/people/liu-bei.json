@@ -578,18 +578,33 @@
     },
     {
       "id": "chibi-zhizhan",
+      "activityDate": {
+        "year": 208,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "commander"
       ]
     },
     {
       "id": "hanzhong-zhizhan",
+      "activityDate": {
+        "year": 217,
+        "yearAccuracy": "exact",
+        "yearNote": "建安二十二年（217）刘备进兵汉中，建安二十四年（219）夏侯渊败亡、曹操引军还，刘备遂有汉中。",
+        "endYear": 219,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "commander"
       ]
     },
     {
       "id": "liubei-chengdi",
+      "activityDate": {
+        "year": 221,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -602,12 +617,23 @@
     },
     {
       "id": "yiling-zhizhan",
+      "activityDate": {
+        "year": 222,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "commander"
       ]
     },
     {
       "id": "yizhou-zhizhan",
+      "activityDate": {
+        "year": 212,
+        "yearAccuracy": "exact",
+        "yearNote": "三国志·先主传：建安十六年（211）刘璋遣法正迎备入蜀（前置），「明年」（212）决裂开战；十九年（214）夏雒城破、围成都数十日、璋出降。决裂点或系211年末与212年初之交。",
+        "endYear": 214,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person",
         "commander"
@@ -639,6 +665,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -661,6 +688,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -688,6 +716,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -719,6 +748,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -740,7 +770,8 @@
           "part": "蜀书·先主传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

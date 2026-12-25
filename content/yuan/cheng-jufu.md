@@ -32,6 +32,11 @@ works:
       - work: 元史
         part: 卷一百七十二·程钜夫传
         kind: classic
+      - work: 元史
+        part: 卷172·程钜夫传·至大元年
+        kind: classic
+    year: 1308
+    yearAccuracy: exact
 experiences:
   - id: cheng-qiushi-jiangnan
     label: 奉诏求贤江南

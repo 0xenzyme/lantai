@@ -9,6 +9,8 @@ importance: 2
 year: 1581
 yearAccuracy: exact
 yearNote: 万历九年尽行。
+placeIds:
+  - beijing
 polity:
   - ming
 people:

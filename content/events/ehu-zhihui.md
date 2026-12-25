@@ -18,6 +18,7 @@ people:
   - zhu-xi
   - lu-jiuyuan
   - lv-zuqian
+result: 朱熹与陆氏兄弟在鹅湖寺会讲交锋，宋代理学与心学分途由此明朗
 sources:
   - work: 宋史
     part: 卷四百三十四·陆九渊传

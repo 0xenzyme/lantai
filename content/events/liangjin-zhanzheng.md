@@ -20,6 +20,15 @@ placeIds:
 belligerents:
   - hou-tang
   - hou-liang
+commanders:
+  - id: li-cunxu
+    side: hou-tang
+  - id: li-ke-yong
+    side: hou-tang
+  - id: zhu-wen
+    side: hou-liang
+  - id: zhu-zhen
+    side: hou-liang
 people:
   - li-cunxu
   - zhu-wen

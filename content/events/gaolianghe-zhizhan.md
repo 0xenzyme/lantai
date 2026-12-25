@@ -17,6 +17,11 @@ placeIds:
 belligerents:
   - song
   - liao
+commanders:
+  - id: zhao-guangyi
+    side: song
+  - id: yelv-xiuge
+    side: liao
 people:
   - zhao-guangyi
   - yelv-xiuge

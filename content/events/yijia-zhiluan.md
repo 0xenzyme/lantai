@@ -11,6 +11,8 @@ year: 466
 yearAccuracy: exact
 place: 寻阳
 placeNow: 今江西九江
+placeIds:
+  - jiujiang
 polity:
   - nan
 people:

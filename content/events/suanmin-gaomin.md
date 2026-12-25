@@ -11,6 +11,8 @@ yearAccuracy: exact
 endYear: -114
 endYearAccuracy: exact
 endYearNote: 取元鼎三年告缗给赏之令。
+placeIds:
+  - changan
 polity:
   - han
 people:

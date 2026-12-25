@@ -12,11 +12,14 @@ yearNote: 《史记·老子韩非列传》载「昭侯用为相，内修政教�
 endYear: -337
 endYearAccuracy: approx
 endYearNote: 《史记·老子韩非列传》称申不害相韩「十五年，终申子之身」而未系绝对年份；学界通取申不害相韩约前351—前337。
+placeIds:
+  - xinzheng
 polity:
   - han-guo
 people:
   - shen-buhai
   - han-zhaohou
+result: 申不害以术治相韩十五年，韩国国治兵强而无诸侯侵伐
 aliases:
   - 申不害变法
   - 内修政教

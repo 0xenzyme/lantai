@@ -62,6 +62,12 @@
         "nantang",
         "min"
       ],
+      "commanders": [
+        {
+          "id": "wang-yanzheng",
+          "side": "min"
+        }
+      ],
       "people": [
         "li-jing-916"
       ],
@@ -89,10 +95,20 @@
       "proseLinks": {
         "desc": [
           {
+            "text": "王延政",
+            "personId": "wang-yanzheng"
+          },
+          {
             "text": "建州",
             "kind": "place",
             "id": "jianzhou-fujian",
             "occurrence": 1
+          }
+        ],
+        "result": [
+          {
+            "text": "王延政",
+            "personId": "wang-yanzheng"
           }
         ]
       }
@@ -202,6 +218,7 @@
         "liao"
       ],
       "roles": [
+        "event",
         "experience",
         "active"
       ],

@@ -20,6 +20,8 @@ placeIds:
   - changan
 polity:
   - wudai
+commanders:
+  - id: guo-wei
 people:
   - guo-wei
 result: 郭威督师先后平定河中、永兴、凤翔三镇，李守贞自焚；郭威威权日重，启后周代汉之局。

@@ -17,6 +17,7 @@ polity:
 people:
   - hu-bi-lie
   - ba-si-ba
+result: 忽必烈颁行八思巴蒙古新字作为官方御玺文书正字
 causes:
   - liangzhou-huimeng
 sources:

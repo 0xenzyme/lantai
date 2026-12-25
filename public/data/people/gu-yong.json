@@ -24,6 +24,10 @@
   ],
   "gender": "male",
   "birthPlaceId": "suzhou",
+  "activePlaces": [
+    "shaoxing",
+    "nanjing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -203,7 +207,8 @@
           "part": "卷七十·魏纪二",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "lu-yi-trial",
@@ -229,6 +234,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

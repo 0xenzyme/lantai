@@ -42,6 +42,21 @@ sources:
   - work: 晋书
     part: 卷019·礼上
     kind: classic
+experiences:
+  - id: yu-wenjun-linchao-325
+    label: 太宁三年九月癸卯临朝称制
+    year: 325
+    yearAccuracy: exact
+    place: 建康
+    note: 明帝崩后幼主成帝即位，群臣奏请依汉和熹皇后故事临朝，庾太后辞让数四后受请摄政，由王导、庾亮等参辅朝政。
+    sources:
+      - work: 资治通鉴
+        part: 卷093·晋纪十五·太宁三年
+        kind: classic
+      - work: 晋书
+        part: 后妃传·明穆庾皇后
+        kind: classic
+    personalActivity: true
 ---
 
 庾文君，颍川鄢陵人，父亲庾琛。庾琛永嘉初年任建威将军，渡江后任会稽太守，后被征为丞相军咨祭酒。庾文君性情仁慈、仪容美好，元帝听闻后聘她为太子妃，以德行见重；明帝即位后立她为皇后；册书赞她“履信思顺”，以“奉宗庙”“母仪天下”“潜畅阴教”表述后位职责，又引往代为鉴，告诫她“祸福无门，盛衰由人”，虽有休德也不可自满。

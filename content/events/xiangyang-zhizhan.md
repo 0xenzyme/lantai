@@ -14,6 +14,8 @@ yearNote: 至元五年九月阿术围樊城，早于1271年改国号。至元六
 endYear: 1273
 endYearAccuracy: exact
 place: 襄阳
+placeIds:
+  - xiangyang
 belligerents:
   - yuan
   - song

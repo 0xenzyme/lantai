@@ -47,6 +47,9 @@ works:
       - work: 后汉书
         part: 班彪列传
         kind: classic
+    year: 92
+    yearAccuracy: approx
+    yearNote: 《后汉书·卷84》载班固著《汉书》，永元四年（92）卒时尚未竟八表及天文志，诏妹班昭续成。
   - id: bai-hu-tong-de-lun
     title: 白虎通德论
     kind: book
@@ -93,6 +96,11 @@ works:
       - work: 北史
         part: 卷026
         kind: classic
+      - work: 后汉书
+        part: 卷23·窦宪传·永元元年
+        kind: classic
+    year: 89
+    yearAccuracy: exact
   - id: ban-gu-mingtang-shi
     title: 明堂诗
     kind: poetry

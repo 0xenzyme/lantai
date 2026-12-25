@@ -42,6 +42,22 @@ works:
       - work: 晋书
         part: 卷92·顾恺之传
         kind: classic
+  - id: jikang-siyan-shi-tu
+    title: 嵇康四言诗图
+    kind: painting
+    note: 顾恺之尤重嵇康四言诗，因为之作图，并称「手挥五弦易，目送归鸿难」。
+    sources:
+      - work: 晋书
+        part: 卷92·文苑·顾恺之传
+        kind: classic
+  - id: yin-zhongkan-xiang
+    title: 殷仲堪像
+    kind: painting
+    note: 殷仲堪有目病固辞画像，顾恺之以「明点瞳子，飞白拂上，使如轻云之蔽月」为之写照。
+    sources:
+      - work: 晋书
+        part: 卷92·文苑·顾恺之传
+        kind: classic
 ---
 
 顾恺之字长康，晋陵无锡人，父悦之任尚书左丞。他博学有才气，曾作《筝赋》，自比嵇康琴赋，认为识者会因作品高奇而看重。桓温引他为大司马参军，十分亲近；桓温去世后，顾恺之拜墓作诗，答问时把自己的哭声比作震雷、泪水比作倾河。后来他任殷仲堪参军，也深受眷顾。

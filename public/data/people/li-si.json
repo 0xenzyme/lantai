@@ -142,6 +142,31 @@
       "topicIds": [
         "qin"
       ]
+    },
+    {
+      "source": "li-si",
+      "target": "li-you-qin",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子。李由为李斯长子，出任三川守，后遭赵高诬以父子通盗。（《史记》卷八十七·李斯列传）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
+    },
+    {
+      "source": "chun-yu-yue",
+      "target": "li-si",
+      "type": "rival",
+      "directed": false,
+      "since": -213,
+      "notes": [
+        "咸阳宫之议淳于越请师古封建，李斯驳为以古非今，遂奏行焚书之令。（《史记》卷六·秦始皇本纪）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
     }
   ],
   "events": [
@@ -159,6 +184,12 @@
     },
     {
       "id": "li-si-bei-sha",
+      "roles": [
+        "person"
+      ]
+    },
+    {
+      "id": "qinhuang-kuaiji-keshi",
       "roles": [
         "person"
       ]
@@ -386,6 +417,14 @@
     {
       "text": "文信侯",
       "personId": "lv-buwei"
+    },
+    {
+      "text": "淳于越",
+      "personId": "chun-yu-yue"
+    },
+    {
+      "text": "李由",
+      "personId": "li-you-qin"
     },
     {
       "text": "赵高",

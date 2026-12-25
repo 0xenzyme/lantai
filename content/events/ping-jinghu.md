@@ -18,6 +18,13 @@ belligerents:
   - song
   - jingnan
   - hunan
+commanders:
+  - id: murong-yanzhao
+    side: song
+  - id: li-chuyun
+    side: song
+  - id: gao-jichong
+    side: jingnan
 people:
   - zhao-kuangyin
 result: 高继冲归朝，宋得荆南三州。周保权的湖南十四州随朗州克复而平。
@@ -38,6 +45,10 @@ aliases:
 sources:
   - work: 宋史
     part: 卷1
+    kind: classic
+  - work: 续资治通鉴
+    part: 卷三
+    note: 建隆四年二月高继冲归朝，三月慕容延钊、李处耘克朗州，湖南平
     kind: classic
 ---
 

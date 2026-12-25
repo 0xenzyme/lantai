@@ -127,13 +127,27 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "ba-du",
+      "target": "meng-ge",
+      "type": "kin",
+      "directed": false,
+      "since": 1248,
+      "notes": [
+        "堂兄弟。定宗崩后诸王议未决，拔都首建议推戴蒙哥即大汗位。（《元史·卷三·宪宗本纪》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [
     {
       "id": "diaoyucheng-zhizhan",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     },
     {
@@ -148,9 +162,16 @@
       ]
     },
     {
+      "id": "mengsong-zhanzheng",
+      "roles": [
+        "commander"
+      ]
+    },
+    {
       "id": "xuliewu-xi-zheng",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     }
   ],
@@ -262,6 +283,14 @@
     {
       "text": "唆鲁禾帖尼",
       "personId": "suo-lu-he-tie-ni"
+    },
+    {
+      "text": "窝阔台",
+      "personId": "wo-kuo-tai"
+    },
+    {
+      "text": "拔都",
+      "personId": "ba-du"
     },
     {
       "text": "忽必烈",

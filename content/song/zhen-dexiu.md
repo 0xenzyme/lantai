@@ -47,6 +47,11 @@ works:
       - work: 宋史
         part: 卷四百三十七·真德秀传
         kind: classic
+      - work: 宋史
+        part: 卷437·真德秀传·端平元年
+        kind: classic
+    year: 1234
+    yearAccuracy: exact
   - id: xishan-ji
     title: 西山文集
     kind: book

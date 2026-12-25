@@ -11,6 +11,8 @@ year: 429
 yearAccuracy: exact
 place: 栗水
 placeNow: 今蒙古国境内（漠北）
+placeIds:
+  - mobei
 belligerents:
   - bei
   - rouran
@@ -27,6 +29,10 @@ aliases:
 sources:
   - work: 魏书
     part: 世祖纪上
+    kind: classic
+  - work: 资治通鉴
+    part: 卷一百二十一·宋纪三
+    note: 元嘉六年五月魏太武帝渡漠袭破柔然于栗水，纥升盖可汗西走
     kind: classic
 ---
 

@@ -17,6 +17,7 @@ people:
   - zhuan-zhu
   - wu-liao
   - ji-guang
+result: 专诸刺杀吴王僚，公子光即位为吴王阖闾
 consequences:
   - boju-zhizhan
 aliases:

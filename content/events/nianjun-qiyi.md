@@ -14,6 +14,10 @@ endYear: 1868
 endYearAccuracy: exact
 polity:
   - qing
+commanders:
+  - id: zeng-guofan
+  - id: li-hongzhang
+  - id: zuo-zongtang
 people:
   - li-hongzhang
   - zeng-guofan

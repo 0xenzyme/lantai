@@ -284,6 +284,10 @@
         "shiliuguo"
       ],
       "gender": "male",
+      "activePlaces": [
+        "luoyang",
+        "taiyuan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -349,11 +353,21 @@
         "shiliuguo"
       ],
       "gender": "male",
+      "activePlaces": [
+        "taiyuan",
+        "luoyang",
+        "xiangguo",
+        "yecheng"
+      ],
       "lane": "",
       "bioLinks": [
         {
           "text": "刘渊",
           "personId": "liu-yuan"
+        },
+        {
+          "text": "张宾",
+          "personId": "zhang-bin"
         },
         {
           "text": "东海王",
@@ -377,8 +391,12 @@
           {
             "text": "洛阳",
             "kind": "place",
-            "id": "luoyang",
-            "occurrence": 4
+            "id": "luoyang"
+          },
+          {
+            "text": "襄国",
+            "kind": "place",
+            "id": "xiangguo"
           }
         ]
       },
@@ -414,7 +432,8 @@
       ],
       "gender": "male",
       "activePlaces": [
-        "changan"
+        "changan",
+        "feishui"
       ],
       "lane": "",
       "bioLinks": [
@@ -453,6 +472,11 @@
             "text": "曲沃",
             "kind": "place",
             "id": "quwo"
+          },
+          {
+            "text": "淝水",
+            "kind": "place",
+            "id": "feishui"
           }
         ]
       },
@@ -696,6 +720,10 @@
       "gender": "male",
       "lane": "",
       "bioLinks": [
+        {
+          "text": "姚弋仲",
+          "personId": "yao-yi-zhong"
+        },
         {
           "text": "姚襄",
           "personId": "yao-xiang"
@@ -1228,6 +1256,12 @@
         {
           "work": "晋书",
           "part": "卷五·帝纪第五",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷八十七·晋纪九",
+          "note": "永嘉五年四月石勒歼晋军于苦县宁平城，六月刘曜、王弥陷洛阳，迁怀帝于平阳",
           "kind": "classic"
         }
       ],

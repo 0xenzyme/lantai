@@ -342,6 +342,17 @@
       "polity": [
         "qing"
       ],
+      "commanders": [
+        {
+          "id": "wu-sangui"
+        },
+        {
+          "id": "geng-jing-zhong"
+        },
+        {
+          "id": "shang-zhi-xin"
+        }
+      ],
       "people": [
         "wu-sangui",
         "kang-xi",
@@ -533,6 +544,16 @@
         "qing",
         "riben"
       ],
+      "commanders": [
+        {
+          "id": "li-hongzhang",
+          "side": "qing"
+        },
+        {
+          "id": "deng-shichang",
+          "side": "qing"
+        }
+      ],
       "people": [
         "guang-xu"
       ],
@@ -562,7 +583,15 @@
           "note": "清军运兵船由天津大沽启航，向朝鲜牙山增兵。",
           "kind": "modern"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "李鸿章",
+            "personId": "li-hongzhang"
+          }
+        ]
+      }
     },
     {
       "id": "wuchang-qiyi",
@@ -680,6 +709,14 @@
     {
       "id": "guang-xu",
       "display": "光绪"
+    },
+    {
+      "id": "li-hongzhang",
+      "display": "李鸿章"
+    },
+    {
+      "id": "deng-shichang",
+      "display": "邓世昌"
     },
     {
       "id": "rui-cheng",
@@ -1451,7 +1488,8 @@
         "overview",
         "members",
         "timeline",
-        "events"
+        "events",
+        "works"
       ],
       "listType": "curated",
       "dynasties": [
@@ -3777,7 +3815,8 @@
         "members",
         "timeline",
         "relations",
-        "events"
+        "events",
+        "works"
       ],
       "listType": "curated",
       "dynasties": [

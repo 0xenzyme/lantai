@@ -20,6 +20,7 @@ people:
   - jiang-xiaobai
   - guan-zhong
   - ji-zheng
+result: 周襄王赐齐桓公胙肉彤弓，诸侯订立葵丘之盟，齐桓霸业达于顶点
 causes:
   - zhaoling-zhimeng
 aliases:

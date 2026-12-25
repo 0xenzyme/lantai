@@ -10,6 +10,8 @@ importance: 2
 year: 920
 yearAccuracy: exact
 yearNote: 神册五年（920）为大字颁行之年；迭剌创制小字的年份未详。
+placeIds:
+  - shangjing-liao
 polity:
   - liao
 people:

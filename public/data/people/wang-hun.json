@@ -59,6 +59,19 @@
       ]
     },
     {
+      "source": "wang-hun",
+      "target": "zhou-jun",
+      "type": "peer",
+      "directed": false,
+      "since": 280,
+      "notes": [
+        "周浚随王浑伐吴破张悌，孙皓降于浚，浑恨而与浚争功。（《晋书》卷六十一·周浚传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
       "source": "wang-chang",
       "target": "wang-hun",
       "type": "kin",
@@ -122,7 +135,15 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "周浚",
+            "personId": "zhou-jun"
+          }
+        ]
+      }
     },
     {
       "id": "death-yuankang-seven",
@@ -153,6 +174,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "周浚",
+      "personId": "zhou-jun"
+    },
     {
       "text": "王濬",
       "personId": "wang-jun"

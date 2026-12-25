@@ -31,6 +31,16 @@
     "nantang",
     "beihan"
   ],
+  "commanders": [
+    {
+      "id": "zhao-kuangyin",
+      "side": "song"
+    },
+    {
+      "id": "zhao-guangyi",
+      "side": "song"
+    }
+  ],
   "people": [
     "zhao-kuangyin",
     "zhao-guangyi"
@@ -129,6 +139,20 @@
           "jingnan",
           "hunan"
         ],
+        "commanders": [
+          {
+            "id": "murong-yanzhao",
+            "side": "song"
+          },
+          {
+            "id": "li-chuyun",
+            "side": "song"
+          },
+          {
+            "id": "gao-jichong",
+            "side": "jingnan"
+          }
+        ],
         "people": [
           "zhao-kuangyin"
         ],
@@ -165,8 +189,28 @@
             "work": "宋史",
             "part": "卷1",
             "kind": "classic"
+          },
+          {
+            "work": "续资治通鉴",
+            "part": "卷三",
+            "note": "建隆四年二月高继冲归朝，三月慕容延钊、李处耘克朗州，湖南平",
+            "kind": "classic"
           }
-        ]
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "高继冲",
+              "personId": "gao-jichong"
+            }
+          ],
+          "result": [
+            {
+              "text": "高继冲",
+              "personId": "gao-jichong"
+            }
+          ]
+        }
       }
     },
     {
@@ -208,6 +252,16 @@
         "belligerents": [
           "song",
           "houshu"
+        ],
+        "commanders": [
+          {
+            "id": "cao-bin",
+            "side": "song"
+          },
+          {
+            "id": "meng-chang",
+            "side": "houshu"
+          }
         ],
         "people": [
           "zhao-kuangyin",
@@ -315,6 +369,16 @@
         "belligerents": [
           "song",
           "nanhan"
+        ],
+        "commanders": [
+          {
+            "id": "pan-mei",
+            "side": "song"
+          },
+          {
+            "id": "liu-chang",
+            "side": "nanhan"
+          }
         ],
         "people": [
           "zhao-kuangyin",
@@ -437,6 +501,20 @@
           "song",
           "nantang"
         ],
+        "commanders": [
+          {
+            "id": "cao-bin",
+            "side": "song"
+          },
+          {
+            "id": "pan-mei",
+            "side": "song"
+          },
+          {
+            "id": "li-yu-937",
+            "side": "nantang"
+          }
+        ],
         "people": [
           "zhao-kuangyin",
           "cao-bin",
@@ -479,6 +557,12 @@
           {
             "work": "宋史",
             "part": "卷3",
+            "kind": "classic"
+          },
+          {
+            "work": "续资治通鉴",
+            "part": "卷八",
+            "note": "开宝七年曹彬、潘美伐江南，破采石、白鹭洲，次年克金陵",
             "kind": "classic"
           }
         ],
@@ -544,6 +628,24 @@
           "song",
           "beihan"
         ],
+        "commanders": [
+          {
+            "id": "zhao-guangyi",
+            "side": "song"
+          },
+          {
+            "id": "pan-mei",
+            "side": "song"
+          },
+          {
+            "id": "cao-bin",
+            "side": "song"
+          },
+          {
+            "id": "liu-jiyuan",
+            "side": "beihan"
+          }
+        ],
         "people": [
           "zhao-guangyi",
           "pan-mei",
@@ -595,7 +697,21 @@
             "part": "卷9",
             "kind": "classic"
           }
-        ]
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "刘继元",
+              "personId": "liu-jiyuan"
+            }
+          ],
+          "result": [
+            {
+              "text": "刘继元",
+              "personId": "liu-jiyuan"
+            }
+          ]
+        }
       }
     }
   ],

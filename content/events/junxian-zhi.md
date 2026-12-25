@@ -11,6 +11,8 @@ year: -221
 yearAccuracy: exact
 place: 咸阳
 placeNow: 今陕西咸阳
+placeIds:
+  - xianyang
 polity:
   - qin
 people:

@@ -45,6 +45,27 @@ sources:
   - work: 续资治通鉴
     part: 卷九十八至卷一百三十六
     kind: classic
+works:
+  - id: yushu-youwendian-mige-bang
+    title: 御书右文殿、秘阁榜
+    kind: calligraphy
+    year: 1144
+    yearAccuracy: exact
+    note: 绍兴十四年重建秘书省，宋高宗亲书右文殿、秘阁二榜赐之。
+    sources:
+      - work: 续资治通鉴
+        part: 卷126·宋纪一百二十六
+        kind: classic
+  - id: yushu-shengzhu-dexianchen-song
+    title: 御书《圣主得贤臣颂》
+    kind: calligraphy
+    year: 1167
+    yearAccuracy: approx
+    yearNote: 《宋史·卷383》系于乾道三年（1167）孝宗赐虞允文之时，高宗书写略早于赐年。
+    sources:
+      - work: 宋史
+        part: 卷383·虞允文传
+        kind: classic
 experiences:
   - id: nansong-jianli
     label: 靖康后作为康王大元帅于应天府即位，重建大宋正统

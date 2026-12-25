@@ -20,6 +20,7 @@ people:
   - wang-zi-tui
   - ji-liang
   - zheng-ligong
+result: 郑厉公与虢叔入王城诛杀王子颓并复纳周惠王，周室因勤王而进一步失地
 aliases:
   - 五大夫作乱立子颓
   - 郑厉公与虢公纳惠王

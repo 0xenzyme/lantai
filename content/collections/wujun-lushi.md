@@ -84,6 +84,7 @@ views:
   - timeline
   - relations
   - events
+  - works
 defaultView: overview
 path:
   - label: 夷陵之战：陆逊火攻破刘备连营

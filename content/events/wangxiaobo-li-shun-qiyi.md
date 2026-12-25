@@ -18,6 +18,9 @@ placeIds:
   - chengdu
 polity:
   - song
+commanders:
+  - id: wang-xiaobo
+  - id: li-shun
 people:
   - wang-xiaobo
   - li-shun

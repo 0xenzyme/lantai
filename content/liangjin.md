@@ -274,3 +274,12 @@
 | [zhou-xie](liangjin/zhou-xie.md) | 周勰 | 周勰 | full |
 | [zhang-han-jiying](liangjin/zhang-han-jiying.md) | 张翰 | 张翰 | full |
 | [zhang-ping](liangjin/zhang-ping.md) | 张凭 | 张凭 | full |
+| [zhang-bin](liangjin/zhang-bin.md) | 张宾 | 张宾 | full |
+| [yao-yi-zhong](liangjin/yao-yi-zhong.md) | 姚弋仲 | 姚弋仲 | full |
+| [qifu-chipan](liangjin/qifu-chipan.md) | 乞伏炽磐 | 乞伏炽磐 | full |
+| [duan-pi-di](liangjin/duan-pi-di.md) | 段匹磾 | 段匹磾 | full |
+| [murong-han](liangjin/murong-han.md) | 慕容翰 | 慕容翰 | full |
+| [fu-xuan](liangjin/fu-xuan.md) | 傅玄 | 傅玄 | full |
+| [zuo-si](liangjin/zuo-si.md) | 左思 | 左思 | full |
+| [zhou-jun](liangjin/zhou-jun.md) | 周浚 | 周浚 | full |
+| [ji-shao](liangjin/ji-shao.md) | 嵇绍 | 嵇绍 | full |

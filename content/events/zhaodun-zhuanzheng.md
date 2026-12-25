@@ -17,6 +17,7 @@ polity:
 people:
   - jin-linggong
   - yang-chufu
+result: 赵穿弑晋灵公而赵盾复执国政，晋国卿族专政格局进一步巩固
 aliases:
   - 赵盾始为国政
   - 晋灵公不君

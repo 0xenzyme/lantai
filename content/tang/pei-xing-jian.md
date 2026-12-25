@@ -27,6 +27,15 @@ sources:
   - work: 旧唐书
     part: 裴行俭传
     kind: classic
+works:
+  - id: caoshu-wenxuan
+    title: 草书《文选》
+    kind: calligraphy
+    note: 唐高宗以裴行俭工草书，尝以绢素百卷令其草书《文选》一部，览而称善，赐帛五百段。
+    sources:
+      - work: 旧唐书
+        part: 卷84·裴行俭传
+        kind: classic
 experiences:
   - id: pei-xingxi-duzhi
     label: 擒都支、降遮匐

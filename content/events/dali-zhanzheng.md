@@ -14,6 +14,8 @@ yearAccuracy: exact
 endYear: 1253
 endYearAccuracy: exact
 place: 大理
+placeIds:
+  - dali
 belligerents:
   - mongol
   - dali
@@ -29,6 +31,10 @@ sources:
   - work: 元史
     part: 卷三·宪宗本纪
     note: 二年秋七月命忽必烈征大理，三年十二月大理平
+    kind: classic
+  - work: 续资治通鉴
+    part: 卷一百七十四
+    note: 宝祐元年十二月忽必烈入大理，高祥遁走，大理平；参《元史》卷四《世祖本纪》
     kind: classic
 ---
 

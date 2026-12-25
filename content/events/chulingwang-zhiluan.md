@@ -16,6 +16,7 @@ polity:
 people:
   - xiong-wei
   - xiong-qiji
+result: 楚灵王众叛亲离自缢而死，弃疾自立为楚平王并放弃扩张政策
 aliases:
   - 公子比弑灵王于乾谿
   - 楚平王弃疾自立

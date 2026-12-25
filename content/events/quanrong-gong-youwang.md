@@ -18,6 +18,9 @@ placeIds:
 belligerents:
   - zhou
   - quanrong
+commanders:
+  - id: ji-gongsheng
+    side: zhou
 people:
   - ji-gongsheng
   - bao-si

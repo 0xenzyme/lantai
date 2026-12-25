@@ -10,6 +10,8 @@ year: 907
 yearAccuracy: exact
 yearNote: 通鉴系后梁开平元年钱镠进封吴越王。开平元年公历907。
 place: 杭州
+placeIds:
+  - hangzhou
 polity:
   - wuyue
 people:

@@ -142,6 +142,31 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "wo-kuo-tai",
+      "target": "zhen-hai",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1231,
+      "notes": [
+        "太宗三年辛卯八月始立中书省，以镇海为右丞相，至定宗朝仍任之。（《元史·卷二·太宗本纪、卷一百二十·镇海传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "cha-he-tai",
+      "target": "wo-kuo-tai",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "兄弟。太宗窝阔台己丑即位，察合台率皇族拜帐下定朝仪。（《元史·卷二·太宗本纪》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [
@@ -159,7 +184,14 @@
     {
       "id": "duanping-rulu",
       "roles": [
-        "person"
+        "person",
+        "commander"
+      ]
+    },
+    {
+      "id": "mengsong-zhanzheng",
+      "roles": [
+        "commander"
       ]
     },
     {
@@ -266,12 +298,20 @@
       "personId": "tie-mu-zhen"
     },
     {
+      "text": "察合台",
+      "personId": "cha-he-tai"
+    },
+    {
       "text": "耶律楚材",
       "personId": "yelv-chucai"
     },
     {
       "text": "拖雷",
       "personId": "tuo-lei"
+    },
+    {
+      "text": "蒙哥",
+      "personId": "meng-ge"
     },
     {
       "text": "孟珙",

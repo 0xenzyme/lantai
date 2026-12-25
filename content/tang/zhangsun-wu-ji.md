@@ -48,6 +48,11 @@ works:
       - work: 旧唐书
         part: 刑法志
         kind: classic
+      - work: 旧唐书
+        part: 卷4·高宗纪上·永徽四年
+        kind: classic
+    year: 653
+    yearAccuracy: exact
   - id: sui-shu
     title: 隋书
     kind: book

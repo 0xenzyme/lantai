@@ -16,6 +16,9 @@ placeNow: 今河南省宜阳县西（韩城镇一带）
 belligerents:
   - qin
   - han-guo
+commanders:
+  - id: gan-mao
+    side: qin
 people:
   - ying-dang
   - gan-mao

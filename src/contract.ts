@@ -662,7 +662,8 @@ export function validateTimelinePeopleIndex(index: TimelinePeopleIndex): string[
     else if (ids.has(record.id)) problems.push(`${tag} id 重复`);
     else ids.add(record.id);
     if (typeof record.name !== 'string' || record.name.trim() === '') problems.push(`${tag} 缺少 name`);
-    if (typeof record.display !== 'string' || record.display.trim() === '') problems.push(`${tag} 缺少 display`);
+    if (record.display !== undefined && (typeof record.display !== 'string' || record.display.trim() === ''))
+      problems.push(`${tag} display 无效`);
     if (typeof record.topicId !== 'string' || record.topicId.trim() === '') problems.push(`${tag} 缺少 topicId`);
     if (typeof record.topicTitle !== 'string' || record.topicTitle.trim() === '')
       problems.push(`${tag} 缺少 topicTitle`);
@@ -724,7 +725,8 @@ export function validateTimelineEventIndex(index: TimelineEventIndex): string[] 
     else if (ids.has(record.id)) problems.push(`${tag} id 重复`);
     else ids.add(record.id);
     if (typeof record.name !== 'string' || record.name.trim() === '') problems.push(`${tag} 缺少 name`);
-    if (typeof record.display !== 'string' || record.display.trim() === '') problems.push(`${tag} 缺少 display`);
+    if (record.display !== undefined && (typeof record.display !== 'string' || record.display.trim() === ''))
+      problems.push(`${tag} display 无效`);
     if (!Number.isInteger(record.year) || record.year === 0) problems.push(`${tag} year 无效（不能是公元 0 年）`);
     if (record.endYear !== undefined) {
       if (!Number.isInteger(record.endYear) || record.endYear === 0 || record.endYear < record.year)

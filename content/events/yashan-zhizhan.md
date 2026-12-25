@@ -12,6 +12,8 @@ year: 1279
 yearAccuracy: exact
 yearNote: 年份都是1279。元史把抵达和赴海系于至元十六年正月甲戌。宋史写正月抵达、二月陆秀夫负帝赴海。
 place: 崖山
+placeIds:
+  - yashan
 belligerents:
   - yuan
   - song

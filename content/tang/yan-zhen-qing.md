@@ -54,6 +54,14 @@ works:
       - work: 清史稿
         part: 卷490·觉罗豫立传
         kind: classic
+  - id: huzhou-shizhu-ji
+    title: 湖州石柱记
+    kind: calligraphy
+    note: 颜真卿刺湖州时所书《石柱记》，历代金石家推重，清郑元庆为之笺释。
+    sources:
+      - work: 清史稿
+        part: 卷484·文苑一·郑元庆
+        kind: classic
 experiences:
   - id: anlu-pingyuan
     label: 平原独守拒贼

@@ -10,6 +10,8 @@ year: 221
 yearAccuracy: exact
 place: 成都
 placeNow: 今四川成都
+placeIds:
+  - chengdu
 polity:
   - shu
 people:

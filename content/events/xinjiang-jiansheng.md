@@ -9,6 +9,8 @@ importance: 3
 year: 1884
 yearAccuracy: disputed
 yearNote: 德宗本纪光绪十年新疆改建行省。地理志作光绪九年建行省。
+placeIds:
+  - beijing
 polity:
   - qing
 people:

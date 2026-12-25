@@ -10,6 +10,8 @@ year: 978
 yearAccuracy: exact
 yearNote: 太平兴国三年五月乙酉钱俶献两浙。五月在978年。
 place: 杭州
+placeIds:
+  - hangzhou
 polity:
   - song
 people:

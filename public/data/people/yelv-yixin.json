@@ -83,6 +83,32 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "yelv-mengjian",
+      "target": "yelv-yixin",
+      "type": "rival",
+      "directed": false,
+      "since": 1076,
+      "notes": [
+        "大康二年表贺乙辛出守，乙辛复柄后遭贬逐，闻太子被害作《放怀诗》痛之（《辽史》卷104）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "xiao-wuna",
+      "target": "yelv-yixin",
+      "type": "rival",
+      "directed": false,
+      "since": 1079,
+      "notes": [
+        "谏阻乙辛立淳之议并护皇孙从猎，揭破乙辛奸谋（《辽史》卷98、110）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [],
@@ -210,6 +236,10 @@
     {
       "text": "宣懿皇后",
       "personId": "xiao-guanyin"
+    },
+    {
+      "text": "萧兀纳",
+      "personId": "xiao-wuna"
     }
   ],
   "proseLinks": {

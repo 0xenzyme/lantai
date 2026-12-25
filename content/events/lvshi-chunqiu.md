@@ -16,6 +16,7 @@ polity:
   - qin
 people:
   - lv-buwei
+result: 吕不韦主持门客编成《吕氏春秋》并布于咸阳市门，集先秦杂家思想大成
 aliases:
   - 吕览
   - 一字千金

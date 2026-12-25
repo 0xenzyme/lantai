@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 1927年4月12日上海清党，4月18日南京国民政府成立，7月15日武汉分共，第一次国共合作破裂。
 place: 上海
 placeNow: 今上海
+placeIds:
+  - shanghai
 polity:
   - minguo
 result: 上海清党，南京国民政府成立

@@ -341,6 +341,12 @@
           "qin",
           "han-guo"
         ],
+        "commanders": [
+          {
+            "id": "neishi-teng",
+            "side": "qin"
+          }
+        ],
         "people": [
           "ying-zheng"
         ],
@@ -382,7 +388,21 @@
             "part": "卷六",
             "kind": "classic"
           }
-        ]
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "内史腾",
+              "personId": "neishi-teng"
+            }
+          ],
+          "result": [
+            {
+              "text": "内史腾",
+              "personId": "neishi-teng"
+            }
+          ]
+        }
       }
     },
     {
@@ -543,6 +563,7 @@
           "taizi-dan",
           "ying-zheng"
         ],
+        "result": "荆轲行刺失败被杀，直接触发秦国大举攻燕",
         "partOf": [
           {
             "id": "qin-mie-liuguo",
@@ -747,6 +768,12 @@
           "qin",
           "wei-zhanguo"
         ],
+        "commanders": [
+          {
+            "id": "wang-ben",
+            "side": "qin"
+          }
+        ],
         "people": [
           "ying-zheng"
         ],
@@ -788,7 +815,21 @@
             "part": "卷七",
             "kind": "classic"
           }
-        ]
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "王贲",
+              "personId": "wang-ben"
+            }
+          ],
+          "result": [
+            {
+              "text": "王贲",
+              "personId": "wang-ben"
+            }
+          ]
+        }
       }
     },
     {
@@ -941,6 +982,16 @@
           "qin",
           "yan"
         ],
+        "commanders": [
+          {
+            "id": "wang-ben",
+            "side": "qin"
+          },
+          {
+            "id": "wang-jian",
+            "side": "qin"
+          }
+        ],
         "people": [
           "ying-zheng"
         ],
@@ -985,7 +1036,25 @@
             "part": "卷七",
             "kind": "classic"
           }
-        ]
+        ],
+        "proseLinks": {
+          "desc": [
+            {
+              "text": "王贲",
+              "personId": "wang-ben"
+            },
+            {
+              "text": "王翦",
+              "personId": "wang-jian"
+            }
+          ],
+          "result": [
+            {
+              "text": "王贲",
+              "personId": "wang-ben"
+            }
+          ]
+        }
       }
     },
     {
@@ -1026,6 +1095,7 @@
         "people": [
           "ying-zheng"
         ],
+        "result": "秦灭六国建立统一帝国，推行郡县制与车同轨、书同文",
         "partOf": [
           {
             "id": "qin-mie-liuguo",
@@ -1084,6 +1154,13 @@
             {
               "text": "秦王政",
               "personId": "ying-zheng"
+            }
+          ],
+          "result": [
+            {
+              "text": "郡县制",
+              "kind": "concept",
+              "id": "junxian-zhi"
             }
           ]
         }

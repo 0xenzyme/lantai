@@ -441,7 +441,11 @@
       "activePlaces": [
         "changan",
         "nanjing",
-        "jiangling"
+        "jiangling",
+        "zhongtianzhu",
+        "shiziguo",
+        "qingzhou",
+        "laoshan"
       ],
       "lane": "",
       "proseLinks": {
@@ -457,6 +461,11 @@
             "id": "shiziguo"
           },
           {
+            "text": "青州",
+            "kind": "place",
+            "id": "qingzhou"
+          },
+          {
             "text": "牢山",
             "kind": "place",
             "id": "laoshan"
@@ -466,12 +475,6 @@
             "kind": "place",
             "id": "changan",
             "occurrence": 1
-          },
-          {
-            "text": "青州",
-            "kind": "place",
-            "id": "qingzhou",
-            "occurrence": 2
           },
           {
             "text": "金陵",

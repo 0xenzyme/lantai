@@ -116,6 +116,19 @@
       "topicIds": [
         "qin"
       ]
+    },
+    {
+      "source": "chen-sheng",
+      "target": "ren-xiao",
+      "type": "rival",
+      "directed": false,
+      "since": -208,
+      "notes": [
+        "闻陈胜等起兵虎争天下，恐盗兵南侵，病革召赵佗嘱绝新道自守。（《史记》卷一百一十三·南越列传）"
+      ],
+      "topicIds": [
+        "qin"
+      ]
     }
   ],
   "events": [
@@ -126,7 +139,8 @@
         "yearAccuracy": "exact"
       },
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     }
   ],

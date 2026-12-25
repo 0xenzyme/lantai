@@ -13,7 +13,7 @@
   ],
   "summary": "朔方军重镇与安史之乱唐肃宗即位兴复之地，扼黄河河套西缘。",
   "eventCount": 4,
-  "personCount": 28,
+  "personCount": 30,
   "dynasties": [
     "tang",
     "liao",
@@ -71,6 +71,20 @@
       ],
       "polity": [
         "tang"
+      ],
+      "commanders": [
+        {
+          "id": "an-lu-shan"
+        },
+        {
+          "id": "shi-si-ming"
+        },
+        {
+          "id": "guo-zi-yi"
+        },
+        {
+          "id": "li-guang-bi"
+        }
       ],
       "people": [
         "an-lu-shan",
@@ -191,6 +205,16 @@
         "song",
         "xixia"
       ],
+      "commanders": [
+        {
+          "id": "zhao-xu",
+          "side": "song"
+        },
+        {
+          "id": "shen-kuo",
+          "side": "song"
+        }
+      ],
       "people": [
         "zhao-xu",
         "shen-kuo"
@@ -261,6 +285,7 @@
         "ren-dejing",
         "wanyan-yong"
       ],
+      "result": "夏仁宗拒绝割让分国并诛杀权相任得敬，保全了西夏政权统一",
       "dynasties": [
         "song",
         "xixia",
@@ -307,6 +332,21 @@
             "text": "金朝",
             "kind": "era",
             "id": "jin-chao"
+          }
+        ],
+        "result": [
+          {
+            "text": "夏仁宗",
+            "personId": "li-renxiao"
+          },
+          {
+            "text": "任得敬",
+            "personId": "ren-dejing"
+          },
+          {
+            "text": "西夏",
+            "kind": "era",
+            "id": "xixia"
           }
         ]
       }
@@ -365,6 +405,12 @@
           "work": "元史",
           "part": "卷一·太祖本纪",
           "note": "二十一年自将伐夏，二十二年六月李晛降，七月己丑崩于萨里川",
+          "kind": "classic"
+        },
+        {
+          "work": "续资治通鉴",
+          "part": "卷一百六十四",
+          "note": "宝庆三年六月蒙古尽克夏城邑，夏国主睍力屈出降；七月己丑蒙古主殂于萨里川",
           "kind": "classic"
         }
       ],
@@ -1292,6 +1338,48 @@
     },
     {
       "person": {
+        "id": "yeli-wangrong",
+        "name": "野利旺荣",
+        "display": "野利旺荣",
+        "birthAccuracy": "unknown",
+        "death": 1046,
+        "deathAccuracy": "approx",
+        "birthNote": "《宋史》与《续资治通鉴》未载生年及享年。",
+        "deathNote": "《续资治通鉴》卷50记庞籍疏言「元昊既称臣后二年，旺荣谋杀元昊，事觉被诛」；庆历四年（1044）元昊称臣，据此推约在1046年前后。",
+        "title": "主持庆历宋夏议和通书的元昊亲信大将",
+        "bio": "野利旺荣是李元昊称帝前后的核心重臣，也是宪成皇后野利氏之兄，总握灵州、夏州重兵。好水川之战后，夏军虽屡胜而国中财力困乏，庆历元年（1041）知延州范仲淹致书元昊陈说祸福，元昊即令亲信野利旺荣复书。\n\n旺荣既掌夏廷对宋军政，宋边臣庞籍、种世衡乃以策招诱离间：庞籍令刘拯致书许以西平茅土，种世衡又遣僧王嵩持枣与画龟蜡丸相遗。旺荣不为所动，笑曰「种使君亦长矣，何为此儿戏耶」，将王嵩囚于地窖岁余；待定川之战后夏境益困，始出王嵩并遣教练使李文贵至青涧城与庞籍往复议和。宋廷初欲在复书中称旺荣为太尉，庞籍虑其僭上，改从西夏官名「宁令」相称，最终促成庆历四年（1044）元昊上誓表称臣。\n\n据《续资治通鉴》卷50所引庞籍奏疏，元昊称臣后其妹野利皇后被黜，旺荣兄弟由此怨望；约庆历六年（1046）旺荣谋杀元昊事发被诛。",
+        "tags": [
+          "西夏",
+          "庆历和议",
+          "反间计"
+        ],
+        "categories": [
+          "general",
+          "royal-kin",
+          "diplomat"
+        ],
+        "primary": "general",
+        "polity": [
+          "xixia"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xingqing",
+          "lingwu"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "liang-taihou",
         "name": "梁太后",
         "display": "梁太后",
@@ -1673,6 +1761,50 @@
       ],
       "sampleNote": "自将伐夏，崩于萨里川",
       "sampleYear": 1226
+    },
+    {
+      "person": {
+        "id": "liang-yimai",
+        "name": "梁乙埋",
+        "display": "梁乙埋",
+        "birthAccuracy": "unknown",
+        "deathAccuracy": "unknown",
+        "birthNote": "《宋史》卷332、486及《续资治通鉴》均未载其生年及享年。",
+        "deathNote": "《宋史》卷332《赵禼传》记「禼乃纵间，国中疑而杀之」，未系具体年份。",
+        "title": "元丰、元祐年间统兵抗宋的西夏「国母弟梁大王」",
+        "bio": "梁乙埋是夏毅宗梁太后（恭肃章宪皇后）之弟。梁太后在秉常朝摄政近二十年间，梁氏外戚把持军政大权，乙埋号称「统军国母弟梁大王」，直接统领西夏主力抵御宋军。\n\n元丰四年（1081），宋廷趁梁太后囚禁秉常之机五路大举伐夏。泾原总管刘昌祚率五万众出庆州，分兵渡葫芦河夺取磨脐隘，与梁乙埋所统夏军两三万人大战，自午至申，夏军败退。随后梁太后采纳坚壁清野之策，于灵州决黄河灌宋营、次年又大破宋军于永乐城。\n\n梁太后于元丰八年（1085）去世后，梁乙埋在元祐初仍数度扰边。延安帅赵禼先是出奇兵捣袭洪州重创夏军，继而遣间使以善意问候并赠战袍锦彩，梁乙埋遂不再窥塞，夏国朝中由此生疑而将其诛杀。",
+        "tags": [
+          "西夏",
+          "外戚",
+          "五路伐夏"
+        ],
+        "categories": [
+          "general",
+          "consort-kin",
+          "regent"
+        ],
+        "primary": "general",
+        "polity": [
+          "xixia"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xingqing",
+          "lingwu"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "liao",
+        "song",
+        "xixia"
+      ],
+      "aliases": [
+        "梁大王"
+      ],
+      "roles": [
+        "active"
+      ]
     }
   ],
   "collections": [

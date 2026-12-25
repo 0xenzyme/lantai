@@ -13,6 +13,7 @@ polity:
   - wei
 people:
   - liu-hui
+result: 刘徽完成《九章算术注》，以严密论证奠定中国古代算学理论高峰
 sources:
   - work: 晋书
     part: 卷十六·律历志

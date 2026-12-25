@@ -17,6 +17,11 @@ placeIds:
 belligerents:
   - qin
   - yan
+commanders:
+  - id: wang-ben
+    side: qin
+  - id: wang-jian
+    side: qin
 people:
   - ying-zheng
 result: 王贲破辽东虏燕王喜，并代王嘉，燕赵余烬俱灭

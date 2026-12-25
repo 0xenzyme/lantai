@@ -69,6 +69,9 @@ works:
       - work: 汉书
         part: 卷036·楚元王传
         kind: classic
+    year: -26
+    yearAccuracy: approx
+    yearNote: 《汉书·卷36》载成帝河平中诏刘向领校秘书，乃集合灾异奏《洪范五行传论》。
 experiences:
   - id: xian-fusong
     label: 以通达能属文，献赋颂数十篇

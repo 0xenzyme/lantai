@@ -70,6 +70,11 @@ works:
       - work: 资治通鉴
         part: 卷七十七
         kind: classic
+      - work: 资治通鉴
+        part: 卷77·魏纪九·甘露二年
+        kind: classic
+    year: 257
+    yearAccuracy: exact
   - id: fa-xun
     title: 法训
     kind: book

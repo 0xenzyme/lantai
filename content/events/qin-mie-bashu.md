@@ -13,10 +13,15 @@ yearAccuracy: exact
 yearNote: 《史记·秦本纪》惠文王更元九年，司马错伐蜀，灭之，封公子通于蜀；华阳国志同其事。更元九年即公元前316年。
 place: 蜀
 placeNow: 今四川成都一带
+placeIds:
+  - chengdu
 belligerents:
   - qin
   - shu-guo
   - ba-guo
+commanders:
+  - id: sima-cuo
+    side: qin
 people:
   - ying-si
   - sima-cuo

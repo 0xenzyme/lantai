@@ -39,6 +39,11 @@ works:
       - work: 南齐书
         part: 文学传
         kind: classic
+      - work: 宋书
+        part: 卷13·律历志下·大明六年
+        kind: classic
+    year: 462
+    yearAccuracy: exact
   - id: zu-chongzhi-zhuishu
     title: 缀术
     kind: book

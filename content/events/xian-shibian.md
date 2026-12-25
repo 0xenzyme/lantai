@@ -11,6 +11,8 @@ yearAccuracy: exact
 yearNote: 1936年12月12日张学良、杨虎城在西安扣留蒋介石，12月25日事变和平解决。
 place: 西安
 placeNow: 今陕西西安
+placeIds:
+  - changan
 polity:
   - minguo
 result: 事变和平解决，第二次国共合作形成

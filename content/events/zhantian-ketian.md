@@ -9,6 +9,8 @@ importance: 2
 year: 280
 yearAccuracy: approx
 yearNote: 《晋书·食货志》系于平吴之后，未载颁令之年；以太康元年（280）平吴约记。
+placeIds:
+  - luoyang
 polity:
   - jin
 people:

@@ -17,6 +17,11 @@ placeIds:
 belligerents:
   - song
   - jin-chao
+commanders:
+  - id: liu-qi-1098
+    side: song
+  - id: wanyan-zongbi
+    side: jin-chao
 people:
   - liu-qi-1098
   - wanyan-zongbi

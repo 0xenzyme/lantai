@@ -267,6 +267,67 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "tie-mu-zhen",
+      "target": "bo-er-shu",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 1206,
+      "notes": [
+        "太祖称博尔术与木华黎为「车之有辕，身之有臂」，丙寅即位首命为右万户，世领第二怯薛。（《元史·卷一百一十九·博尔朮传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "tie-mu-zhen",
+      "target": "bo-er-hu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "事太祖为第一千户，列四杰，领第一怯薛宿卫，后殁于敌。（《元史·卷九十九·兵志、卷一百一十九·博尔忽传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "shu-chi",
+      "target": "tie-mu-zhen",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子。术赤为太祖长子，随征金与西域，分封西北。（《元史·卷一百一十七·朮赤传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "cha-he-tai",
+      "target": "tie-mu-zhen",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "父子。察合台为太祖次子，从征金与西域，出镇西域。（《元史·卷一·太祖本纪、卷一百七·宗室世系表》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "tie-mu-zhen",
+      "target": "zhe-bie",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "泰赤乌部降附太祖，累任前锋破乃蛮、取居庸、平西辽与西征。（《元史·卷一·太祖本纪、卷一百二十·曷思麦里传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [
@@ -290,13 +351,15 @@
     {
       "id": "menggu-mie-xia",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     },
     {
       "id": "menggu-mie-xiliao",
       "roles": [
-        "person"
+        "person",
+        "commander"
       ]
     },
     {

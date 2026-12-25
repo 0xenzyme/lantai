@@ -14,6 +14,8 @@ yearAccuracy: exact
 yearNote: 《春秋·莊公十年》「秋，九月，荊敗蔡師於莘……以蔡侯獻舞歸」；《左傳》明言统帅为楚文王；莊公十年＝前684（与《楚世家》文王六年伐蔡相合）。
 place: 莘（蔡地）
 placeNow: 今河南汝南境（据杜注「莘，蔡地」推定；一说固始、潢川一带，无权威定点）
+placeIds:
+  - caizhou
 belligerents:
   - chu
   - cai
