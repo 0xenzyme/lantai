@@ -16,6 +16,15 @@ deathNote: 《左传》鲁襄公十四年（前559）记子囊伐吴归而卒，
 activePlaces:
   - jiangling
 title: 楚令尹，遗言城郢
+bioLinks:
+  - text: 鲁襄公
+    personId: lu-xianggong
+  - text: 子耳
+    personId: zi-er
+  - text: 楚共王
+    personId: xiong-shen
+  - text: 子庚
+    personId: zi-geng
 sources:
   - work: 春秋左傳正義
     part: 成公十五年

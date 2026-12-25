@@ -15,6 +15,11 @@ birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「十七
 death: 440
 deathAccuracy: exact
 title: 宋文帝顾命重臣，与刘湛争权
+bioLinks:
+  - text: 王谧
+    personId: wang-mi-zhiyuan
+  - text: 王昙首
+    personId: wang-tanshou
 sources:
   - work: 宋书
     part: 卷063·殷景仁

@@ -21,6 +21,13 @@ aliases:
   - 陈昌
   - 陈敬业
   - 衡阳献王
+bioLinks:
+  - text: 侯景
+    personId: hou-jing
+  - text: 王琳
+    personId: wang-lin
+  - text: 豫章文献王
+    personId: xiao-yi-yuzhang
 sources:
   - work: 陈书
     part: 衡阳献王昌传

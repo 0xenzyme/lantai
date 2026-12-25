@@ -15,6 +15,13 @@ activePlaces:
   - xiangyang
   - guilin
 title: 赵方之子，襄阳失守
+bioLinks:
+  - text: 赵葵
+    personId: zhao-kui
+  - text: 李全
+    personId: li-quan
+  - text: 史弥远
+    personId: shi-miyuan
 sources:
   - work: 宋史
     part: 卷417

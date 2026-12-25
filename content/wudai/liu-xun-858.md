@@ -20,6 +20,13 @@ tags:
   - 后梁
 aliases:
   - 刘鄩
+bioLinks:
+  - text: 朱全忠
+    personId: zhu-wen
+  - text: 后唐庄宗
+    personId: li-cunxu
+  - text: 符存审
+    personId: fu-cunshen
 sources:
   - work: 旧五代史
     part: 卷23·梁书·刘鄩传

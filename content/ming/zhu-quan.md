@@ -22,6 +22,13 @@ tags:
   - 明
 aliases:
   - 臞仙
+bioLinks:
+  - text: 明太祖
+    personId: zhu-yuanzhang
+  - text: 成祖
+    personId: zhu-di
+  - text: 仁宗
+    personId: zhu-gaochi
 sources:
   - work: 明史
     part: 卷117·列传第五·太祖诸子二·宁献王权

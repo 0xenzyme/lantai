@@ -14,6 +14,9 @@ death: 724
 deathAccuracy: approx
 deathNote: 开元十二年（724）七月废为庶人，「其年十月，庶人卒」。 — raw/唐/舊唐書/卷51.md:97
 title: 玄宗废后，坐符厌废
+bioLinks:
+  - text: 武则天
+    personId: wu-zetian
 sources:
   - work: 旧唐书
     part: 卷51·后妃上

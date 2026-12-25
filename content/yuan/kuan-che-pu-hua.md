@@ -14,6 +14,17 @@ deathAccuracy: unknown
 activePlaces:
   - jiangxia
 title: 威顺王，镇武昌
+bioLinks:
+  - text: 脱脱
+    personId: tuo-tuo
+  - text: 徐寿辉
+    personId: xu-shouhui
+  - text: 帖木儿不花
+    personId: tie-mu-er-bu-hua
+  - text: 李思齐
+    personId: li-siqi-1369
+  - text: 孛罗帖木儿
+    personId: bo-luo-tie-mu-er
 sources:
   - work: 元史
     part: 诸王表

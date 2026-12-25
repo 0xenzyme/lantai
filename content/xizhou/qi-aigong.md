@@ -19,6 +19,11 @@ tags:
   - 齐
 aliases:
   - 不辰
+bioLinks:
+  - text: 纪侯
+    personId: ji-hou
+  - text: 谯周
+    personId: qiao-zhou
 sources:
   - work: 史记
     part: 齐太公世家

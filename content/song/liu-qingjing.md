@@ -14,6 +14,13 @@ death: 1102
 deathAccuracy: approx
 deathNote: 卒年無明載；本傳作其為左右所逼「即簾鉤自縊而崩，年三十五」（raw/宋/宋史/卷243.md:81），事在徽宗立後尊為太后之次年，約當崇寧元年（1102），作 approx。
 title: 哲宗昭怀皇后，自缢而崩
+bioLinks:
+  - text: 哲宗
+    personId: zhao-xu-zhe
+  - text: 仁宗
+    personId: zhao-zhen
+  - text: 徽宗
+    personId: zhao-ji
 sources:
   - work: 宋史
     part: 后妃下

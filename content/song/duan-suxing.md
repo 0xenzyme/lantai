@@ -16,6 +16,9 @@ title: 大理国王，为国人所废
 tags:
   - 云南
   - 大理
+bioLinks:
+  - text: 宋仁宗
+    personId: zhao-zhen
 sources:
   - work: 南诏野史
     part: 大理国

@@ -25,6 +25,11 @@ tags:
 aliases:
   - 贡禹
   - 贡少翁
+bioLinks:
+  - text: 元帝
+    personId: liu-shi
+  - text: 武帝
+    personId: liu-che
 sources:
   - work: 汉书
     part: 卷072·王贡两龚鲍传

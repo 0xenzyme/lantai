@@ -14,6 +14,9 @@ birthAccuracy: exact
 death: 1208
 deathAccuracy: exact
 title: 金章宗，明昌承安之治
+bioLinks:
+  - text: 金世宗
+    personId: wanyan-yong
 sources:
   - work: 金史
     part: 卷9

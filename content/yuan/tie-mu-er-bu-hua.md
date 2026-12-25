@@ -15,6 +15,13 @@ birthNote: 生年为约数（上推），非精确生年。依据「二十八年
 death: 1368
 deathAccuracy: exact
 title: 镇南王后，让国监国
+bioLinks:
+  - text: 宽彻普化
+    personId: kuan-che-pu-hua
+  - text: 脱脱
+    personId: tuo-tuo
+  - text: 孛罗帖木儿
+    personId: bo-luo-tie-mu-er
 sources:
   - work: 元史
     part: 宗室传

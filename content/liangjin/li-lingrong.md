@@ -20,6 +20,13 @@ aliases:
   - 李陵容
   - 文李太后
   - 孝武文李太后
+bioLinks:
+  - text: 简文帝
+    personId: sima-yu
+  - text: 孝武帝
+    personId: sima-yao
+  - text: 安帝
+    personId: sima-dezong
 sources:
   - work: 晋书
     part: 后妃传·孝武文李太后

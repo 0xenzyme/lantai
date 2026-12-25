@@ -22,6 +22,15 @@ activePlaces:
 title: 顺帝朝丞相，修三史
 tags:
   - 元
+bioLinks:
+  - text: 伯颜
+    personId: bo-yan-quanchen
+  - text: 贾鲁
+    personId: jia-lu
+  - text: 张士诚
+    personId: zhang-shicheng
+  - text: 哈麻
+    personId: ha-ma
 sources:
   - work: 元史
     part: 脱脱传

@@ -18,6 +18,15 @@ title: 大理国王，蒙古南侵首当其冲
 tags:
   - 云南
   - 大理
+bioLinks:
+  - text: 元太祖
+    personId: tie-mu-zhen
+  - text: 余玠
+    personId: yu-jie
+  - text: 窝阔台
+    personId: wo-kuo-tai
+  - text: 段智兴
+    personId: duan-zhixing
 sources:
   - work: 南诏野史
     part: 大理国

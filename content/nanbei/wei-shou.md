@@ -26,6 +26,11 @@ aliases:
   - 魏收
   - 魏伯起
   - 魏佛助
+bioLinks:
+  - text: 侯景
+    personId: hou-jing
+  - text: 杨愔
+    personId: yang-yin
 sources:
   - work: 北史
     part: 魏收传

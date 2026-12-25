@@ -13,6 +13,15 @@ birthAccuracy: unknown
 death: 561
 deathAccuracy: exact
 title: 西魏重臣，频牧数州号为清简
+bioLinks:
+  - text: 元颢
+    personId: yuan-hao
+  - text: 陈庆之
+    personId: chen-qingzhi
+  - text: 尔朱兆
+    personId: erzhu-zhao
+  - text: 达奚武
+    personId: da-xiwu
 sources:
   - work: 周书
     part: 卷022·杨宽传

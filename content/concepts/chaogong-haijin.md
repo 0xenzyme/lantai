@@ -17,6 +17,9 @@ proponents:
     role: 土鲁番据哈密后却其贡使、闭嘉峪关，以贡道作为交涉手段
   - id: anda-han
     role: 隆庆时受封顺义王，北边封贡使军事冲突转为可维持的互市关系
+opponents:
+  - id: xia-yan
+    role: 嘉靖朝上言倭患起于市舶，朝廷遂罢市舶司并收紧海禁
 evolution:
   - era: 明初
     label: 朝贡凭据与民间海禁并行

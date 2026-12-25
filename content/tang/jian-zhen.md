@@ -25,6 +25,9 @@ tags:
 aliases:
   - 鉴真
   - 过海大师
+bioLinks:
+  - text: 唐代宗
+    personId: li-yu
 sources:
   - work: 宋高僧传
     part: 唐扬州大云寺鉴真传

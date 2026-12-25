@@ -21,6 +21,9 @@ aliases:
   - 萧宏
   - 萧宣达
   - 靖惠王
+bioLinks:
+  - text: 侯景
+    personId: hou-jing
 sources:
   - work: 梁书
     part: 临川王宏传

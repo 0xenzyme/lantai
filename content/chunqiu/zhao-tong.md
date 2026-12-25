@@ -14,6 +14,19 @@ death: -583
 deathAccuracy: exact
 deathNote: 《春秋》鲁成公八年与《左传》同年传文均记晋杀赵同、赵括；《史记·晋世家》景公十七年亦记诛二人，换算前583年。
 title: 晋大夫，原同
+bioLinks:
+  - text: 赵衰
+    personId: zhao-shuai
+  - text: 赵括
+    personId: zhao-kuo-jin
+  - text: 赵婴齐
+    personId: zhao-yingqi
+  - text: 鲁成公
+    personId: lu-chenggong
+  - text: 栾书
+    personId: luan-shu
+  - text: 荀首
+    personId: xun-shou
 sources:
   - work: 春秋左傳正義
     part: 成公四年

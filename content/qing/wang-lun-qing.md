@@ -15,6 +15,9 @@ death: 1774
 deathAccuracy: exact
 deathNote: 《清史稿·高宗本纪》乾隆三十九年记临清平、王伦自焚而死。
 title: 清水教首，起事临清
+bioLinks:
+  - text: 高宗
+    personId: qian-long
 sources:
   - work: 清史稿
     part: 卷358·乌大经传

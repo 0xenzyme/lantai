@@ -21,6 +21,11 @@ tags:
 aliases:
   - 长孙皇后
   - 文德皇后
+bioLinks:
+  - text: 隐太子
+    personId: li-jian-cheng
+  - text: 房玄龄
+    personId: fang-xuan-ling
 sources:
   - work: 旧唐书
     part: 卷51·后妃传上

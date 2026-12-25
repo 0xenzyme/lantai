@@ -22,6 +22,15 @@ tags:
 aliases:
   - 沮渠牧犍
   - 河西王
+bioLinks:
+  - text: 吴提
+    personId: wu-ti
+  - text: 李顺
+    personId: li-shun-beiwei
+  - text: 崔浩
+    personId: cui-hao
+  - text: 奚斤
+    personId: xi-jin
 sources:
   - work: 魏书
     part: 沮渠蒙逊传

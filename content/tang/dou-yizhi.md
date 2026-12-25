@@ -20,6 +20,9 @@ tags:
   - 唐
 aliases:
   - 窦易直
+bioLinks:
+  - text: 郑余庆
+    personId: zheng-yu-qing
 sources:
   - work: 旧唐书
     part: 窦易直传

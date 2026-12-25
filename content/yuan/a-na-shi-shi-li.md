@@ -16,6 +16,9 @@ deathNote: 至治二年崩。
 title: 仁宗皇后，英宗之母
 tags:
   - 元
+bioLinks:
+  - text: 铁失
+    personId: tie-shi
 sources:
   - work: 元史
     part: 卷114·后妃一

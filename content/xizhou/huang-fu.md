@@ -16,6 +16,11 @@ activePlaces:
 title: 幽王时卿士
 aliases:
   - 皇父
+bioLinks:
+  - text: 仲允
+    personId: zhong-yun
+  - text: 程伯休父
+    personId: cheng-bo-xiufu
 sources:
   - work: 詩經
     part: 小雅·十月之交

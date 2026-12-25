@@ -14,6 +14,9 @@ death: 1127
 deathAccuracy: approx
 deathNote: 《宋史》卷024建炎元年九月记命马伸持诏赐死；卷475本传记赐死潭州，未载实际执行日，故保留1127并将精度降为约。
 title: 伪楚皇帝，赐死潭州
+bioLinks:
+  - text: 李纲
+    personId: li-gang
 sources:
   - work: 宋史
     part: 卷475

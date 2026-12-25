@@ -23,6 +23,11 @@ aliases:
   - 司马遹
   - 愍怀太子
   - 司马熙祖
+bioLinks:
+  - text: 惠帝
+    personId: sima-zhong
+  - text: 武帝
+    personId: sima-yan
 sources:
   - work: 晋书
     part: 愍怀太子传

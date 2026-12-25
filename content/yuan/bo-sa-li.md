@@ -14,6 +14,11 @@ deathAccuracy: unknown
 title: 顺帝太师右丞相
 tags:
   - 元
+bioLinks:
+  - text: 搠思监
+    personId: shuo-si-jian
+  - text: 扩廓帖木儿
+    personId: kuokuo-tiemuer-1375
 sources:
   - work: 元史
     part: 卷035·文宗本纪四；卷044·顺帝本纪七

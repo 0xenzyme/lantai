@@ -22,6 +22,9 @@ tags:
 aliases:
   - 出子
   - 出公
+bioLinks:
+  - text: 周安王
+    personId: zhou-anwang
 sources:
   - work: 史記
     part: 秦本紀

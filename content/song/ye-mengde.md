@@ -17,6 +17,15 @@ deathAccuracy: exact
 activePlaces:
   - nanjing
 title: 建康留守叶少蕴
+bioLinks:
+  - text: 蔡京
+    personId: cai-jing
+  - text: 童贯
+    personId: tong-guan
+  - text: 朱胜非
+    personId: zhu-shengfei
+  - text: 张俊
+    personId: zhang-jun-1086
 sources:
   - work: 宋史
     part: 文苑七

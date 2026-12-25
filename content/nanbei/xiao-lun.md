@@ -24,6 +24,13 @@ aliases:
   - 萧纶
   - 邵陵王
   - 邵陵携王
+bioLinks:
+  - text: 侯景
+    personId: hou-jing
+  - text: 王僧辩
+    personId: wang-sengbian
+  - text: 杨忠
+    personId: yang-zhong
 sources:
   - work: 梁书
     part: 邵陵王纶传

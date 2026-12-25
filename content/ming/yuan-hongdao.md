@@ -16,6 +16,11 @@ activePlaces:
   - suzhou
   - beijing
 title: 公安派首领，倡性灵之说
+bioLinks:
+  - text: 白居易
+    personId: bai-ju-yi
+  - text: 苏轼
+    personId: su-shi
 sources:
   - work: 瓶花齋集
     part: 卷五·满井游记

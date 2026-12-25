@@ -22,6 +22,11 @@ tags:
   - 东汉
 aliases:
   - 桓春卿
+bioLinks:
+  - text: 王莽
+    personId: wang-mang
+  - text: 显宗
+    personId: liu-zhuang
 sources:
   - work: 后汉书
     part: 卷37·桓荣丁鸿列传

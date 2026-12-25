@@ -19,6 +19,9 @@ activePlaces:
   - poyanghu
   - nanjing
 title: 殷帝，据建州称帝
+bioLinks:
+  - text: 王审知
+    personId: wang-shenzhi
 sources:
   - work: 资治通鉴
     part: 卷283·后晋纪四

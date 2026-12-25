@@ -23,6 +23,13 @@ aliases:
   - 冯跋
   - 冯文起
   - 燕文成帝
+bioLinks:
+  - text: 慕容永
+    personId: murong-yong
+  - text: 慕容熙
+    personId: murong-xi
+  - text: 刘义隆
+    personId: liu-yilong
 sources:
   - work: 魏书
     part: 海夷冯跋传

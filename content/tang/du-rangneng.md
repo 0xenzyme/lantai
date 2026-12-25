@@ -18,6 +18,19 @@ tags:
   - 宰相
 aliases:
   - 杜让能
+bioLinks:
+  - text: 萧遘
+    personId: xiao-gou
+  - text: 黄巢
+    personId: huang-chao
+  - text: 王重荣
+    personId: wang-zhongrong
+  - text: 李茂贞
+    personId: li-maozhen
+  - text: 徐彦若
+    personId: xu-yanruo
+  - text: 崔昭纬
+    personId: cui-zhaowei
 sources:
   - work: 旧唐书
     part: 卷177·列传第一百二十七 杜审权

@@ -17,6 +17,9 @@ proponents:
     role: 贞观朝任尚书左仆射，与杜如晦协理尚书政事，参定官制令式
   - id: du-ru-hui
     role: 贞观朝任尚书右仆射，与房玄龄共辅太宗，并称「房谋杜断」
+opponents:
+  - id: zhu-yuanzhang
+    role: 洪武十三年罢中书省并废丞相，分其职于六部，终结三省分权辅政格局
 evolution:
   - era: 隋开皇元年—三年
     year: 581
@@ -38,6 +41,9 @@ sources:
     kind: classic
   - work: 旧唐书
     part: 卷四十二·职官志一
+    kind: classic
+  - work: 明史
+    part: 卷二·太祖本纪二、卷一百三十七·安然等传
     kind: classic
 ---
 

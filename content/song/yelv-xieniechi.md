@@ -25,6 +25,9 @@ tags:
 aliases:
   - 撒剌
   - 铎碗
+bioLinks:
+  - text: 萧敌鲁
+    personId: xiao-dilu
 sources:
   - work: 辽史
     part: 卷73·列传第三·耶律斜涅赤

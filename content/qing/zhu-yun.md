@@ -13,6 +13,9 @@ birthAccuracy: unknown
 birthPlaceId: beijing
 deathAccuracy: unknown
 title: 首请开四库馆的学政
+bioLinks:
+  - text: 高宗
+    personId: qian-long
 sources:
   - work: 清史稿
     part: 卷485·文苑传二·朱筠

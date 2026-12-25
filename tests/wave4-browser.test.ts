@@ -114,7 +114,7 @@ test('Wave 4 作品、制度与问题导读切片端到端浏览器回归', { ti
 
     await page.locator('.lt-home-paths').waitFor({ state: 'visible' });
     // 首页的问题切片与目录页同一种行式条目。
-    assert.equal(await page.locator('.lt-home-paths .lt-path-entry').count(), 4);
+    assert.equal(await page.locator('.lt-home-paths .lt-path-entry').count(), 8);
     const homeConceptsLink = page.locator('.lt-home-synchronicity-bar a[href="/concepts"][data-site-link]');
     const homePathsLink = page.locator('.lt-home-synchronicity-bar a[href="/paths"][data-site-link]');
     await homeConceptsLink.waitFor({ state: 'visible' });
@@ -137,14 +137,14 @@ test('Wave 4 作品、制度与问题导读切片端到端浏览器回归', { ti
       paths: unknown[];
     };
     assert.ok(pathsData.paths.length >= 10);
-    assert.equal(await page.locator('.lt-path-entry').count(), pathsData.paths.length);
+    assert.equal(await page.locator('.lt-path-entry').count(), Math.min(pathsData.paths.length, 24));
 
     await page.goto(`${origin}/paths/yifa-zhizheng`);
     await ready(page, '.lt-path-detail-page');
     assert.match(await page.locator('h1').innerText(), /曾布与免役法之争/);
     await page.locator('.lt-path-toc').waitFor({ state: 'visible' });
-    assert.equal(await page.locator('.lt-path-toc-list li').count(), 4);
-    assert.equal(await page.locator('.lt-path-steps .lt-path-step-card').count(), 4);
+    assert.equal(await page.locator('.lt-path-toc-list li').count(), 5);
+    assert.equal(await page.locator('.lt-path-steps .lt-path-step-card').count(), 5);
     const quoteCount = await page.locator('.lt-path-quote').count();
     assert.ok(quoteCount >= 1);
     assert.match(await page.locator('.lt-path-steps').innerText(), /免役一事，法令纤悉皆出己手/);

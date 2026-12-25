@@ -14,6 +14,11 @@ deathAccuracy: unknown
 activePlaces:
   - jiangling
 title: 楚卜尹，参与灵王之乱
+bioLinks:
+  - text: 楚灵王
+    personId: xiong-wei
+  - text: 楚平王
+    personId: xiong-qiji
 sources:
   - work: 春秋左傳正義
     part: 卷46

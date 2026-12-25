@@ -16,6 +16,11 @@ deathNote: 《左传》鲁襄公二十二年（前551）记楚王在朝杀令尹
 activePlaces:
   - jiangling
 title: 楚令尹，见诛于朝
+bioLinks:
+  - text: 子庚
+    personId: zi-geng
+  - text: 薳子冯
+    personId: wei-zi-feng
 sources:
   - work: 春秋左傳正義
     part: 襄公十五年

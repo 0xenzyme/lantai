@@ -23,6 +23,9 @@ tags:
   - 金
   - 国相
   - 来流水
+bioLinks:
+  - text: 完颜希尹
+    personId: wanyan-xiyin
 sources:
   - work: 金史
     part: 卷七十·撒改传

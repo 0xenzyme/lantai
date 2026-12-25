@@ -20,6 +20,11 @@ aliases:
   - 孙思邈
   - 孙真人
   - 药王
+bioLinks:
+  - text: 隋文帝
+    personId: yang-jian
+  - text: 卢照邻
+    personId: lu-zhaolin
 sources:
   - work: 新唐书
     part: 卷196·列传第一百二十一 隐逸

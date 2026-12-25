@@ -29,6 +29,11 @@ aliases:
   - 曹允叔
   - 曹毅节
   - 曹两头
+bioLinks:
+  - text: 窝阔台
+    personId: wo-kuo-tai
+  - text: 汪世显
+    personId: wang-shixian
 sources:
   - work: 宋史
     part: 卷四百四十九·列传第二百〇八·忠义四·曹友闻

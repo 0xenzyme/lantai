@@ -16,6 +16,15 @@ deathNote: 《春秋左傳正義》卷41昭公元年傳直記「殺大宰伯州�
 activePlaces:
   - jiangling
 title: 楚太宰，鄢陵之役辨晉軍動向
+bioLinks:
+  - text: 子重
+    personId: zi-chong
+  - text: 子木
+    personId: qu-jian
+  - text: 公子黑肱
+    personId: zi-xi-2
+  - text: 子产
+    personId: zi-chan
 sources:
   - work: 春秋左傳正義
     part: 卷27

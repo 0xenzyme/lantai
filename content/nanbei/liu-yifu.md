@@ -24,6 +24,15 @@ aliases:
   - 刘义符
   - 营阳王
   - 宋少帝
+bioLinks:
+  - text: 徐羡之
+    personId: xu-xianzhi
+  - text: 谢晦
+    personId: xie-hui
+  - text: 傅亮
+    personId: fu-liang
+  - text: 檀道济
+    personId: tan-daoji
 sources:
   - work: 宋书
     part: 少帝纪

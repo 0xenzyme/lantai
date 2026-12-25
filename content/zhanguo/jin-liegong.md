@@ -20,6 +20,19 @@ tags:
   - 三家分晋
 aliases:
   - 烈公（晋）
+bioLinks:
+  - text: 周威烈王
+    personId: zhou-weiliewang
+  - text: 魏文侯
+    personId: wei-wenhou
+  - text: 周安王
+    personId: zhou-anwang
+  - text: 魏武侯
+    personId: wei-wuhou
+  - text: 韩哀侯
+    personId: han-aigong
+  - text: 赵敬侯
+    personId: zhao-jinghou
 sources:
   - work: 今本竹書紀年
     part: 晉紀

@@ -13,6 +13,13 @@ birthAccuracy: unknown
 death: 1731
 deathAccuracy: exact
 title: 雍正帝皇后
+bioLinks:
+  - text: 世宗
+    personId: yong-zheng
+  - text: 圣祖
+    personId: kang-xi
+  - text: 高宗
+    personId: qian-long
 sources:
   - work: 清史稿
     part: 卷214·孝敬宪皇后传

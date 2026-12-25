@@ -26,6 +26,9 @@ tags:
 aliases:
   - 完颜杲
   - 斜也
+bioLinks:
+  - text: 耶律余睹
+    personId: yelv-yudu
 sources:
   - work: 金史
     part: 卷七十六·杲传

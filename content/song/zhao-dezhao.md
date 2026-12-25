@@ -13,6 +13,11 @@ birthAccuracy: unknown
 death: 979
 deathAccuracy: exact
 title: 太祖次子燕懿王
+bioLinks:
+  - text: 王溥
+    personId: wang-pu
+  - text: 昭宪太后
+    personId: du-taihou
 sources:
   - work: 宋史
     part: 宗室一

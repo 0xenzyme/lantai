@@ -16,6 +16,11 @@ death: 1180
 deathAccuracy: approx
 deathNote: 卒於淳熙七年（1180）明州，本傳明載，年三十五；台账作 approx（raw/宋/宋史/卷246.md:131）。
 title: 让储的魏惠宪王
+bioLinks:
+  - text: 虞允文
+    personId: yu-yunwen
+  - text: 赵竑
+    personId: zhao-hong
 sources:
   - work: 宋史
     part: 宗室三

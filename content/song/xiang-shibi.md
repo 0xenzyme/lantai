@@ -14,6 +14,13 @@ deathAccuracy: unknown
 activePlaces:
   - changsha
 title: 守潭州的宋末将臣
+bioLinks:
+  - text: 贾似道
+    personId: jia-sidao
+  - text: 吕文德
+    personId: lv-wende
+  - text: 文天祥
+    personId: wen-tianxiang
 sources:
   - work: 宋史
     part: 卷416

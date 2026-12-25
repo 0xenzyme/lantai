@@ -15,6 +15,13 @@ death: 698
 deathAccuracy: disputed
 deathNote: 本传卒事紧接如意元年（692）叙事，无明确卒年；通说卒圣历元年（698），两说并存。 — raw/唐/舊唐書/卷183.md:81
 title: 武周魏王，谋为皇储
+bioLinks:
+  - text: 武则天
+    personId: wu-zetian
+  - text: 苏良嗣
+    personId: su-liangsi
+  - text: 武三思
+    personId: wu-sansi
 sources:
   - work: 旧唐书
     part: 卷183·外戚

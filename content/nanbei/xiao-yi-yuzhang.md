@@ -23,6 +23,9 @@ aliases:
   - 萧嶷
   - 萧宣俨
   - 豫章文献王
+bioLinks:
+  - text: 沈攸之
+    personId: shen-youzhi
 sources:
   - work: 南齐书
     part: 豫章文献王嶷传

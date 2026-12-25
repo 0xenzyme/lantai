@@ -16,6 +16,13 @@ tags:
   - 虢
 aliases:
   - 虢叔
+bioLinks:
+  - text: 郑桓公
+    personId: ji-you
+  - text: 虢文公
+    personId: guo-wengong
+  - text: 太史伯
+    personId: shi-bo
 sources:
   - work: 國語
     part: 卷16·鄭語

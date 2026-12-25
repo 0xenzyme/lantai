@@ -16,6 +16,15 @@ activePlaces:
   - jiangling
   - nanjing
 title: 宋武帝心腹，宋初佐命之臣
+bioLinks:
+  - text: 到彦之
+    personId: dao-yanzhi
+  - text: 徐羡之
+    personId: xu-xianzhi
+  - text: 谢晦
+    personId: xie-hui
+  - text: 殷景仁
+    personId: yin-jingren
 sources:
   - work: 宋书
     part: 卷63·王昙首传

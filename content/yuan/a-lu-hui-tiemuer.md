@@ -16,6 +16,13 @@ deathNote: 本传系至正二十一年九月阳翟王伏诛。
 title: 阳翟王，叛北藩伏诛
 tags:
   - 元
+bioLinks:
+  - text: 太宗
+    personId: wo-kuo-tai
+  - text: 世祖
+    personId: hu-bi-lie
+  - text: 顺帝
+    personId: shun-di
 sources:
   - work: 元史
     part: 卷206·叛臣传

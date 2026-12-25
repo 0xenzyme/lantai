@@ -16,6 +16,17 @@ deathNote: 《春秋左傳正義》卷39襄公二十九年（前544）记阍弑�
 activePlaces:
   - suzhou
 title: 吴国君主，阍人所弑
+bioLinks:
+  - text: 季札
+    personId: ji-zha
+  - text: 庆封
+    personId: qing-feng
+  - text: 子产
+    personId: zi-chan
+  - text: 楚灵王
+    personId: xiong-wei
+  - text: 鲁襄公
+    personId: lu-xianggong
 sources:
   - work: 史記
     part: 吳太伯世家

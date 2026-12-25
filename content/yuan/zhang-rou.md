@@ -18,6 +18,9 @@ deathNote: 至元五年六月卒，年七十九。
 title: 河北世侯之首
 tags:
   - 元
+bioLinks:
+  - text: 阿里不哥
+    personId: a-li-bu-ge
 sources:
   - work: 元史
     part: 张柔传

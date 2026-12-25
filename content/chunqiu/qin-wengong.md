@@ -14,6 +14,9 @@ death: -716
 deathAccuracy: exact
 deathNote: 《史记·秦本纪》载文公五十年卒，《十二诸侯年表》以元年前765年、五十年前716年相系。
 title: 秦襄公之子，经营汧渭
+bioLinks:
+  - text: 秦襄公
+    personId: qin-xianggong
 sources:
   - work: 史記
     part: 秦本紀

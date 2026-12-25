@@ -17,6 +17,9 @@ tags:
   - 宋
 aliases:
   - 宪圣慈烈皇后
+bioLinks:
+  - text: 秦桧
+    personId: qin-hui
 sources:
   - work: 宋史
     part: 后妃传·宪圣慈烈吴皇后

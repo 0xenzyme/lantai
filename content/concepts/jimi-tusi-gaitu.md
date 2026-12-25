@@ -18,6 +18,11 @@ proponents:
     role: 以东川受乌蒙侵扰为例，奏请调整省界，在西南推行改土归流
   - id: yong-zheng
     role: 准鄂尔泰将东川改隶云南之请，命滇川两省官员会办
+opponents:
+  - id: yang-yinglong-1600
+    role: 万历间播州宣慰使据险反明，平播后明廷在当地改置遵义、平越二府
+  - id: she-chongming-1629
+    role: 天启元年永宁宣抚使抗拒明廷统辖并据重庆叛乱，引发西南土司战事
 evolution:
   - era: 唐太宗平突厥以后
     label: 依部落置府州
@@ -41,7 +46,7 @@ sources:
     part: 卷四十三下·地理志·羁縻州
     kind: classic
   - work: 明史
-    part: 卷三百一十·湖广土司
+    part: 卷二十一·神宗本纪二、卷二十二·熹宗本纪、卷二百二十八·李化龙传、卷三百一十·湖广土司
     kind: classic
   - work: 清史稿
     part: 卷二百八十八·鄂尔泰传、卷五百一十二·土司传

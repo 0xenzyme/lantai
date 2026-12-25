@@ -15,6 +15,19 @@ deathAccuracy: unknown
 activePlaces:
   - xinzheng
 title: 郑穆公子罕，郑成公卒后当国
+bioLinks:
+  - text: 宋平公
+    personId: song-pinggong
+  - text: 皇国父
+    personId: huang-guofu
+  - text: 郑成公
+    personId: zheng-chunqiu-chenggong
+  - text: 郑襄公
+    personId: zheng-xianggong
+  - text: 鲁成公
+    personId: lu-chenggong
+  - text: 子驷
+    personId: zheng-zi-si
 sources:
   - work: 春秋左傳正義
     part: 成公九年

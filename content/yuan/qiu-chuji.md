@@ -22,6 +22,11 @@ title: 长春真人，雪山之对
 tags:
   - 元
   - 道教
+bioLinks:
+  - text: 太祖
+    personId: tie-mu-zhen
+  - text: 安童
+    personId: an-tong
 sources:
   - work: 元史
     part: 释老传

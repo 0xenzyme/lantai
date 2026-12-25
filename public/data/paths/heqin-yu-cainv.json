@@ -1,11 +1,5 @@
 {
   "proseLinks": {
-    "body": [
-      {
-        "text": "易安居士",
-        "personId": "li-qingzhao"
-      }
-    ],
     "summary": [
       {
         "text": "班昭",
@@ -14,36 +8,9 @@
       {
         "text": "蔡文姬",
         "personId": "cai-wenji"
-      },
-      {
-        "text": "谢道韫",
-        "personId": "xie-daoyun"
-      },
-      {
-        "text": "李清照",
-        "personId": "li-qingzhao"
-      }
-    ],
-    "step:1": [
-      {
-        "text": "王昭君",
-        "personId": "wang-zhaojun"
-      },
-      {
-        "text": "解忧公主",
-        "personId": "jieyou-gongzhu"
-      },
-      {
-        "text": "乌孙",
-        "kind": "place",
-        "id": "wusun"
       }
     ],
     "step:3": [
-      {
-        "text": "金城公主",
-        "personId": "jincheng-gongzhu"
-      },
       {
         "text": "赤岭",
         "kind": "place",
@@ -58,16 +25,6 @@
       {
         "text": "蔡文姬",
         "personId": "cai-wenji"
-      }
-    ],
-    "step:5": [
-      {
-        "text": "谢道韫",
-        "personId": "xie-daoyun"
-      },
-      {
-        "text": "李清照",
-        "personId": "li-qingzhao"
       }
     ]
   },
@@ -86,21 +43,20 @@
   "steps": [
     {
       "order": 1,
-      "title": "王昭君出塞与解忧公主求援，是谁先开口？",
-      "summary": "《汉书》记呼韩邪单于请求与汉家结亲，元帝把王昭君嫁给他。解忧公主在乌孙遇到的却是另一件事：匈奴来侵，她上书向汉廷求援。一边留下单于的请求，一边留下公主的陈情，不能把两段记载都读成女子奉命出嫁。",
+      "title": "汉唐和亲公主群像：从刘细君、王昭君到金城公主",
+      "summary": "《汉书》记呼韩邪求婚与解忧公主上书求援。在和亲公主群像中并读五位汉唐公主，能分清「谁先开口求婚」与「谁在边地上书陈情」。",
       "target": {
-        "kind": "compare",
-        "people": [
-          "wang-zhaojun",
-          "jieyou-gongzhu"
-        ],
-        "label": "对读昭君出塞与解忧公主上书"
+        "kind": "collection",
+        "id": "heqin-gongzhu",
+        "label": "进入和亲公主群像"
       }
     },
     {
       "order": 2,
       "title": "文成公主入藏，史书把笔墨给了谁？",
       "summary": "《旧唐书》记唐廷派人持节送文成公主入蕃，又记赞普到河源迎亲，向送亲者行子婿礼。这些动作让人看见唐蕃如何结为姻亲；至于公主本人怎样看待这场婚事，这一段没有留下她的话。",
+      "quote": "貞觀十五年，太宗以文成公主妻之，令禮部尚書、江夏郡王道宗主婚，持節送公主於吐蕃。",
+      "quoteSource": "《旧唐书》卷一百九十六上·吐蕃传上",
       "target": {
         "kind": "event",
         "id": "wen-cheng-gongzhu-ru-zang",
@@ -109,18 +65,22 @@
     },
     {
       "order": 3,
-      "title": "金城公主入藏以后，为什么要在赤岭立碑？",
-      "summary": "金城公主也嫁入吐蕃。后来她上书，请在赤岭立碑划定双方边界。唐蕃遣人把约定传告边州，边地守军才知道界在哪里。若只读送亲那一天，就会漏掉这件由公主提出来的事。",
+      "title": "赤岭立碑：金城公主上书请定蕃、汉之界",
+      "summary": "金城公主入藏后上书请求在赤岭立碑划界。唐蕃遣使把约定传告边州，守军才知道界在哪里。若只读送亲那一天，就会漏掉这件由公主主动提出来的边政大事。",
+      "quote": "金城公主上言，請以今年九月一日樹碑於赤嶺，定蕃、漢界。",
+      "quoteSource": "《旧唐书》卷一百一十二·李暠传",
       "target": {
-        "kind": "person",
-        "id": "jincheng-gongzhu",
-        "label": "读金城公主上书请定赤岭之界"
+        "kind": "place",
+        "id": "chiling",
+        "label": "查看赤岭立碑地望"
       }
     },
     {
       "order": 4,
       "title": "班昭能进藏书阁，蔡文姬的书却已全散了",
       "summary": "班固留下未完的八表与天文志，班昭奉诏到东观续修《汉书》。同在《后汉书·列女传》里的蔡文姬是被掳入南匈奴的，与奉命和亲不同。父亲给她的藏书已在流离中散尽，她要来纸笔，把还能背诵的篇章写下来。",
+      "quote": "兄固著《漢書》，其八表及天文志未及竟而卒，和帝詔昭就東觀臧書閣踵而成之。",
+      "quoteSource": "《后汉书》卷八十四·列女传",
       "target": {
         "kind": "compare",
         "people": [
@@ -132,15 +92,12 @@
     },
     {
       "order": 5,
-      "title": "一句咏雪与一部词集，分别到哪里去找？",
-      "summary": "谢道韫以风中柳絮比飞雪，《晋书》把她的应答放在家人相聚的一幕里。要找李清照的作品，则可以把《宋史》翻开两处：父亲李格非的传末记她以诗文知名，艺文志另列《易安居士文集》和《易安词》。",
+      "title": "历代女作者群像：从咏雪应答到艺文志著录",
+      "summary": "从谢道韫咏雪到《宋史》艺文志著录李清照《易安居士文集》，把单个本传串联成历代女性作者进入正史与书目的知识谱系。",
       "target": {
-        "kind": "compare",
-        "people": [
-          "xie-daoyun",
-          "li-qingzhao"
-        ],
-        "label": "并读谢道韫与李清照"
+        "kind": "collection",
+        "id": "lidai-nvzuozhe",
+        "label": "进入历代女作者群像"
       }
     }
   ],
@@ -152,6 +109,14 @@
     {
       "label": "读金城公主上书请和、立碑的始末",
       "href": "/people/jincheng-gongzhu"
+    },
+    {
+      "label": "查看吐蕃都城拉萨的历史脉络",
+      "href": "/places/lhasa"
+    },
+    {
+      "label": "读李清照本传与《宋史·艺文志》记录",
+      "href": "/people/li-qingzhao"
     }
   ],
   "sources": [

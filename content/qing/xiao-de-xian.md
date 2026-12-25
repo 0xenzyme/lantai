@@ -13,6 +13,11 @@ birthAccuracy: unknown
 death: 1849
 deathAccuracy: exact
 title: 咸丰帝元配，追册孝德后
+bioLinks:
+  - text: 宣宗
+    personId: dao-guang
+  - text: 文宗
+    personId: xian-feng
 sources:
   - work: 清史稿
     part: 卷214·孝德显皇后传

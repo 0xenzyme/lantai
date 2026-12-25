@@ -15,6 +15,9 @@ deathAccuracy: unknown
 activePlaces:
   - xinzheng
 title: 郑子封，谏庄公处段
+bioLinks:
+  - text: 郑庄公
+    personId: ji-wusheng
 sources:
   - work: 春秋左傳正義
     part: 卷01

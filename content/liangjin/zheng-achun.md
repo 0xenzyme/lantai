@@ -16,6 +16,11 @@ deathAccuracy: exact
 activePlaces:
   - nanjing
 title: 晋简文帝之母，郑太后
+bioLinks:
+  - text: 明穆皇后
+    personId: yu-wenjun
+  - text: 徐邈
+    personId: xu-miao
 sources:
   - work: 晋书
     part: 卷032·简文宣郑太后

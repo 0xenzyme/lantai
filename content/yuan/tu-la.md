@@ -13,6 +13,17 @@ birthAccuracy: unknown
 death: 1309
 deathAccuracy: exact
 title: 察合台后，越王怨诛
+bioLinks:
+  - text: 察合台
+    personId: cha-he-tai
+  - text: 阿难答
+    personId: a-nan-da
+  - text: 牙忽都
+    personId: ya-hu-du
+  - text: 脱脱
+    personId: tuo-tuo
+  - text: 帖木儿不花
+    personId: tie-mu-er-bu-hua
 sources:
   - work: 元史
     part: 卷117·秃剌传

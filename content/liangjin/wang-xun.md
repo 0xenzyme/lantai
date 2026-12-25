@@ -15,6 +15,19 @@ death: 400
 deathAccuracy: disputed
 deathNote: 《晋书》卷010《安帝纪》系于隆安四年（400）五月卒；卷065《王导传附珣》记同年因病解职、岁余卒，二者时序不合。暂以本纪所载400年为显示锚点，卒年存异。
 title: 东晋尚书令，梦有大笔如椽
+bioLinks:
+  - text: 谢玄
+    personId: xie-xuan
+  - text: 桓温
+    personId: huan-wen
+  - text: 谢安
+    personId: xie-an
+  - text: 殷仲堪
+    personId: yin-zhongkan
+  - text: 王恭
+    personId: wang-gong
+  - text: 王国宝
+    personId: wang-guobao
 sources:
   - work: 晋书
     part: 卷010·安帝纪

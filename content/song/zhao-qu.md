@@ -16,6 +16,11 @@ death: 1188
 deathAccuracy: approx
 deathNote: 本傳不繫卒年；高宗崩於淳熙十四年（1187），「逾年而薨」約當淳熙十五年（1188）；台账作 approx（raw/宋/宋史/卷246.md:104）。
 title: 艺祖七世孙信王
+bioLinks:
+  - text: 赵鼎
+    personId: zhao-ding
+  - text: 秦桧
+    personId: qin-hui
 sources:
   - work: 宋史
     part: 宗室三

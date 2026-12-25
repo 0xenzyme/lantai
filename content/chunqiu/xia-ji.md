@@ -12,6 +12,19 @@ primary: royal-kin
 birthAccuracy: unknown
 deathAccuracy: unknown
 title: 陈大夫御叔之妻，后随巫臣入晋
+bioLinks:
+  - text: 夏征舒
+    personId: xia-zhengshu
+  - text: 鲁宣公
+    personId: lu-xuangong
+  - text: 陈灵公
+    personId: chen-linggong
+  - text: 孔宁
+    personId: kong-ning
+  - text: 仪行父
+    personId: yi-xingfu
+  - text: 楚庄王
+    personId: mi-lv
 sources:
   - work: 春秋左傳正義
     part: 宣公九年

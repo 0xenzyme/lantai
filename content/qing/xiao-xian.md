@@ -20,6 +20,11 @@ tags:
 aliases:
   - 富察氏
   - 孝贤纯皇后
+bioLinks:
+  - text: 世宗
+    personId: yong-zheng
+  - text: 高宗
+    personId: qian-long
 sources:
   - work: 清史稿
     part: 后妃传·孝贤纯皇后

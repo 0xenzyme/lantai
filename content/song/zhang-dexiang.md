@@ -27,6 +27,17 @@ aliases:
   - 章希言
   - 章文简
   - 郇国公
+bioLinks:
+  - text: 杨亿
+    personId: yang-yi
+  - text: 章献太后
+    personId: liu-e
+  - text: 韩琦
+    personId: han-qi
+  - text: 范仲淹
+    personId: fan-zhongyan
+  - text: 富弼
+    personId: fu-bi
 sources:
   - work: 宋史
     part: 卷三百一十一·列传第七十·章得象

@@ -80,8 +80,8 @@ test('首页精选不裁切可点标题，短屏同时展示带成员的群像�
       assert.ok(rect && rect.y >= 0 && rect.y + rect.height <= viewport.height);
     }
     const links = page.locator('.lt-home-records h4 a, .lt-home-era-link');
-    // 4 组群像 + 3 条纪事 + editorial 配置的全部 5 个朝代；首页不再把朝代截到 4 个。
-    assert.equal(await links.count(), 12);
+    // 8 组群像 + 3 条纪事 + editorial 配置的全部 5 个朝代；首页不再把朝代截到 4 个。
+    assert.equal(await links.count(), 16);
     for (const link of await links.all()) {
       // 只滚动文档；scrollIntoView 还会滚动 overflow:hidden 的祖先，掩盖被裁切的标题。
       const clickable = await link.evaluate((a) => {

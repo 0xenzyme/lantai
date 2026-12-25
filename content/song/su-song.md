@@ -30,6 +30,11 @@ tags:
 aliases:
   - 苏颂
   - 苏子容
+bioLinks:
+  - text: 欧阳修
+    personId: ou-yangxiu
+  - text: 杜衍
+    personId: du-yan
 sources:
   - work: 宋史
     part: 苏颂传

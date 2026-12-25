@@ -19,6 +19,13 @@ aliases:
   - 周成王
   - 成王
   - 姬诵
+bioLinks:
+  - text: 武王
+    personId: zhou-wu-wang
+  - text: 周公
+    personId: zhou-gong-dan
+  - text: 召公
+    personId: shao-gong-shi
 sources:
   - work: 史记
     part: 卷四·周本纪、卷三十三·鲁周公世家

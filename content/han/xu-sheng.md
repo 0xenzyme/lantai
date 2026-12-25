@@ -17,6 +17,11 @@ tags:
   - 西汉
   - 礼学
   - 儒林
+bioLinks:
+  - text: 孔子
+    personId: kong-zi
+  - text: 孝文帝
+    personId: liu-heng
 sources:
   - work: 史记
     part: 卷121·儒林列传

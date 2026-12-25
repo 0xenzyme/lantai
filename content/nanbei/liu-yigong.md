@@ -26,6 +26,15 @@ aliases:
   - 刘义恭
   - 江夏王
   - 江夏文献王
+bioLinks:
+  - text: 元凶
+    personId: liu-shao
+  - text: 柳元景
+    personId: liu-yuanjing
+  - text: 宗炳
+    personId: zong-bing
+  - text: 沈庆之
+    personId: shen-qingzhi
 sources:
   - work: 宋书
     part: 江夏文献王义恭传

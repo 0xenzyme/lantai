@@ -20,6 +20,17 @@ activePlaces:
 title: 顺帝皇后奇氏
 tags:
   - 元
+bioLinks:
+  - text: 答纳失里
+    personId: da-na-shi-li
+  - text: 伯颜
+    personId: bo-yan-quanchen
+  - text: 孛罗帖木儿
+    personId: bo-luo-tie-mu-er
+  - text: 扩廓帖木儿
+    personId: kuokuo-tiemuer-1375
+  - text: 伯颜忽都
+    personId: bo-yan-hu-du
 sources:
   - work: 元史
     part: 卷114·后妃一·完者忽都皇后

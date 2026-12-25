@@ -14,6 +14,19 @@ death: 291
 deathAccuracy: approx
 deathNote: 本传作「其年而卒，時年五十五」（raw/晋/晉書/卷035.md:105），承上下文系于元康元年（291），非明载年号。
 title: 世称玉人，清通识量
+bioLinks:
+  - text: 王戎
+    personId: wang-rong
+  - text: 钟会
+    personId: zhong-hui
+  - text: 贾充
+    personId: jia-chong
+  - text: 石崇
+    personId: shi-chong
+  - text: 杨骏
+    personId: yang-jun
+  - text: 卫瓘
+    personId: wei-guan
 sources:
   - work: 晋书
     part: 卷035·裴秀从弟楷

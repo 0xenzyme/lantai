@@ -14,6 +14,9 @@ birthAccuracy: unknown
 death: 1002
 deathAccuracy: exact
 title: 宋初馆阁文臣
+bioLinks:
+  - text: 韩熙载
+    personId: han-xizai
 sources:
   - work: 宋史
     part: 卷441

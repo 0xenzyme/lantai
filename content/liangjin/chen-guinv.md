@@ -13,6 +13,11 @@ birthAccuracy: unknown
 death: 390
 deathAccuracy: exact
 title: 孝武帝淑媛，安恭二帝之母
+bioLinks:
+  - text: 安帝
+    personId: sima-dezong
+  - text: 恭帝
+    personId: sima-dewen
 sources:
   - work: 晋书
     part: 卷032·安德陈太后

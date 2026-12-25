@@ -23,6 +23,9 @@ aliases:
   - 隆裕
   - 叶赫那拉氏
   - 孝定景皇后
+bioLinks:
+  - text: 袁世凯
+    personId: yuan-shikai
 sources:
   - work: 清史稿
     part: 卷214·孝定景皇后传

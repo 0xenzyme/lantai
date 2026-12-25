@@ -18,6 +18,15 @@ activePlaces:
 title: 张弘范之子，四朝老臣
 tags:
   - 元
+bioLinks:
+  - text: 铁木迭儿
+    personId: tie-mu-dieer
+  - text: 拜住
+    personId: bai-zhu
+  - text: 朵儿只
+    personId: duo-er-zhi
+  - text: 铁失
+    personId: tie-shi
 sources:
   - work: 元史
     part: 张珪传

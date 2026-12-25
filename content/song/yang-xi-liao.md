@@ -25,6 +25,13 @@ tags:
   - 进士
 aliases:
   - 昌时
+bioLinks:
+  - text: 辽圣宗
+    personId: yelv-longxu
+  - text: 兴宗
+    personId: yelv-zongzhen
+  - text: 道宗
+    personId: yelv-hongji
 sources:
   - work: 辽史
     part: 卷89·杨皙传

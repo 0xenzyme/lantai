@@ -17,6 +17,11 @@ title: 永王，江陵大都督
 tags:
   - 唐
   - 安史
+bioLinks:
+  - text: 玄宗
+    personId: li-long-ji
+  - text: 肃宗
+    personId: li-heng
 sources:
   - work: 旧唐书
     part: 卷107·列传第五十七·玄宗诸子

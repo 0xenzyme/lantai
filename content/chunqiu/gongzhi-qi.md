@@ -12,6 +12,11 @@ primary: qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
 title: 虞大夫，谏晋假道
+bioLinks:
+  - text: 里克
+    personId: li-ke
+  - text: 荀息
+    personId: xun-xi
 sources:
   - work: 春秋左傳正義
     part: 卷11

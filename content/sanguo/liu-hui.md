@@ -15,6 +15,9 @@ deathAccuracy: unknown
 title: 魏时注《九章算术》，论率与度量
 aliases:
   - 刘徽
+bioLinks:
+  - text: 陈留王
+    personId: cao-huan
 sources:
   - work: 隋书
     part: 卷十六·律历志、卷三十四·经籍志三

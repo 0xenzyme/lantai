@@ -14,6 +14,19 @@ deathAccuracy: unknown
 activePlaces:
   - jiangling
 title: 楚令尹，斗谷于菟
+bioLinks:
+  - text: 鲁庄公
+    personId: lu-zhuanggong
+  - text: 子玉
+    personId: zi-yu
+  - text: 鲁僖公
+    personId: lu-xigong
+  - text: 蒍贾
+    personId: wei-jia
+  - text: 鲁宣公
+    personId: lu-xuangong
+  - text: 若敖
+    personId: xiong-yi
 sources:
   - work: 春秋左傳正義
     part: 莊公三十年

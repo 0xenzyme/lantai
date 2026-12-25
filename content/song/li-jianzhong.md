@@ -21,6 +21,11 @@ tags:
   - 文苑
   - 书法家
   - 西京留台
+bioLinks:
+  - text: 王建
+    personId: wang-jian-918
+  - text: 太宗
+    personId: zhao-guangyi
 sources:
   - work: 宋史
     part: 文苑三

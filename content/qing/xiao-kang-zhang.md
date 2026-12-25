@@ -16,6 +16,11 @@ death: 1663
 deathAccuracy: approx
 deathNote: 清史稿卷214作「康熙二年二月庚戌，崩，年二十四」；康熙二年即 1663，年岁为虚岁、月日属干支纪日，故系年标 approx。raw/清/清史稿/卷214.md:184
 title: 顺治帝妃，康熙帝生母
+bioLinks:
+  - text: 世祖
+    personId: fu-lin
+  - text: 圣祖
+    personId: kang-xi
 sources:
   - work: 清史稿
     part: 卷214·孝康章皇后传

@@ -25,6 +25,19 @@ tags:
 aliases:
   - 宗炳
   - 宗少文
+bioLinks:
+  - text: 殷仲堪
+    personId: yin-zhongkan
+  - text: 桓玄
+    personId: huan-xuan
+  - text: 慧远
+    personId: hui-yuan
+  - text: 刘毅
+    personId: liu-yi
+  - text: 临川王
+    personId: liu-yiqing
+  - text: 江夏王
+    personId: liu-yigong
 sources:
   - work: 宋书
     part: 隐逸传·宗炳

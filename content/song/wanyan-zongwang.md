@@ -21,6 +21,9 @@ tags:
   - 金
 aliases:
   - 斡离不
+bioLinks:
+  - text: 宇文虚中
+    personId: yuwen-xuzhong
 sources:
   - work: 金史
     part: 宗望传

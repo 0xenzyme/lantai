@@ -21,6 +21,15 @@ tags:
 aliases:
   - 鄂侯驭方
   - 驭方
+bioLinks:
+  - text: 周幽王
+    personId: ji-gongsheng
+  - text: 周宣王
+    personId: ji-jing
+  - text: 西伯昌
+    personId: zhou-wen-wang
+  - text: 晋孝侯
+    personId: jin-xiaohou
 sources:
   - work: 禹鼎铭文
     part: 《集成》2833—2834

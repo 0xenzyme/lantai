@@ -28,6 +28,15 @@ aliases:
   - 庾信
   - 庾子山
   - 庾开府
+bioLinks:
+  - text: 徐摛
+    personId: xu-chi
+  - text: 侯景
+    personId: hou-jing
+  - text: 简文帝
+    personId: xiao-gang
+  - text: 隋文帝
+    personId: yang-jian
 sources:
   - work: 周书
     part: 庾信传

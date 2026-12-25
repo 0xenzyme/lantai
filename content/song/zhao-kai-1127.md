@@ -12,6 +12,9 @@ primary: royal-kin
 birthAccuracy: unknown
 deathAccuracy: unknown
 title: 徽宗三子郓王楷
+bioLinks:
+  - text: 王黼
+    personId: wang-fu
 sources:
   - work: 宋史
     part: 宗室三

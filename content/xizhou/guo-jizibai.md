@@ -21,6 +21,9 @@ tags:
 aliases:
   - 虢季子白
   - 虢季子白盘
+bioLinks:
+  - text: 周宣王
+    personId: ji-jing
 sources:
   - work: 虢季子白盘铭文
     part: 器铭

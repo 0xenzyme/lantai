@@ -26,6 +26,11 @@ tags:
 aliases:
   - 维明
   - 福兴
+bioLinks:
+  - text: 章宗
+    personId: wanyan-jing
+  - text: 宣宗
+    personId: wanyan-xun
 sources:
   - work: 金史
     part: 卷101·承晖传

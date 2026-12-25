@@ -12,6 +12,19 @@ primary: qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
 title: 晋卿，中行伯
+bioLinks:
+  - text: 荀林父
+    personId: xun-linfu
+  - text: 鲁成公
+    personId: lu-chenggong
+  - text: 士燮
+    personId: shi-xie-575
+  - text: 郤克
+    personId: xi-ke
+  - text: 荀首
+    personId: xun-shou
+  - text: 栾书
+    personId: luan-shu
 sources:
   - work: 春秋左傳正義
     part: 成公二年

@@ -17,6 +17,15 @@ deathNote: 《春秋左传正义》鲁成公四年（前587）经书“夏，四
 activePlaces:
   - qufu
 title: 鲁司寇臧宣叔，鞍战鲁军将领
+bioLinks:
+  - text: 鲁宣公
+    personId: lu-xuangong
+  - text: 季文子
+    personId: ji-wen-zi
+  - text: 郤克
+    personId: xi-ke
+  - text: 叔孙侨如
+    personId: shusun-qiaoru
 sources:
   - work: 春秋左傳正義
     part: 宣公十八年

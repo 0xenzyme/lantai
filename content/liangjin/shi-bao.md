@@ -22,6 +22,19 @@ tags:
 aliases:
   - 石苞
   - 石仲容
+bioLinks:
+  - text: 邓艾
+    personId: deng-ai
+  - text: 司马懿
+    personId: sima-yi
+  - text: 司马师
+    personId: sima-shi
+  - text: 诸葛诞
+    personId: zhuge-dan
+  - text: 胡质
+    personId: hu-zhi
+  - text: 朱异
+    personId: zhu-yi
 sources:
   - work: 晋书
     part: 石苞传

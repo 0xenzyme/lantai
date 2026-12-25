@@ -22,6 +22,19 @@ tags:
   - 宋
 aliases:
   - 龟山先生
+bioLinks:
+  - text: 程颢
+    personId: cheng-hao
+  - text: 程颐
+    personId: cheng-yi
+  - text: 张载
+    personId: zhang-zai
+  - text: 蔡京
+    personId: cai-jing
+  - text: 童贯
+    personId: tong-guan
+  - text: 王安石
+    personId: wang-anshi
 sources:
   - work: 宋史
     part: 杨时传

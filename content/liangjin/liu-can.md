@@ -13,6 +13,11 @@ birthAccuracy: unknown
 death: 318
 deathAccuracy: exact
 title: 汉赵嗣主，为靳准所弑
+bioLinks:
+  - text: 刘渊
+    personId: liu-yuan
+  - text: 刘聪
+    personId: liu-cong
 sources:
   - work: 资治通鉴
     part: 卷090·晋纪十二·太兴元年

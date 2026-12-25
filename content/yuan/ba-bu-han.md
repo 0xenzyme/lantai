@@ -14,6 +14,17 @@ deathAccuracy: unknown
 title: 泰定帝皇后
 tags:
   - 元
+bioLinks:
+  - text: 泰定帝
+    personId: yesun-temur
+  - text: 武宗
+    personId: hai-shan
+  - text: 仁宗
+    personId: ren-zong
+  - text: 宪宗
+    personId: meng-ge
+  - text: 世祖
+    personId: hu-bi-lie
 sources:
   - work: 元史
     part: 后妃一

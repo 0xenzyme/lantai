@@ -15,6 +15,9 @@ deathAccuracy: exact
 activePlaces:
   - shouchun
 title: 长沙王，宋文帝所亲，镇寿春
+bioLinks:
+  - text: 文帝
+    personId: liu-yilong
 sources:
   - work: 宋书
     part: 卷005·文帝纪

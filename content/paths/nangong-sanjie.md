@@ -45,6 +45,13 @@ steps:
         - zhang-liang
         - han-xin
       label: 对比刘邦与汉初三杰
+  - order: 5
+    title: 丰沛集团：除三杰外，谁构成刘邦的起兵核心？
+    summary: 在丰沛集团群像里把萧何、曹参、周勃、樊哙与韩信、张良并读，看汉初功臣中「同乡军功集团」与「跨阵营谋士名将」的两种出身结构。
+    target:
+      kind: collection
+      id: fengpei-jituan
+      label: 进入丰沛集团群像
 next:
   - label: 查看垓下之战事件
     href: /events/gaixia-zhizhan

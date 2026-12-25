@@ -20,6 +20,13 @@ tags:
   - 废后
 aliases:
   - 灵帝宋皇后
+bioLinks:
+  - text: 王甫
+    personId: wang-fu-donghan
+  - text: 卢植
+    personId: lu-zhi-192
+  - text: 窦皇后
+    personId: dou-zhangde
 sources:
   - work: 后汉书
     part: 皇后纪·灵帝宋皇后

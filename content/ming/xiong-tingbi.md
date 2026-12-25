@@ -22,6 +22,17 @@ activePlaces:
 title: 三方布置之策
 tags:
   - 明
+bioLinks:
+  - text: 李成梁
+    personId: li-chengliang
+  - text: 邹元标
+    personId: zou-yuanbiao
+  - text: 魏忠贤
+    personId: wei-zhongxian
+  - text: 杨涟
+    personId: yang-lian
+  - text: 韩爌
+    personId: han-kuang
 sources:
   - work: 明史
     part: 卷259·熊廷弼传

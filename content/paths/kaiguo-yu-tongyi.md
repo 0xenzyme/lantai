@@ -14,6 +14,8 @@ steps:
   - order: 1
     title: 960 年陈桥兵变：受禅建宋，十国割据尚在
     summary: 后周显德七年正月赵匡胤即位改元建隆、定国号宋，此时南方尚有荆湖、后蜀、南汉、南唐，北方尚有北汉与幽云十六州。
+    quote: 諸校露刃列於庭，曰：「諸軍無主，願策太尉為天子。」
+    quoteSource: 《宋史》卷一·太祖纪一
     target:
       kind: event
       id: chenqiao-bingbian
@@ -28,11 +30,20 @@ steps:
   - order: 3
     title: 963—979 年统一战争：跨太祖、太宗两朝才灭北汉
     summary: 北宋自乾德元年出兵荆湖起历时十余年平定南方诸国，直到开宝九年赵匡胤逝世后，宋太宗太平兴国四年（979年）才最后降服北汉。
+    quote: 太宗征太原，劉繼元降，帝幸城北，陳兵衛，張樂，宴從臣於城台。
+    quoteSource: 《宋史》卷一百二十一·礼志二十四
     target:
       kind: event
       id: beisong-tongyi
       label: 查看北宋统一战争
   - order: 4
+    title: 晋阳（太原）：十国最后一座未下之城
+    summary: 宋太祖曾亲征太原未克；太平兴国四年宋太宗攻下晋阳并毁其旧城，前后十九年的北宋统一战事才算告一段落。
+    target:
+      kind: place
+      id: taiyuan
+      label: 查看晋阳（太原）脉络
+  - order: 5
     title: 跨朝对照：秦至清开国君主的建政与统一时差
     summary: 在开国皇帝群像中并读杨坚（581 建隋、589 灭陈）、赵匡胤与忽必烈，看「开国」为何不能直接等同于「一统」。
     target:
@@ -46,10 +57,7 @@ next:
     href: /eras/song
 sources:
   - work: 宋史
-    part: 卷一·本纪第一·太祖一
-    kind: classic
-  - work: 宋史
-    part: 卷四·本纪第四·太宗一
+    part: 卷一·本纪第一·太祖一、卷四·本纪第四·太宗一、卷一百二十一·礼志二十四
     kind: classic
   - work: 隋书
     part: 卷一、卷二·高祖纪

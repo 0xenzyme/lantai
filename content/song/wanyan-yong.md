@@ -26,6 +26,9 @@ tags:
 aliases:
   - 金世宗
   - 完颜乌禄
+bioLinks:
+  - text: 阿骨打
+    personId: wanyan-aguda
 sources:
   - work: 金史
     part: 世宗本纪

@@ -14,6 +14,9 @@ death: -706
 deathAccuracy: disputed
 deathNote: 左传·桓公六年经「蔡人殺陳佗」（前706），并以佗为五父；史记·陈杞世家另以佗为厉公，记其七年被杀，约前700。人物同异与年序有争，取经传置轴。
 title: 陈君，即五父
+bioLinks:
+  - text: 陈文公
+    personId: chen-wengong
 sources:
   - work: 史记
     part: 陈杞世家

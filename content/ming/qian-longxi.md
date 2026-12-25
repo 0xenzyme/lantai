@@ -19,6 +19,11 @@ deathNote: 本传记戍定海卫十二年后「福王时，复官归里。未几
 title: 崇祯初辅臣，袁崇焕案牵连论戍
 tags:
   - 明
+bioLinks:
+  - text: 魏忠贤
+    personId: wei-zhongxian
+  - text: 袁崇焕
+    personId: yuan-chonghuan
 sources:
   - work: 明史
     part: 卷251·钱龙锡传

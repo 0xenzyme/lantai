@@ -17,6 +17,11 @@ proponents:
     role: 西魏大统年间总督中外军，柱国分督大将军，是府兵早期的统属格局
   - id: zhang-shuo
     role: 因府兵不足以轮番宿卫，向玄宗建议招募宿卫之士
+opponents:
+  - id: li-lin-fu
+    role: 天宝八载以折冲诸府无兵可交，请停上下鱼书，推动诸军全面改用募兵
+  - id: li-bi
+    role: 贞元二年向德宗历陈募兵兵不土著、易生祸乱之弊，主恢复府兵旧法
 evolution:
   - era: 西魏大统年间
     label: 柱国分掌禁旅
@@ -48,7 +53,7 @@ sources:
     part: 卷五十·兵志
     kind: classic
   - work: 资治通鉴
-    part: 卷二百一十四·唐纪·开元二十五年
+    part: 卷二百一十四·唐纪·开元二十五年、卷二百三十二·唐纪·贞元二年
     kind: classic
 ---
 

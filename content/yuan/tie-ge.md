@@ -16,6 +16,9 @@ deathNote: 卒年约在1313，不作确年。依据「二十九年，進榮祿�
 activePlaces:
   - beijing
 title: 世祖近臣，官至平章
+bioLinks:
+  - text: 乃颜
+    personId: nai-yan
 sources:
   - work: 元史
     part: 铁哥传

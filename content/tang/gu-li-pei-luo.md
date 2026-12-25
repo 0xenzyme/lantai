@@ -12,6 +12,9 @@ primary: monarch
 birthAccuracy: unknown
 deathAccuracy: unknown
 title: 回纥可汗，尽得匈奴故地
+bioLinks:
+  - text: 骨咄禄
+    personId: gu-dulu
 sources:
   - work: 新唐书
     part: 卷217上·回鹘上

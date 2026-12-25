@@ -24,6 +24,17 @@ tags:
   - 河东裴氏
 aliases:
   - 裴秀
+bioLinks:
+  - text: 毌丘俭
+    personId: guanqiu-jian
+  - text: 曹爽
+    personId: cao-shuang
+  - text: 诸葛诞
+    personId: zhuge-dan
+  - text: 荀顗
+    personId: xun-yi
+  - text: 贾充
+    personId: jia-chong
 sources:
   - work: 晋书
     part: 裴秀传

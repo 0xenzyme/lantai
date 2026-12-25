@@ -14,6 +14,9 @@ birthAccuracy: exact
 death: 1055
 deathAccuracy: exact
 title: 辽兴宗，钦哀后子
+bioLinks:
+  - text: 耶律洪基
+    personId: yelv-hongji
 sources:
   - work: 辽史
     part: 卷18

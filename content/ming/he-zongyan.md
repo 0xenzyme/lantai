@@ -17,6 +17,11 @@ deathNote: 天启四年正月卒于官。
 title: 天启大学士
 tags:
   - 明
+bioLinks:
+  - text: 神宗
+    personId: zhu-yijun
+  - text: 光宗
+    personId: zhu-changluo
 sources:
   - work: 明史
     part: 何宗彦传

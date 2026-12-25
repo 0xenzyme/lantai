@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 690
 deathAccuracy: exact
 title: 武周宰相，批颊僧怀义
+bioLinks:
+  - text: 高宗
+    personId: li-zhi
 sources:
   - work: 新唐书
     part: 卷103

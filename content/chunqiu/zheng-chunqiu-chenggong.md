@@ -16,6 +16,17 @@ deathNote: 《左传》鲁襄公二年（前571）经、传均记郑伯睔卒；
 activePlaces:
   - xinzheng
 title: 郑成公，赴晋被执
+bioLinks:
+  - text: 楚共王
+    personId: xiong-shen
+  - text: 栾书
+    personId: luan-shu
+  - text: 晋厉公
+    personId: jin-ligong
+  - text: 晋悼公
+    personId: jin-daogong
+  - text: 鲁襄公
+    personId: lu-xianggong
 sources:
   - work: 春秋左傳正義
     part: 成公九年

@@ -18,6 +18,17 @@ activePlaces:
   - hangzhou
   - quanzhou
 title: 嘉庆朝经学家
+bioLinks:
+  - text: 福康安
+    personId: fu-kang-an
+  - text: 阮元
+    personId: ruan-yuan
+  - text: 钱大昕
+    personId: qian-daxin
+  - text: 段玉裁
+    personId: duan-yucai
+  - text: 王念孙
+    personId: wang-niansun
 sources:
   - work: 清史稿
     part: 卷482·儒林传三·陈寿祺

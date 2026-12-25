@@ -16,6 +16,13 @@ deathAccuracy: exact
 activePlaces:
   - huining
 title: 金太宗，灭辽破汴
+bioLinks:
+  - text: 斜也
+    personId: wanyan-xieye
+  - text: 耶律延禧
+    personId: yelv-yanxi
+  - text: 宋钦宗
+    personId: zhao-huan
 sources:
   - work: 金史
     part: 卷3

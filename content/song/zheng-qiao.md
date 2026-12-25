@@ -21,6 +21,11 @@ tags:
   - 宋
 aliases:
   - 夹漈先生
+bioLinks:
+  - text: 赵鼎
+    personId: zhao-ding
+  - text: 张浚
+    personId: zhang-jun
 sources:
   - work: 宋史
     part: 郑樵传

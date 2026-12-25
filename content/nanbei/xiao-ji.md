@@ -23,6 +23,9 @@ aliases:
   - 萧纪
   - 武陵王
   - 武陵王纪
+bioLinks:
+  - text: 侯景
+    personId: hou-jing
 sources:
   - work: 梁书
     part: 武陵王纪传

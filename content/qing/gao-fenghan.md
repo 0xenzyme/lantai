@@ -19,6 +19,11 @@ tags:
 aliases:
   - 高凤翰
   - 西园
+bioLinks:
+  - text: 陆游
+    personId: lu-you
+  - text: 司马相如
+    personId: sima-xiang-ru
 sources:
   - work: 清史稿
     part: 卷504·艺术三·高凤翰

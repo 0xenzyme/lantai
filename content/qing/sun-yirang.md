@@ -16,6 +16,11 @@ death: 1909
 deathAccuracy: approx
 deathNote: 清史稿卷482作「宣统元年，礼制馆征，亦不就。未几卒，年六十二」；宣统元年即 1909，「未几」无确月，年岁为虚岁，故标 approx。raw/清/清史稿/卷482.md:407
 title: 周礼墨子的集解者
+bioLinks:
+  - text: 周公
+    personId: zhou-gong-dan
+  - text: 郑玄
+    personId: zheng-xuan
 sources:
   - work: 清史稿
     part: 卷482·儒林传三·孙诒让

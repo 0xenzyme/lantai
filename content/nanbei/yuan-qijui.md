@@ -15,6 +15,13 @@ birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「元嘉
 death: 440
 deathAccuracy: exact
 title: 宋文帝元皇后，袁湛之庶女
+bioLinks:
+  - text: 刘义隆
+    personId: liu-yilong
+  - text: 始兴王
+    personId: liu-jun-xiuming
+  - text: 颜延之
+    personId: yan-yanzhi
 sources:
   - work: 宋书
     part: 卷041·后妃

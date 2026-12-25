@@ -15,6 +15,13 @@ tags:
   - 褒
 aliases:
   - 褒姁
+bioLinks:
+  - text: 郑桓公
+    personId: ji-you
+  - text: 伯服
+    personId: ji-bofu
+  - text: 褒姒
+    personId: bao-si
 sources:
   - work: 國語
     part: 卷16·鄭語

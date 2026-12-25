@@ -14,6 +14,13 @@ death: 580
 deathAccuracy: exact
 deathNote: 卒年承上下文推定。据「其年秋，誅招及其子…國除」周书卷13赵僭王招传。
 title: 北周赵王，征召入阙被诛
+bioLinks:
+  - text: 庾信
+    personId: yu-xin
+  - text: 隋文帝
+    personId: yang-jian
+  - text: 尉迟迥
+    personId: yuchi-jiong
 sources:
   - work: 周书
     part: 卷013·赵僭王招

@@ -16,6 +16,9 @@ deathNote: 淳化四年十二月战死，公历已入994年。
 title: 「均贫富」口号的发起者
 tags:
   - 宋
+bioLinks:
+  - text: 李顺
+    personId: li-shun
 sources:
   - work: 宋史
     part: 太宗本纪

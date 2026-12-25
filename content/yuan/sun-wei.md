@@ -15,6 +15,11 @@ birthNote: 岁庚子卒，年五十八。庚子为1240，虚岁上推生年1183�
 death: 1240
 deathAccuracy: exact
 title: 善甲巧匠，太祖赐名
+bioLinks:
+  - text: 太祖
+    personId: tie-mu-zhen
+  - text: 世祖
+    personId: hu-bi-lie
 sources:
   - work: 元史
     part: 方技·工艺·孙威

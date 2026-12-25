@@ -20,6 +20,9 @@ proponents:
     role: 以已有丁册定常额，下令新增人丁不再加赋
   - id: yong-zheng
     role: 准直隶巡抚将丁银随地起征之请，各省相继仿行
+opponents:
+  - id: zhang-siwei
+    role: 张居正卒后当国，疏抨前政「务为促急烦碎，致徵敛无艺」，力主宽减烦苛
 evolution:
   - era: 明嘉靖至万历九年
     year: 1581
@@ -41,7 +44,7 @@ collections:
   - mingdai-neige-shoufu
 sources:
   - work: 明史
-    part: 卷七十七·食货志一、卷七十八·食货志二、卷二百二十六·海瑞传
+    part: 卷七十七·食货志一、卷七十八·食货志二、卷二百一十九·张四维传、卷二百二十六·海瑞传
     kind: classic
   - work: 清史稿
     part: 卷一百二十一·食货志二·赋役

@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 282
 deathAccuracy: exact
 title: 晋司徒，清贫著称
+bioLinks:
+  - text: 徐邈
+    personId: xu-miao
 sources:
   - work: 晋书
     part: 卷044·李胤传

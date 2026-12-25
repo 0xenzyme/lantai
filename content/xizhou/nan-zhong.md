@@ -17,6 +17,11 @@ tags:
   - 伐猃狁
 aliases:
   - 南仲
+bioLinks:
+  - text: 召穆公
+    personId: shao-hu
+  - text: 程伯休父
+    personId: cheng-bo-xiufu
 sources:
   - work: 詩經
     part: 小雅·出車

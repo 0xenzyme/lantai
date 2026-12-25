@@ -14,6 +14,13 @@ death: 1135
 deathAccuracy: exact
 deathNote: 绍兴五年六月，岳飞急攻湖贼水砦，杨太赴水死（raw/宋/宋史/卷028.md:29）。台账名作杨幺。
 title: 洞庭湖义军首领
+bioLinks:
+  - text: 钟相
+    personId: zhong-xiang
+  - text: 李纲
+    personId: li-gang
+  - text: 张浚
+    personId: zhang-jun
 sources:
   - work: 宋史
     part: 高宗本纪五

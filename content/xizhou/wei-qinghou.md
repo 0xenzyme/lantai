@@ -18,6 +18,9 @@ tags:
 aliases:
   - 卫顷侯
   - 衞顷侯
+bioLinks:
+  - text: 周夷王
+    personId: ji-xie
 sources:
   - work: 史记
     part: 卫康叔世家

@@ -16,6 +16,19 @@ birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「湛之
 death: 453
 deathAccuracy: exact
 title: 刘宋外戚重臣，元凶之变遇害
+bioLinks:
+  - text: 徐羡之
+    personId: xu-xianzhi
+  - text: 司马休之
+    personId: sima-xiuzhi
+  - text: 江夏王
+    personId: liu-yigong
+  - text: 范晔
+    personId: fan-ye
+  - text: 殷景仁
+    personId: yin-jingren
+  - text: 元凶
+    personId: liu-shao
 sources:
   - work: 宋书
     part: 卷071·徐湛之传

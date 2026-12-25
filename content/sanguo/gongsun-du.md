@@ -19,6 +19,11 @@ tags:
   - 群雄
 aliases:
   - 公孙升济
+bioLinks:
+  - text: 董卓
+    personId: dong-zhuo
+  - text: 曹操
+    personId: cao-cao
 sources:
   - work: 三国志
     part: 魏书·二公孙陶四张传

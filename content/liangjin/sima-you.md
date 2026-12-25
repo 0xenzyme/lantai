@@ -25,6 +25,11 @@ aliases:
   - 司马攸
   - 司马大猷
   - 齐王攸
+bioLinks:
+  - text: 王凌
+    personId: wang-ling
+  - text: 荀勖
+    personId: xun-xu
 sources:
   - work: 晋书
     part: 齐王攸传

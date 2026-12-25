@@ -30,6 +30,9 @@ aliases:
   - 李赞华
   - 东丹慕华
   - 义宗
+bioLinks:
+  - text: 石敬瑭
+    personId: shi-jingtang
 sources:
   - work: 辽史
     part: 卷72·列传第二·宗室·义宗倍

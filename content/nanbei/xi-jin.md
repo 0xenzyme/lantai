@@ -24,6 +24,15 @@ tags:
 aliases:
   - 奚斤
   - 奚昭王
+bioLinks:
+  - text: 慕容宝
+    personId: murong-bao
+  - text: 长孙嵩
+    personId: zhangsun-song
+  - text: 刘裕
+    personId: liu-yu
+  - text: 叔孙建
+    personId: shusun-jian
 sources:
   - work: 魏书
     part: 奚斤传

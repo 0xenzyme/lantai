@@ -22,6 +22,19 @@ aliases:
   - 蜀穆皇后
   - 吴皇后
   - 吴氏
+bioLinks:
+  - text: 刘焉
+    personId: liu-yan-yizhou
+  - text: 法正
+    personId: fa-zheng
+  - text: 刘璋
+    personId: liu-zhang
+  - text: 诸葛亮
+    personId: zhuge-liang
+  - text: 赵云
+    personId: zhao-yun
+  - text: 甘皇后
+    personId: gan-hou
 sources:
   - work: 三国志
     part: 蜀书·二主妃子传·先主穆皇后

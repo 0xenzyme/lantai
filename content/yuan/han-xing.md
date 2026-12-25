@@ -13,6 +13,9 @@ birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 《元史》记天历中赵世延荐举韩性，不能据荐举或身后赐谥推定卒年。
 title: 绍兴大儒，赐谥庄节
+bioLinks:
+  - text: 朱熹
+    personId: zhu-xi
 sources:
   - work: 元史
     part: 儒学二·韩性

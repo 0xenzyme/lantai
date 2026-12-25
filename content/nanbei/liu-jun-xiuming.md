@@ -24,6 +24,11 @@ aliases:
   - 刘濬
   - 刘休明
   - 始兴王
+bioLinks:
+  - text: 文帝
+    personId: liu-yilong
+  - text: 世祖
+    personId: liu-jun
 sources:
   - work: 宋书
     part: 二凶传

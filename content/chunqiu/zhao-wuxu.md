@@ -16,6 +16,9 @@ deathNote: 《六国年表》前425栏直记「三十三 襄子卒」；《赵�
 activePlaces:
   - taiyuan
 title: 赵襄子，晋阳灭知伯
+bioLinks:
+  - text: 晋出公
+    personId: jin-chugong
 sources:
   - work: 史記
     part: 趙世家

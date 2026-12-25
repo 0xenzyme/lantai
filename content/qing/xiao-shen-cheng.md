@@ -13,6 +13,11 @@ birthAccuracy: unknown
 death: 1833
 deathAccuracy: exact
 title: 道光帝继后
+bioLinks:
+  - text: 宣宗
+    personId: dao-guang
+  - text: 仁宗
+    personId: jia-qing
 sources:
   - work: 清史稿
     part: 卷214·孝慎成皇后传

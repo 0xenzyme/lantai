@@ -23,6 +23,15 @@ tags:
 aliases:
   - 祖冲之
   - 祖文远
+bioLinks:
+  - text: 刘徽
+    personId: liu-hui
+  - text: 诸葛亮
+    personId: zhuge-liang
+  - text: 太祖
+    personId: xiao-daocheng
+  - text: 世祖
+    personId: xiao-ze
 sources:
   - work: 南齐书
     part: 文学传

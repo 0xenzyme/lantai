@@ -19,6 +19,15 @@ activePlaces:
 title: 定策迎武宗
 tags:
   - 元
+bioLinks:
+  - text: 孔子
+    personId: kong-zi
+  - text: 成宗
+    personId: cheng-zong
+  - text: 武宗
+    personId: hai-shan
+  - text: 仁宗
+    personId: ren-zong
 sources:
   - work: 元史
     part: 哈剌哈孙传

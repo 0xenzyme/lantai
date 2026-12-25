@@ -20,6 +20,9 @@ tags:
   - 将作
 aliases:
   - 阎立本
+bioLinks:
+  - text: 太宗
+    personId: li-shimin
 sources:
   - work: 旧唐书
     part: 卷77·列传第二十七

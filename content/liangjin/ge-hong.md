@@ -22,6 +22,13 @@ aliases:
   - 葛洪
   - 葛稚川
   - 抱朴子
+bioLinks:
+  - text: 石冰
+    personId: shi-bing
+  - text: 周玘
+    personId: zhou-qi
+  - text: 王导
+    personId: wang-dao
 sources:
   - work: 晋书
     part: 卷072·葛洪传

@@ -15,6 +15,9 @@ death: 1098
 deathAccuracy: approx
 deathNote: 元符初卒（raw/宋/宋史/卷444.md:137）。元符初无年次，系元年，非精确卒年。
 title: 乐圃坊主人朱伯原
+bioLinks:
+  - text: 程颐
+    personId: cheng-yi
 sources:
   - work: 宋史
     part: 文苑六

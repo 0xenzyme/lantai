@@ -21,6 +21,11 @@ tags:
   - 宰相
 aliases:
   - 张文瓘
+bioLinks:
+  - text: 李勣
+    personId: xu-shi-ji
+  - text: 戴胄
+    personId: dai-zhou
 sources:
   - work: 旧唐书
     part: 卷85·列传第三十五 张文瓘

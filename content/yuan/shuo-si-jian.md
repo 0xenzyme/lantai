@@ -13,6 +13,13 @@ birthAccuracy: unknown
 death: 1364
 deathAccuracy: exact
 title: 元末权相，奸贪误国
+bioLinks:
+  - text: 扩廓帖木儿
+    personId: kuokuo-tiemuer-1375
+  - text: 哈麻
+    personId: ha-ma
+  - text: 阿合马
+    personId: a-he-ma
 sources:
   - work: 元史
     part: 奸臣传

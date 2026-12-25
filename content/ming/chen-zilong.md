@@ -22,6 +22,9 @@ activePlaces:
 title: 云间诗派之冠，抗清赴水
 tags:
   - 明
+bioLinks:
+  - text: 洪承畴
+    personId: hong-chengchou
 sources:
   - work: 明史
     part: 列传第一百六十五·陈子龙

@@ -26,6 +26,11 @@ aliases:
   - 王樯
   - 王墙
   - 宁胡阏氏
+bioLinks:
+  - text: 呼韩邪
+    personId: hu-han-xie
+  - text: 王莽
+    personId: wang-mang
 sources:
   - work: 汉书
     part: 卷009·元帝纪

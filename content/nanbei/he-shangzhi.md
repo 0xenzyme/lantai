@@ -22,6 +22,17 @@ tags:
 aliases:
   - 何尚之
   - 何彦德
+bioLinks:
+  - text: 谢混
+    personId: xie-hun
+  - text: 范晔
+    personId: fan-ye
+  - text: 沈演之
+    personId: shen-yanzhi
+  - text: 元凶
+    personId: liu-shao
+  - text: 沈庆之
+    personId: shen-qingzhi
 sources:
   - work: 宋书
     part: 卷066·何尚之传

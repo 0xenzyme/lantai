@@ -27,6 +27,9 @@ tags:
 aliases:
   - 义净
   - 释义净
+bioLinks:
+  - text: 玄奘
+    personId: xuan-zang
 sources:
   - work: 宋高僧传
     part: 卷一·唐京兆大荐福寺义净传

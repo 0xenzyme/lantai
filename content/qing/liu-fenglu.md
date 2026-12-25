@@ -14,6 +14,11 @@ birthAccuracy: exact
 death: 1829
 deathAccuracy: exact
 title: 今文经师，常州学派
+bioLinks:
+  - text: 仁宗
+    personId: jia-qing
+  - text: 董仲舒
+    personId: dong-zhongshu
 sources:
   - work: 清史稿
     part: 卷482·儒林传三·刘逢禄

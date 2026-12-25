@@ -12,6 +12,13 @@ primary: literature
 birthAccuracy: unknown
 deathAccuracy: unknown
 title: 北宋古文先路，名肩愈
+bioLinks:
+  - text: 韩愈
+    personId: han-yu
+  - text: 柳宗元
+    personId: liu-zong-yuan
+  - text: 真宗
+    personId: zhao-hen
 sources:
   - work: 宋史
     part: 卷440

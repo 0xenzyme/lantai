@@ -43,6 +43,13 @@ steps:
       kind: event
       id: chibi-zhizhan
       label: 读赤壁之战及其后续
+  - order: 5
+    title: 赤壁：长江中游决定三分雏形的水战战场
+    summary: 顺着赤壁地名脉络，把 208 年冬季的长江火攻、水军驻泊与战后荆州格局连回具体的地理坐标。
+    target:
+      kind: place
+      id: chibi
+      label: 查看赤壁古战场脉络
 next:
   - label: 接着看南郡之战
     href: /events/nanjun-zhizhan

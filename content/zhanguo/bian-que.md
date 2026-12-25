@@ -23,6 +23,13 @@ tags:
 aliases:
   - 扁鹊
   - 秦越人
+bioLinks:
+  - text: 司马迁
+    personId: sima-qian
+  - text: 傅玄
+    personId: fu-xuan
+  - text: 晋献公
+    personId: ji-guizhu
 sources:
   - work: 史记三家注
     part: 卷105·扁鹊仓公列传

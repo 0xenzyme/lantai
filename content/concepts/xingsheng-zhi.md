@@ -15,6 +15,9 @@ proponents:
     role: 中统、至元间分设行中书省，至元十一年命赛典赤行省云南
   - id: sai-dianchi-shan-siding
     role: 以平章政事行省云南，奏报诸路名号，并请按当地交易习惯调整用钱办法
+opponents:
+  - id: zhu-yuanzhang
+    role: 洪武九年改外地行中书省为承宣布政使司，析分地方军政财权以防专擅
 evolution:
   - era: 元世祖中统、至元年间
     label: 从临时派官到分地设省

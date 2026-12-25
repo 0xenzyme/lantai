@@ -17,6 +17,11 @@ deathAccuracy: exact
 title: 休宁经师，朱学殿军
 tags:
   - 元
+bioLinks:
+  - text: 吴澄
+    personId: wu-cheng
+  - text: 揭傒斯
+    personId: jie-xisi
 sources:
   - work: 元史
     part: 卷189·陈栎

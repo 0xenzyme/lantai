@@ -16,6 +16,13 @@ deathNote: 《春秋左傳正義》卷06于鲁桓公十八年（前694）明记�
 activePlaces:
   - xinzheng
 title: 郑大夫，弑郑昭公
+bioLinks:
+  - text: 鲁桓公
+    personId: lu-huangong
+  - text: 祭仲
+    personId: ji-zhong
+  - text: 原繁
+    personId: yuan-fan
 sources:
   - work: 春秋左傳正義
     part: 卷05

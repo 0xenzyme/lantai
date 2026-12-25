@@ -22,6 +22,9 @@ tags:
   - 突厥
 aliases:
   - 阿史那社尔
+bioLinks:
+  - text: 颉利
+    personId: jie-li
 sources:
   - work: 旧唐书
     part: 卷109·列传第五十九 阿史那社尔

@@ -15,6 +15,19 @@ birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「其年
 death: 464
 deathAccuracy: exact
 title: 刘宋名将，梁山之役有功
+bioLinks:
+  - text: 到彦之
+    personId: dao-yanzhi
+  - text: 江夏王
+    personId: liu-yigong
+  - text: 萧思话
+    personId: xiao-sihua
+  - text: 沈庆之
+    personId: shen-qingzhi
+  - text: 南郡王
+    personId: liu-yixuan
+  - text: 柳元景
+    personId: liu-yuanjing
 sources:
   - work: 宋书
     part: 卷050·垣护之传

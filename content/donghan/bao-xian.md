@@ -21,6 +21,11 @@ tags:
   - 东汉
 aliases:
   - 包子良
+bioLinks:
+  - text: 王莽
+    personId: wang-mang
+  - text: 显宗
+    personId: liu-zhuang
 sources:
   - work: 后汉书
     part: 儒林列传下

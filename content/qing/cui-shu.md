@@ -14,6 +14,11 @@ birthAccuracy: exact
 death: 1816
 deathAccuracy: exact
 title: 乾嘉间考据学者
+bioLinks:
+  - text: 太史公
+    personId: sima-qian
+  - text: 孔子
+    personId: kong-zi
 sources:
   - work: 清史稿
     part: 卷482·儒林传三·雷学淇附崔述

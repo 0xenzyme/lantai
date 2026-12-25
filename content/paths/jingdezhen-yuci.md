@@ -41,6 +41,13 @@ steps:
       kind: event
       id: tang-ying-duyao
       label: 看唐英怎样记下制瓷工序
+  - order: 5
+    title: 景德镇：官窑督造、民窑搭烧与窑场地方脉络
+    summary: 进入景德镇地名脉络，把正统至万历的御瓷派烧账目与唐英《陶冶图》放回浮梁窑场的具体空间里。
+    target:
+      kind: place
+      id: jingdezhen
+      label: 查看景德镇历史脉络
 next:
   - label: 沿景德镇年表读御器厂的烧造与督工
     href: /places/jingdezhen

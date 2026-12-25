@@ -14,6 +14,9 @@ birthAccuracy: exact
 death: 1226
 deathAccuracy: exact
 title: 西夏神宗，宗室策试及第
+bioLinks:
+  - text: 卫绍王
+    personId: wanyan-yongji
 sources:
   - work: 金史
     part: 卷134

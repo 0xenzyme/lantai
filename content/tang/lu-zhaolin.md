@@ -25,6 +25,9 @@ tags:
 aliases:
   - 卢照邻
   - 卢升之
+bioLinks:
+  - text: 孙思邈
+    personId: sun-si-miao
 sources:
   - work: 旧唐书
     part: 卷190上·文苑上·卢照邻

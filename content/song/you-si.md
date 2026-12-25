@@ -13,6 +13,11 @@ birthAccuracy: unknown
 death: 1251
 deathAccuracy: exact
 title: 理宗朝右丞相游似
+bioLinks:
+  - text: 理宗
+    personId: li-zong
+  - text: 唐太宗
+    personId: li-shimin
 sources:
   - work: 宋史
     part: 卷417·游似传

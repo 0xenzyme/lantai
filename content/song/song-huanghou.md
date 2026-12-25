@@ -19,6 +19,11 @@ tags:
   - 宋
 aliases:
   - 孝章皇后
+bioLinks:
+  - text: 周太祖
+    personId: guo-wei
+  - text: 神宗
+    personId: zhao-xu
 sources:
   - work: 宋史
     part: 后妃传·孝章宋皇后

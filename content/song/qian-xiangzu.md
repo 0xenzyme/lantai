@@ -12,6 +12,13 @@ primary: chancellor
 birthAccuracy: unknown
 deathAccuracy: unknown
 title: 谋诛韩侂胄，拜右丞相
+bioLinks:
+  - text: 韩侂胄
+    personId: han-tuozhou
+  - text: 史弥远
+    personId: shi-miyuan
+  - text: 杨次山
+    personId: yang-cishan
 sources:
   - work: 續資治通鑑
     part: 卷158

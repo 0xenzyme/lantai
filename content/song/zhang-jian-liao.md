@@ -26,6 +26,11 @@ tags:
   - 辽
   - 状元
   - 左丞相
+bioLinks:
+  - text: 圣宗
+    personId: yelv-longxu
+  - text: 兴宗
+    personId: yelv-zongzhen
 sources:
   - work: 辽史
     part: 卷80·张俭传

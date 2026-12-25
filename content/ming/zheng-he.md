@@ -26,6 +26,15 @@ tags:
   - 航海
 aliases:
   - 三保太监
+bioLinks:
+  - text: 成祖
+    personId: zhu-di
+  - text: 惠帝
+    personId: zhu-yunwen
+  - text: 仁宗
+    personId: zhu-gaochi
+  - text: 宣宗
+    personId: zhu-zhanji
 sources:
   - work: 明史
     part: 宦官传

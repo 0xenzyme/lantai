@@ -15,6 +15,9 @@ birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「太清
 death: 549
 deathAccuracy: exact
 title: 梁太宗简皇后，早为太子妃
+bioLinks:
+  - text: 侯景
+    personId: hou-jing
 sources:
   - work: 梁书
     part: 卷007·皇后

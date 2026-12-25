@@ -14,6 +14,9 @@ death: 905
 deathAccuracy: approx
 deathNote: 天祐二年（905）十二月被害于积善宫；事承同段「其年八月，昭宗遇弑」「明年十二月…太后亦被害于积善宫」。 — raw/唐/舊唐書/卷52.md:123
 title: 昭宗皇后，死汴之逼
+bioLinks:
+  - text: 朱全忠
+    personId: zhu-wen
 sources:
   - work: 旧唐书
     part: 卷52·后妃下

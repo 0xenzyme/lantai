@@ -21,6 +21,9 @@ tags:
   - 宋
 aliases:
   - 和靖先生
+bioLinks:
+  - text: 真宗
+    personId: zhao-hen
 sources:
   - work: 宋史
     part: 林逋传

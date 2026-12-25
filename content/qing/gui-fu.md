@@ -13,6 +13,13 @@ birthAccuracy: unknown
 birthPlaceId: qufu
 deathAccuracy: unknown
 title: 说文义证作者
+bioLinks:
+  - text: 段玉裁
+    personId: duan-yucai
+  - text: 王念孙
+    personId: wang-niansun
+  - text: 阮元
+    personId: ruan-yuan
 sources:
   - work: 清史稿
     part: 卷481·儒林传二·桂馥

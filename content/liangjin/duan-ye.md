@@ -13,6 +13,17 @@ birthAccuracy: unknown
 death: 401
 deathAccuracy: exact
 title: 北凉开国之主
+bioLinks:
+  - text: 吕光
+    personId: lv-guang
+  - text: 沮渠蒙逊
+    personId: juqu-mengxun
+  - text: 吕绍
+    personId: lv-shao
+  - text: 吕纂
+    personId: lv-zuan
+  - text: 秃发乌孤
+    personId: tufa-wugu
 sources:
   - work: 资治通鉴
     part: 卷112·晋纪三十四·隆安五年

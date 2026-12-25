@@ -22,6 +22,13 @@ tags:
 aliases:
   - 崔暹
   - 崔季伦
+bioLinks:
+  - text: 高祖
+    personId: gao-huan
+  - text: 世宗
+    personId: gao-cheng
+  - text: 显祖
+    personId: gao-yang
 sources:
   - work: 北齐书
     part: 卷030·崔暹传

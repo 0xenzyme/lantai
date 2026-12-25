@@ -20,6 +20,15 @@ activePlaces:
 title: 宪宗翰林，魏博归命之谋
 tags:
   - 唐
+bioLinks:
+  - text: 宪宗
+    personId: li-chun
+  - text: 太宗
+    personId: li-shimin
+  - text: 玄宗
+    personId: li-long-ji
+  - text: 文宗
+    personId: li-ang
 sources:
   - work: 新唐书
     part: 卷152·列传第七十七

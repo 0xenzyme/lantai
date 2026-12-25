@@ -16,6 +16,9 @@ deathAccuracy: exact
 activePlaces:
   - changan
 title: 文宗宰相，甘露之变
+bioLinks:
+  - text: 李吉甫
+    personId: li-ji-fu
 sources:
   - work: 新唐书
     part: 卷63·表第三 宰相下

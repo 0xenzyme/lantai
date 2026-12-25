@@ -23,6 +23,13 @@ tags:
 aliases:
   - 高浚
   - 永安简平王
+bioLinks:
+  - text: 神武
+    personId: gao-huan
+  - text: 文襄
+    personId: gao-cheng
+  - text: 文宣
+    personId: gao-yang
 sources:
   - work: 北齐书
     part: 卷010·高祖十一王·永安简平王

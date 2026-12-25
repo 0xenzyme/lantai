@@ -18,6 +18,9 @@ activePlaces:
 title: 镇南关大捷
 tags:
   - 清
+bioLinks:
+  - text: 张之洞
+    personId: zhang-zhidong
 sources:
   - work: 清史稿
     part: 冯子材传

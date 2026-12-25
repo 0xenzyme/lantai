@@ -14,6 +14,9 @@ death: -487
 deathAccuracy: exact
 deathNote: 左传·哀公八年经传记宋公入曹，执曹伯阳及司城彊以归而杀之（前487）；史记·管蔡世家同载宋灭曹。
 title: 曹末主，宋灭曹
+bioLinks:
+  - text: 鲁哀公
+    personId: lu-aigong
 sources:
   - work: 春秋左傳正義
     part: 卷58

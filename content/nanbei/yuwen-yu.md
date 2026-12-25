@@ -24,6 +24,11 @@ tags:
 aliases:
   - 宇文毓
   - 周明帝
+bioLinks:
+  - text: 赵贵
+    personId: zhao-gui
+  - text: 尉迟迥
+    personId: yuchi-jiong
 sources:
   - work: 周书
     part: 明帝纪

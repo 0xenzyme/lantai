@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 1262
 deathAccuracy: exact
 title: 南宋丞相，直言贾祸
+bioLinks:
+  - text: 丁大全
+    personId: ding-da-quan
 sources:
   - work: 宋史
     part: 卷418

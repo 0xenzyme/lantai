@@ -27,6 +27,11 @@ tags:
   - 殉国
 aliases:
   - 忽斜虎
+bioLinks:
+  - text: 宣宗
+    personId: wanyan-xun
+  - text: 哀宗
+    personId: wanyan-shouxu
 sources:
   - work: 金史
     part: 卷119·完颜仲德传

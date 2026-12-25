@@ -14,6 +14,13 @@ deathAccuracy: unknown
 activePlaces:
   - quwo
 title: 论陈国兴亡与鲁昭公去位的晋太史
+bioLinks:
+  - text: 鲁襄公
+    personId: lu-xianggong
+  - text: 长狄侨如
+    personId: changdi-qiaoru
+  - text: 鲁昭公
+    personId: lu-zhaogong
 sources:
   - work: 春秋左傳正義
     part: 卷40

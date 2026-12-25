@@ -24,6 +24,15 @@ aliases:
   - 玄奘
   - 陈玄奘
   - 唐三藏
+bioLinks:
+  - text: 房玄龄
+    personId: fang-xuan-ling
+  - text: 许敬宗
+    personId: xu-jingzong
+  - text: 来济
+    personId: lai-ji
+  - text: 李义府
+    personId: li-yi-fu
 sources:
   - work: 旧唐书
     part: 卷191·列传第一百四十一 僧玄奘

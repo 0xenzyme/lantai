@@ -26,6 +26,13 @@ tags:
   - 宰相
 aliases:
   - 郑余庆
+bioLinks:
+  - text: 韩愈
+    personId: han-yu
+  - text: 武元衡
+    personId: wu-yuan-heng
+  - text: 皇甫镈
+    personId: huangfu-bo
 sources:
   - work: 旧唐书
     part: 卷158·列传第一百八 郑余庆

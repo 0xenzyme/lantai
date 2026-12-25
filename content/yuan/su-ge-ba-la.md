@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 1327
 deathAccuracy: exact
 title: 英宗皇后，早崩无子
+bioLinks:
+  - text: 阿纳失失里
+    personId: a-na-shi-shi-li
 sources:
   - work: 元史
     part: 后妃一

@@ -28,6 +28,13 @@ aliases:
   - 杨凝式
   - 杨少师
   - 杨虚白
+bioLinks:
+  - text: 唐昭宗
+    personId: li-ye
+  - text: 后唐明宗
+    personId: li-siyuan
+  - text: 欧阳询
+    personId: ouyang-xun
 sources:
   - work: 旧五代史
     part: 卷128·杨凝式

@@ -19,6 +19,9 @@ deathNote: 嘉靖十九年十月卒于官。
 title: 嘉靖大学士
 tags:
   - 明
+bioLinks:
+  - text: 夏言
+    personId: xia-yan
 sources:
   - work: 明史
     part: 顾鼎臣传

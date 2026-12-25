@@ -16,6 +16,11 @@ deathAccuracy: exact
 title: 世宗第三后，壬寅宫变驰救帝苏
 tags:
   - 明
+bioLinks:
+  - text: 严嵩
+    personId: yan-song
+  - text: 徐阶
+    personId: xu-jie
 sources:
   - work: 明史
     part: 卷114·后妃二·孝烈方皇后传

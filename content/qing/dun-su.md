@@ -17,6 +17,9 @@ aliases:
   - 年氏
   - 年妃
   - 敦肃皇贵妃
+bioLinks:
+  - text: 世宗
+    personId: yong-zheng
 sources:
   - work: 清史稿
     part: 卷92·志六十七·礼志十一·凶礼一

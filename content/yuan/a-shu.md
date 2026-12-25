@@ -21,6 +21,19 @@ activePlaces:
 title: 襄阳之役的主将
 tags:
   - 元
+bioLinks:
+  - text: 速不台
+    personId: su-butai
+  - text: 李璮
+    personId: li-tan
+  - text: 吕文焕
+    personId: lv-wenhuan
+  - text: 阿里海牙
+    personId: a-li-hai-ya
+  - text: 姜才
+    personId: jiang-cai
+  - text: 张世杰
+    personId: zhang-shijie
 sources:
   - work: 元史
     part: 阿术传

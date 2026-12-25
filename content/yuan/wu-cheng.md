@@ -20,6 +20,13 @@ activePlaces:
 title: 草庐先生
 tags:
   - 元
+bioLinks:
+  - text: 程钜夫
+    personId: cheng-jufu
+  - text: 张珪
+    personId: zhang-gui
+  - text: 邓文原
+    personId: deng-wenyuan
 sources:
   - work: 元史
     part: 吴澄传

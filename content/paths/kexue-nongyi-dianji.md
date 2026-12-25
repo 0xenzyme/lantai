@@ -14,6 +14,8 @@ steps:
   - order: 1
     title: 《梦溪笔谈》：同一面凹镜，为什么一会儿正、一会儿倒？
     summary: 沈括记阳燧照物，物体靠近镜面时像是正的，移远一段看不见像，再远才见倒像。他把物体移动的先后次序也记了下来，读者拿一面凹镜就知道该怎样重看。
+    quote: 陽燧照物，迫之則正，漸遠則無所見，過此則倒，中間有礙故也。
+    quoteSource: 《清史稿》卷五百七·畴人传二引《梦溪笔谈》
     target:
       kind: event
       id: mengxi-bitan
@@ -21,6 +23,8 @@ steps:
   - order: 2
     title: 《授时历》：先校准量日影的表，再定冬至
     summary: 郭守敬发现旧表已经倾斜，另造高表复测。他和同僚逐日记下正午日影，在冬至前后找影长相当的日子，用来推定冬至。历书上只写一天，定这一天却要看许多天。
+    quote: 今以銅為表，高三十六尺，端挾以二龍，舉一橫梁，下至圭面共四十尺，是為八尺之表五。
+    quoteSource: 《元史》卷四十八·天文志一
     target:
       kind: event
       id: shoushi-li
@@ -28,6 +32,8 @@ steps:
   - order: 3
     title: 《本草纲目》：两个药名，究竟是几种药？
     summary: 李时珍读旧本草，发现同一种药会被拆成两三种，两种药也会被混作一种。他把别名收在正名之下，又记产地、形状和颜色。读者从不同名字查进来，还能对着手里的药材辨认。
+    quote: 首標正名為綱，餘各附釋為目，次以集解詳其出產、形色，又次以氣味、主治附方。
+    quoteSource: 《明史》卷二百九十九·李时珍传
     target:
       kind: event
       id: bencao-gangmu
@@ -35,28 +41,34 @@ steps:
   - order: 4
     title: 《农政全书》：堤外的水挡住了，堤内的水怎么办？
     summary: 徐光启书中记有柜田法：田边筑高堤挡水，田内的积水用水车排出。后来江淮连雨，江苏巡抚上奏请仿此法。农书里的办法能写进奏疏，正在于它讲清了堤内、堤外各要做什么。
+    quote: 請仿農政全書櫃田之法，以土護田，堅築高峻，內水易於車涸，勸民舉行，以工代賑。
+    quoteSource: 《清史稿》卷一百二十九·河渠志四
     target:
       kind: event
       id: nongzheng-quanshu
       label: 读柜田法怎样被后人采用
   - order: 5
-    title: 《天工开物》：农工百业何以图说并列？
-    summary: 翻到宋应星的《天工开物》，全书十八篇备载耕获、缫染、冶铸与舟车等器物百业，图说并列，作者强调多出亲验手录而不凭空臆度。回看沈括记阳燧照物与宋应星记匠作器物，能分清两种写法：一种记同一现象如何重现，一种记百工器用怎样传习。
+    title: 古代科学家群像：把四部实测与著述放回长时段谱系
+    summary: 在古代科学家群像里并读沈括、郭守敬、徐光启与宋应星，看历算、光学、本草与器物测绘怎样跨朝代相承；农学与本草亦在农医谱系中各有传习。
     target:
-      kind: event
-      id: tiangong-kaiwu
-      label: 读《天工开物》成书始末与旨趣
+      kind: collection
+      id: gudai-kexuejia
+      label: 进入古代科学家群像
 next:
-  - label: 在古代科学家群像里对读沈括、郭守敬与徐光启
-    href: /collections/gudai-kexuejia
-  - label: 读宋应星与《天工开物》
+  - label: 读宋应星与《天工开物》成书始末
+    href: /events/tiangong-kaiwu
+  - label: 进入古代农学家群像
+    href: /collections/gudai-nongxuejia
+  - label: 进入历代名医群像
+    href: /collections/lidai-mingyi
+  - label: 读宋应星本传
     href: /people/song-yingxing
 sources:
   - work: 清史稿
     part: 卷五百七·畴人传引《梦溪笔谈》、卷一百二十九·河渠志载柜田法
     kind: classic
   - work: 元史
-    part: 卷五十二·历志、卷一百六十四·郭守敬传
+    part: 卷四十八·天文志一、卷五十二·历志、卷一百六十四·郭守敬传
     kind: classic
   - work: 明史
     part: 卷二百九十九·李时珍传、卷二百五十一·徐光启传

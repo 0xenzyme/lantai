@@ -33,6 +33,15 @@ aliases:
   - 贾生
   - 贾太傅
   - 贾长沙
+bioLinks:
+  - text: 文帝
+    personId: liu-heng
+  - text: 屈原
+    personId: qu-yuan
+  - text: 刘向
+    personId: liu-xiang
+  - text: 太史公
+    personId: sima-qian
 sources:
   - work: 史记
     part: 卷084·屈原贾生列传

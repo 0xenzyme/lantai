@@ -19,6 +19,9 @@ tags:
 aliases:
   - 樊仲山甫
   - 樊穆仲
+bioLinks:
+  - text: 鲁孝公
+    personId: ji-cheng
 sources:
   - work: 詩經
     part: 大雅·烝民

@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 1005
 deathAccuracy: exact
 title: 宋初翰林医官
+bioLinks:
+  - text: 万适
+    personId: wan-shi
 sources:
   - work: 宋史
     part: 方技上

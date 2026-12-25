@@ -18,6 +18,11 @@ aliases:
   - 骏公
   - 梅村
   - 吴梅村
+bioLinks:
+  - text: 太祖
+    personId: nu-er-ha-chi
+  - text: 太宗
+    personId: hong-taiji
 sources:
   - work: 清史稿
     part: 卷484·文苑传·吴伟业

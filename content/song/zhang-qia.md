@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 1237
 deathAccuracy: exact
 title: 朱熹弟子，白鹿洞长
+bioLinks:
+  - text: 朱熹
+    personId: zhu-xi
 sources:
   - work: 宋史
     part: 道学传四

@@ -16,6 +16,13 @@ activePlaces:
   - xiangyang
   - dingjiazhou
 title: 蒲察氏将，讨哈丹
+bioLinks:
+  - text: 吕文焕
+    personId: lv-wenhuan
+  - text: 乃颜
+    personId: nai-yan
+  - text: 海都
+    personId: hai-du
 sources:
   - work: 元史
     part: 卷162·李庭传

@@ -17,6 +17,9 @@ tags:
   - 蔡
 aliases:
   - 蔡武侯
+bioLinks:
+  - text: 厉王
+    personId: ji-hu
 sources:
   - work: 史記
     part: 管蔡世家

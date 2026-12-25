@@ -27,6 +27,11 @@ aliases:
   - 高昂曹
   - 敖曹
   - 高昂字敖曹
+bioLinks:
+  - text: 侯景
+    personId: hou-jing
+  - text: 独孤信
+    personId: dugu-xin
 sources:
   - work: 北齐书
     part: 高昂传

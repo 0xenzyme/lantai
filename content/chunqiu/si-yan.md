@@ -18,6 +18,15 @@ activePlaces:
 title: 郑大夫子游，卒后驷氏议立宗主
 aliases:
   - 子游
+bioLinks:
+  - text: 鲁昭公
+    personId: lu-zhaogong
+  - text: 韩起
+    personId: han-qi-514
+  - text: 子产
+    personId: zi-chan
+  - text: 子驷
+    personId: zheng-zi-si
 sources:
   - work: 春秋左傳正義
     part: 昭公十有六年

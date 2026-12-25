@@ -13,6 +13,17 @@ birthAccuracy: unknown
 birthPlaceId: yangzhou
 deathAccuracy: unknown
 title: 南唐入宋的文字学家
+bioLinks:
+  - text: 韩熙载
+    personId: han-xizai
+  - text: 宋齐丘
+    personId: song-qi-qiu
+  - text: 李景
+    personId: li-jing-916
+  - text: 周世宗
+    personId: chai-rong
+  - text: 南唐后主
+    personId: li-yu-937
 sources:
   - work: 宋史
     part: 文苑三

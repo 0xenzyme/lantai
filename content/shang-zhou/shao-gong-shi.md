@@ -22,6 +22,11 @@ aliases:
   - 召公
   - 召康公
   - 姬奭
+bioLinks:
+  - text: 伊尹
+    personId: yi-yin
+  - text: 召穆公
+    personId: shao-hu
 sources:
   - work: 史记
     part: 卷三十四·燕召公世家、卷四·周本纪

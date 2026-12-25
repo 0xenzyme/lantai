@@ -27,6 +27,9 @@ tags:
 aliases:
   - 王勃
   - 王子安
+bioLinks:
+  - text: 杨国忠
+    personId: yang-guo-zhong
 sources:
   - work: 旧唐书
     part: 卷190上·文苑上·王勃

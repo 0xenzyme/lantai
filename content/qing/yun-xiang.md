@@ -17,6 +17,11 @@ aliases:
   - 胤祥
   - 怡亲王
   - 怡贤亲王
+bioLinks:
+  - text: 圣祖
+    personId: kang-xi
+  - text: 世宗
+    personId: yong-zheng
 sources:
   - work: 清史稿
     part: 卷220·圣祖诸子·怡贤亲王允祥传

@@ -16,6 +16,9 @@ birthPlaceId: suzhou
 death: 1509
 deathAccuracy: exact
 title: 明中期吴门画坛宗师
+bioLinks:
+  - text: 李东阳
+    personId: li-dongyang
 sources:
   - work: 明史
     part: 卷298·隐逸传·沈周

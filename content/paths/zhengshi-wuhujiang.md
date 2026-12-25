@@ -48,6 +48,13 @@ steps:
       kind: collection
       id: shuhan-wuhujiang
       label: 对读正史官号与演义册封
+  - order: 5
+    title: 成都：益州既定后诸将授官的都城坐标
+    summary: 「成都既定，以云为翊军将军」，五将合传里各自受封的官号差异，最终落在建安十九年刘备入主成都之后的蜀汉政局中。
+    target:
+      kind: place
+      id: chengdu
+      label: 查看成都历史脉络
 next:
   - label: 看黄忠立功的汉中之战
     href: /events/hanzhong-zhizhan

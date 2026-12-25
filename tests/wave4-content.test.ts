@@ -279,7 +279,16 @@ test('问题导读切片与 Catalog.homePaths 通过校验、编译并保持首�
   const data = loadPipeline('pipeline');
   assert.equal(lintPaths(data).filter((item) => item.level === 'error').length, 0);
 
-  const expectedPathIds = ['yifa-zhizheng', 'kaiguo-yu-tongyi', 'gongyuan-755-shengtang', 'yuan-dadu-zhili'];
+  const expectedPathIds = [
+    'yifa-zhizheng',
+    'kaiguo-yu-tongyi',
+    'gongyuan-755-shengtang',
+    'yuan-dadu-zhili',
+    'shangyang-yu-qinwei',
+    'xiaowendi-qiandu-luoyang',
+    'zhangjuzheng-yu-shoufu',
+    'kangyongqian-mizhe-junji',
+  ];
   const pathIndex = read<ReadingPathIndex>('public/data/paths.json');
   assert.deepEqual(validatePathIndex(pathIndex), []);
   assert.ok(pathIndex.paths.length >= 10);
@@ -299,7 +308,7 @@ test('问题导读切片与 Catalog.homePaths 通过校验、编译并保持首�
 
   const catalog = read<Catalog>('public/data/index.json');
   assert.deepEqual(validateCatalog(catalog), []);
-  assert.equal(catalog.homePaths?.length, 4);
+  assert.equal(catalog.homePaths?.length, 8);
   assert.deepEqual(
     catalog.homePaths?.map((item) => item.id),
     expectedPathIds,

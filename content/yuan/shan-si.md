@@ -17,6 +17,9 @@ deathAccuracy: exact
 activePlaces:
   - shangdu-yuan
 title: 大食裔儒宗，明习刑名
+bioLinks:
+  - text: 文宗
+    personId: tu-tiemuer
 sources:
   - work: 元史
     part: 儒学二·赡思

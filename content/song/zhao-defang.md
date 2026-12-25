@@ -16,6 +16,17 @@ death: 981
 deathAccuracy: approx
 deathNote: 卒於太平興國六年（981）三月，本傳明載；台账作 approx（raw/宋/宋史/卷244.md:137）。
 title: 太祖四子秦康惠王
+bioLinks:
+  - text: 太祖
+    personId: zhao-kuangyin
+  - text: 神宗
+    personId: zhao-xu
+  - text: 太宗
+    personId: zhao-guangyi
+  - text: 徽宗
+    personId: zhao-ji
+  - text: 孝宗
+    personId: zhao-shen
 sources:
   - work: 宋史
     part: 宗室一

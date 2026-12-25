@@ -18,6 +18,13 @@ tags:
   - 后妃
 aliases:
   - 王皇后
+bioLinks:
+  - text: 李晟
+    personId: li-sheng
+  - text: 浑瑊
+    personId: hun-jian
+  - text: 张延赏
+    personId: zhang-yan-shang
 sources:
   - work: 旧唐书
     part: 卷52·后妃传下

@@ -19,6 +19,13 @@ activePlaces:
 title: 燕只吉氏宰相，赈杭火
 tags:
   - 元
+bioLinks:
+  - text: 成宗
+    personId: cheng-zong
+  - text: 武宗
+    personId: hai-shan
+  - text: 明宗
+    personId: he-shila
 sources:
   - work: 元史
     part: 卷140·别儿怯不花传

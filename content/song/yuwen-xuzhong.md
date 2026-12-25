@@ -27,6 +27,9 @@ tags:
   - 词命
 aliases:
   - 叔通
+bioLinks:
+  - text: 完颜宗望
+    personId: wanyan-zongwang
 sources:
   - work: 金史
     part: 卷79·宇文虚中传

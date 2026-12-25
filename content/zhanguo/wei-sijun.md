@@ -14,6 +14,9 @@ death: -287
 deathAccuracy: disputed
 deathNote: 《史記·衛康叔世家》仅记嗣君四十二年卒，绝对年由怀君三十一年、元君十四年秦置东郡（前242）逆推，约前287；《六国年表》元君元年前252年倒推则约前284，两链相差三年；《資治通鑑》又系嗣君薨于赧王三十二年（前283），与两链皆不合，故存三说，不取其一假装精确。
 title: 卫君，五年更贬号，独有濮阳
+bioLinks:
+  - text: 公孙鞅
+    personId: shang-yang
 sources:
   - work: 史記
     part: 衛康叔世家

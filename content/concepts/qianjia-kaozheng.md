@@ -17,6 +17,11 @@ proponents:
     role: 以文字音韵与制度地理考订旧史，强调由证据纠正经史记载
   - id: wang-niansun
     role: 以校勘、训诂考正古书文字，父子相承而各有著作
+opponents:
+  - id: yao-nai
+    role: 乾嘉汉学炽盛之际倡桐城古文义法，主论文根极道德、义理考订辞章并重
+  - id: zhang-xuecheng
+    role: 不甘章句考据之学，著《文史通义》，屡与戴震等辩论学术流别
 evolution:
   - era: 清初至康熙年间
     label: 由辨古书与经史问题开路
@@ -35,7 +40,7 @@ collections:
   - lidai-shijia
 sources:
   - work: 清史稿
-    part: 卷一百九·选举志、卷四百八十一至四百八十三·儒林传
+    part: 卷一百九·选举志、卷四百八十一至四百八十三·儒林传、卷四百八十五·文苑二
     kind: classic
   - work: 清史稿
     part: 卷一百四十五至一百四十六·艺文志

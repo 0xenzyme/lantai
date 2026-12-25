@@ -18,6 +18,15 @@ activePlaces:
   - kunming
   - mobei
 title: 晋王，让位成宗
+bioLinks:
+  - text: 世祖
+    personId: hu-bi-lie
+  - text: 成宗
+    personId: cheng-zong
+  - text: 英宗
+    personId: ying-zong
+  - text: 文宗
+    personId: tu-tiemuer
 sources:
   - work: 元史
     part: 诸王表

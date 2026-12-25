@@ -24,6 +24,9 @@ tags:
   - 北院枢密使
 aliases:
   - 乙辛隐
+bioLinks:
+  - text: 耶律乙辛
+    personId: yelv-yixin
 sources:
   - work: 辽史
     part: 卷97·耶律斡特剌传

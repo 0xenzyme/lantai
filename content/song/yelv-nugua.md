@@ -25,6 +25,11 @@ tags:
   - 望都之战
 aliases:
   - 延宁
+bioLinks:
+  - text: 辽太祖
+    personId: yelv-abaoji
+  - text: 杨继业
+    personId: yang-ye
 sources:
   - work: 辽史
     part: 卷85·耶律奴瓜传

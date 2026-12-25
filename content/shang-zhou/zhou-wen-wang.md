@@ -20,6 +20,11 @@ aliases:
   - 西伯昌
   - 姬昌
   - 文王
+bioLinks:
+  - text: 吕尚
+    personId: jiang-shang
+  - text: 虢叔
+    personId: guo-shu
 sources:
   - work: 史记
     part: 卷四·周本纪、卷三十二·齐太公世家

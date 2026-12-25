@@ -18,6 +18,11 @@ tags:
 aliases:
   - 晋靖侯
   - 靖侯
+bioLinks:
+  - text: 周幽王
+    personId: ji-gongsheng
+  - text: 周厉王
+    personId: ji-hu
 sources:
   - work: 史記
     part: 晉世家

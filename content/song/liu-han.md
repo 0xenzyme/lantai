@@ -12,6 +12,9 @@ primary: medicine
 birthAccuracy: unknown
 deathAccuracy: unknown
 title: 宋初详定唐本草者
+bioLinks:
+  - text: 周世宗
+    personId: chai-rong
 sources:
   - work: 宋史
     part: 方技上

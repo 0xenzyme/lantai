@@ -12,6 +12,13 @@ primary: qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
 title: 卫大叔氏，夺妻而出
+bioLinks:
+  - text: 大叔仪
+    personId: shishu-yi
+  - text: 鲁哀公
+    personId: lu-aigong
+  - text: 卫庄公
+    personId: wei-zhuanggong
 sources:
   - work: 春秋左傳正義
     part: 卷58

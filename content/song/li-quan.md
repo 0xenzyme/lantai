@@ -17,6 +17,11 @@ deathAccuracy: exact
 title: 以忠义军叛宋的山东割据者
 tags:
   - 宋
+bioLinks:
+  - text: 赵范
+    personId: zhao-fan
+  - text: 赵葵
+    personId: zhao-kui
 sources:
   - work: 宋史
     part: 叛臣传

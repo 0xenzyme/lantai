@@ -20,6 +20,13 @@
         "kind": "concept",
         "id": "junjichu-zouzhe"
       }
+    ],
+    "step:4": [
+      {
+        "text": "军机处",
+        "kind": "concept",
+        "id": "junjichu-zouzhe"
+      }
     ]
   },
   "id": "kangyongqian-mizhe-junji",
@@ -40,6 +47,8 @@
       "order": 1,
       "title": "密折先把什么话送上来？",
       "summary": "康熙五十一年，朝廷命内外大臣具折陈事，由此建立起臣工直接向皇帝呈报外情的渠道。",
+      "quote": "壬子，命內外大臣具摺陳事。摺奏自此始。",
+      "quoteSource": "《清史稿》卷八·圣祖本纪三",
       "target": {
         "kind": "event",
         "id": "zouzhe-zhidu",
@@ -50,6 +59,8 @@
       "order": 2,
       "title": "军机处最初办的是哪一类事？",
       "summary": "雍正时近臣受命密办西北军需，后来办理军机大臣参与议奏。这个由军务催生的近臣机构，职能很快扩展到日常政务。",
+      "quote": "雍正十年，用兵西北，慮儤直者洩機密，始設軍機房，後改軍機處。",
+      "quoteSource": "《清史稿》卷一百一十四·职官志一",
       "target": {
         "kind": "event",
         "id": "junjichu-sheli",
@@ -68,6 +79,16 @@
     },
     {
       "order": 4,
+      "title": "清代平边与晚清名将：谁在接手军机处寄出的廷寄军令？",
+      "summary": "沿年羹尧、岳钟琪、傅恒、阿桂、福康安进入清代名将群像，能看见青海、大小金川用兵正是密折与军机处运转最直接的实战现场。",
+      "target": {
+        "kind": "collection",
+        "id": "qingdai-mingjiang",
+        "label": "进入清代平边与晚清名将群像"
+      }
+    },
+    {
+      "order": 5,
       "title": "把制度放回三朝接力中",
       "summary": "从康熙、雍正到乾隆，朝廷的办事办法在三朝间逐步调整。沿三朝群像继续读，可以把皇位交接与制度演变放在同一时间线上。",
       "target": {
@@ -78,6 +99,14 @@
     }
   ],
   "next": [
+    {
+      "label": "看紫禁城军机处与北京内廷中枢",
+      "href": "/places/beijing"
+    },
+    {
+      "label": "读清代八旗制度的兵政结构",
+      "href": "/concepts/baqi-zhidu"
+    },
     {
       "label": "看改土归流如何改变地方长官承袭",
       "href": "/concepts/jimi-tusi-gaitu"

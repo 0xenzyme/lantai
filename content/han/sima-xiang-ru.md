@@ -30,6 +30,9 @@ aliases:
   - 司马相如
   - 司马长卿
   - 长卿
+bioLinks:
+  - text: 梁孝王
+    personId: liu-wu
 sources:
   - work: 汉书
     part: 卷057·司马相如传

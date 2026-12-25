@@ -14,6 +14,11 @@ deathAccuracy: unknown
 activePlaces:
   - qufu
 title: 鲁大夫，曾为鲁君望气
+bioLinks:
+  - text: 宋平公
+    personId: song-pinggong
+  - text: 叔孙昭子
+    personId: shusun-ruo
 sources:
   - work: 春秋左傳正義
     part: 襄公二十有八年

@@ -17,6 +17,17 @@ deathAccuracy: exact
 activePlaces:
   - shouchun
 title: 由齐入魏，孝文礼乐之宗
+bioLinks:
+  - text: 裴叔业
+    personId: pei-shuye
+  - text: 彭城王
+    personId: yuan-xie
+  - text: 萧懿
+    personId: xiao-yi-linxiang
+  - text: 咸阳王
+    personId: yuan-xi
+  - text: 李冲
+    personId: li-chong
 sources:
   - work: 魏书
     part: 卷063·王肃传

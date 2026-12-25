@@ -17,6 +17,13 @@ activePlaces:
   - chengpu
   - jiangling
 title: 楚令尹，受谮被杀
+bioLinks:
+  - text: 鲁僖公
+    personId: lu-xigong
+  - text: 潘崇
+    personId: pan-chong
+  - text: 阳处父
+    personId: yang-chufu
 sources:
   - work: 春秋左傳正義
     part: 僖公二十八年

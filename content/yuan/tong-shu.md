@@ -18,6 +18,9 @@ deathAccuracy: exact
 activePlaces:
   - changan
 title: 奉元大儒，授徒自立
+bioLinks:
+  - text: 廉希宪
+    personId: lian-xixian
 sources:
   - work: 元史
     part: 儒学一·同恕

@@ -12,6 +12,11 @@ primary: royal-kin
 birthAccuracy: unknown
 deathAccuracy: unknown
 title: 五马山抗金的信王
+bioLinks:
+  - text: 徽宗
+    personId: zhao-ji
+  - text: 钦宗
+    personId: zhao-huan
 sources:
   - work: 宋史
     part: 高宗本紀二

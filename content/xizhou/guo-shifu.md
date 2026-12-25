@@ -19,6 +19,13 @@ tags:
   - 王位废立
 aliases:
   - 虢石甫
+bioLinks:
+  - text: 褒姒
+    personId: bao-si
+  - text: 郑桓公
+    personId: ji-you
+  - text: 伯服
+    personId: ji-bofu
 sources:
   - work: 史记
     part: 卷004·周本纪

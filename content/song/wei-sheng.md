@@ -13,6 +13,11 @@ birthAccuracy: unknown
 death: 1164
 deathAccuracy: exact
 title: 抗金义士，死绥淮东
+bioLinks:
+  - text: 李宝
+    personId: li-bao
+  - text: 张浚
+    personId: zhang-jun
 sources:
   - work: 宋史
     part: 卷368

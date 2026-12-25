@@ -21,6 +21,15 @@ aliases:
   - 宇文直
   - 卫王
   - 卫刺王
+bioLinks:
+  - text: 高祖
+    personId: yuwen-yong
+  - text: 晋公护
+    personId: yuwen-hu
+  - text: 齐王宪
+    personId: yuwen-xian
+  - text: 赵王招
+    personId: yuwen-zhao
 sources:
   - work: 周书
     part: 卫王直传

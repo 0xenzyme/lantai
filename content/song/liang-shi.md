@@ -15,6 +15,17 @@ birthNote: 生年无明载。台账引本传「熙宁三年，卒，年七十」
 death: 1070
 deathAccuracy: exact
 title: 北宋宰相，拒改宋辽国书
+bioLinks:
+  - text: 燕肃
+    personId: yan-su
+  - text: 范仲淹
+    personId: fan-zhongyan
+  - text: 侬智高
+    personId: nong-zhigao
+  - text: 狄青
+    personId: di-qing
+  - text: 陈执中
+    personId: chen-zhizhong
 sources:
   - work: 宋史
     part: 卷285

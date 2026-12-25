@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 1889
 deathAccuracy: exact
 title: 云贵总督，肃清滇回
+bioLinks:
+  - text: 石达开
+    personId: shi-da-kai
 sources:
   - work: 清史稿
     part: 卷419·列传二百六（岑毓英传）

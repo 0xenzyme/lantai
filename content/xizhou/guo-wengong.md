@@ -18,6 +18,11 @@ tags:
   - 籍田
 aliases:
   - 虢文公
+bioLinks:
+  - text: 虢叔
+    personId: guo-shu
+  - text: 鲁武公
+    personId: ji-ao
 sources:
   - work: 國語
     part: 卷01·周語上

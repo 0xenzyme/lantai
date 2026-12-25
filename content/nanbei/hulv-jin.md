@@ -26,6 +26,15 @@ tags:
 aliases:
   - 斛律金
   - 字阿六敦
+bioLinks:
+  - text: 破六韩拔陵
+    personId: poluohan-baling
+  - text: 尔朱荣
+    personId: erzhu-rong
+  - text: 尔朱兆
+    personId: erzhu-zhao
+  - text: 王思政
+    personId: wang-sizheng
 sources:
   - work: 北齐书
     part: 斛律金传

@@ -12,6 +12,9 @@ primary: vassal
 birthAccuracy: unknown
 deathAccuracy: unknown
 title: 莒君，初遭放逐，后由齐纳回莒
+bioLinks:
+  - text: 鲁昭公
+    personId: lu-zhaogong
 sources:
   - work: 春秋左傳正義
     part: 昭公十四年

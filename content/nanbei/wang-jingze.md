@@ -17,6 +17,13 @@ activePlaces:
   - shaoxing
   - nanjing
 title: 南齐宿将，会稽起兵败死
+bioLinks:
+  - text: 陈显达
+    personId: chen-xianda
+  - text: 谢朓
+    personId: xie-tiao
+  - text: 萧子良
+    personId: xiao-ziliang
 sources:
   - work: 南齐书
     part: 卷026·王敬则传

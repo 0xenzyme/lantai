@@ -23,6 +23,15 @@ aliases:
   - 柳元景
   - 柳孝仁
   - 忠烈公
+bioLinks:
+  - text: 江夏王
+    personId: liu-yigong
+  - text: 薛安都
+    personId: xue-andu
+  - text: 元凶
+    personId: liu-shao
+  - text: 沈庆之
+    personId: shen-qingzhi
 sources:
   - work: 宋书
     part: 柳元景传

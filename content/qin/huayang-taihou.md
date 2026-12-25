@@ -21,6 +21,11 @@ aliases:
   - 华阳夫人
   - 华阳后
   - 华阳太后
+bioLinks:
+  - text: 秦昭王
+    personId: ying-ji
+  - text: 子楚
+    personId: ying-zichu
 sources:
   - work: 史记
     part: 卷085·吕不韦列传

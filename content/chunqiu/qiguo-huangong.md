@@ -14,6 +14,11 @@ death: -567
 deathAccuracy: exact
 deathNote: 《春秋左傳正義·襄公六年》经书杞伯姑容卒，对应前567年。此为卒年确载；《史记·陈杞世家》称在位十七年，与经传所见较长在位期抵牾，不以在位年数改卒年。
 title: 杞国君主，卒于前567年
+bioLinks:
+  - text: 鲁成公
+    personId: lu-chenggong
+  - text: 鲁襄公
+    personId: lu-xianggong
 sources:
   - work: 史記
     part: 陳杞世家

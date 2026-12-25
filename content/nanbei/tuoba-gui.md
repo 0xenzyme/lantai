@@ -27,6 +27,13 @@ aliases:
   - 拓跋珪
   - 拓跋涉珪
   - 道武帝
+bioLinks:
+  - text: 苻坚
+    personId: fu-jian
+  - text: 慕容宝
+    personId: murong-bao
+  - text: 姚兴
+    personId: yao-xing
 sources:
   - work: 魏书
     part: 太祖纪

@@ -14,6 +14,9 @@ deathAccuracy: unknown
 title: 活字印刷术的发明者
 tags:
   - 宋
+bioLinks:
+  - text: 沈括
+    personId: shen-kuo
 sources:
   - work: 梦溪笔谈
     part: 技艺·活板

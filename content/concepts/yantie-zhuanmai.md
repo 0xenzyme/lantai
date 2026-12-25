@@ -26,6 +26,9 @@ evolution:
     note: 贤良文学请罢盐铁、酒榷、均输，桑弘羊反对。《汉书·昭帝纪》记当年七月罢榷酤官，盐铁官总体保留；《盐铁论·取下》另载「请且罢郡国榷沽、关内铁官」，获准裁撤关内铁官。
 events:
   - yantie-huiyi
+collections:
+  - gaige-huangdi
+  - rujia-chuancheng
 sources:
   - work: 汉书
     part: 卷二十四·食货志上、下

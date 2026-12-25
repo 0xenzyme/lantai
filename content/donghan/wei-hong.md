@@ -18,6 +18,19 @@ tags:
   - 经学
 aliases:
   - 卫敬仲
+bioLinks:
+  - text: 郑兴
+    personId: zheng-xing
+  - text: 徐生
+    personId: xu-sheng
+  - text: 郑众
+    personId: zheng-zhong-dasinong
+  - text: 贾逵
+    personId: jia-kui
+  - text: 马融
+    personId: ma-rong
+  - text: 郑玄
+    personId: zheng-xuan
 sources:
   - work: 后汉书
     part: 卷79下·儒林列传下

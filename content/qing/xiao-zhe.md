@@ -20,6 +20,13 @@ aliases:
   - 阿鲁特氏
   - 嘉顺皇后
   - 孝哲毅皇后
+bioLinks:
+  - text: 穆宗
+    personId: tong-zhi
+  - text: 德宗
+    personId: guang-xu
+  - text: 孝钦显皇后
+    personId: ci-xi
 sources:
   - work: 清史稿
     part: 后妃传·孝哲毅皇后

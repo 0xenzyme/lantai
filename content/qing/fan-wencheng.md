@@ -19,6 +19,11 @@ deathAccuracy: exact
 title: 开国谋臣
 tags:
   - 清
+bioLinks:
+  - text: 多尔衮
+    personId: duo-er-gun
+  - text: 李自成
+    personId: li-zicheng
 sources:
   - work: 清史稿
     part: 范文程传

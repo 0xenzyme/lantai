@@ -21,6 +21,11 @@ tags:
   - 王室爭訟
 aliases:
   - 周匡王
+bioLinks:
+  - text: 周頃王
+    personId: ji-ren-chen
+  - text: 趙盾
+    personId: zhao-dun-622
 sources:
   - work: 史記
     part: 周本紀

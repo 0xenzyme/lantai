@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 901
 deathAccuracy: exact
 title: 昭宗宰相，出镇南海
+bioLinks:
+  - text: 李茂贞
+    personId: li-maozhen
 sources:
   - work: 资治通鉴
     part: 卷262

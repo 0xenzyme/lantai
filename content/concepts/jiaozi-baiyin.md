@@ -17,6 +17,11 @@ proponents:
     role: 采纳在益州设交子务的建议，禁民间私造交子
   - id: hu-bi-lie
     role: 中统元年下诏造中统元宝交钞
+opponents:
+  - id: yelv-chucai
+    role: 引金朝老钞贬值之鉴反对滥发交钞，建言印造交钞不过万锭
+  - id: zhu-yuanzhang
+    role: 明初推行大明宝钞，严禁民间以金银物货交易
 evolution:
   - era: 北宋天圣元年十一月
     label: 益州交子改由官府发行
@@ -40,12 +45,15 @@ events:
   - yizhou-jiaozi
   - zhongtong-jiaozi
   - yitiaobian-fa
+collections:
+  - yuanchu-mingchen
+  - mingdai-neige-shoufu
 sources:
   - work: 宋史
     part: 卷九·仁宗纪、卷一百八十一·食货志
     kind: classic
   - work: 元史
-    part: 卷四·世祖纪、卷九十三·食货志·钞法
+    part: 卷四·世祖纪、卷九十三·食货志·钞法、卷一百四十六·耶律楚材传
     kind: classic
   - work: 明史
     part: 卷七十八·食货志二、卷八十一·食货志五

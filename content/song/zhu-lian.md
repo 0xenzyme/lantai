@@ -12,6 +12,11 @@ primary: consort
 birthAccuracy: unknown
 deathAccuracy: unknown
 title: 钦宗朱皇后
+bioLinks:
+  - text: 钦宗
+    personId: zhao-huan
+  - text: 徽宗
+    personId: zhao-ji
 sources:
   - work: 宋史
     part: 后妃下

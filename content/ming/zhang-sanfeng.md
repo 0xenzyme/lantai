@@ -21,6 +21,15 @@ aliases:
   - 张全一
   - 张君宝
   - 张邋遢
+bioLinks:
+  - text: 刘秉忠
+    personId: liu-bingzhong
+  - text: 太祖
+    personId: zhu-yuanzhang
+  - text: 成祖
+    personId: zhu-di
+  - text: 英宗
+    personId: zhu-qizhen
 sources:
   - work: 明史
     part: 卷299·方伎传·张三丰

@@ -16,6 +16,11 @@ deathAccuracy: unknown
 activePlaces:
   - hangzhou
 title: 辞聘的高节词人
+bioLinks:
+  - text: 张浚
+    personId: zhang-jun
+  - text: 秦桧
+    personId: qin-hui
 sources:
   - work: 朱敦儒詞
     part: 相見歡·金陵城上西樓、東風吹盡江梅

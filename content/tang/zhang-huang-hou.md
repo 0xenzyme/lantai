@@ -18,6 +18,11 @@ tags:
   - 后妃
 aliases:
   - 张皇后
+bioLinks:
+  - text: 玄宗
+    personId: li-long-ji
+  - text: 肃宗
+    personId: li-heng
 sources:
   - work: 旧唐书
     part: 卷52·后妃传·肃宗张皇后

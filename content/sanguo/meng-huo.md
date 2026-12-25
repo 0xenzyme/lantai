@@ -17,6 +17,9 @@ tags:
   - 三国
 aliases:
   - 孟获
+bioLinks:
+  - text: 高定
+    personId: gao-ding
 sources:
   - work: 三国志
     part: 卷35·蜀书·诸葛亮传

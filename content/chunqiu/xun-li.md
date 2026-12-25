@@ -14,6 +14,11 @@ deathAccuracy: unknown
 activePlaces:
   - quwo
 title: 晋卿，知文子
+bioLinks:
+  - text: 鲁定公
+    personId: lu-dinggong
+  - text: 赵鞅
+    personId: zhao-yang
 sources:
   - work: 春秋左傳正義
     part: 定公十三年

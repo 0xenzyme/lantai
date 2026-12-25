@@ -48,6 +48,13 @@ steps:
       kind: concept
       id: qingmiao-yifa
       label: 阅读青苗法与役法切片
+  - order: 5
+    title: 北宋新旧党争群像：变法与更化中的士大夫阵营
+    summary: 回到北宋新旧党争群像，把曾布、王安石、司马光与苏氏兄弟放回熙宁至崇宁的政局谱系。
+    target:
+      kind: collection
+      id: beisong-xinjiu-dangzheng
+      label: 进入北宋新旧党争群像
 next:
   - label: 前往公元 1086 年共时切片
     href: /year/1086

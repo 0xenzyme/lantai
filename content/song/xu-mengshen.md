@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 1205
 deathAccuracy: exact
 title: 《三朝北盟会编》作者
+bioLinks:
+  - text: 完颜亮
+    personId: wanyan-liang
 sources:
   - work: 宋史
     part: 儒林八

@@ -19,6 +19,13 @@ tags:
   - 蜀汉
 aliases:
   - 冯习
+bioLinks:
+  - text: 劉備
+    personId: liu-bei
+  - text: 陸議
+    personId: lu-xun
+  - text: 張南
+    personId: zhang-nan
 sources:
   - work: 三国志
     part: 蜀书·先主传

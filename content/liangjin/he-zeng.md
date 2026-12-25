@@ -20,6 +20,19 @@ tags:
   - 西晋
 aliases:
   - 何曾
+bioLinks:
+  - text: 魏明帝
+    personId: cao-rui
+  - text: 司马懿
+    personId: sima-yi
+  - text: 曹爽
+    personId: cao-shuang
+  - text: 毌丘俭
+    personId: guanqiu-jian
+  - text: 齐王司马攸
+    personId: sima-you
+  - text: 高柔
+    personId: gao-rou
 sources:
   - work: 晋书
     part: 何曾传

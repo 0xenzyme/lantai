@@ -20,6 +20,11 @@ tags:
   - 明
 aliases:
   - 李汝契
+bioLinks:
+  - text: 沈一贯
+    personId: shen-yiguan
+  - text: 熊廷弼
+    personId: xiong-tingbi
 sources:
   - work: 明史
     part: 卷二百三十八·列传第一百二十六·李成梁

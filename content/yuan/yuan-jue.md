@@ -15,6 +15,11 @@ birthNote: 本传享年61，虚岁上推生年1267，非精确生年。依据「
 death: 1327
 deathAccuracy: exact
 title: 庆元文宗，掌制册碑铭
+bioLinks:
+  - text: 周公
+    personId: zhou-gong-dan
+  - text: 郑玄
+    personId: zheng-xuan
 sources:
   - work: 元史
     part: 卷172·袁桷传

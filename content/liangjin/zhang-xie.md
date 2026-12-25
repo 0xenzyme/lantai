@@ -12,6 +12,9 @@ primary: poetry
 birthAccuracy: unknown
 deathAccuracy: unknown
 title: 西晋诗人，作七命
+bioLinks:
+  - text: 张载
+    personId: zhang-zai-jin
 sources:
   - work: 晋书
     part: 卷055·张载传附弟协

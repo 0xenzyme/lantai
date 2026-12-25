@@ -15,6 +15,13 @@ deathAccuracy: exact
 activePlaces:
   - xuzhou
 title: 北魏降将，开徐宋之地
+bioLinks:
+  - text: 司马德宗
+    personId: sima-dezong
+  - text: 刘义隆
+    personId: liu-yilong
+  - text: 刘彧
+    personId: liu-yu-xiangdong
 sources:
   - work: 魏书
     part: 卷061·薛安都传

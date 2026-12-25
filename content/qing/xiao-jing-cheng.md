@@ -16,6 +16,13 @@ death: 1855
 deathAccuracy: approx
 deathNote: 清史稿卷214作咸丰五年七月尊为康慈皇太后，「越九日庚午，崩，年四十四」；月日属干支纪日、年岁为虚岁，故系年标 approx。raw/清/清史稿/卷214.md:390
 title: 咸丰朝康慈皇太后
+bioLinks:
+  - text: 宣宗
+    personId: dao-guang
+  - text: 文宗
+    personId: xian-feng
+  - text: 穆宗
+    personId: tong-zhi
 sources:
   - work: 清史稿
     part: 卷214·孝静成皇后传

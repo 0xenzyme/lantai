@@ -18,6 +18,9 @@ tags:
   - 唐
 aliases:
   - 崔知温
+bioLinks:
+  - text: 契苾何力
+    personId: qi-bi-he-li
 sources:
   - work: 新唐书
     part: 卷106·列传第三十一·崔知温

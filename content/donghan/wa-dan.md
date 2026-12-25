@@ -20,6 +20,19 @@ tags:
   - 东汉
 aliases:
   - 洼子玉
+bioLinks:
+  - text: 田何
+    personId: tian-he-bc202
+  - text: 丁宽
+    personId: ding-kuan
+  - text: 施雠
+    personId: shi-chou
+  - text: 孟喜
+    personId: meng-xi
+  - text: 梁丘贺
+    personId: liangqiu-he
+  - text: 京房
+    personId: jing-fang
 sources:
   - work: 后汉书
     part: 儒林列传上

@@ -20,6 +20,17 @@ aliases:
   - 王士正
   - 贻上
   - 渔洋山人
+bioLinks:
+  - text: 圣祖
+    personId: kang-xi
+  - text: 孔子
+    personId: kong-zi
+  - text: 田何
+    personId: tian-he-bc202
+  - text: 司空图
+    personId: sikong-tu
+  - text: 世宗
+    personId: yong-zheng
 sources:
   - work: 清史稿
     part: 卷266·列传·王士禛

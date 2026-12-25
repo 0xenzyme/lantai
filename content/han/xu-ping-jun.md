@@ -25,6 +25,13 @@ aliases:
   - 许皇后
   - 孝宣许皇后
   - 恭哀皇后
+bioLinks:
+  - text: 上官桀
+    personId: shangguan-jie
+  - text: 卫太子
+    personId: liu-ju
+  - text: 霍光
+    personId: huo-guang
 sources:
   - work: 汉书
     part: 卷097上·外戚传上

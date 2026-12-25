@@ -19,6 +19,17 @@ tags:
   - 北周
 aliases:
   - 阿史那皇后
+bioLinks:
+  - text: 太祖
+    personId: yuwen-tai
+  - text: 高祖
+    personId: yuwen-yong
+  - text: 宣帝
+    personId: yuwen-yun
+  - text: 静帝
+    personId: yuwen-chan
+  - text: 隋高祖
+    personId: yang-jian
 sources:
   - work: 周书
     part: 武帝阿史那皇后传

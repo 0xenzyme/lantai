@@ -20,6 +20,11 @@ aliases:
   - 令妃
   - 令懿皇贵妃
   - 孝仪纯皇后
+bioLinks:
+  - text: 高宗
+    personId: qian-long
+  - text: 仁宗
+    personId: jia-qing
 sources:
   - work: 清史稿
     part: 卷214·后妃传·孝仪纯皇后

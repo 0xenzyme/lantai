@@ -14,6 +14,11 @@ death: -622
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷18文公五年经记「冬，十月，甲申，許男業卒」，为前622。
 title: 许男业，面缚见楚成王
+bioLinks:
+  - text: 鲁僖公
+    personId: lu-xigong
+  - text: 鲁文公
+    personId: lu-wengong
 sources:
   - work: 春秋左傳正義
     part: 卷12

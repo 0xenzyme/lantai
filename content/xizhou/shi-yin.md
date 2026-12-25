@@ -18,6 +18,11 @@ tags:
 aliases:
   - 师尹
   - 尹氏
+bioLinks:
+  - text: 家父
+    personId: jia-fu
+  - text: 皇父
+    personId: huang-fu
 sources:
   - work: 詩經
     part: 小雅·节南山

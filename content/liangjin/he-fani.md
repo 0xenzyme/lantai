@@ -19,6 +19,15 @@ tags:
   - 东晋
 aliases:
   - 何法倪
+bioLinks:
+  - text: 何准
+    personId: he-zhun
+  - text: 何充
+    personId: he-chong
+  - text: 桓玄
+    personId: huan-xuan
+  - text: 刘裕
+    personId: liu-yu
 sources:
   - work: 晋书
     part: 后妃传·穆章何皇后

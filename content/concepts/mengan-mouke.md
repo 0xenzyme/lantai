@@ -14,6 +14,9 @@ proponents:
     role: 起兵反辽时命诸路按户编设谋克、猛安
   - id: wanyan-yong
     role: 大定年间遣官重定户额，准七至十谋克合置一猛安
+opponents:
+  - id: wanyan-liang
+    role: 天德二年省并诸路猛安谋克、削去上中下三等之名，三年又罢万户世袭之官
 evolution:
   - era: 女真诸部时期
     label: 出兵时按所领兵众称官

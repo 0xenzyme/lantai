@@ -15,6 +15,11 @@ deathAccuracy: exact
 activePlaces:
   - beijing
 title: 蒙古开国将，从灭金源
+bioLinks:
+  - text: 木华黎
+    personId: mu-huali
+  - text: 耶律楚材
+    personId: yelv-chucai
 sources:
   - work: 元史
     part: 卷119·博尔忽传附搭察儿

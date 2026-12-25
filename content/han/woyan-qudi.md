@@ -21,6 +21,11 @@ tags:
   - 单于
 aliases:
   - 屠耆堂
+bioLinks:
+  - text: 虚闾权渠
+    personId: xulv-quanqu
+  - text: 呼韩邪
+    personId: hu-han-xie
 sources:
   - work: 汉书
     part: 匈奴传上·卷094上

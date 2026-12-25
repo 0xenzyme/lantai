@@ -15,6 +15,13 @@ birthNote: 夏以忠〈行状〉、欧阳玄〈墓碑铭〉均明记宋咸淳戊
 death: 1350
 deathAccuracy: exact
 title: 庐陵文宗，桂隐先生
+bioLinks:
+  - text: 虞集
+    personId: yu-ji
+  - text: 欧阳玄
+    personId: ou-yangxuan
+  - text: 揭傒斯
+    personId: jie-xisi
 sources:
   - work: 桂隐文集
     part: 附录·夏以忠〈行状〉、欧阳玄〈墓碑铭〉

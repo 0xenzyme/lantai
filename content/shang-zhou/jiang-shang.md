@@ -24,6 +24,13 @@ aliases:
   - 太公望
   - 师尚父
   - 姜子牙
+bioLinks:
+  - text: 文王
+    personId: zhou-wen-wang
+  - text: 武王
+    personId: zhou-wu-wang
+  - text: 成王
+    personId: zhou-cheng-wang
 sources:
   - work: 史记
     part: 卷三十二·齐太公世家、卷四·周本纪

@@ -21,6 +21,13 @@ tags:
 aliases:
   - 刘义宣
   - 南郡王
+bioLinks:
+  - text: 元凶
+    personId: liu-shao
+  - text: 柳元景
+    personId: liu-yuanjing
+  - text: 沈庆之
+    personId: shen-qingzhi
 sources:
   - work: 宋书
     part: 南郡王义宣传

@@ -15,6 +15,9 @@ birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「八月
 death: 501
 deathAccuracy: exact
 title: 北魏重臣，刚直，总领宿卫
+bioLinks:
+  - text: 咸阳王
+    personId: yuan-xi
 sources:
   - work: 魏书
     part: 卷031·于烈传

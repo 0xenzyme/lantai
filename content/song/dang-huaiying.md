@@ -28,6 +28,13 @@ tags:
   - 辽史
 aliases:
   - 世杰
+bioLinks:
+  - text: 完颜襄
+    personId: wanyan-xiang
+  - text: 王庭筠
+    personId: wang-tingyun
+  - text: 元好问
+    personId: yuan-haowen
 sources:
   - work: 金史
     part: 卷一百二十五·列传第六十三·文藝上·党懷英传

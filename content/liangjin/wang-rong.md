@@ -26,6 +26,17 @@ tags:
   - 竹林七贤
 aliases:
   - 王戎
+bioLinks:
+  - text: 阮籍
+    personId: ruan-ji
+  - text: 嵇康
+    personId: ji-kang
+  - text: 齐王冏
+    personId: sima-jiong
+  - text: 裴頠
+    personId: pei-wei
+  - text: 王衍
+    personId: wang-yan
 sources:
   - work: 晋书
     part: 王戎传

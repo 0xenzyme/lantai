@@ -23,6 +23,9 @@ tags:
 aliases:
   - 袁中道
   - 小修
+bioLinks:
+  - text: 范仲淹
+    personId: fan-zhongyan
 sources:
   - work: 明史
     part: 卷288·文苑四·袁宏道传附中道

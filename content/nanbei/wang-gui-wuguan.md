@@ -21,6 +21,13 @@ tags:
 aliases:
   - 王轨
   - 王元轨
+bioLinks:
+  - text: 宇文护
+    personId: yuwen-hu
+  - text: 贺若弼
+    personId: he-ruo-bi
+  - text: 隋文帝
+    personId: yang-jian
 sources:
   - work: 周书
     part: 王轨传

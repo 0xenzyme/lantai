@@ -22,6 +22,19 @@ tags:
 aliases:
   - 徐邈
   - 徐景山
+bioLinks:
+  - text: 诸葛亮
+    personId: zhuge-liang
+  - text: 王凌
+    personId: wang-ling
+  - text: 孙礼
+    personId: sun-li
+  - text: 胡质
+    personId: hu-zhi
+  - text: 卢钦
+    personId: lu-qin
+  - text: 王昶
+    personId: wang-chang
 sources:
   - work: 三国志
     part: 魏书·徐胡二王传

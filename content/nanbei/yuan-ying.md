@@ -24,6 +24,15 @@ aliases:
   - 元英
   - 字虎儿
   - 献武王
+bioLinks:
+  - text: 萧鸾
+    personId: xiao-luan
+  - text: 萧懿
+    personId: xiao-yi-linxiang
+  - text: 萧宏
+    personId: xiao-hong
+  - text: 清河王
+    personId: yuan-yi
 sources:
   - work: 魏书
     part: 元英传

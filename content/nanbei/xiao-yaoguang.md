@@ -24,6 +24,11 @@ aliases:
   - 萧遥光
   - 始安王
   - 遥光
+bioLinks:
+  - text: 明帝
+    personId: xiao-luan
+  - text: 东昏
+    personId: xiao-baojuan
 sources:
   - work: 南齐书
     part: 始安王遥光传

@@ -22,6 +22,11 @@ tags:
 aliases:
   - 王宪嫄
   - 文穆王皇后
+bioLinks:
+  - text: 王导
+    personId: wang-dao
+  - text: 晋孝武帝
+    personId: sima-yao
 sources:
   - work: 宋书
     part: 后妃传·孝武文穆王皇后

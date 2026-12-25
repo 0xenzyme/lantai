@@ -19,6 +19,11 @@ tags:
   - 唐
 aliases:
   - 崔昭纬
+bioLinks:
+  - text: 杜让能
+    personId: du-rangneng
+  - text: 李茂贞
+    personId: li-maozhen
 sources:
   - work: 旧唐书
     part: 崔昭纬传

@@ -14,6 +14,9 @@ proponents:
     role: 元朔二年正月下诏，许诸侯王以邑分弟，由朝廷亲览列位
   - id: zhu-fu-yan
     role: 中大夫，建言「令诸侯得推恩分子弟，以地侯之」，名施德而实分其国
+opponents:
+  - id: liu-an
+    role: 淮南王，两子中仅立太子而不令诸子分侯，后因削地怨望谋反，国除为九江郡
 evolution:
   - era: 西汉元朔二年
     year: -127
@@ -26,7 +29,7 @@ collections:
   - wenjing-zhizhi
 sources:
   - work: 汉书
-    part: 卷六·武帝纪
+    part: 卷六·武帝纪、卷四十四·淮南衡山济北王传
     kind: classic
   - work: 史记
     part: 卷一百一十二·平津侯主父列传

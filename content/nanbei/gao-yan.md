@@ -23,6 +23,11 @@ tags:
 aliases:
   - 高演
   - 孝昭帝
+bioLinks:
+  - text: 杨愔
+    personId: yang-yin
+  - text: 济南王
+    personId: gao-yin
 sources:
   - work: 北齐书
     part: 孝昭纪

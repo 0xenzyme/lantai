@@ -20,6 +20,9 @@ deathNote: 本传仅记「卒谥端清」，不系卒年；卷103世表记万历
 title: 十二平均律
 tags:
   - 明
+bioLinks:
+  - text: 世宗
+    personId: zhu-houcong
 sources:
   - work: 明史
     part: 卷119·列传第七·诸王四·郑王（朱载堉）

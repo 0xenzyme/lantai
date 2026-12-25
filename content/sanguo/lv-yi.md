@@ -20,6 +20,17 @@ tags:
 aliases:
   - 吕乂
   - 吕季阳
+bioLinks:
+  - text: 刘焉
+    personId: liu-yan-yizhou
+  - text: 诸葛亮
+    personId: zhuge-liang
+  - text: 董允
+    personId: dong-yun
+  - text: 费祎
+    personId: fei-yi
+  - text: 蒋琬
+    personId: jiang-wan
 sources:
   - work: 三国志
     part: 蜀书·董刘马陈董吕传

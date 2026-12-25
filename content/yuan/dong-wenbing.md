@@ -20,6 +20,11 @@ activePlaces:
 title: 藁城董氏，江南之役
 tags:
   - 元
+bioLinks:
+  - text: 李璮
+    personId: li-tan
+  - text: 阿合马
+    personId: a-he-ma
 sources:
   - work: 元史
     part: 董文炳传

@@ -18,6 +18,9 @@ deathNote: 卒年承上下文推定。据「歲餘，與浚同見殺，時年二
 activePlaces:
   - yecheng
 title: 上党王，铁笼见杀
+bioLinks:
+  - text: 王僧辩
+    personId: wang-sengbian
 sources:
   - work: 北齐书
     part: 卷010·高祖十一王·上党刚肃王

@@ -13,6 +13,11 @@ birthAccuracy: unknown
 death: 1766
 deathAccuracy: exact
 title: 乾隆继皇后
+bioLinks:
+  - text: 高宗
+    personId: qian-long
+  - text: 孝贤皇后
+    personId: xiao-xian
 sources:
   - work: 清史稿
     part: 卷214·高宗继皇后乌喇那拉氏传

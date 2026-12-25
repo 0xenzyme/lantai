@@ -17,6 +17,17 @@ activePlaces:
   - beijing
   - kunming
 title: 回回重臣，抚治云南
+bioLinks:
+  - text: 太祖
+    personId: tie-mu-zhen
+  - text: 太宗
+    personId: wo-kuo-tai
+  - text: 宪宗
+    personId: meng-ge
+  - text: 世祖
+    personId: hu-bi-lie
+  - text: 孔子
+    personId: kong-zi
 sources:
   - work: 元史
     part: 赛典赤赡思丁传

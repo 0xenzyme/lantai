@@ -15,6 +15,11 @@ birthNote: 生年无史料直书，由卒年与享年虚岁上推。「三年三
 death: 549
 deathAccuracy: exact
 title: 梁宗室，善草隶，撰《晋书》
+bioLinks:
+  - text: 沈约
+    personId: shen-yue
+  - text: 侯景
+    personId: hou-jing
 sources:
   - work: 梁书
     part: 卷035·萧子云

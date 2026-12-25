@@ -18,6 +18,11 @@ deathNote: 本传记万历四十年九月出都，返乡后「居四年卒」；
 title: 阁籍六年，秉政九月
 tags:
   - 明
+bioLinks:
+  - text: 沈一贯
+    personId: shen-yiguan
+  - text: 叶向高
+    personId: ye-xianggao
 sources:
   - work: 明史
     part: 李廷机传

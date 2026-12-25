@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 1808
 deathAccuracy: exact
 title: 道光帝元配，追册孝穆后
+bioLinks:
+  - text: 孝慎成皇后
+    personId: xiao-shen-cheng
 sources:
   - work: 清史稿
     part: 卷214·孝穆成皇后传

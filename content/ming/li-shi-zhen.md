@@ -23,6 +23,13 @@ tags:
   - 明
 aliases:
   - 东璧
+bioLinks:
+  - text: 陶弘景
+    personId: tao-hongjing
+  - text: 刘翰
+    personId: liu-han
+  - text: 神宗
+    personId: zhu-yijun
 sources:
   - work: 明史
     part: 卷299·列传第一百八十七·方伎·李时珍传

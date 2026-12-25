@@ -23,6 +23,13 @@ tags:
 aliases:
   - 宇文赟
   - 周宣帝
+bioLinks:
+  - text: 尉迟迥
+    personId: yuchi-jiong
+  - text: 韦孝宽
+    personId: wei-xiaokuan
+  - text: 杨坚
+    personId: yang-jian
 sources:
   - work: 周书
     part: 宣帝纪

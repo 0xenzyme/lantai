@@ -13,6 +13,13 @@ birthAccuracy: unknown
 death: 1180
 deathAccuracy: exact
 title: 赵鼎幕客，荐起张浚
+bioLinks:
+  - text: 赵鼎
+    personId: zhao-ding
+  - text: 张浚
+    personId: zhang-jun
+  - text: 秦桧
+    personId: qin-hui
 sources:
   - work: 宋史
     part: 儒林传三

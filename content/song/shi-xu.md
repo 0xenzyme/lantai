@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 1010
 deathAccuracy: exact
 title: 宋初司天监，历算为首
+bioLinks:
+  - text: 太宗
+    personId: zhao-guangyi
 sources:
   - work: 宋史
     part: 方技上

@@ -15,6 +15,11 @@ birthPlaceId: hangzhou
 death: 1801
 deathAccuracy: exact
 title: 辨伪学者，文选学
+bioLinks:
+  - text: 郑玄
+    personId: zheng-xuan
+  - text: 韩愈
+    personId: han-yu
 sources:
   - work: 清史稿
     part: 卷481·儒林传二·孙志祖

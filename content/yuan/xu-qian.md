@@ -17,6 +17,9 @@ deathAccuracy: exact
 title: 白云先生
 tags:
   - 元
+bioLinks:
+  - text: 吕祖谦
+    personId: lv-zuqian
 sources:
   - work: 元史
     part: 许谦传

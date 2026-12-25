@@ -18,6 +18,9 @@ deathAccuracy: exact
 activePlaces:
   - xuzhou
 title: 彭城退敌雄辩，南郡长史拒义宣
+bioLinks:
+  - text: 元凶
+    personId: liu-shao
 sources:
   - work: 宋书
     part: 卷059·张畅传

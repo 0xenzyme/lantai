@@ -22,6 +22,19 @@ aliases:
   - 叔孙通
   - 叔孙生
   - 稷嗣君
+bioLinks:
+  - text: 陈胜
+    personId: chen-sheng
+  - text: 项梁
+    personId: xiang-liang
+  - text: 楚怀王
+    personId: xiong-xin
+  - text: 扶苏
+    personId: ying-fusu
+  - text: 赵高
+    personId: zhao-gao
+  - text: 胡亥
+    personId: ying-huhai
 sources:
   - work: 史记
     part: 卷099·刘敬叔孙通列传

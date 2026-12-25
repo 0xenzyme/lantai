@@ -20,6 +20,11 @@ activePlaces:
 title: 船山遗书
 tags:
   - 清
+bioLinks:
+  - text: 张献忠
+    personId: zhang-xianzhong
+  - text: 吴三桂
+    personId: wu-sangui
 sources:
   - work: 清史稿
     part: 儒林传·王夫之

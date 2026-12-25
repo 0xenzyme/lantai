@@ -16,6 +16,9 @@ activePlaces:
   - changan
   - guangzhou
 title: 僖宗宰相，封还制书
+bioLinks:
+  - text: 懿宗
+    personId: li-cui
 sources:
   - work: 新唐书
     part: 卷63·表第三 宰相下

@@ -21,6 +21,9 @@ activePlaces:
 title: 总治河防使
 tags:
   - 元
+bioLinks:
+  - text: 脱脱
+    personId: tuo-tuo
 sources:
   - work: 元史
     part: 贾鲁传

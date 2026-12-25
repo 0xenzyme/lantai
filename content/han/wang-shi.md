@@ -20,6 +20,9 @@ tags:
   - 东平
 aliases:
   - 王翁思
+bioLinks:
+  - text: 瑕丘江公
+    personId: xiaqiu-jianggong
 sources:
   - work: 汉书
     part: 卷088·儒林传

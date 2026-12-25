@@ -22,6 +22,9 @@ activePlaces:
 title: 江浙割据
 tags:
   - 元
+bioLinks:
+  - text: 顺帝
+    personId: shun-di
 sources:
   - work: 元史
     part: 顺帝本纪

@@ -13,6 +13,11 @@ birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 《元史·后妃传》记后世追尊祔庙，未记其卒年。
 title: 成宗元妃，追尊皇后
+bioLinks:
+  - text: 卜鲁罕
+    personId: bu-lu-han
+  - text: 哈剌哈孙
+    personId: ha-la-ha-sun
 sources:
   - work: 元史
     part: 后妃一

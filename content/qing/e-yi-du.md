@@ -18,6 +18,13 @@ deathNote: 清史稿·卷225·额亦都传：六年，克辽阳，六月卒，�
 title: 后金开国功臣
 aliases:
   - 弘毅公
+bioLinks:
+  - text: 太祖
+    personId: nu-er-ha-chi
+  - text: 太宗
+    personId: hong-taiji
+  - text: 世祖
+    personId: fu-lin
 sources:
   - work: 清史稿
     part: 卷225·额亦都传

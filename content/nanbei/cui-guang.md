@@ -25,6 +25,15 @@ aliases:
   - 崔光
   - 崔孝伯
   - 崔长仁
+bioLinks:
+  - text: 刘彧
+    personId: liu-yu-xiangdong
+  - text: 元愉
+    personId: yuan-yu
+  - text: 于忠
+    personId: yu-zhong
+  - text: 魏收
+    personId: wei-shou
 sources:
   - work: 魏书
     part: 卷067·崔光传

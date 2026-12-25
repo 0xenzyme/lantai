@@ -23,6 +23,15 @@ tags:
   - 潢河横渡
   - 北院大王
   - 于越
+bioLinks:
+  - text: 太宗
+    personId: yelv-deguang
+  - text: 世宗
+    personId: yelv-ruan
+  - text: 穆宗
+    personId: yelv-jing-931
+  - text: 景宗
+    personId: yelv-xian
 sources:
   - work: 辽史
     part: 卷77·耶律屋质传

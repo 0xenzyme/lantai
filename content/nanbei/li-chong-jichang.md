@@ -25,6 +25,13 @@ tags:
 aliases:
   - 李崇
   - 李继长
+bioLinks:
+  - text: 咸阳王
+    personId: yuan-xi
+  - text: 萧衍
+    personId: xiao-yan
+  - text: 元法僧
+    personId: yuan-faseng
 sources:
   - work: 魏书
     part: 李崇传

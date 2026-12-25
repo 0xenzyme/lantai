@@ -18,6 +18,11 @@ tags:
 aliases:
   - 许男
   - 许文公
+bioLinks:
+  - text: 虢公翰
+    personId: guo-han
+  - text: 王子余臣
+    personId: ji-yuchen
 sources:
   - work: 今本竹書紀年
     part: 周纪

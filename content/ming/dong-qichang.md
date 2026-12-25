@@ -19,6 +19,11 @@ deathNote: 《明史》卷288本传以崇祯四年起官、居三年致仕、又
 title: 南北宗之说
 tags:
   - 明
+bioLinks:
+  - text: 光宗
+    personId: zhu-changluo
+  - text: 米芾
+    personId: mi-fu
 sources:
   - work: 明史
     part: 卷288·列传第一百七十六·文苑四·董其昌

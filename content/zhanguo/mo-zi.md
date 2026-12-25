@@ -24,6 +24,9 @@ tags:
 aliases:
   - 墨子
   - 子墨子
+bioLinks:
+  - text: 孔丘
+    personId: kong-zi
 sources:
   - work: 史记
     part: 卷074·孟子荀卿列传

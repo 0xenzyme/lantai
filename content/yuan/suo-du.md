@@ -21,6 +21,15 @@ activePlaces:
   - nanjing
   - zhancheng
 title: 元初骁将，死绥交趾
+bioLinks:
+  - text: 李璮
+    personId: li-tan
+  - text: 董文炳
+    personId: dong-wenbing
+  - text: 留梦炎
+    personId: liu-mengyan
+  - text: 文天祥
+    personId: wen-tianxiang
 sources:
   - work: 元史
     part: 卷129·唆都传

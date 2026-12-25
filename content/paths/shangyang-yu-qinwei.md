@@ -45,6 +45,13 @@ steps:
         - wu-qi
         - wei-huiwang
       label: 对比商鞅、李悝、吴起与魏惠王
+  - order: 5
+    title: 咸阳：从商鞅营建冀阙到秦国定都与统一中枢
+    summary: 商鞅第二次变法将秦都自栎阳迁至咸阳、筑冀阙并行县制；咸阳由此成为战国后期秦国变法与日后兼并天下的政治中心。
+    target:
+      kind: place
+      id: xianyang
+      label: 查看咸阳历史脉络
 next:
   - label: 回看魏文侯时的李悝变法
     href: /events/likui-bianfa

@@ -15,6 +15,11 @@ birthPlaceId: suzhou
 death: 1790
 deathAccuracy: exact
 title: 乾隆朝经学家
+bioLinks:
+  - text: 郑玄
+    personId: zheng-xuan
+  - text: 孔子
+    personId: kong-zi
 sources:
   - work: 清史稿
     part: 卷481·儒林传二·褚寅亮

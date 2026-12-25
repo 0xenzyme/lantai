@@ -15,6 +15,9 @@ birthPlaceId: beijing
 death: 1818
 deathAccuracy: exact
 title: 乾嘉学者，精金石考据
+bioLinks:
+  - text: 戴震
+    personId: dai-zhen
 sources:
   - work: 清史稿
     part: 卷485·文苑传二·翁方纲

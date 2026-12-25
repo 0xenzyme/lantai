@@ -34,6 +34,13 @@ steps:
       kind: event
       id: ming-tiao-zhizhan
       label: 核对鸣条之战的年代与地望
+  - order: 4
+    title: 殷（安阳殷墟）：晚商王都遗址如何与文献互证？
+    summary: 沿殷（安阳殷墟）的地名脉络，查看宫殿宗庙基址与甲骨卜辞怎样证实晚商王都的存在，又与盘庚纪年之争保持怎样的证据边界。
+    target:
+      kind: place
+      id: yinxu
+      label: 查看殷（殷墟）历史脉络
 next:
   - label: 读盘庚怎样说服臣民迁居
     href: /people/pan-geng

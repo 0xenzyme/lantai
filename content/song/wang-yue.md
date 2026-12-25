@@ -13,6 +13,15 @@ birthAccuracy: unknown
 death: 1275
 deathAccuracy: exact
 title: 宋末左丞相，极论似道
+bioLinks:
+  - text: 赵葵
+    personId: zhao-kui
+  - text: 贾似道
+    personId: jia-sidao
+  - text: 留梦炎
+    personId: liu-mengyan
+  - text: 张世杰
+    personId: zhang-shijie
 sources:
   - work: 宋史
     part: 宰辅五

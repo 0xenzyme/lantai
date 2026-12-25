@@ -14,6 +14,11 @@ death: 526
 deathAccuracy: exact
 deathNote: 事在孝昌二年八月癸巳，当 526。据「癸巳，賊帥元洪業斬鮮于脩禮，請降」raw/北朝/魏書/卷9.md:264
 title: 河北流民之首，为元洪业所斩
+bioLinks:
+  - text: 破六韩拔陵
+    personId: poluohan-baling
+  - text: 杜洛周
+    personId: du-luozhou
 sources:
   - work: 魏书
     part: 卷009·肃宗纪

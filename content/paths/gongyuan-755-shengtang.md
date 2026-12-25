@@ -34,6 +34,8 @@ steps:
   - order: 3
     title: 八年平叛：安史之乱怎样改写唐朝格局
     summary: 从 755 年范阳起兵到 763 年史朝义败死，战乱不仅重创两京，也使唐朝财政、兵制与藩镇权力结构彻底改组。
+    quote: 十四載十一月，祿山果叛，稱兵詣闕。
+    quoteSource: 《旧唐书》卷十·肃宗纪
     target:
       kind: event
       id: anshi-zhiluan
@@ -41,21 +43,36 @@ steps:
   - order: 4
     title: 空间转折点：灵武即位与朔方反攻
     summary: 潼关失守、马嵬驿变后，太子李亨即位于灵武，郭子仪等以朔方军为基干收复两京。
+    quote: 是月甲子，上即皇帝位於靈武。
+    quoteSource: 《旧唐书》卷十·肃宗纪
     target:
       kind: place
       id: lingwu
       label: 查看灵武地名脉络
+  - order: 5
+    title: 盛唐诗人：把个人遭际放回同一代诗人群像
+    summary: 在盛唐诗人群像里对读李白、杜甫、王维、高适与岑参，看天宝至至德年间诗风如何从边塞豪情转向乱离写实；战后唐廷则由募兵制与两税法重塑军政与财政。
+    target:
+      kind: collection
+      id: shengtang-shiren
+      label: 进入盛唐诗人群像
 next:
   - label: 前往公元 757 年收复两京切片
     href: /year/757
   - label: 查看唐代断代概览
     href: /eras/tang
+  - label: 从长安读盛唐气象与两京失守
+    href: /places/changan
+  - label: 读府兵制向募兵制的演变
+    href: /concepts/fubing-mubing
+  - label: 读安史之乱后的两税法财政转向
+    href: /concepts/zuyongdiao-liangshui
 sources:
   - work: 旧唐书
     part: 卷九·玄宗纪下、卷十·肃宗纪、卷一百二十·郭子仪传
     kind: classic
   - work: 新唐书
-    part: 卷二百〇一·杜甫传、卷二百〇二·李白传
+    part: 卷五十·兵志、卷二百〇一·杜甫传、卷二百〇二·李白传
     kind: classic
 ---
 

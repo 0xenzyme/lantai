@@ -18,6 +18,11 @@ deathNote: 《明史》卷230本传记万历二十七年大计被夺官后“家
 title: 临川四梦
 tags:
   - 明
+bioLinks:
+  - text: 张居正
+    personId: zhang-juzheng
+  - text: 申时行
+    personId: shen-shixing
 sources:
   - work: 明史
     part: 卷230·列传第一百十八·汤显祖传

@@ -14,6 +14,9 @@ death: -616
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷19文公十一年傳直记十月甲午鲁败狄于咸、获长狄侨如，富父终甥以戈杀之；经传链对应前616年。《史記三家註·魯周公世家》作「喬如」。
 title: 鄋瞒长狄之君，败死于鲁
+bioLinks:
+  - text: 宋武公
+    personId: song-wugong
 sources:
   - work: 春秋左傳正義
     part: 卷19

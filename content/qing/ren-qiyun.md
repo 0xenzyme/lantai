@@ -14,6 +14,9 @@ birthAccuracy: exact
 death: 1744
 deathAccuracy: exact
 title: 三礼馆副总裁
+bioLinks:
+  - text: 世宗
+    personId: yong-zheng
 sources:
   - work: 清史稿
     part: 卷481·儒林传二·任启运

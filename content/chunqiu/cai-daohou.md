@@ -14,6 +14,9 @@ death: -519
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷50昭公二十三年經直書「夏六月，蔡侯東國卒于楚」；經傳鏈對應前519年。
 title: 蔡侯，夺平侯子之位
+bioLinks:
+  - text: 费无极
+    personId: fei-wu-ji
 sources:
   - work: 史記三家註
     part: 管蔡世家

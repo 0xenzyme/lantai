@@ -26,6 +26,13 @@ aliases:
   - 南越武帝
   - 南武帝
   - 尉佗
+bioLinks:
+  - text: 任嚣
+    personId: ren-xiao
+  - text: 陈平
+    personId: chen-ping
+  - text: 太史公
+    personId: sima-qian
 sources:
   - work: 史记
     part: 卷113·南越列传

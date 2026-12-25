@@ -25,6 +25,19 @@ tags:
   - 西晋
 aliases:
   - 卫瓘
+bioLinks:
+  - text: 傅嘏
+    personId: fu-gu
+  - text: 邓艾
+    personId: deng-ai
+  - text: 钟会
+    personId: zhong-hui
+  - text: 汝南王亮
+    personId: sima-liang
+  - text: 杨骏
+    personId: yang-jun
+  - text: 楚王玮
+    personId: sima-wei
 sources:
   - work: 晋书
     part: 卫瓘传

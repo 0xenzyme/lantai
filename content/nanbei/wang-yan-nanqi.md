@@ -17,6 +17,15 @@ activePlaces:
   - nanjing
   - jiangxia
 title: 南齐尚书令，预废立而被诛
+bioLinks:
+  - text: 临贺王
+    personId: xiao-zhengde
+  - text: 沈攸之
+    personId: shen-youzhi
+  - text: 王俭
+    personId: wang-jian-nanchang
+  - text: 王敬则
+    personId: wang-jingze
 sources:
   - work: 南齐书
     part: 卷042·王晏传

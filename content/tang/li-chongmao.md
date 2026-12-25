@@ -19,6 +19,13 @@ title: 殇皇帝，韦后所立
 tags:
   - 唐
   - 宗室
+bioLinks:
+  - text: 太平公主
+    personId: tai-ping-gong-zhu
+  - text: 上官昭容
+    personId: shangguan-wan-er
+  - text: 刘幽求
+    personId: liu-you-qiu
 sources:
   - work: 旧唐书
     part: 卷86·列传第三十六·高宗中宗诸子

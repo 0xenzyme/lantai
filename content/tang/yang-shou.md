@@ -14,6 +14,11 @@ death: 868
 deathAccuracy: disputed
 deathNote: 通鉴系咸通九年（868）长流驩州，寻赐死；旧唐书系咸通十年（869）「与严譔并赐死」，两说并存，今从通鉴。 — raw/通代/資治通鑑/卷251.md:80
 title: 懿宗宰相，吴中神童
+bioLinks:
+  - text: 杨素
+    personId: yang-su
+  - text: 懿宗
+    personId: li-cui
 sources:
   - work: 旧唐书
     part: 卷177·列传第一百二十七

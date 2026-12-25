@@ -21,6 +21,9 @@ activePlaces:
 title: 三史总裁
 tags:
   - 元
+bioLinks:
+  - text: 文宗
+    personId: tu-tiemuer
 sources:
   - work: 元史
     part: 卷182·列传第六十九 欧阳玄

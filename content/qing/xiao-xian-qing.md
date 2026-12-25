@@ -18,6 +18,9 @@ aliases:
   - 董鄂妃
   - 端敬皇后
   - 孝献皇后
+bioLinks:
+  - text: 世祖
+    personId: fu-lin
 sources:
   - work: 清史稿
     part: 卷214·后妃传·孝献皇后

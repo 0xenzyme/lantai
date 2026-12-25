@@ -24,6 +24,9 @@ title: 海青天
 tags:
   - 明
   - 清官
+bioLinks:
+  - text: 胡宗宪
+    personId: hu-zongxian
 sources:
   - work: 明史
     part: 海瑞传

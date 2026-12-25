@@ -27,6 +27,11 @@ tags:
   - 左丞相
 aliases:
   - 谷神
+bioLinks:
+  - text: 耶律大石
+    personId: yelv-dashi
+  - text: 康王赵构
+    personId: zhao-gou
 sources:
   - work: 金史
     part: 卷七十三·希尹传

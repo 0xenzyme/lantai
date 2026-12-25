@@ -25,6 +25,11 @@ tags:
 aliases:
   - 高殷
   - 济南王
+bioLinks:
+  - text: 杨愔
+    personId: yang-yin
+  - text: 高归彦
+    personId: gao-guiyan
 sources:
   - work: 北齐书
     part: 废帝纪

@@ -12,6 +12,13 @@ primary: chancellor
 birthAccuracy: unknown
 deathAccuracy: unknown
 title: 策立宁宗的左丞相
+bioLinks:
+  - text: 赵汝愚
+    personId: zhao-ruyu
+  - text: 吴曦
+    personId: wu-xi
+  - text: 韩侂胄
+    personId: han-tuozhou
 sources:
   - work: 宋史
     part: 卷398

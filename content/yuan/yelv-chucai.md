@@ -22,6 +22,11 @@ title: 契丹贤相，定中原制度
 tags:
   - 元
   - 汉法
+bioLinks:
+  - text: 金世宗
+    personId: wanyan-yong
+  - text: 福兴
+    personId: wanyan-chenghui
 sources:
   - work: 元史
     part: 耶律楚材传

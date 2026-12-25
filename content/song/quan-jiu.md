@@ -13,6 +13,9 @@ birthAccuracy: unknown
 birthPlaceId: shaoxing
 deathAccuracy: unknown
 title: 度宗皇后，宋亡为尼
+bioLinks:
+  - text: 丁大全
+    personId: ding-da-quan
 sources:
   - work: 宋史
     part: 后妃下

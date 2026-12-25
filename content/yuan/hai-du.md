@@ -20,6 +20,13 @@ title: 窝阔台之孙，三十年抗争
 tags:
   - 元
   - 西北诸王
+bioLinks:
+  - text: 窝阔台
+    personId: wo-kuo-tai
+  - text: 察合台
+    personId: cha-he-tai
+  - text: 月赤察儿
+    personId: yue-chi-cha-er
 sources:
   - work: 元史
     part: 太祖本纪

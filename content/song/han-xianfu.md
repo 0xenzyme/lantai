@@ -19,6 +19,13 @@ tags:
   - 宋
   - 天文
   - 浑仪
+bioLinks:
+  - text: 太宗
+    personId: zhao-guangyi
+  - text: 一行
+    personId: yi-xing
+  - text: 刘曜
+    personId: liu-yao
 sources:
   - work: 宋史
     part: 卷四百六十一·列传第二百二十·方技上

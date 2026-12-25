@@ -18,6 +18,9 @@ tags:
   - 周宣王
 aliases:
   - 申伯
+bioLinks:
+  - text: 尹吉甫
+    personId: yin-jifu
 sources:
   - work: 詩經
     part: 大雅·崧高

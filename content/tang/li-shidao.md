@@ -19,6 +19,15 @@ tags:
   - 唐
   - 宪宗
   - 平卢
+bioLinks:
+  - text: 杜黄裳
+    personId: du-huang-shang
+  - text: 李正己
+    personId: li-zheng-ji
+  - text: 李愬
+    personId: li-su
+  - text: 崔群
+    personId: cui-qun
 sources:
   - work: 旧唐书
     part: 卷124·列传第七十四 李师道

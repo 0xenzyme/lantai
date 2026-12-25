@@ -13,6 +13,11 @@ birthAccuracy: unknown
 death: 1012
 deathAccuracy: exact
 title: 三掌贡举，纂文苑英华
+bioLinks:
+  - text: 刘继元
+    personId: liu-jiyuan
+  - text: 李昉
+    personId: li-fang
 sources:
   - work: 宋史
     part: 卷439

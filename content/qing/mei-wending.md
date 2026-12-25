@@ -16,6 +16,9 @@ deathAccuracy: exact
 activePlaces:
   - beijing
 title: 清初历算大家
+bioLinks:
+  - text: 康熙帝
+    personId: kang-xi
 sources:
   - work: 清史稿
     part: 卷506·畴人一·梅文鼎
