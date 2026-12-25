@@ -285,8 +285,8 @@ test('问题导读切片与 Catalog.homePaths 通过校验、编译并保持首�
     'gongyuan-755-shengtang',
     'yuan-dadu-zhili',
     'shangyang-yu-qinwei',
-    'xiaowendi-qiandu-luoyang',
-    'zhangjuzheng-yu-shoufu',
+    'huhan-fenzhi-yu-fanhan',
+    'ehusi-longchang-lixue',
     'kangyongqian-mizhe-junji',
   ];
   const pathIndex = read<ReadingPathIndex>('public/data/paths.json');

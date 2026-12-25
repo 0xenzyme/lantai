@@ -442,7 +442,7 @@ test('页面改读目录里的策展数据：迁移的预设与切片照旧渲�
   const rows = sliceRows(yearDirectoryPage(compiled));
   for (const row of sliceRows(yearDirectoryPage(legacy)))
     assert.ok(rows.includes(row), `迁移的切片行应原样保留：\n${row}`);
-  assert.match(rows[0], /href="\/year\/-221" data-site-link>[\s\S]*<strong>秦统一六国<\/strong>/);
+  assert.match(rows[0], /href="\/year\/-1046" data-site-link>[\s\S]*<strong>牧野之战<\/strong>/);
 
   // 首页不加自己的截断：目录给几篇导读就列几篇，8 篇都在。
   const pathCards: ReadingPathSummary[] = Array.from({ length: HOME_PATHS_MAX }, (_, index) => ({
