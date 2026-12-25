@@ -41,7 +41,7 @@ members:
     role: 主持天文观测与历法改革，编成《授时历》，兼治水利
   - id: zhang-yanghao
     order: 9
-    role: 关中大旱时出任陕西行台治书侍御史赈济灾民，以散曲名世兼擅政论
+    role: 关中大旱时特拜陕西行台中丞赈济灾民，以散曲名世兼擅政论
 relations:
   - source: liu-bingzhong
     target: yao-shu
@@ -60,6 +60,21 @@ relations:
     type: peer
   - source: lian-xixian
     target: xu-heng
+    type: peer
+  - source: liu-bingzhong
+    target: guo-shoujing
+    type: mentor
+  - source: liu-bingzhong
+    target: xu-heng
+    type: peer
+  - source: xu-heng
+    target: zhang-wenqian
+    type: peer
+  - source: yao-shu
+    target: zhang-wenqian
+    type: peer
+  - source: lian-xixian
+    target: yao-shu
     type: peer
 events:
   - shoushi-li
@@ -115,6 +130,6 @@ sources:
     kind: classic
 ---
 
-蒙古初入中原时，耶律楚材力陈「天下虽马上得之，不可以马上治」，在赋税、吏制与文化保存上确立基本法式。到忽必烈潜邸与建元时期，刘秉忠、姚枢、张文谦等围绕立国规模筹划朝仪、国号与都城；廉希宪在地方与中枢推行法度，许衡则以国子学与理学教育塑造官僚根基。
+蒙古初入中原时，耶律楚材劝太宗以儒臣治天下，在赋税、吏制与文化保存上确立基本法式；刘秉忠随后亦向忽必烈进言「以马上取天下，不可以马上治」，并与姚枢、张文谦等在潜邸与建元时期围绕立国规模筹划朝仪、国号与都城；廉希宪在地方与中枢推行法度，许衡则以国子学与理学教育塑造官僚根基。
 
 元代治世事业并不止于朝堂纲纪。郭守敬承许衡之学，主持大都天文台观测与历法测算，《授时历》精密推行并惠及农时水利。元中后期，张养浩在灾荒与民困面前反复上疏请命，脱脱于至正年间更化并总领辽、金、宋三史修撰，为元代政治留下复杂的收场。

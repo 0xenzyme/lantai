@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「神龟元年四月…十二日薨，年八十」raw/北朝/魏書/卷83下.md:59
 death: 518
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 灵太后之父
 tags:
   - 南北朝
@@ -36,6 +38,7 @@ experiences:
       - work: 魏书
         part: 卷083下·胡国珍传
         kind: classic
+    personalActivity: true
   - id: hu-guozhen-shengui-si
     label: 神龟元年薨
     year: 518

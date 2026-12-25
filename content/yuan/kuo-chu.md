@@ -12,6 +12,9 @@ primary: royal-kin
 birthAccuracy: unknown
 death: 1236
 deathAccuracy: exact
+activePlaces:
+  - xiangyang
+  - jiangling
 title: 太宗皇子，伐宋薨
 sources:
   - work: 元史
@@ -28,6 +31,7 @@ experiences:
       - work: 元史
         part: 太宗纪
         kind: classic
+    personalActivity: true
   - id: xianfeng-fasong
     label: 充先锋伐宋
     year: 1236

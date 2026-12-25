@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 铭文只记王年十二、征伐与受赏，未载生卒；前816只在宣王说下作为活动年，不能作卒年。
+activePlaces:
+  - changan
 title: 虢国公子，盘铭记征伐与受赏
 tags:
   - 西周

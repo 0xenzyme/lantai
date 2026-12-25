@@ -38,6 +38,7 @@ experiences:
       - work: 旧五代史
         part: 卷120·恭帝纪
         kind: classic
+    personalActivity: true
   - id: chai-zongxun-succession
     label: 柩前即位
     year: 959
@@ -67,6 +68,7 @@ experiences:
       - work: 宋史
         part: 卷001·太祖本纪
         kind: classic
+    personalActivity: true
 ---
 
 柴宗训是后周世宗柴荣之子，广顺三年八月四日生于澶州。世宗在位时，群臣曾请封皇子为王，他起初未许。显德六年北伐收取三关后，世宗病重还京，才封宗训为梁王，授特进左卫上将军。此时宗训年仅七岁，几乎没有亲历政事的机会。世宗六月去世，遗制命宗训在灵柩前即皇帝位；范质等宰臣请他听政，并主持山陵事务。宗训继承的后周，既有世宗整军开疆的成果，也须立即面对年幼君主无法亲自掌兵的现实。

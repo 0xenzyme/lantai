@@ -85,6 +85,14 @@
   "events": [
     {
       "id": "qidan-fa-houjin",
+      "activityDate": {
+        "year": 944,
+        "yearAccuracy": "exact",
+        "yearNote": "起兵系于天福八年十二月（通鉴卷283：十二月乙巳朔前后杨光远密告契丹，契丹以赵延寿将五万为前锋，公历943/944年之交），大举入寇系于开运元年正月乙亥逼贝州（通鉴卷283，公历944年1-2月）；军事终结系于开运三年十二月丙寅杜威举军降、癸酉张彦泽入大梁（通鉴卷285，公历947年1月）。耶律德光入汴改号大辽在开运四年正月（通鉴卷286），另见「契丹入汴改号大辽」。年份从公历，取 944—947；若按农历纪年则为 943—946。",
+        "endYear": 947,
+        "endYearAccuracy": "exact",
+        "endYearNote": "军事终结：开运三年十二月丙寅杜威举军降、癸酉张彦泽入大梁（通鉴卷285），当公历947年1月；德光入汴在 947 年正月，另见「契丹入汴改号大辽」。"
+      },
       "roles": [
         "person"
       ]
@@ -97,6 +105,13 @@
     },
     {
       "id": "qidan-mie-houjin",
+      "activityDate": {
+        "year": 946,
+        "yearAccuracy": "exact",
+        "yearNote": "通鉴系开运三年（946）契丹大举南伐，杜重威全军降；明年正月入汴，废晋主。跨946、947两年。",
+        "endYear": 947,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -139,7 +154,8 @@
           "part": "卷09·晋本纪第九",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "qidan-mie-houjin",
@@ -154,6 +170,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -177,6 +194,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

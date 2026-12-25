@@ -10,6 +10,8 @@ categories:
   - official
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - fengxiang
 title: 秦穆公大夫，五羖大夫
 tags:
   - 秦国

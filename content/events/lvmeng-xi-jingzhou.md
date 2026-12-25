@@ -31,6 +31,7 @@ people:
 result: 吕蒙称病诱羽撤备，白衣渡江袭取江陵公安；关羽西保麦城突围，十二月于章乡被擒杀，孙权尽取荆州
 causes:
   - fancheng-zhizhan
+  - shuiyan-qijun
 consequences:
   - yiling-zhizhan
 aliases:

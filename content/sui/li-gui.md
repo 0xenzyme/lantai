@@ -13,6 +13,8 @@ birthAccuracy: unknown
 birthPlaceId: wuwei
 death: 619
 deathAccuracy: exact
+activePlaces:
+  - wuwei
 title: 河西大凉王，隋末割据河右三载而灭
 tags:
   - 隋末
@@ -50,6 +52,7 @@ experiences:
       - work: 资治通鉴
         part: 卷184·隋纪八
         kind: classic
+    personalActivity: true
   - id: changsong-po-xue
     label: 昌松之战破薛举军，尽虏其众纵还
     year: 617
@@ -64,6 +67,7 @@ experiences:
       - work: 资治通鉴
         part: 卷184·隋纪八
         kind: classic
+    personalActivity: true
   - id: jian-hao-daliang
     label: 武德元年冬僭称尊号
     year: 618
@@ -77,6 +81,7 @@ experiences:
       - work: 资治通鉴
         part: 卷186·唐纪二
         kind: classic
+    personalActivity: true
   - id: an-xinggui-zhigui
     label: 安兴贵执轨送长安，河西悉平
     year: 619

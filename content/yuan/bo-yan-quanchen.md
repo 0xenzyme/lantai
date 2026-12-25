@@ -12,6 +12,9 @@ primary: regent
 birthAccuracy: unknown
 death: 1340
 deathAccuracy: exact
+activePlaces:
+  - shangdu-yuan
+  - beijing
 title: 顺帝初专国之相
 tags:
   - 元
@@ -40,6 +43,7 @@ experiences:
       - work: 元史
         part: 伯颜传
         kind: classic
+    personalActivity: true
   - id: boyan-bazhu
     label: 夜黜罢相
     year: 1340

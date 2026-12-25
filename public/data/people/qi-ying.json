@@ -16,6 +16,12 @@
     "qing"
   ],
   "gender": "male",
+  "activePlaces": [
+    "shenyang",
+    "nanjing",
+    "guangzhou",
+    "aomen"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -66,6 +72,10 @@
   "events": [
     {
       "id": "wangxia-heyue",
+      "activityDate": {
+        "year": 1844,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -85,7 +95,8 @@
           "part": "卷370·宗室耆英传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "qi-ying-lvshunkou-shefang",
@@ -100,6 +111,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -123,11 +135,17 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
             "text": "伊里布",
             "personId": "yi-li-bu"
+          },
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
           }
         ]
       }
@@ -144,7 +162,8 @@
           "part": "卷370·宗室耆英传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "wangxia-heyue",
@@ -163,7 +182,8 @@
           "part": "卷370·宗室耆英传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "qi-ying-tianjin-cijin",
@@ -185,6 +205,11 @@
             "kind": "place",
             "id": "tianjin",
             "occurrence": 1
+          },
+          {
+            "text": "广州",
+            "kind": "place",
+            "id": "guangzhou"
           }
         ]
       }
@@ -218,6 +243,11 @@
         "text": "江宁条约",
         "kind": "event",
         "id": "baimen-heyue"
+      },
+      {
+        "text": "广州",
+        "kind": "place",
+        "id": "guangzhou"
       }
     ]
   }

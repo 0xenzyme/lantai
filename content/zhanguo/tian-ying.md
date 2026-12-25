@@ -12,6 +12,8 @@ categories:
 primary: chancellor
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - linzi
 title: 齐宣王相，封薛
 aliases:
   - 靖郭君

@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -587
 deathAccuracy: exact
 deathNote: 《春秋》鲁成公四年（前587）记郑伯坚卒及葬郑襄公。《史记·郑世家》记襄公十八年卒，其子沸继位。
+activePlaces:
+  - xinzheng
 title: 郑襄公，楚破郑城后议和
 sources:
   - work: 春秋左傳正義
@@ -43,6 +45,7 @@ experiences:
       - work: 史記
         part: 鄭世家
         kind: classic
+    personalActivity: true
   - id: negotiates-peace-with-chu
     label: 楚破郑城后向楚庄王求和
     year: -597
@@ -55,6 +58,7 @@ experiences:
       - work: 史記
         part: 鄭世家
         kind: classic
+    personalActivity: true
   - id: visits-chu-after-jin-invasion
     label: 晋军伐郑，襄公赴楚商议
     year: -595
@@ -64,6 +68,7 @@ experiences:
       - work: 春秋左傳正義
         part: 宣公十有四年
         kind: classic
+    personalActivity: true
 ---
 
 郑襄公名坚，是郑穆公之子、郑灵公的庶弟。前605年灵公被弑，郑人原拟立公子去疾。去疾认为若论年长应立坚，于是主动让位。坚继位后想驱逐穆氏诸公子，去疾表示若全逐穆氏，自己也会离郑；襄公因此留下族人，并任他们为大夫。争位以推让解决后，襄公仍需处理公室内的派系关系。

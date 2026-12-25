@@ -37,6 +37,7 @@ experiences:
       - work: 周书
         part: 齐炀王宪传
         kind: classic
+    personalActivity: true
   - id: yuwen-xian-pingqi
     label: 入关破齐平邺
     year: 577
@@ -47,6 +48,7 @@ experiences:
         part: 齐炀王宪传
         kind: classic
     yearNote: 建德五年为前锋克洪同、永安，晋州、并州、邺城累胜，勋为第一。
+    personalActivity: true
   - id: yuwen-xian-yisi
     label: 宣政元年见缢
     year: 578

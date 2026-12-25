@@ -59,6 +59,7 @@ experiences:
       - work: 北史
         part: 卷七十一·列传第五十九 隋宗室诸王
         kind: classic
+    personalActivity: true
   - id: ju-yangxuangan
     label: 与樊子盖共拒杨玄感
     year: 613
@@ -72,6 +73,7 @@ experiences:
       - work: 隋书
         part: 卷五十九·列传第二十四 煬帝三男·越王
         kind: classic
+    personalActivity: true
   - id: zong-liutai
     label: 帝幸江都，总留台事
     year: 616

@@ -33,6 +33,10 @@ partOf:
       - work: 资治通鉴
         part: 卷二百二十
         kind: classic
+causes:
+  - anshi-zhiluan
+consequences:
+  - tang-huihe-heqin
 sources:
   - work: 旧唐书
     part: 郭子仪传

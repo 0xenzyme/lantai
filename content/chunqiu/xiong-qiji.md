@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -516
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷52昭公二十六年經「九月庚申，楚子居卒」；经传链对应前516年。
+activePlaces:
+  - jiangling
 title: 夺位为楚平王，太子建出奔
 tags:
   - 夺位自立

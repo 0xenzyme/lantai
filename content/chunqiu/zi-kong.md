@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -554
 deathAccuracy: exact
 deathNote: 《春秋左传正义》鲁襄公十九年（前554）记子展、子西率郑国人讨子孔，甲辰杀之。
+activePlaces:
+  - xinzheng
 title: 郑司徒公子嘉，专政后遭国人讨杀
 sources:
   - work: 春秋左傳正義
@@ -41,6 +43,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十年
         kind: classic
+    personalActivity: true
   - id: seeks-chu-for-internal-purge
     label: 企图借楚师清除郑国诸大夫
     year: -555
@@ -50,6 +53,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十有八年
         kind: classic
+    personalActivity: true
   - id: killed-by-zheng-ministers
     label: 因专政及西宫旧事遭郑人讨杀
     year: -554

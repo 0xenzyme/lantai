@@ -31,6 +31,7 @@ experiences:
       - work: 元史
         part: 张文谦传
         kind: classic
+    personalActivity: true
   - id: zhang-wenqian-dasi
     label: 拜大司农立劝农
     year: 1270
@@ -40,6 +41,7 @@ experiences:
       - work: 元史
         part: 张文谦传
         kind: classic
+    personalActivity: true
 ---
 
 张文谦字仲谦，邢州沙河人，幼聪慧善记诵，与太保刘秉忠同学。世祖居潜邸受邢州分地，秉忠荐文谦可用；岁丁未召见，应对称旨，命掌王府书记，日见信任。邢州当要冲，岁遣人监领勋臣食邑，征求百出，民弗堪命；文谦与秉忠言于世祖：盍择人往治之，责其成效，使四方取法。乃选近侍脱兀脱、尚书刘肃、侍郎李简往，协心为治，洗涤蠹敝，流亡复归，不期月户增十倍，由此世祖益重儒士任之以政。

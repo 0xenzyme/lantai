@@ -22,6 +22,10 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "beijing",
+    "shangdu-yuan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -67,6 +71,18 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "a-he-ma",
+      "target": "ha-bo",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元九年至十七年哈伯与阿合马、张易等同任中书平章政事。（《元史·卷一百一十二·宰相年表一》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -85,7 +101,8 @@
           "part": "阿合马传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "a-he-ma-shangshu-quan",
@@ -101,6 +118,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -124,6 +142,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

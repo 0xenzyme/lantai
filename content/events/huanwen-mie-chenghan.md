@@ -26,6 +26,11 @@ commanders:
 people:
   - huan-wen
 result: 成汉灭亡，益州入晋，东晋疆域唯一一次向外大扩张；桓温以功进征西大将军、开府
+causes:
+  - chenghan-jianli
+consequences:
+  - huayang-guozhi
+  - huanwen-beifa
 tags:
   - war
   - 灭国

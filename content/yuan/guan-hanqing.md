@@ -12,9 +12,12 @@ primary: drama
 birth: 1220
 birthAccuracy: approx
 birthNote: 生年不见载籍，1220 为通行推定约数。
+birthPlaceId: beijing
 death: 1300
 deathAccuracy: approx
 deathNote: 卒年不见载籍，1300 为通行推定约数，《录鬼簿》只记其名。
+activePlaces:
+  - beijing
 title: 元曲大家
 tags:
   - 元

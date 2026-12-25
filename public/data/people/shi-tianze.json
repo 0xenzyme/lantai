@@ -23,7 +23,13 @@
   ],
   "gender": "male",
   "activePlaces": [
-    "xiangyang"
+    "xiangyang",
+    "jinan",
+    "qingzhou",
+    "kaifeng",
+    "caizhou",
+    "diaoyucheng",
+    "beijing"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -107,6 +113,42 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "a-shu",
+      "target": "shi-tianze",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元十年春史天泽与平章阿术等进攻樊城，拔之，襄阳降。（《元史·卷一百五十五·史天泽传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "hu-lu-bu-hua",
+      "target": "shi-tianze",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "中统二、三年忽鲁不花与史天泽、耶律铸同列中书省丞相。（《元史·卷一百一十二·宰相年表一》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "hu-du-cha-er",
+      "target": "shi-tianze",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元二至四年忽都察儿与史天泽同掌中书省丞相、平章政务。（《元史·卷六·世祖纪》《卷一百一十二·宰相年表一》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [
@@ -118,6 +160,13 @@
     },
     {
       "id": "xiangyang-zhizhan",
+      "activityDate": {
+        "year": 1268,
+        "yearAccuracy": "exact",
+        "yearNote": "至元五年九月阿术围樊城，早于1271年改国号。至元六年正月史天泽董师襄阳。至元十年正月拔樊城，二月吕文焕以襄阳降。交战方按结局写作元与宋。",
+        "endYear": 1273,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "commander"
       ]
@@ -146,7 +195,8 @@
           "part": "史天泽传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "shitian-zhongtong",
@@ -160,7 +210,8 @@
           "part": "史天泽传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "litan-zhiluan",
@@ -180,6 +231,11 @@
           {
             "text": "李璮",
             "personId": "li-tan"
+          },
+          {
+            "text": "济南",
+            "kind": "place",
+            "id": "jinan"
           }
         ]
       }
@@ -197,6 +253,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -254,6 +311,16 @@
   ],
   "proseLinks": {
     "bio": [
+      {
+        "text": "济南",
+        "kind": "place",
+        "id": "jinan"
+      },
+      {
+        "text": "蔡州",
+        "kind": "place",
+        "id": "caizhou"
+      },
       {
         "text": "襄阳",
         "kind": "place",

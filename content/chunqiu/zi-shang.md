@@ -15,6 +15,7 @@ deathAccuracy: exact
 deathNote: 《左传》鲁僖公三十三年（前627）记太子商臣谮子上受晋赂，楚王遂杀子上。
 activePlaces:
   - chengpu
+  - jiangling
 title: 楚令尹，受谮被杀
 sources:
   - work: 春秋左傳正義
@@ -36,6 +37,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公二十八年
         kind: classic
+    personalActivity: true
   - id: warns-against-shangchen-as-heir
     label: 劝楚王勿立商臣
     yearAccuracy: unknown

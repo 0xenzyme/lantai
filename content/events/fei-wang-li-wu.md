@@ -19,6 +19,7 @@ people:
 result: 武昭仪立为皇后，长孙无忌等顾命大臣失势
 consequences:
   - wuzhou-jianli
+  - tang-xingshilu
 sources:
   - work: 旧唐书
     part: 高宗本纪、后妃传、长孙无忌传

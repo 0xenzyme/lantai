@@ -831,6 +831,18 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "hu-bi-lie",
+      "target": "mai-shu-ding",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "世祖朝麦术丁历吏礼部尚书、参知政事、中书平章政事，参议钞法与至元新格。（《元史·卷十四·世祖纪》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [
@@ -848,12 +860,23 @@
     },
     {
       "id": "dali-zhanzheng",
+      "activityDate": {
+        "year": 1252,
+        "yearAccuracy": "exact",
+        "endYear": 1253,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "commander"
       ]
     },
     {
       "id": "dayuan-jianguo",
+      "activityDate": {
+        "year": 1271,
+        "yearAccuracy": "exact",
+        "yearNote": "本纪系于至元八年十一月，不是至元七年或九年。改大都是下一年二月的另一件事。"
+      },
       "roles": [
         "person"
       ]
@@ -878,12 +901,24 @@
     },
     {
       "id": "menggu-hanwei-zhi-zheng",
+      "activityDate": {
+        "year": 1260,
+        "yearAccuracy": "exact",
+        "yearNote": "元史世祖本纪系中统元年（1260）三月即位于开平；阿里不哥亦于同年称汗于哈拉和林。至元元年（1264）阿里不哥穷蹙出降。",
+        "endYear": 1264,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "naiyan-zhiluan",
+      "activityDate": {
+        "year": 1287,
+        "yearAccuracy": "exact",
+        "yearNote": "至元二十四年夏四月起兵。世祖自将讨平见于成宗本纪对这一年的追述。续资作纳颜。"
+      },
       "roles": [
         "person"
       ]
@@ -946,6 +981,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -969,6 +1005,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -991,6 +1028,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -1039,6 +1077,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

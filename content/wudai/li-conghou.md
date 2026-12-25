@@ -19,6 +19,7 @@ deathAccuracy: exact
 activePlaces:
   - luoyang
   - kaifeng
+  - weizhou
 title: 后唐闵帝，凤翔兵变后奔卫州
 tags:
   - 五代
@@ -61,6 +62,7 @@ experiences:
       - work: 新五代史
         part: 卷7·唐本纪第七·愍帝
         kind: classic
+    personalActivity: true
 ---
 
 李从厚是后唐明宗李嗣源之子，生于天祐十一年十一月的晋阳。《旧五代史》称他为第三子，《新五代史》称第五子，排行不能合并为定论。旧史记他幼年好读《春秋》，容貌像父亲，受到喜爱。明宗即位后，他先任河南尹，后出镇汴州、河东、成德、天雄，获封宋王。这些任职使他熟悉藩镇事务，但并未给他建立足以独立控制禁军的根基。

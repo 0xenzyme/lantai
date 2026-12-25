@@ -32,6 +32,7 @@ experiences:
       - work: 清史稿
         part: 卷410·彭玉麟传
         kind: classic
+    personalActivity: true
   - id: peng-yu-lin-xianfeng-4-nian-shuish-shi
     label: 湘潭岳州武昌田家镇诸捷
     year: 1854
@@ -41,6 +42,7 @@ experiences:
       - work: 清史稿
         part: 卷410·彭玉麟传
         kind: classic
+    personalActivity: true
   - id: peng-yu-lin-jiu-fu-zhou
     label: 九洑洲之战
     year: 1863
@@ -59,6 +61,7 @@ experiences:
       - work: 清史稿
         part: 卷410·彭玉麟传
         kind: classic
+    personalActivity: true
   - id: peng-yu-lin-changjiang-shuish-shi-yingzhi
     label: 会同曾国藩奏定长江水师营制
     year: 1868
@@ -68,6 +71,7 @@ experiences:
       - work: 清史稿
         part: 卷410·彭玉麟传
         kind: classic
+    personalActivity: true
   - id: peng-yu-lin-fayue-guangdong-choufang
     label: 法越构兵赴广东筹防
     year: 1884
@@ -78,6 +82,7 @@ experiences:
       - work: 清史稿
         part: 卷410·彭玉麟传
         kind: classic
+    personalActivity: true
 ---
 
 彭玉麟字雪琴，湖南衡阳人。十六岁丧父后，族人夺其田产，他避居郡城，靠在协标做书识奉养母亲。知府高人鉴见其文章，招入署中读书。新宁匪乱时，他随协标剿捕，却拒绝因功补武生外委；粤匪来时又倾尽资财助县令募勇防守，敌军因城有准备而未攻，他只求偿还借款。

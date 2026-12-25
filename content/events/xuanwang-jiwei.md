@@ -19,6 +19,8 @@ people:
   - ji-jing
   - shao-hu
 result: 宣王即位，二相辅政，修政，法文武成康之遗风，诸侯复宗周。
+causes:
+  - gonghe-xingzheng
 aliases:
   - 共和归政
 sources:

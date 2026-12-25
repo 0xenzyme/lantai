@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 本传载中统元年请行时年十七，逆推约一二四五年。
 deathAccuracy: unknown
 deathNote: 本传但云卒，不系年。
+activePlaces:
+  - beijing
 title: 尼波罗巧匠
 tags:
   - 元
@@ -33,6 +35,7 @@ experiences:
       - work: 元史
         part: 卷203·方技工藝
         kind: classic
+    personalActivity: true
   - id: wanansi-baita
     label: 改建万安寺白塔
     year: 1265
@@ -43,6 +46,7 @@ experiences:
       - work: 元史
         part: 卷203·方技工藝
         kind: classic
+    personalActivity: true
   - id: jiangzuo-yuan-shi
     label: 领将作院
     year: 1278
@@ -53,6 +57,7 @@ experiences:
       - work: 元史
         part: 卷203·方技工藝
         kind: classic
+    personalActivity: true
 ---
 
 阿尼哥，尼波罗国人，国人称八鲁布。幼敏悟，稍长诵习佛书，善画塑及铸金为像。中统元年，帝师八合斯巴建黄金塔于吐蕃，遣匠八十人，阿尼哥年十七自请行，帝师命监其役，明年塔成，勉以入朝，祝髮为八思巴弟子。

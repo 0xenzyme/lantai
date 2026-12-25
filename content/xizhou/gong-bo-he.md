@@ -10,6 +10,8 @@ categories:
   - regent
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - changan
 title: 竹书所记摄政者
 tags:
   - 共和

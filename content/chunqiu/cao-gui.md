@@ -11,6 +11,8 @@ categories:
 primary: strategist
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - qufu
 title: 鲁人，长勺之战论战
 sources:
   - work: 春秋左傳正義

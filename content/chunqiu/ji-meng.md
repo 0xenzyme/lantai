@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -520
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》昭公二十二年经记「王子猛卒」；该鲁年为前520年。
+activePlaces:
+  - luoyang
 title: 未正式即位而被谥悼王
 tags:
   - 王子朝之乱
@@ -51,6 +53,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公二十二年经注
         kind: classic
+    personalActivity: true
   - id: wangmeng-death
     label: 王子猛卒，周人谥悼王
     year: -520

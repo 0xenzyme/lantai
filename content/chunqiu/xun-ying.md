@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -560
 deathAccuracy: exact
 deathNote: 《左传》鲁襄公十三年（前560）明记「荀罃、士魴卒」。
+activePlaces:
+  - quwo
 title: 晋中军将，知武子
 sources:
   - work: 春秋左傳正義
@@ -54,6 +56,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二年
         kind: classic
+    personalActivity: true
   - id: leads-central-army-against-zheng
     label: 任中军将率诸侯军攻郑
     year: -564
@@ -63,6 +66,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公九年
         kind: classic
+    personalActivity: true
 ---
 
 荀罃是荀首之子，传文称“知罃”，后来又称知武子。邲之战中他被楚军俘获，知庄子荀首率族人反击。鲁成公三年，晋人送还楚公子谷臣和连尹襄老的尸体，以此换回知罃；注疏说明谷臣是荀首在邲战中所俘。原文把一名俘臣和一具遗体并列为交换物，并未说荀首同时俘得二者。

@@ -369,6 +369,21 @@
       "source": "chai-shao",
       "target": "li-yuan",
       "type": "kin"
+    },
+    {
+      "source": "li-bao-dunhuang",
+      "target": "li-yanshi",
+      "type": "kin"
+    },
+    {
+      "source": "li-yuan",
+      "target": "chai-shao",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "li-feng-ji",
+      "target": "li-kui",
+      "type": "kin"
     }
   ],
   "events": [
@@ -782,7 +797,8 @@
       ],
       "gender": "male",
       "activePlaces": [
-        "luoyang"
+        "luoyang",
+        "qingzhou"
       ],
       "lane": "",
       "bioLinks": [
@@ -1155,12 +1171,48 @@
       ]
     },
     {
+      "source": "li-bao-dunhuang",
+      "target": "li-yanshi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "李宝为李冲之父，李延寔为李冲长子，即敦煌公李宝之孙。（《魏书·卷三十九·李宝传》《卷八十三下·李延寔传》）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
       "source": "chai-shao",
       "target": "li-yuan",
       "type": "kin",
       "directed": false,
       "notes": [
         "高祖微时妻之以女，即平阳公主；义旗建，绍自京间道趣太原"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-yuan",
+      "target": "chai-shao",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "柴绍从李渊太原起兵，破霍邑、定长安，唐建后累拜右骁卫、左卫大将军，封霍国公。（《旧唐书·卷五十八·柴绍传》）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-feng-ji",
+      "target": "li-kui",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "同出贞观文学馆学士李玄道一脉，李揆为玄孙，李逢吉为曾孙。（《旧唐书·卷一百二十六·李揆传》《卷一百六十七·李逢吉传》）"
       ],
       "topicIds": [
         "tang"

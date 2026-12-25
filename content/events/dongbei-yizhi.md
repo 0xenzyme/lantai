@@ -14,6 +14,8 @@ placeNow: 今辽宁沈阳
 polity:
   - minguo
 result: 东北改旗易帜，南京国民政府形式上统一全国
+causes:
+  - beifa-zhanzheng
 aliases:
   - 东北改旗
 sources:

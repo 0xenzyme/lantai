@@ -20,6 +20,10 @@
     "yuan"
   ],
   "gender": "male",
+  "birthPlaceId": "luzhou",
+  "activePlaces": [
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -37,6 +41,18 @@
       "directed": true,
       "notes": [
         "潜邸之师，力主复科举"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "ha-la-ha-sun",
+      "target": "li-meng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "成宗崩、阿难答谋位时，李孟劝仁宗急还大都，与丞相哈剌哈孙定内难迎武宗。（《元史·卷一百七十五·李孟传》）"
       ],
       "topicIds": [
         "yuan"
@@ -59,7 +75,8 @@
           "part": "李孟传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "qingnan-neinuan",
@@ -74,7 +91,16 @@
           "part": "李孟传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "哈剌哈孙",
+            "personId": "ha-la-ha-sun"
+          }
+        ]
+      }
     },
     {
       "id": "huangqing-keju",
@@ -89,7 +115,8 @@
           "part": "李孟传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -98,5 +125,20 @@
       "part": "李孟传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "哈剌哈孙",
+      "personId": "ha-la-ha-sun"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "潞州",
+        "kind": "place",
+        "id": "luzhou"
+      }
+    ]
+  }
 }

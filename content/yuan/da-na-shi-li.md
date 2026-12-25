@@ -12,6 +12,9 @@ primary: consort
 birthAccuracy: unknown
 death: 1335
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - shangdu-yuan
 title: 顺帝首任皇后，见鸩
 tags:
   - 元
@@ -30,6 +33,7 @@ experiences:
       - work: 元史
         part: 后妃一
         kind: classic
+    personalActivity: true
   - id: yuan-tong-shou-ce
     label: 元统授册宝
     year: 1334
@@ -40,6 +44,7 @@ experiences:
       - work: 元史
         part: 后妃一
         kind: classic
+    personalActivity: true
   - id: tang-qishi-an
     label: 唐其势案迁鸩
     year: 1335

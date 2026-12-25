@@ -36,6 +36,18 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "you-mao",
+      "target": "zhu-xi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "朱熹在南康推行荒政后，尤袤将其五斗以下免租之法推行诸郡，二人交好共推荒政。（《宋史·卷三百八十九·尤袤传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [],
@@ -67,6 +79,12 @@
       "work": "宋史",
       "part": "尤袤传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "朱熹",
+      "personId": "zhu-xi"
     }
   ],
   "proseLinks": {

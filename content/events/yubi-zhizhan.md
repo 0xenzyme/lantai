@@ -23,6 +23,10 @@ commanders:
 people:
   - gao-huan
 result: 东魏顿兵五十日不克，士卒死者七万，高欢旋发病而卒
+causes:
+  - shayuan-zhizhan
+consequences:
+  - beiqi-jianli
 aliases:
   - 韦孝宽守玉壁
 sources:

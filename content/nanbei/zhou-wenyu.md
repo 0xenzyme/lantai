@@ -37,6 +37,7 @@ experiences:
       - work: 陈书
         part: 周文育传
         kind: classic
+    personalActivity: true
   - id: zhou-wenyu-xiaobo
     label: 讨萧勃平岭南
     year: 557
@@ -47,6 +48,7 @@ experiences:
       - work: 陈书
         part: 周文育传
         kind: classic
+    personalActivity: true
   - id: zhou-wenyu-death
     label: 永定三年为熊昙朗所害
     year: 559

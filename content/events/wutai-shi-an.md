@@ -16,6 +16,8 @@ polity:
 people:
   - su-shi
 result: 苏轼逮赴台狱，锻炼久之不决，神宗独怜之，以黄州团练副使安置。
+causes:
+  - xining-bianfa
 aliases:
   - 乌台诗狱
   - 苏轼下御史台狱

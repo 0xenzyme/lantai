@@ -20,6 +20,10 @@
     "sui"
   ],
   "gender": "male",
+  "activePlaces": [
+    "poyanghu",
+    "nanchang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -119,7 +123,8 @@
           "part": "卷一百八十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yuzhang-shishou",
@@ -145,6 +150,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -154,6 +160,11 @@
           {
             "text": "萧铣",
             "personId": "xiao-xian-583"
+          },
+          {
+            "text": "南昌",
+            "kind": "place",
+            "id": "nanchang"
           }
         ]
       }
@@ -181,7 +192,16 @@
           "part": "卷八十七·列传第十二·林士弘",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "南昌",
+            "kind": "place",
+            "id": "nanchang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -227,6 +247,11 @@
         "text": "隋朝",
         "kind": "era",
         "id": "sui"
+      },
+      {
+        "text": "南昌",
+        "kind": "place",
+        "id": "nanchang"
       }
     ]
   }

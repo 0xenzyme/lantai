@@ -38,6 +38,8 @@ partOf:
       - work: 资治通鉴
         part: 卷七
         kind: classic
+causes:
+  - fanwu-zhizhan
 consequences:
   - jingke-ciqin
   - qin-yitong

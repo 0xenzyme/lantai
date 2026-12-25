@@ -36,6 +36,7 @@ partOf:
         kind: classic
 causes:
   - beiwei-tongyi-beifang
+  - juqu-mengxun-zu
 aliases:
   - 魏灭北凉
 sources:

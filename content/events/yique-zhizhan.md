@@ -24,6 +24,10 @@ commanders:
   - id: bai-qi
     side: qin
 result: 白起大破韩魏联军，斩首二十四万，魏将公孙喜被俘
+causes:
+  - hanguguan-zhizhan-296
+consequences:
+  - qin-mie-xizhou
 sources:
   - work: 资治通鉴
     kind: classic

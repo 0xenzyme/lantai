@@ -23,6 +23,8 @@ commanders:
   - id: zhu-di
     side: ming
 result: 成祖崩于榆木川，北征停止
+causes:
+  - jingnan-zhiyi
 aliases:
   - 亲征漠北
 sources:

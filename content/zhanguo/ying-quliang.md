@@ -47,6 +47,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二
         kind: classic
+    personalActivity: true
   - id: shangyang-bianfa
     label: 任用卫鞅变法
     event: shangyang-bianfa
@@ -59,6 +60,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二
         kind: classic
+    personalActivity: true
   - id: qian-du-xianyang
     label: 迁都咸阳并县
     year: -350
@@ -72,6 +74,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二
         kind: classic
+    personalActivity: true
   - id: qin-wei-campaign
     label: 伐魏俘公子卬
     year: -340
@@ -87,6 +90,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二
         kind: classic
+    personalActivity: true
   - id: qinxiaogong-hong
     label: 孝公薨，惠文君立
     year: -338

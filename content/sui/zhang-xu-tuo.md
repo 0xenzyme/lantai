@@ -15,6 +15,9 @@ birthNote: 本传不书生年，据荥阳大海寺之败在大业十二年（616
 death: 616
 deathAccuracy: exact
 deathNote: 隋书·诚节传载其溃围复入力战而死，未系年号，传内最末纪年止于大业十年；大业十二年（616）荥阳大海寺之败见资治通鉴·隋纪，卒年以此为准。
+activePlaces:
+  - jinan
+  - xingyang
 title: 隋末劲将，破王薄诸部而殁于大海寺
 tags:
   - 隋末
@@ -49,6 +52,7 @@ experiences:
       - work: 资治通鉴
         part: 隋纪·大业九年
         kind: classic
+    personalActivity: true
   - id: taishan-po-wang-bo
     label: 岱山破王薄，章丘北海连捷
     year: 613
@@ -62,6 +66,7 @@ experiences:
       - work: 隋书
         part: 诚节传·张须陀
         kind: classic
+    personalActivity: true
   - id: qijun-tongshou-taobu-dashi
     label: 迁齐郡通守，领河南道十二郡黜陟讨捕大使
     year: 614
@@ -75,6 +80,7 @@ experiences:
       - work: 隋书
         part: 诚节传·张须陀
         kind: classic
+    personalActivity: true
   - id: dahai-si-zhanshi
     label: 荥阳大海寺中伏，力战而死
     year: 616

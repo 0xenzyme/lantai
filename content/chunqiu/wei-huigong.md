@@ -43,6 +43,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: flees-to-qi
     label: 黔牟被立，卫惠公奔齐
     year: -696
@@ -52,6 +53,7 @@ experiences:
       - work: 春秋左傳正義
         part: 桓公十有六年
         kind: classic
+    personalActivity: true
   - id: returns-to-wei
     label: 在齐等国支持下回卫复位
     year: -688
@@ -64,6 +66,7 @@ experiences:
       - work: 史記
         part: 衛康叔世家
         kind: classic
+    personalActivity: true
   - id: attacks-zhou-with-yan
     label: 与燕伐周，支持王子颓
     year: -675
@@ -76,6 +79,7 @@ experiences:
       - work: 史記
         part: 衛康叔世家
         kind: classic
+    personalActivity: true
   - id: dies-in-thirty-first-year
     label: 惠公卒，子赤继位
     year: -669

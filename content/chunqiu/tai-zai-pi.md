@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -473
 deathAccuracy: exact
 deathNote: 史记·吴太伯世家「越王滅吳，誅太宰嚭，以爲不忠」（前473）。谮杀伍子胥的吴太宰。
+activePlaces:
+  - suzhou
 title: 吴太宰，谮杀子胥
 sources:
   - work: 史记

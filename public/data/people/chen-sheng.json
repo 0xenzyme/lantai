@@ -19,6 +19,9 @@
     "minbian"
   ],
   "gender": "male",
+  "activePlaces": [
+    "dazexiang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -118,6 +121,10 @@
   "events": [
     {
       "id": "daizexiang-qiyi",
+      "activityDate": {
+        "year": -209,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -147,6 +154,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -184,7 +192,8 @@
           "part": "卷031·陈胜项籍传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "qian-jiang-xun-di",
@@ -206,6 +215,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

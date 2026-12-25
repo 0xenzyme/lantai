@@ -13,6 +13,11 @@ primary: diplomat
 birthAccuracy: unknown
 death: 1858
 deathAccuracy: exact
+activePlaces:
+  - shenyang
+  - nanjing
+  - guangzhou
+  - aomen
 title: 签订江宁条约的大学士
 sources:
   - work: 清史稿
@@ -28,6 +33,7 @@ experiences:
       - work: 清史稿
         part: 卷370·宗室耆英传
         kind: classic
+    personalActivity: true
   - id: qi-ying-lvshunkou-shefang
     label: 海疆戒严疏请扼守旅顺口
     year: 1840
@@ -37,6 +43,7 @@ experiences:
       - work: 清史稿
         part: 卷370·宗室耆英传
         kind: classic
+    personalActivity: true
   - id: qi-ying-jiangning-heyi
     label: 江宁议和签江宁条约、授两江总督
     year: 1842
@@ -46,6 +53,7 @@ experiences:
       - work: 清史稿
         part: 卷370·宗室耆英传
         kind: classic
+    personalActivity: true
   - id: qi-ying-guangdong-yitongshang
     label: 钦差大臣赴广东议通商章程
     year: 1843
@@ -55,6 +63,7 @@ experiences:
       - work: 清史稿
         part: 卷370·宗室耆英传
         kind: classic
+    personalActivity: true
   - id: wangxia-heyue
     label: 中美签订望厦条约
     yearAccuracy: unknown
@@ -67,6 +76,7 @@ experiences:
       - work: 清史稿
         part: 卷370·宗室耆英传
         kind: classic
+    personalActivity: true
   - id: qi-ying-tianjin-cijin
     label: 咸丰八年天津会议不候旨获罪赐自尽
     year: 1858

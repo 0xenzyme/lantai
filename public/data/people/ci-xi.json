@@ -24,7 +24,8 @@
     "beijing",
     "datong",
     "taiyuan",
-    "changan"
+    "changan",
+    "rehe"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -185,7 +186,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "热河",
+            "kind": "place",
+            "id": "rehe"
+          }
+        ]
+      }
     },
     {
       "id": "xinyou-zhengbian",
@@ -330,8 +340,7 @@
       {
         "text": "热河",
         "kind": "place",
-        "id": "rehe",
-        "occurrence": 1
+        "id": "rehe"
       }
     ]
   }

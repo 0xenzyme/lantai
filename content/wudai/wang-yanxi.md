@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 944
 deathAccuracy: exact
 deathNote: 《资治通鉴》卷284与《十国春秋》卷092记永隆六年（944）三月遇弑；《新五代史》卷68系于六月，叙其出游醉归。
+activePlaces:
+  - fuzhou
 title: 闽景宗，为下所弑
 sources:
   - work: 资治通鉴
@@ -51,6 +53,7 @@ experiences:
       - work: 资治通鉴
         part: 卷282·后晋纪三·天福五年
         kind: classic
+    personalActivity: true
   - id: is-killed-by-guards
     label: 为朱文进、连重遇等所杀
     year: 944

@@ -23,6 +23,8 @@ people:
 result: 太宗一朝制度重建与吏治规范定型，唐开国基业在此底定
 causes:
   - xuanwu-zhibian
+consequences:
+  - tang-shizuzhi
 aliases:
   - tang-zhenghuan
 sources:

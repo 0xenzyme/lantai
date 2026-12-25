@@ -12,6 +12,8 @@ categories:
 primary: official
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - jiangling
 title: 原为楚申公，后奉晋侯命出使吴国，途经莒国议城防
 sources:
   - work: 春秋左传正义

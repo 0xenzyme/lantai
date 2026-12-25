@@ -31,6 +31,7 @@ experiences:
       - work: 清史稿
         part: 卷9·世宗本纪
         kind: classic
+    personalActivity: true
   - id: gdcl-envoy-1730
     label: 遣使通问，师期暂缓
     year: 1730
@@ -40,6 +41,7 @@ experiences:
       - work: 清史稿
         part: 卷9·世宗本纪
         kind: classic
+    personalActivity: true
   - id: gdcl-eldinzhao-1732
     label: 入寇喀尔喀，额尔德尼昭大败
     year: 1732

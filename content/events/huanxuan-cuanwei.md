@@ -23,6 +23,10 @@ people:
   - sima-dewen
   - liu-yi
 result: 桓楚旋灭（自篡至败八旬），安帝反正，朝权尽归刘裕，为晋宋易代之始
+causes:
+  - sunen-luxun-qiyi
+consequences:
+  - liuyu-mie-nanyan
 tags:
   - usurpation
   - dynasty-change

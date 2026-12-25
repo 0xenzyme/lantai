@@ -50,6 +50,7 @@ experiences:
       - work: 資治通鑑
         part: 卷001
         kind: classic
+    personalActivity: true
   - id: qin-xian-reform
     label: 停止殉葬
     yearAccuracy: unknown
@@ -70,6 +71,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: qin-xian-shimen
     label: 石门战晋
     year: -364
@@ -82,6 +84,7 @@ experiences:
       - work: 資治通鑑
         part: 卷002
         kind: classic
+    personalActivity: true
   - id: qin-xian-death
     label: 献公卒，孝公立
     year: -362

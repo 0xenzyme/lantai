@@ -53,6 +53,7 @@ experiences:
       - work: 资治通鉴
         part: 卷266·后梁纪一·开平元年
         kind: classic
+    personalActivity: true
   - id: feng-chu-guo-wang
     label: 受封楚国王
     year: 927
@@ -63,6 +64,7 @@ experiences:
       - work: 新五代史
         part: 卷66·楚世家·马殷
         kind: classic
+    personalActivity: true
 ---
 
 马殷字霸图，许州鄢陵人。《旧五代史》记他少时做木工，后来入秦宗权所部，跟随孙儒作战。孙儒在宣州败亡后，马殷与刘建锋率余众转入湖南。刘建锋攻占潭州，任马殷为马步军都指挥使；不久刘建锋被部下杀死，军中先推张佶。张佶因病不能入府，转而迎马殷从邵州归来，于唐乾宁三年把军府让给他。马殷由此接掌潭州，随后攻取连、邵、郴、衡、道、永等州，又夺桂管，湖南的割据局面逐渐成形。

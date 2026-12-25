@@ -35,6 +35,7 @@ experiences:
       - work: 元史
         part: 儒学二
         kind: classic
+    personalActivity: true
   - id: jiang-zhe-ti-ju
     label: 江浙儒学副提举
     year: 1333
@@ -45,6 +46,7 @@ experiences:
       - work: 元史
         part: 儒学二
         kind: classic
+    personalActivity: true
   - id: guo-zi-jian-cheng
     label: 国子监丞卒
     year: 1343

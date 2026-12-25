@@ -19,6 +19,9 @@ belligerents:
 people:
   - gongsun-yan
 result: 秦大败魏军于雕阴、俘龙贾，魏尽献河西之地
+causes:
+  - shangyang-bianfa
+  - maling-zhizhan
 aliases:
   - 前331年一说
 sources:

@@ -37,6 +37,8 @@ partOf:
       - work: 维基百科：笠泽之战
         part: https://zh.wikipedia.org/wiki/笠澤之戰
         kind: modern
+causes:
+  - yue-xi-wu-482
 consequences:
   - yue-mie-wu
 sources:

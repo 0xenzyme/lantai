@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -682
 deathAccuracy: exact
 deathNote: 《左传》庄公十二年记宋万杀太宰督，系前682年。
+activePlaces:
+  - shangqiu
 title: 宋太宰，弑殇公纳庄公
 sources:
   - work: 史记
@@ -37,6 +39,7 @@ experiences:
       - work: 史记
         part: 宋微子世家
         kind: classic
+    personalActivity: true
   - id: huadu-jizhong
     label: 执祭仲立突
     yearAccuracy: unknown

@@ -14,6 +14,9 @@ birthAccuracy: approx
 birthNote: 《十国春秋》卷069引《青箱杂记》解石谶，称马希崇生于壬申；按他在 947 年已任军职、956 年仍在世，姑系 912 年，来源为杂记，非本传确年。
 deathAccuracy: unknown
 deathNote: 《新五代史》卷66仍记马希崇于显德三年（956）入后周，未记卒年；旧字段 951 为掌军府和降南唐之年。
+activePlaces:
+  - changsha
+  - nanjing
 title: 楚末主，请命南唐
 sources:
   - work: 资治通鉴
@@ -36,6 +39,7 @@ experiences:
       - work: 资治通鉴
         part: 卷289·后汉纪四·乾祐三年
         kind: classic
+    personalActivity: true
   - id: is-raised-by-xu-wei
     label: 端阳门兵变后接掌长沙
     year: 951
@@ -49,6 +53,7 @@ experiences:
       - work: 十国春秋
         part: 卷069·楚三·恭孝王世家·保大九年
         kind: classic
+    personalActivity: true
   - id: leads-ma-house-clan-east
     label: 降南唐后率族离开长沙
     year: 951
@@ -62,6 +67,7 @@ experiences:
       - work: 资治通鉴
         part: 卷290·后周纪一·广顺元年
         kind: classic
+    personalActivity: true
   - id: enters-later-zhou-service
     label: 投后周并领右羽林军
     year: 956
@@ -72,6 +78,7 @@ experiences:
       - work: 新五代史
         part: 卷66·楚世家第六·马希崇归后周
         kind: classic
+    personalActivity: true
 ---
 
 马希崇是楚王马殷之子，也是马希萼的同母弟。马希广继位时，他任天策左司马，却私下给马希萼写信，指责刘彦瑫等擅自拥立年少的马希广，又把长沙的情况告知马希萼，约为内应。后来马希广派兵守长沙，曾任马希崇为监军。乾祐三年（950），马希萼攻陷长沙；马希崇迎他进入军府，又在他接掌楚国后担任节度副使，负责军府政务。

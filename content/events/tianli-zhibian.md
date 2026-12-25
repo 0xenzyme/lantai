@@ -19,6 +19,8 @@ people:
 result: 燕铁木儿在大都起兵拥立文宗，倒剌沙拥立幼帝的上都政权兵败，两都重新归于文宗控制
 causes:
   - nanpo-zhibian
+consequences:
+  - yuanshundi-jiwei
 aliases:
   - 天历之变
   - 两都之战

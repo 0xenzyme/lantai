@@ -41,6 +41,7 @@ experiences:
       - work: 清史稿
         part: 卷485·文苑传
         kind: classic
+    personalActivity: true
   - id: yao-nai-siku
     label: 四库全书馆充纂修官
     year: 1773
@@ -51,6 +52,7 @@ experiences:
       - work: 清史稿
         part: 卷485·文苑传
         kind: classic
+    personalActivity: true
   - id: yao-nai-zhushu-shuyuan
     label: 主讲江南钟山书院四十余年
     yearAccuracy: unknown
@@ -68,6 +70,7 @@ experiences:
       - work: 清史稿
         part: 卷485·文苑传
         kind: classic
+    personalActivity: true
   - id: yao-nai-zu
     label: 嘉庆二十年卒
     year: 1815

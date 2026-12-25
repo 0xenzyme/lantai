@@ -16,6 +16,9 @@ birthNote: 《十国春秋》卷81记宝正四年（929）八月二十四日生�
 death: 988
 deathAccuracy: exact
 deathNote: 《十国春秋》卷82载端拱元年（988）生辰日风眩复发，当夜病卒，年六十。
+activePlaces:
+  - hangzhou
+  - kaifeng
 title: 吴越忠懿王，纳土归宋
 tags:
   - 十国
@@ -51,6 +54,7 @@ experiences:
       - work: 十国春秋
         part: 卷81·忠懿王世家上
         kind: classic
+    personalActivity: true
   - id: removes-hong-name
     label: 避宋讳改名钱俶
     year: 960
@@ -60,6 +64,7 @@ experiences:
       - work: 十国春秋
         part: 卷81·忠懿王世家上
         kind: classic
+    personalActivity: true
   - id: aids-song-against-tang
     label: 会宋军攻南唐
     year: 975
@@ -72,6 +77,7 @@ experiences:
       - work: 十国春秋
         part: 卷82·忠懿王世家下
         kind: classic
+    personalActivity: true
   - id: yields-wuyue
     label: 纳土归宋
     year: 978
@@ -81,6 +87,7 @@ experiences:
       - work: 十国春秋
         part: 卷82·忠懿王世家下
         kind: classic
+    personalActivity: true
   - id: dies-in-nanyang
     label: 病卒于南阳
     year: 988

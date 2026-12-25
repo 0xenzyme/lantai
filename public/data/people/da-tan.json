@@ -41,6 +41,30 @@
       "topicIds": [
         "nanbei"
       ]
+    },
+    {
+      "source": "da-tan",
+      "target": "xi-jin",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "北魏太宗遣山阳侯奚斤等追击柔然可汗大檀，遇寒雪而还。（《魏书·蠕蠕传》《奚斤传》）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "da-tan",
+      "target": "she-lun",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "大檀为柔然可汗社仑季父仆浑之子，后继立为可汗。（《魏书·卷一百三·蠕蠕传》）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
     }
   ],
   "events": [],
@@ -76,7 +100,8 @@
           "part": "卷103·蠕蠕传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "da-tan-wuti",
@@ -107,6 +132,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "奚斤",
+      "personId": "xi-jin"
+    },
     {
       "text": "太武帝",
       "personId": "tuoba-tao"

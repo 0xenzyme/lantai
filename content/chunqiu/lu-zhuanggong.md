@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -662
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷09魯莊公三十二年經直記「八月，癸亥，公薨於路寢」，《史記·魯周公世家》同記莊公三十二年八月癸亥卒；《史記三家註·十二諸侯年表》前662年魯欄列三十二年，故為本人可證的絕對卒年。
+activePlaces:
+  - qufu
 title: 長勺敗齊，病中定嗣
 tags:
   - 長勺之戰
@@ -50,6 +52,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
   - id: changshao-zhizhan
     label: 聽曹劌之策敗齊於長勺
     yearAccuracy: unknown
@@ -59,6 +62,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷07（莊公九年至十年傳）
         kind: classic
+    personalActivity: true
   - id: ke-zhihui
     label: 與齊桓公盟於柯
     yearAccuracy: unknown
@@ -68,6 +72,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
   - id: luzhuang-guan-she
     label: 赴齊觀社
     year: -671
@@ -80,6 +85,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
   - id: luzhuang-dingban
     label: 病中囑季友立子般
     year: -662
@@ -92,6 +98,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷09（莊公二十三年、三十二年經傳）
         kind: classic
+    personalActivity: true
 ---
 
 姬同是魯桓公的太子，父親在齊遇害後被立為魯莊公。《史記·魯周公世家》記其母留在齊國，莊公即位後面臨齊國新君之爭。他的生年沒有可直接核定的個人紀年，不應從太子身份或在位年數倒推。莊公九年，魯國試圖護送齊公子糾回國爭位，但小白先入齊即位；莊公率軍伐齊，魯軍敗於乾時。齊國要求交出管仲，魯臣施伯勸殺管仲以免後患，莊公不從，將管仲囚送齊國。管仲後來為齊相，這個結果不能寫成莊公有意替齊國選相。

@@ -40,6 +40,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: killed-when-chu-attacks-chen
     label: 楚庄王伐陈，夏征舒被杀
     year: -598

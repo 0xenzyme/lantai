@@ -34,6 +34,7 @@ experiences:
       - work: 资治通鉴
         part: 卷279·后唐纪八·清泰二年
         kind: classic
+    personalActivity: true
   - id: surrenders-with-adoptive-father
     label: 随赵德钧降契丹
     year: 936
@@ -43,6 +44,7 @@ experiences:
       - work: 辽史
         part: 卷76·列传第六·赵延寿降契丹
         kind: classic
+    personalActivity: true
   - id: holds-middle-ford-bridge
     label: 随契丹控制中渡桥
     year: 946
@@ -53,6 +55,7 @@ experiences:
       - work: 辽史
         part: 卷76·列传第六·赵延寿南征
         kind: classic
+    personalActivity: true
   - id: is-detained-at-hengzhou
     label: 在恒州被耶律阮拘禁
     year: 947

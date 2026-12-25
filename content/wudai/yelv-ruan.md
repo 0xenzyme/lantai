@@ -42,6 +42,7 @@ experiences:
       - work: 新五代史
         part: 卷72·四夷附录·东丹王
         kind: classic
+    personalActivity: true
   - id: enthroned-at-zhenyang
     label: 辽太宗去世，在镇阳即位
     year: 947
@@ -65,6 +66,7 @@ experiences:
       - work: 辽史
         part: 卷5·世宗本纪·大同元年·横渡
         kind: classic
+    personalActivity: true
   - id: creates-administration
     label: 设置政事省
     year: 950
@@ -74,6 +76,7 @@ experiences:
       - work: 辽史
         part: 卷5·世宗本纪·天禄三年至四年
         kind: classic
+    personalActivity: true
   - id: confers-han-title
     label: 册封北汉刘崇
     year: 951
@@ -83,6 +86,7 @@ experiences:
       - work: 辽史
         part: 卷5·世宗本纪·天禄五年
         kind: classic
+    personalActivity: true
 ---
 
 耶律阮小字兀欲，是东丹王耶律倍的长子，母亲为柔贞皇后萧氏。耶律倍是辽太祖长子，却未能继承帝位，后来渡海归附后唐。据《辽史》，辽太宗耶律德光待耶律阮如同自己的儿子。会同九年（946），耶律阮随太宗伐后晋。次年春，他获封永康王。不久太宗在北返途中死于栾城，灵柩运到镇阳，耶律阮在军中即位。

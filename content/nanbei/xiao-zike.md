@@ -29,6 +29,7 @@ experiences:
         part: 卷035·萧子恪传
         kind: classic
     note: 弃郡奔归，明帝遂止诛齐王南宫人。
+    personalActivity: true
   - id: xiao-zike-wen
     label: 文德殿昭训
     year: 502
@@ -38,6 +39,7 @@ experiences:
         part: 卷035·萧子恪传
         kind: classic
     note: 高祖劝以天命不在力取，并为高武子孙雪仇。
+    personalActivity: true
   - id: xiao-zike-si
     label: 卒于吴郡
     year: 529

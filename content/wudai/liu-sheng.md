@@ -48,6 +48,7 @@ experiences:
       - work: 新五代史
         part: 卷65·南汉世家第五·刘晟
         kind: classic
+    personalActivity: true
   - id: guangxi-kuozhang
     label: 攻取楚南诸州
     year: 948
@@ -58,6 +59,7 @@ experiences:
       - work: 新五代史
         part: 卷65·南汉世家第五·刘晟
         kind: classic
+    personalActivity: true
   - id: qianhe-shiliu
     label: 乾和十六年病卒
     year: 958

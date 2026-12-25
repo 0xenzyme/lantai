@@ -17,6 +17,8 @@ deathAccuracy: exact
 deathNote: 武德七年二月，暴卒于长安。《资治通鉴·卷190·唐纪六》于二月条下书「是月，太保吴王杜伏威薨」，月可考；《旧唐书》本传书「时伏威在长安暴卒」，不系月。
 activePlaces:
   - nanjing
+  - yangzhou
+  - changan
 title: 隋末江淮群雄之首
 tags:
   - 隋末
@@ -59,6 +61,7 @@ experiences:
       - work: 资治通鉴
         part: 卷182·隋纪六
         kind: classic
+    personalActivity: true
   - id: poli-ju-liyang
     label: 大破陈棱，据历阳称总管
     year: 617
@@ -72,6 +75,7 @@ experiences:
       - work: 旧唐书
         part: 卷56·列传第六 杜伏威
         kind: classic
+    personalActivity: true
   - id: jiangtang-feng-chuwang
     label: 遣使降唐，封楚王
     year: 619
@@ -82,6 +86,7 @@ experiences:
       - work: 旧唐书
         part: 卷1·本纪第一 高祖
         kind: classic
+    personalActivity: true
   - id: ping-jiangdong
     label: 擒李子通，尽有江东淮南
     year: 621
@@ -92,6 +97,7 @@ experiences:
       - work: 旧唐书
         part: 卷56·列传第六 杜伏威
         kind: classic
+    personalActivity: true
   - id: ruchao-liujing
     label: 入朝留京，拜太子太保
     year: 622

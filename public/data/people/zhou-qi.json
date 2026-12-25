@@ -84,10 +84,58 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "gu-rong",
+      "target": "zhou-qi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "陈敏之乱，顾荣与周玘、甘卓同起义兵破敏于建康。（《晋书》卷六十八·顾荣传；卷五十八·周玘传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "zhou-qi",
+      "target": "zhou-zha",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "周札为周玘亲弟。（《晋书》卷五十八·周处附周札传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "zhou-qi",
+      "target": "zhou-xie",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "周勰为周玘长子，嗣爵乌程公，临终受玘遗言。（《晋书》卷五十八·周处附周勰传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "zhou-fang-ziyu",
+      "target": "zhou-qi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "周玘是周处长子、周鲂之孙。（晋书卷五十八·周处传附周玘传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "yixing-zhoushi"
+  ],
   "experiences": [
     {
       "id": "zhouqi-taobing-303",
@@ -170,6 +218,10 @@
           {
             "text": "陈敏",
             "personId": "chen-min"
+          },
+          {
+            "text": "顾荣",
+            "personId": "gu-rong"
           }
         ]
       }
@@ -238,6 +290,12 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "yixing-zhoushi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
     {
       "text": "周处",
@@ -250,6 +308,10 @@
     {
       "text": "陈敏",
       "personId": "chen-min"
+    },
+    {
+      "text": "顾荣",
+      "personId": "gu-rong"
     },
     {
       "text": "钱璯",

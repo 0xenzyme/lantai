@@ -10,6 +10,8 @@ categories:
   - general
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - handan
 title: 赵将，破秦军阏与，封马服君
 aliases:
   - 马服君

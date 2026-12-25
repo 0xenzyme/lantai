@@ -35,6 +35,7 @@ experiences:
       - work: 旧五代史
         part: 卷123·周书·安审琦传
         kind: classic
+    personalActivity: true
   - id: an-yang-he
     label: 安阳河救援皇甫遇
     year: 946
@@ -46,6 +47,7 @@ experiences:
       - work: 旧五代史
         part: 卷123·周书·安审琦传
         kind: classic
+    personalActivity: true
   - id: zhen-xiangmian
     label: 镇守襄沔
     year: 947
@@ -57,6 +59,7 @@ experiences:
       - work: 旧五代史
         part: 卷123·周书·安审琦传
         kind: classic
+    personalActivity: true
   - id: yu-hai
     label: 遇害追封齐王
     year: 959

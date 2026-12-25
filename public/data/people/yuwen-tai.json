@@ -26,7 +26,8 @@
   "activePlaces": [
     "changan",
     "tongguan",
-    "luoyang"
+    "luoyang",
+    "shayuan"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -390,12 +391,22 @@
   "events": [
     {
       "id": "beiwei-fenlie",
+      "activityDate": {
+        "year": 534,
+        "yearAccuracy": "exact",
+        "yearNote": "孝武帝永熙三年（534）七月西奔长安，十月高欢立元善见迁都邺城，东西对峙形成。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "fubing-chuangzhi",
+      "activityDate": {
+        "year": 550,
+        "yearAccuracy": "approx",
+        "yearNote": "府兵制成型于西魏大统年间；《周书》本纪未系“初置府兵”确切年月，学界通行以大统十六年（550）前后八柱国十二大将军体系定型为标志。"
+      },
       "roles": [
         "person"
       ]
@@ -416,6 +427,10 @@
     },
     {
       "id": "shayuan-zhizhan",
+      "activityDate": {
+        "year": 537,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person",
         "commander"
@@ -442,6 +457,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -469,6 +485,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -518,7 +535,8 @@
           "part": "文帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

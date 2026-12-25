@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 1291
 deathAccuracy: exact
 deathNote: 本传系至元二十八年春诏罪、七月伏诛。
+activePlaces:
+  - beijing
 title: 尚书右丞相桑哥
 tags:
   - 元
@@ -41,6 +43,7 @@ experiences:
       - work: 元史
         part: 卷205·列传第九十二 桑哥
         kind: classic
+    personalActivity: true
   - id: sang-ge-you-chengxiang
     label: 拜尚书右丞相
     year: 1288
@@ -51,6 +54,7 @@ experiences:
       - work: 元史
         part: 卷205·列传第九十二 桑哥
         kind: classic
+    personalActivity: true
   - id: sang-ge-fu-zhu
     label: 论罪伏诛
     year: 1291

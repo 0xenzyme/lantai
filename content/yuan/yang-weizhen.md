@@ -17,6 +17,9 @@ birthNote: 本传不载生年，卒年七十五；1296 由享年逆推。
 death: 1370
 deathAccuracy: approx
 deathNote: 本传作乞骸骨还山后抵家卒、年七十五，未著卒年干支；1370 为依洪武三年陛辞归里之事推定。
+activePlaces:
+  - shaoxing
+  - nanjing
 title: 铁崖体，元季诗主
 tags:
   - 元
@@ -58,6 +61,7 @@ experiences:
       - work: 明史
         part: 卷285·列传第一百七十三 杨维桢
         kind: classic
+    personalActivity: true
   - id: sanshi-zhengtongbian
     label: 三史成著正统辩
     yearAccuracy: unknown
@@ -76,6 +80,7 @@ experiences:
       - work: 明史
         part: 卷285·列传第一百七十三 杨维桢
         kind: classic
+    personalActivity: true
 ---
 
 杨维桢字廉夫，山阴人；母李氏梦月中金钱坠怀而生之。少时日记书数千言，父宏筑楼铁崖山中，绕楼植梅百株，聚书数万卷，去其梯，俾诵读楼上者五年，因自号铁崖。

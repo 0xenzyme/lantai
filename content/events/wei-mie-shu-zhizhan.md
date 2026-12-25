@@ -36,6 +36,8 @@ people:
   - cao-huan
   - qiao-zhou
 result: 钟会与姜维相持剑阁不克，邓艾偷渡阴平破诸葛瞻于绵竹、兵临成都，刘禅听谯周议出降，蜀汉亡
+causes:
+  - jiang-wei-beifa
 consequences:
   - jin-jian-guo
 aliases:

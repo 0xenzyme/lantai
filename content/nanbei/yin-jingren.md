@@ -29,6 +29,7 @@ experiences:
         part: 卷063·殷景仁
         kind: classic
     note: 元嘉初与王华、昙首、刘湛并侍中，冠冕一时。
+    personalActivity: true
   - id: yin-jingren-bing-yang
     label: 称疾养病五年
     year: 435
@@ -39,6 +40,7 @@ experiences:
         part: 卷063·殷景仁
         kind: classic
     note: 刘湛结义康欲倾之，景仁称疾家居，密表去来日以十数。
+    personalActivity: true
   - id: yin-jingren-shou-zhan
     label: 收湛日委处分
     year: 435

@@ -21,7 +21,8 @@
   "gender": "male",
   "activePlaces": [
     "xiangyang",
-    "hangzhou"
+    "hangzhou",
+    "zhenjiang"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -40,6 +41,18 @@
       "directed": false,
       "notes": [
         "阿塔海率兵渡江，与伯颜所领军队会合，参与南征。（《元史》卷129）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "a-shu",
+      "target": "a-ta-hai",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元十二年阿塔海与阿术登南岸破焦山宋师，十三年复趋瓜洲共议淮南事宜。（《元史·卷一百二十九·阿塔海传》）"
       ],
       "topicIds": [
         "yuan"
@@ -63,6 +76,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -86,7 +100,16 @@
           "part": "卷129·列传第十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "阿术",
+            "personId": "a-shu"
+          }
+        ]
+      }
     },
     {
       "id": "zheng-dong-sangshi",
@@ -101,7 +124,8 @@
           "part": "卷129·列传第十六",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -116,6 +140,12 @@
       "kind": "classic"
     }
   ],
+  "bioLinks": [
+    {
+      "text": "阿术",
+      "personId": "a-shu"
+    }
+  ],
   "proseLinks": {
     "bio": [
       {
@@ -124,15 +154,14 @@
         "id": "xiangyang"
       },
       {
+        "text": "镇江",
+        "kind": "place",
+        "id": "zhenjiang"
+      },
+      {
         "text": "临安",
         "kind": "place",
         "id": "hangzhou"
-      },
-      {
-        "text": "镇江",
-        "kind": "place",
-        "id": "zhenjiang",
-        "occurrence": 1
       }
     ]
   }

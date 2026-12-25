@@ -39,6 +39,8 @@ people:
   - zhu-ran
   - zhu-huan
 result: 魏军三路南下：朱桓以五千破曹仁于濡须，朱然守江陵六月不拔，会大疫悉召诸军还，无功而返
+causes:
+  - yiling-zhizhan
 aliases:
   - 曹丕伐吴
   - 黄初三年伐吴

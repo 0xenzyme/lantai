@@ -16,6 +16,9 @@
     "jin-guo"
   ],
   "gender": "male",
+  "activePlaces": [
+    "quwo"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -72,6 +75,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -99,7 +103,17 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "曲沃",
+            "kind": "place",
+            "id": "quwo"
+          }
+        ]
+      }
     },
     {
       "id": "died-and-son-succeeded",
@@ -157,7 +171,7 @@
         "text": "曲沃",
         "kind": "place",
         "id": "quwo",
-        "occurrence": 4
+        "occurrence": 2
       }
     ]
   }

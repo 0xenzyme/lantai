@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -548
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》襄公二十五年传记薳子冯去世，屈建继任令尹；《十二诸侯年表》系鲁襄公二十五年于前548年。
+activePlaces:
+  - jiangling
 title: 楚令尹，劝楚康王暂缓攻打舒鸠
 sources:
   - work: 春秋左傳正義
@@ -43,6 +45,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: appointed-after-zinan
     label: 再受命为令尹
     year: -551
@@ -55,6 +58,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: advises-caution-over-shujiu
     label: 劝楚王从荒浦撤军
     year: -549
@@ -67,6 +71,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
 ---
 
 鲁襄公二十一年（前552），楚令尹子庚去世，楚康王命薳子冯接任。薳子冯向申叔豫请教；杜注说申叔豫是叔时之孙。申叔豫认为楚国受宠的大臣多而楚王势弱，政事难为；杜注把“弱”解释为政教不振、贵臣强盛。薳子冯便称病推辞。《左传》记他在暑天凿地、把冰放在床下，穿厚衣、少进食，以示有病；楚王派医者察看，医者却说他虽瘦而血气未动。

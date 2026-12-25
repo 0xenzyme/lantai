@@ -12,6 +12,9 @@ primary: general
 birthAccuracy: unknown
 death: 1297
 deathAccuracy: exact
+activePlaces:
+  - mobei
+  - beijing
 title: 钦察名将，镇御北边
 sources:
   - work: 元史
@@ -30,6 +33,7 @@ experiences:
       - work: 元史
         part: 卷128·土土哈传
         kind: classic
+    personalActivity: true
   - id: tu-tu-ha-naiyan
     label: 平乃颜叛麾下战
     year: 1287
@@ -39,6 +43,7 @@ experiences:
       - work: 元史
         part: 卷128·土土哈传
         kind: classic
+    personalActivity: true
 ---
 
 土土哈其先本武平北折连川按答罕山部族，自曲出徙居西北玉里伯里山，号其国曰钦察。班都察率钦察百人从世祖征大理伐宋，以强勇称，掌尚方马畜，岁时挏马乳以进，号黑马乳，因其属曰哈剌赤。土土哈为班都察之子，中统元年父子从世祖北征，班都察卒乃袭父职备宿卫。

@@ -11,6 +11,8 @@ categories:
 primary: qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - jiangling
 title: 叶公子高，平白公之乱
 sources:
   - work: 春秋左傳正義

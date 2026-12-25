@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 《节南山》篇内未记家父生卒；《左传》桓公八、十五年另见同名家父，但未证与诗作者同人，不据此推定本传人物的生卒。
+activePlaces:
+  - changan
 title: 《节南山》作者
 tags:
   - 诗序

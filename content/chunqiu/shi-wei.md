@@ -11,6 +11,8 @@ categories:
 primary: minister
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - quwo
 title: 晋大司空，献公削公族的谋臣
 sources:
   - work: 春秋左傳正義

@@ -50,6 +50,7 @@ experiences:
       - work: 旧五代史
         part: 卷46·唐末帝纪
         kind: classic
+    personalActivity: true
   - id: shi-jingtang-jie-bing
     label: 石敬瑭拒命求援契丹
     yearAccuracy: unknown
@@ -59,6 +60,7 @@ experiences:
       - work: 旧五代史
         part: 卷48·唐末帝纪
         kind: classic
+    personalActivity: true
   - id: burns-at-xuanwu
     label: 玄武楼自焚
     year: 936

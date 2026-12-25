@@ -30,6 +30,7 @@ experiences:
       - work: 清史稿
         part: 卷408·李续宾传
         kind: classic
+    personalActivity: true
   - id: li-xu-bin-xianfeng-4-nian-yuezhou
     label: 岳州半壁山之战
     year: 1854
@@ -39,6 +40,7 @@ experiences:
       - work: 清史稿
         part: 卷408·李续宾传
         kind: classic
+    personalActivity: true
   - id: li-xu-bin-dailing-qizhong
     label: 罗泽南殁后代领其众
     year: 1856
@@ -57,6 +59,7 @@ experiences:
       - work: 清史稿
         part: 卷408·李续宾传
         kind: classic
+    personalActivity: true
   - id: li-xu-bin-ke-jiujiang
     label: 地雷轰城克九江
     year: 1858
@@ -66,6 +69,7 @@ experiences:
       - work: 清史稿
         part: 卷408·李续宾传
         kind: classic
+    personalActivity: true
   - id: li-xu-bin-sanhe-xunguo
     label: 三河之役战死
     year: 1858

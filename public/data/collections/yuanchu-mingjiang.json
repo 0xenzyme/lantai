@@ -130,13 +130,6 @@
         "kind": "place",
         "id": "jiangling"
       }
-    ],
-    "member:su-butai": [
-      {
-        "text": "西夏",
-        "kind": "era",
-        "id": "xixia"
-      }
     ]
   },
   "id": "yuanchu-mingjiang",
@@ -188,7 +181,7 @@
     {
       "id": "su-butai",
       "order": 7,
-      "role": "成吉思汗与窝阔台时期名将，征战西辽、西夏与欧洲诸役"
+      "role": "成吉思汗与窝阔台时期名将，征战河西、灭金及钦察与欧洲诸役"
     },
     {
       "id": "mu-huali",
@@ -239,6 +232,26 @@
     },
     {
       "source": "bo-yan",
+      "target": "shi-tianze",
+      "type": "peer"
+    },
+    {
+      "source": "bo-yan",
+      "target": "dong-wenbing",
+      "type": "peer"
+    },
+    {
+      "source": "dong-wenbing",
+      "target": "zhang-hongfan",
+      "type": "peer"
+    },
+    {
+      "source": "a-shu",
+      "target": "zhang-hongfan",
+      "type": "peer"
+    },
+    {
+      "source": "a-shu",
       "target": "shi-tianze",
       "type": "peer"
     }
@@ -302,17 +315,7 @@
     },
     {
       "work": "元史",
-      "part": "卷一百七十五·列传第六十二·张珪",
-      "kind": "classic"
-    },
-    {
-      "work": "元史",
       "part": "史天泽传",
-      "kind": "classic"
-    },
-    {
-      "work": "元史",
-      "part": "张柔传",
       "kind": "classic"
     },
     {
@@ -369,7 +372,11 @@
       ],
       "gender": "male",
       "activePlaces": [
-        "hangzhou"
+        "hangzhou",
+        "xiangyang",
+        "dingjiazhou",
+        "shangdu-yuan",
+        "beijing"
       ],
       "lane": "",
       "bioLinks": [
@@ -402,6 +409,11 @@
             "id": "xingsheng-zhi"
           },
           {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          },
+          {
             "text": "丁家洲",
             "kind": "place",
             "id": "dingjiazhou"
@@ -410,6 +422,11 @@
             "text": "临安",
             "kind": "place",
             "id": "hangzhou"
+          },
+          {
+            "text": "上都",
+            "kind": "place",
+            "id": "shangdu-yuan"
           }
         ]
       }
@@ -441,7 +458,13 @@
       "gender": "male",
       "activePlaces": [
         "xiangyang",
-        "yashan"
+        "yashan",
+        "jinan",
+        "weizhou",
+        "dingjiazhou",
+        "nanjing",
+        "yangzhou",
+        "beijing"
       ],
       "lane": "",
       "bioLinks": [
@@ -456,6 +479,10 @@
         {
           "text": "吕文焕",
           "personId": "lv-wenhuan"
+        },
+        {
+          "text": "阿术",
+          "personId": "a-shu"
         },
         {
           "text": "姜才",
@@ -533,7 +560,13 @@
       ],
       "gender": "male",
       "activePlaces": [
-        "xiangyang"
+        "xiangyang",
+        "jinan",
+        "qingzhou",
+        "kaifeng",
+        "caizhou",
+        "diaoyucheng",
+        "beijing"
       ],
       "lane": "",
       "bioLinks": [
@@ -548,6 +581,16 @@
       ],
       "proseLinks": {
         "bio": [
+          {
+            "text": "济南",
+            "kind": "place",
+            "id": "jinan"
+          },
+          {
+            "text": "蔡州",
+            "kind": "place",
+            "id": "caizhou"
+          },
           {
             "text": "襄阳",
             "kind": "place",
@@ -614,7 +657,8 @@
       "gender": "male",
       "activePlaces": [
         "xiangyang",
-        "yangzhou"
+        "yangzhou",
+        "dingjiazhou"
       ],
       "lane": "",
       "proseLinks": {
@@ -661,7 +705,11 @@
       ],
       "gender": "male",
       "activePlaces": [
-        "xiangyang"
+        "xiangyang",
+        "wuchang",
+        "jiangling",
+        "changsha",
+        "guilin"
       ],
       "lane": "",
       "bioLinks": [
@@ -712,6 +760,11 @@
         "yuan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "sanfengshan",
+        "kaifeng",
+        "caizhou"
+      ],
       "lane": "",
       "proseLinks": {
         "bio": [
@@ -762,6 +815,10 @@
         "yuan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "yehuling",
+        "beijing"
+      ],
       "lane": "",
       "proseLinks": {
         "bio": [
@@ -769,6 +826,11 @@
             "text": "野狐岭",
             "kind": "place",
             "id": "yehuling"
+          },
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
           },
           {
             "text": "凤翔",
@@ -799,9 +861,19 @@
         "yuan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "zhenjiang",
+        "hangzhou",
+        "beijing"
+      ],
       "lane": "",
       "proseLinks": {
         "bio": [
+          {
+            "text": "临安",
+            "kind": "place",
+            "id": "hangzhou"
+          },
           {
             "text": "上都",
             "kind": "place",
@@ -903,6 +975,54 @@
       "directed": false,
       "notes": [
         "至元十一年诏同总大军，自襄阳水陆并进"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "bo-yan",
+      "target": "dong-wenbing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元十一年董文炳会伯颜于安庆请为前锋，临安平后伯颜命文炳入城安抚，入朝奏其功居多。（《元史·卷一百五十六·董文炳传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "dong-wenbing",
+      "target": "zhang-hongfan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元十二年焦山之战同破宋军，十三年张弘范从左丞董文炳由海道会丞相伯颜进次临安。（《元史·卷一百五十六·张弘范传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "a-shu",
+      "target": "zhang-hongfan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元十二年瓜洲之战，张弘范佐都元帅阿术御宋扬州都统姜才，大破之。（《元史·卷一百五十六·张弘范传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "a-shu",
+      "target": "shi-tianze",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元十年春史天泽与平章阿术等进攻樊城，拔之，襄阳降。（《元史·卷一百五十五·史天泽传》）"
       ],
       "topicIds": [
         "yuan"

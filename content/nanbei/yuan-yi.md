@@ -38,6 +38,7 @@ experiences:
         part: 清河王怿传
         kind: classic
     note: 灵太后临朝，怿委政匡辅，拟周霍故事。
+    personalActivity: true
   - id: yuan-yi-zhengguang
     label: 正光见害
     year: 520

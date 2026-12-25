@@ -10,6 +10,8 @@ categories:
   - strategist
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - linzi
 title: 孟尝君上客，焚券市义
 tags:
   - 齐国

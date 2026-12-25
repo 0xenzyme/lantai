@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -560
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷32鲁襄公十三年经直书“秋九月庚辰楚子審卒”，注指共王；《史記三家註·十二諸侯年表》前560年栏记楚共王三十一年薨。
+activePlaces:
+  - jiangling
 title: 鄢陵伤目、在位三十一年的楚共王
 tags:
   - 鄢陵之战
@@ -46,6 +48,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷28（成公十六年經傳）
         kind: classic
+    personalActivity: true
   - id: yanling-zhao-zifan
     label: 战后召子反议再战
     yearAccuracy: unknown

@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 《楚世家》记熊渠去王号后、熊毋康早死、熊渠卒并由挚红继立，但未系熊渠卒年。前855年仅为夷王七年伐庸至鄂的约略活动年，不是卒年。
+activePlaces:
+  - wuchang
 title: 楚君熊渠，伐庸至鄂
 tags:
   - 楚

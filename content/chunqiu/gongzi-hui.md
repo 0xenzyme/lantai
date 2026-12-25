@@ -12,6 +12,8 @@ categories:
 primary: royal-kin
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - qufu
 title: 鲁羽父，参与隐桓易位
 sources:
   - work: 春秋左傳正義

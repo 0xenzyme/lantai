@@ -16,6 +16,8 @@ polity:
 people:
   - zhou-chu
 result: 齐万年僭号称帝，围泾阳；次年正月周处与齐万年战于六陌，王师败绩，处死之。
+consequences:
+  - li-te-liumin-qiyi
 aliases:
   - 齐万年之乱
 sources:

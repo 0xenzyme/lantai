@@ -22,6 +22,11 @@
     "bei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "shayuan",
+    "hanzhong",
+    "changan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -90,6 +95,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -113,7 +119,8 @@
           "part": "卷019·达奚武传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "da-xiwu-tianhe",
@@ -151,6 +158,11 @@
   ],
   "proseLinks": {
     "bio": [
+      {
+        "text": "沙苑",
+        "kind": "place",
+        "id": "shayuan"
+      },
       {
         "text": "玉壁",
         "kind": "place",

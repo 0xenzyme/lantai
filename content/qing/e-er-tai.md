@@ -31,6 +31,7 @@ experiences:
       - work: 清史稿
         part: 卷288·鄂尔泰传
         kind: classic
+    personalActivity: true
   - id: e-er-tai-yunnan-xunfu
     label: 巡抚云南治总督事
     year: 1725
@@ -40,6 +41,7 @@ experiences:
       - work: 清史稿
         part: 卷288·鄂尔泰传
         kind: classic
+    personalActivity: true
   - id: e-er-tai-yun-gui-zongdu
     label: 授云贵总督
     year: 1726
@@ -49,6 +51,7 @@ experiences:
       - work: 清史稿
         part: 卷9·世宗本纪
         kind: classic
+    personalActivity: true
   - id: gaitu-guiliu
     label: 改土归流破仲苗三十六寨
     yearAccuracy: unknown
@@ -58,6 +61,7 @@ experiences:
       - work: 清史稿
         part: 卷288·鄂尔泰传
         kind: classic
+    personalActivity: true
   - id: e-er-tai-guming
     label: 世宗顾命捧密诏
     year: 1735
@@ -67,6 +71,7 @@ experiences:
       - work: 清史稿
         part: 卷288·鄂尔泰传
         kind: classic
+    personalActivity: true
   - id: e-er-tai-junji-dachen
     label: 辞总理事务授军机大臣
     year: 1737

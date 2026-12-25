@@ -11,6 +11,8 @@ categories:
   - regent
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - handan
 title: 赵孝成王母，摄政应齐质子之请
 tags:
   - 赵国

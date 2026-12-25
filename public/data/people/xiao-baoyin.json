@@ -53,6 +53,18 @@
       "topicIds": [
         "nanbei"
       ]
+    },
+    {
+      "source": "li-daoyuan",
+      "target": "xiao-baoyin",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "孝昌中关右萧宝夤有异志，时人讽遣郦道元为关右大使，道元遂为宝夤所害于阴盘驿亭。（《魏书·郦道元传》）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
     }
   ],
   "events": [],
@@ -100,7 +112,8 @@
           "kind": "classic"
         }
       ],
-      "note": "孝昌初为西道行台、大都督西征，与万俟丑奴等相持。"
+      "note": "孝昌初为西道行台、大都督西征，与万俟丑奴等相持。",
+      "personalActivity": true
     },
     {
       "id": "xiao-baoyin-rebel",
@@ -128,6 +141,10 @@
     {
       "text": "齐明帝萧鸾",
       "personId": "xiao-luan"
+    },
+    {
+      "text": "郦道元",
+      "personId": "li-daoyuan"
     }
   ],
   "proseLinks": {

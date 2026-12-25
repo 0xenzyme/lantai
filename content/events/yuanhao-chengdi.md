@@ -16,6 +16,8 @@ polity:
 people:
   - li-yuanhao
   - zhao-zhen
+causes:
+  - xixia-fanshu
 consequences:
   - qingli-songxia-zhanzheng
 aliases:

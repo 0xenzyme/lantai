@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -651
 deathAccuracy: exact
 deathNote: 《国语·晋语二》在献公二十六年记里克等杀骊姬；按春秋专题采用的晋国纪年链，该年对应前651年。《史记·晋世家》未记她的结局。
+activePlaces:
+  - quwo
 title: 晋献公妃，奚齐之母
 tags:
   - 骊姬之乱
@@ -44,6 +46,7 @@ experiences:
       - work: 史記
         part: 卷039
         kind: classic
+    personalActivity: true
   - id: liji-erzi
     label: 又谮重耳、夷吾
     year: -656
@@ -53,6 +56,7 @@ experiences:
       - work: 史記
         part: 卷039
         kind: classic
+    personalActivity: true
 ---
 
 晋献公五年伐骊戎，带回骊姬及其妹，两人都受宠；《国语·晋语一》注文称骊姬为骊戎君之女，并记献公立她为夫人。十二年她生奚齐，继嗣安排随之转向：申生居曲沃，重耳居蒲，夷吾居屈，献公与奚齐留在绛。《史记·晋世家》说晋人由此知道申生难以继位。骊姬由获自邻戎的宠妃进入晋国继承中枢，她的身份与奚齐的储位成为同一场政治变化的两面。

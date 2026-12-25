@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -329
 deathAccuracy: exact
 deathNote: 《通鑑》顯王四十年前329年直記威王卒；《楚世家》為威王十一年，故元年=前339、七年=前333、十一年=前329。
+activePlaces:
+  - jiangling
 title: 楚威王，徐州败齐
 tags:
   - 楚国
@@ -40,6 +42,7 @@ experiences:
       - work: 史記
         part: 卷041
         kind: classic
+    personalActivity: true
   - id: chuweiwang-qi
     label: 伐齐胜于徐州
     year: -333
@@ -49,6 +52,7 @@ experiences:
       - work: 史記
         part: 卷040
         kind: classic
+    personalActivity: true
   - id: chuweiwang-cong
     label: 许苏秦合纵
     year: -333
@@ -58,6 +62,7 @@ experiences:
       - work: 資治通鑑
         part: 卷002
         kind: classic
+    personalActivity: true
   - id: chuweiwang-si
     label: 威王去世
     year: -329

@@ -41,6 +41,18 @@
       "topicIds": [
         "nanbei"
       ]
+    },
+    {
+      "source": "du-luozhou",
+      "target": "heba-yue",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "北魏末六镇起义时，贺拔岳亦曾隶属杜洛周军中。（《北史·杜洛周传》）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
     }
   ],
   "events": [],
@@ -59,7 +71,8 @@
           "part": "卷004·肃宗纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "du-luozhou-bing",
@@ -73,7 +86,8 @@
           "part": "卷004·肃宗纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -81,6 +95,12 @@
       "work": "北史",
       "part": "卷004·肃宗纪",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "贺拔岳",
+      "personId": "heba-yue"
     }
   ],
   "proseLinks": {

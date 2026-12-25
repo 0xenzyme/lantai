@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -572
 deathAccuracy: exact
 deathNote: 《史記·周本紀》記簡王十四年崩、子靈王泄心立；《史記三家註·十二諸侯年表》前585年欄列簡王元年，前572年欄列十四年「簡王崩」；《今本竹書紀年·晉紀》亦於簡王十四年記王陟。故原稿前572年有可核的絕對紀年鏈。
+activePlaces:
+  - luoyang
 title: 周王；定王之子，靈王之父
 aliases:
   - 周简王
@@ -41,6 +43,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: jianwang-beng
     label: 簡王崩
     year: -572

@@ -15,6 +15,10 @@ people:
   - li-shimin
   - gao-shilian
 result: 皇族居首，外戚居次，崔民幹由初稿第一等改列第三等
+causes:
+  - zhenguan-zhizhi
+consequences:
+  - tang-xingshilu
 sources:
   - work: 资治通鉴
     part: 卷一百九十五·唐纪十一，贞观十二年

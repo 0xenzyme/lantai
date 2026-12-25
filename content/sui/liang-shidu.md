@@ -10,8 +10,11 @@ categories:
   - warlord
 primary: warlord
 birthAccuracy: unknown
+birthPlaceId: tongwancheng
 death: 628
 deathAccuracy: exact
+activePlaces:
+  - tongwancheng
 title: 朔方梁帝，十二载而灭
 tags:
   - 隋末
@@ -61,6 +64,7 @@ experiences:
       - work: 资治通鉴
         part: 卷183·隋纪七
         kind: classic
+    personalActivity: true
   - id: jianyuan-yonglong
     label: 僭即帝位国号梁，受突厥狼头纛
     year: 617
@@ -77,6 +81,7 @@ experiences:
       - work: 资治通鉴
         part: 卷183·隋纪七
         kind: classic
+    personalActivity: true
   - id: yezhuling-zhibai
     label: 武德二年初寇延州，两败于段德操
     year: 619
@@ -90,6 +95,7 @@ experiences:
       - work: 资治通鉴
         part: 卷188·唐纪四
         kind: classic
+    personalActivity: true
   - id: shidong-tuixicheng
     label: 丢失东城退保西城，杀刘仚成众叛
     year: 622

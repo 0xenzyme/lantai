@@ -56,6 +56,9 @@ relations:
   - source: li-jing-xuan
     target: luo-binwang
     type: peer
+  - source: li-jing-xuan
+    target: pei-xing-jian
+    type: rival
 dynasties:
   - tang
 views:

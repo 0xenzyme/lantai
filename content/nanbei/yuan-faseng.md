@@ -16,6 +16,7 @@ death: 536
 deathAccuracy: exact
 activePlaces:
   - xuzhou
+  - nanjing
 title: 北魏宗室叛将，据彭城称帝
 sources:
   - work: 梁书
@@ -35,6 +36,7 @@ experiences:
         part: 卷039·元法僧传
         kind: classic
     note: 诛锄异己，立诸子为王。
+    personalActivity: true
   - id: yuan-faseng-gui
     label: 遣使归款梁朝
     year: 524
@@ -45,6 +47,7 @@ experiences:
         part: 卷039·元法僧传
         kind: classic
     note: 魏军逼近，授司空封郡公。
+    personalActivity: true
   - id: yuan-faseng-si
     label: 大同二年薨
     year: 536

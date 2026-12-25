@@ -14,6 +14,8 @@ birthAccuracy: exact
 birthPlaceId: datong
 death: 515
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 北魏宣武帝，孝文第二子
 tags:
   - 南北朝
@@ -36,6 +38,7 @@ experiences:
       - work: 魏书
         part: 世宗纪
         kind: classic
+    personalActivity: true
   - id: yuan-ke-huainan
     label: 淮南内附
     year: 500
@@ -46,6 +49,7 @@ experiences:
       - work: 魏书
         part: 世宗纪
         kind: classic
+    personalActivity: true
   - id: yuan-ke-qinzheng
     label: 始亲万机
     year: 501
@@ -56,6 +60,7 @@ experiences:
       - work: 魏书
         part: 世宗纪
         kind: classic
+    personalActivity: true
 ---
 
 世宗宣武皇帝讳恪，为高祖孝文皇帝第二子，母高夫人；史载其母梦日为龙绕身而有娠。太和七年生于平城宫，二十一年立为皇太子。少有大度，喜怒不形于色，雅性俭素；高祖试诸子志尚，惟恪取骨如意而已，又因太子恂失德而立储。自幼好经史，尤长释氏之义，每至讲论连宵忘疲，善风仪，临朝渊默，有人君之量。

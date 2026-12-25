@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -831
 deathAccuracy: disputed
 deathNote: 《十二诸侯年表》前831年宋栏为釐公二十八年，次年前830年为惠公元年；《今本竹書紀年》周厉王二十三年亦记宋僖公薨。另《宋微子世家》将周厉王前841年出奔系于釐公十七年，以其二十八年卒顺推则为前830年，较年表晚一年。此处取年表所系前831年，标为 disputed。
+activePlaces:
+  - shangqiu
 title: 宋釐公
 tags:
   - 宋

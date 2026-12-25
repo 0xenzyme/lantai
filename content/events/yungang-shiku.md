@@ -19,6 +19,10 @@ placeIds:
 polity:
   - bei
 result: 昙曜五窟建成，北朝皇家佛教工程由此发端
+causes:
+  - taiwu-miefo
+consequences:
+  - longmen-shiku
 aliases:
   - 昙曜五窟
   - 云冈石窟

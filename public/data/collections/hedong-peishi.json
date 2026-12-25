@@ -392,6 +392,11 @@
       "source": "pei-xing-jian",
       "target": "pei-yan",
       "type": "rival"
+    },
+    {
+      "source": "pei-shuye",
+      "target": "pei-sui",
+      "type": "kin"
     }
   ],
   "events": [
@@ -653,6 +658,12 @@
         "shouchun"
       ],
       "lane": "",
+      "bioLinks": [
+        {
+          "text": "裴叔业",
+          "personId": "pei-shuye"
+        }
+      ],
       "aliases": [
         "裴邃",
         "裴渊明",
@@ -1123,6 +1134,18 @@
       ]
     },
     {
+      "source": "pei-shuye",
+      "target": "pei-sui",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "同出河东裴氏；寿阳刺史裴叔业降魏时，裴邃随众北徙，后自拔还梁。（《梁书·裴邃传》）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
       "source": "pei-ju",
       "target": "pei-yun",
       "type": "peer",
@@ -1248,6 +1271,9 @@
         }
       ],
       "result": "吴元济败亡，唐廷暂时恢复对淮西的直接控制",
+      "causes": [
+        "liupi-zhiluan"
+      ],
       "consequences": [
         "yuanhe-zhongxing"
       ],

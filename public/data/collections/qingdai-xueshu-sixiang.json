@@ -216,6 +216,21 @@
       "source": "dai-zhen",
       "target": "zhang-xuecheng",
       "type": "peer"
+    },
+    {
+      "source": "duan-yucai",
+      "target": "wang-niansun",
+      "type": "peer"
+    },
+    {
+      "source": "dai-zhen",
+      "target": "qian-daxin",
+      "type": "peer"
+    },
+    {
+      "source": "duan-yucai",
+      "target": "qian-daxin",
+      "type": "contact"
     }
   ],
   "dynasties": [
@@ -320,7 +335,8 @@
       ],
       "gender": "male",
       "activePlaces": [
-        "beijing"
+        "beijing",
+        "nanjing"
       ],
       "lane": "",
       "bioLinks": [
@@ -498,6 +514,10 @@
         {
           "text": "戴震",
           "personId": "dai-zhen"
+        },
+        {
+          "text": "王念孙",
+          "personId": "wang-niansun"
         }
       ],
       "aliases": [
@@ -675,6 +695,42 @@
       "directed": false,
       "notes": [
         "章学诚「尝与戴震、汪中同客冯廷丞署，廷丞甚敬礼之」；汪中亦谓国朝古学及戴震出而集其大成（卷485·章学诚传）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "duan-yucai",
+      "target": "wang-niansun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "段玉裁与王念孙俱师戴震，世称戴门段、王两家之学；玉裁卒后念孙叹曰「若膺死，天下遂无读书人矣」。（《清史稿·卷四百八十一·段玉裁传》）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "dai-zhen",
+      "target": "qian-daxin",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "戴震入都后与嘉定钱大昕等南北学者交游，皆折节相交。（《清史稿·卷四百八十一·戴震传》）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "duan-yucai",
+      "target": "qian-daxin",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "段玉裁初撰《诗经韵谱》《群经韵谱》，钱大昕见之，叹为「凿破混沌」。（《清史稿·卷四百八十一·段玉裁传》）"
       ],
       "topicIds": [
         "qing"

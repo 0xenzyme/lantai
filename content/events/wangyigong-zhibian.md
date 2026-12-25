@@ -17,6 +17,8 @@ people:
   - zhao-gao
   - ying-huhai
 result: 赵高使婿咸阳令阎乐弑二世于望夷宫，改立子婴为秦王，去帝号。
+causes:
+  - li-si-bei-sha
 consequences:
   - ziying-sha-zhaogao
 aliases:

@@ -96,6 +96,18 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "tong-guo-wei",
+      "target": "xiao-yi-ren",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "孝懿仁皇后为一等公佟国维之女。（《清史稿·卷二百一十四·孝懿仁皇后传》）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [],
@@ -116,7 +128,8 @@
           "part": "卷287·列传七十四·佟国维",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "tongguowei-fa-wuyingxiong",
@@ -136,7 +149,8 @@
           "part": "卷166·表六·公主表",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "tongguowei-lingshiwei-neidachen",
@@ -150,7 +164,16 @@
           "part": "卷287·列传七十四·佟国维",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孝懿仁皇后",
+            "personId": "xiao-yi-ren"
+          }
+        ]
+      }
     },
     {
       "id": "tongguowei-wulanbutong",
@@ -201,6 +224,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -224,6 +248,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "孝懿仁皇后",
+      "personId": "xiao-yi-ren"
+    },
     {
       "text": "噶尔丹",
       "personId": "ga-er-dan"

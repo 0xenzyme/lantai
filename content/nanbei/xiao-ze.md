@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 永明十一年崩，年五十四，上推生年。
 death: 493
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 南齐武帝，永明十一年崩
 tags:
   - 南北朝
@@ -35,6 +37,7 @@ experiences:
       - work: 南齐书
         part: 武帝纪
         kind: classic
+    personalActivity: true
   - id: xiao-ze-zixiang
     label: 讨巴东王响
     year: 490

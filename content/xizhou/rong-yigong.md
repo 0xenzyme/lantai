@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 卒年不详。
+activePlaces:
+  - changan
 title: 周厉王卿士
 tags:
   - 专利

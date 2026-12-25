@@ -16,6 +16,7 @@ death: 604
 deathAccuracy: exact
 activePlaces:
   - changan
+  - renshou-gong
 title: 隋文帝，代周建隋，开皇之治
 tags:
   - 隋
@@ -42,6 +43,7 @@ experiences:
       - work: 隋书
         part: 高祖纪
         kind: classic
+    personalActivity: true
   - id: kaihuang-lv
     label: 颁行新律
     yearAccuracy: unknown
@@ -51,6 +53,7 @@ experiences:
       - work: 隋书
         part: 高祖纪
         kind: classic
+    personalActivity: true
   - id: keju-kaishi
     label: 制诸州岁贡
     yearAccuracy: unknown
@@ -60,6 +63,7 @@ experiences:
       - work: 隋书
         part: 高祖纪
         kind: classic
+    personalActivity: true
   - id: sui-mie-chen
     label: 灭陈一统
     yearAccuracy: unknown
@@ -69,6 +73,7 @@ experiences:
       - work: 隋书
         part: 高祖纪
         kind: classic
+    personalActivity: true
   - id: renshou-gongbian
     label: 崩于仁寿宫
     yearAccuracy: unknown

@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -321
 deathAccuracy: exact
 deathNote: 《資治通鑑》卷002顯王四十八年（前321）直記燕易王薨、子噲立；《史記·燕召公世家》記易王十二年卒。
+activePlaces:
+  - beijing
 title: 燕王，让国之祸的前夜
 tags:
   - 燕国
@@ -61,6 +63,7 @@ experiences:
       - work: 資治通鑑
         part: 卷002
         kind: classic
+    personalActivity: true
   - id: yan-yi-title
     label: 燕君称王
     year: -323
@@ -73,6 +76,7 @@ experiences:
       - work: 資治通鑑
         part: 卷002
         kind: classic
+    personalActivity: true
   - id: yan-yi-death
     label: 易王卒，哙立
     year: -321

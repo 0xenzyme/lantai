@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -243
 deathAccuracy: exact
 deathNote: 《史記·魏世家》载安釐王三十一年秦王政初立、三十四年卒；《資治通鑑·卷006》以始皇帝元年为前246年，四年为前243年，并于四年记魏安釐王薨，故定前243年。
+activePlaces:
+  - kaifeng
 title: 魏安釐王，信陵君救赵与五国攻秦时在位
 tags:
   - 魏国
@@ -44,6 +46,7 @@ experiences:
       - work: 史記
         part: 魏世家
         kind: classic
+    personalActivity: true
   - id: weianxi-five-states
     label: 信陵君率五国攻秦
     yearAccuracy: unknown

@@ -17,6 +17,8 @@ people:
 result: 陈霸先受禅称帝，国号陈，南朝最后一朝立国
 causes:
   - wang-sengbian-zhibian
+consequences:
+  - taijian-beifa
 aliases:
   - 陈霸先建陈
   - 陈代梁

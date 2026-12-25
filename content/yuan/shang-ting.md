@@ -13,6 +13,8 @@ birth: 1209
 birthAccuracy: exact
 death: 1288
 deathAccuracy: exact
+activePlaces:
+  - zhangye
 title: 参议中书省事
 tags:
   - 元
@@ -31,6 +33,7 @@ experiences:
       - work: 元史
         part: 卷159·商挺传
         kind: classic
+    personalActivity: true
   - id: shang-ting-ganzhou
     label: 甘州破阿蓝答儿
     year: 1260
@@ -41,6 +44,7 @@ experiences:
       - work: 元史
         part: 卷159·商挺传
         kind: classic
+    personalActivity: true
 ---
 
 商挺字孟卿，曹州济阴人，本姓殷氏避宋讳改焉，父衡官陕西以战死。二十四岁汴京破，北走依冠氏赵天锡，与元好问、杨奂游；东平严实拍为诸子师，赞忠济兴学养士。癸丑世祖在潜邸闻挺名，遣使征至盐州，入对称旨，字而不名；随行献策改输沂州粮以宽东路，世祖曰“爱民如此，忍不卿从”。佐杨惟中、廉希宪宣抚关中，黜贪暴、颁俸禄、务农薄税，关八州十二县岁余民安；又以王姓代输平凉米，理财得计。

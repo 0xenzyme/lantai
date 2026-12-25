@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -599
 deathAccuracy: exact
 deathNote: 《春秋左傳正義·宣公十年》经书夏四月己巳齐侯元卒，《十二诸侯年表》列于前599年。
+activePlaces:
+  - linzi
 title: 由卫返齐继位，在位十年
 tags:
   - 桓公之子
@@ -49,6 +51,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: death-xuangong-ten
     label: 齐侯元去世
     year: -599

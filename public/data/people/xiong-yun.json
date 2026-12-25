@@ -20,6 +20,9 @@
     "chu"
   ],
   "gender": "male",
+  "activePlaces": [
+    "jiangling"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -143,18 +146,33 @@
   "events": [
     {
       "id": "chengpu-zhizhan",
+      "activityDate": {
+        "year": -632,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·僖公二十八年》「夏，四月己巳，晉侯、齊師、宋師、秦師及楚人戰於城濮，楚師敗績」；《史記·晉世家》文公五年（前632）四月戊辰次城濮、己巳合戰。僖公二十八年＝前632。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "hongshui-zhizhan",
+      "activityDate": {
+        "year": -638,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·僖公二十二年》「冬，十有一月，己巳朔，宋公及楚人戰於泓，宋師敗績」；《史記·宋微子世家》襄公十三年（前638）冬十一月戰于泓。僖公二十二年＝前638。"
+      },
       "roles": [
         "commander"
       ]
     },
     {
       "id": "zhaoling-zhimeng",
+      "activityDate": {
+        "year": -656,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·僖公四年》諸侯侵蔡蔡潰、遂伐楚次於陘，「楚屈完來盟於師，盟於召陵」；《史記·秦本紀》繆公四年「其歲，齊桓公伐楚，至邵陵」。僖公四年＝前656。"
+      },
       "roles": [
         "person"
       ]
@@ -197,6 +215,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -223,7 +242,8 @@
           "part": "卷14（僖公二十二年經傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "chengpu-zhizhan",
@@ -248,6 +268,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

@@ -12,6 +12,8 @@ categories:
 primary: monarch
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - changan
 title: 周西伯，武王之父，奠立灭商基础
 aliases:
   - 周文王

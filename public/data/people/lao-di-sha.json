@@ -15,6 +15,10 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "datong",
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -32,6 +36,18 @@
       "directed": false,
       "notes": [
         "老的沙与孛罗帖木儿同入大都，制止孛罗帖木儿追袭皇太子。（《元史》卷46）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "lao-di-sha",
+      "target": "shuo-si-jian",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "至正二十三年搠思监徇皇太子旨构成大狱，诬老的沙等不轨，老的沙奔大同。（《元史·卷一百四十·太平传》《卷一百四十一·扩廓帖木儿传》）"
       ],
       "topicIds": [
         "yuan"
@@ -54,7 +70,8 @@
           "part": "卷045·顺帝八",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "bei-luotie-1364",
@@ -70,6 +87,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -101,6 +119,10 @@
     {
       "text": "孛罗帖木儿",
       "personId": "bo-luo-tie-mu-er"
+    },
+    {
+      "text": "搠思监",
+      "personId": "shuo-si-jian"
     }
   ]
 }

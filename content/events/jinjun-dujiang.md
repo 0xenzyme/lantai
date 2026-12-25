@@ -31,6 +31,7 @@ causes:
   - nansong-jianli
 consequences:
   - caishi-zhizhan
+  - huangtiandang-zhizhan
 aliases:
   - 建炎渡江
 sources:

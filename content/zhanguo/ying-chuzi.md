@@ -14,6 +14,8 @@ birthNote: 《史記·秦本紀》「惠公十二年，子出子生」，《六�
 death: -385
 deathAccuracy: exact
 deathNote: 《六國年表》前385直記「誅出公」，《資治通鑑》卷001安王十七年（前385）記庶長改迎獻公、殺出子及其母；《史記·秦本紀》記出子二年遇害。
+activePlaces:
+  - fengxiang
 title: 秦公，献公所代
 tags:
   - 秦国
@@ -59,6 +61,7 @@ experiences:
       - work: 史記三家註
         part: 卷015·六國年表
         kind: classic
+    personalActivity: true
   - id: qin-chuzi-killed
     label: 庶长改杀出子
     year: -385

@@ -1182,6 +1182,10 @@
       "lane": "",
       "bioLinks": [
         {
+          "text": "高昂",
+          "personId": "gao-ang"
+        },
+        {
           "text": "高欢",
           "personId": "gao-huan"
         }
@@ -1225,7 +1229,8 @@
       ],
       "gender": "male",
       "activePlaces": [
-        "changan"
+        "changan",
+        "renshou-gong"
       ],
       "lane": "",
       "bioLinks": [
@@ -1995,6 +2000,11 @@
         "sui"
       ],
       "gender": "female",
+      "birthPlaceId": "luoyang",
+      "activePlaces": [
+        "changan",
+        "renshou-gong"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -2457,6 +2467,9 @@
         "yang-su"
       ],
       "result": "文帝崩于仁寿宫，杨广继位，弑逆之说留疑",
+      "causes": [
+        "li-yangguang-weishitaizi"
+      ],
       "consequences": [
         "dayunhe-kaozhuo",
         "sui-ping-tuyuhun",
@@ -2556,7 +2569,8 @@
       ],
       "result": "韩擒虎入建康，陈后主被擒，陈亡，南北重归一统",
       "causes": [
-        "yang-jian-dai-zhou"
+        "yang-jian-dai-zhou",
+        "taijian-beifa"
       ],
       "aliases": [
         "灭陈一统",
@@ -2737,6 +2751,9 @@
       "result": "杨玄感兵败被杀，统治集团公开发难自此人始",
       "causes": [
         "sui-zheng-gaogouli"
+      ],
+      "consequences": [
+        "yangdi-san-zheng-gaogouli"
       ],
       "aliases": [
         "杨玄感起兵",

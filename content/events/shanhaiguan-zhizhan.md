@@ -25,6 +25,7 @@ causes:
   - daqing-jianguo
 consequences:
   - yongli-zhongjie
+  - guilin-jushou
 aliases:
   - 清军入关
   - 一片石

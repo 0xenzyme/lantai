@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -828
 deathAccuracy: approx
 deathNote: 《史记》记共和十四年厉王死于彘，《今本竹书纪年》记厉王二十六年陟于彘；前828年为依共和纪年换算，原典未直书公元前年份。
+activePlaces:
+  - changan
 title: 西周夷王之子，出奔彘的周王
 tags:
   - 国人暴动
@@ -63,6 +65,7 @@ experiences:
       - work: 今本竹書紀年
         part: 周紀·厲王
         kind: classic
+    personalActivity: true
   - id: si-yu-zhi
     label: 死于彘，太子继位
     yearAccuracy: unknown

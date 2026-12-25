@@ -20,6 +20,11 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "mobei",
+    "sanfengshan",
+    "caizhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -125,11 +130,28 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "kuo-duan",
+      "target": "wo-kuo-tai",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "阔端为元太宗窝阔台皇子，太宗七年命阔端征秦巩。（《元史·卷二·太宗纪》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [
     {
       "id": "caizhou-zhizhan",
+      "activityDate": {
+        "year": 1234,
+        "yearAccuracy": "exact",
+        "yearNote": "孟珙以兵粮来助在金天兴二年十一月。城破在天兴三年正月，系于城破之年。"
+      },
       "roles": [
         "commander"
       ]
@@ -142,12 +164,21 @@
     },
     {
       "id": "sanfengshan-zhizhan",
+      "activityDate": {
+        "year": 1232,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "commander"
       ]
     },
     {
       "id": "wokuotai-jiwei",
+      "activityDate": {
+        "year": 1229,
+        "yearAccuracy": "exact",
+        "yearNote": "元史太宗本纪系元年（1229）秋八月即皇帝位于曲雕阿兰；成吉思汗崩后拖雷监国者二年，而后乃立。"
+      },
       "roles": [
         "person"
       ]
@@ -167,7 +198,8 @@
           "part": "太宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "sanfengshan-zhizhan",
@@ -182,6 +214,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -204,11 +237,17 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
             "text": "孟珙",
             "personId": "meng-gong"
+          },
+          {
+            "text": "蔡州",
+            "kind": "place",
+            "id": "caizhou"
           }
         ]
       }
@@ -249,6 +288,11 @@
         "text": "凤翔",
         "kind": "place",
         "id": "fengxiang"
+      },
+      {
+        "text": "蔡州",
+        "kind": "place",
+        "id": "caizhou"
       }
     ]
   }

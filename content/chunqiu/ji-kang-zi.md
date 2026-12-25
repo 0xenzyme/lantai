@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -468
 deathAccuracy: exact
 deathNote: 《史记·鲁周公世家》记哀公二十七年春季康子卒，系前468年。
+activePlaces:
+  - qufu
 title: 鲁执政，问政孔子
 sources:
   - work: 史记
@@ -37,6 +39,7 @@ experiences:
       - work: 春秋左傳正義
         part: 哀公十一年
         kind: classic
+    personalActivity: true
   - id: jikang-yingkong
     label: 迎孔子归鲁
     yearAccuracy: unknown

@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -554
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷34襄公十九年傳记荀偃「二月，甲寅，卒」；经传链对应前554年。
+activePlaces:
+  - quwo
 title: 晋中军将
 sources:
   - work: 春秋左傳正義

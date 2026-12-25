@@ -15,6 +15,8 @@ birthNote: 史文不载生年，据其入宫、生子之年推得，约一三一
 death: 1369
 deathAccuracy: approx
 deathNote: 本传称其北奔后卒，近人所考多系于洪武二年（一三六九）。
+activePlaces:
+  - beijing
 title: 顺帝皇后奇氏
 tags:
   - 元
@@ -32,6 +34,7 @@ experiences:
       - work: 元史
         part: 卷114·后妃一·完者忽都皇后
         kind: classic
+    personalActivity: true
   - id: qi-huanghou-neitan
     label: 谋内禅
     yearAccuracy: unknown

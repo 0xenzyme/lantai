@@ -18,6 +18,8 @@ deathNote: 大业三年从驾北巡至榆林，私议得失为人所奏坐诛，
 activePlaces:
   - yangzhou
   - zhenjiang
+  - nanjing
+  - renshou-gong
 title: 上柱国、宋国公，广陵渡江破陈，以口祸见杀
 tags:
   - 隋
@@ -50,6 +52,7 @@ experiences:
       - work: 资治通鉴
         part: 卷一百七十五
         kind: classic
+    personalActivity: true
   - id: du-jiang-mie-chen
     label: 自广陵济江，白土冈大破陈军
     yearAccuracy: unknown
@@ -72,6 +75,7 @@ experiences:
       - work: 隋书
         part: 卷五十二·列传第十七·贺若弼
         kind: classic
+    personalActivity: true
   - id: yu-lin-zuo-zhu
     label: 从驾北巡榆林，私议得失坐诛
     year: 607

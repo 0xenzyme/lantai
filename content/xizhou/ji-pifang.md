@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -862
 deathAccuracy: disputed
 deathNote: 生卒年不详。《今本竹书纪年·周纪》记孝王元年辛卯、九年「王陟」，据此推得前862年，仅作九年说的展示锚点。《今本竹书纪年疏证·卷下》孝王九年条引《太平御览》卷八十四所引《史记》「孝王在位十五年」，与九年说相异；《史记·周本纪》不记在位年数。卒年有异说，不能定为前862年。
+activePlaces:
+  - changan
 title: 懿王之弟，西周中期周王
 tags:
   - 西周

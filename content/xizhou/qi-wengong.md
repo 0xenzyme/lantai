@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -804
 deathAccuracy: exact
 deathNote: 《史記三家註·十二諸侯年表》前804年齐栏直接列文公十二年；《今本竹書紀年》宣王二十四年记文公赤薨，《史记·齐太公世家》记文公十二年卒。
+activePlaces:
+  - linzi
 title: 齐文公
 tags:
   - 齐
@@ -47,6 +49,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: qi-wengong-death
     label: 文公卒，子成公继立
     year: -804

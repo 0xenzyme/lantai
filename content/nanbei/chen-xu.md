@@ -13,6 +13,9 @@ birth: 530
 birthAccuracy: exact
 death: 582
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - nanjing
 title: 陈宣帝，太建北伐而淮南旋失
 tags:
   - 南北朝
@@ -34,6 +37,7 @@ experiences:
       - work: 陈书
         part: 宣帝纪
         kind: classic
+    personalActivity: true
   - id: chen-xu-jiwei
     label: 太建元年即位
     year: 569
@@ -44,6 +48,7 @@ experiences:
       - work: 陈书
         part: 宣帝纪
         kind: classic
+    personalActivity: true
   - id: chen-xu-zhougui
     label: 自周还陈
     year: 563
@@ -53,6 +58,7 @@ experiences:
       - work: 陈书
         part: 宣帝纪
         kind: classic
+    personalActivity: true
   - id: chen-xu-lvliang-sheng
     label: 吕梁大捷
     year: 575
@@ -62,6 +68,7 @@ experiences:
       - work: 陈书
         part: 宣帝纪
         kind: classic
+    personalActivity: true
   - id: chen-xu-lvliang-bai
     label: 吕梁兵败
     year: 578
@@ -71,6 +78,7 @@ experiences:
       - work: 陈书
         part: 宣帝纪
         kind: classic
+    personalActivity: true
 ---
 
 始兴昭烈王第二子，梁中大通二年七月生，少宽厚多智略，及长美容仪、身长八尺、善骑射。高祖平景镇京口，元帝徵宗室入侍，高宗赴江陵，累官直阁将军、中书侍郎。及江陵陷，迁于关右。永定元年遥袭封始兴郡王，三年世祖嗣位改封安成王；天嘉三年自周还，授侍中、中书监、中卫将军，寻都督扬南徐等五州、扬州牧，进号骠骑将军。天康元年授尚书令，废帝嗣位拜司徒、录尚书、都督中外诸军事。

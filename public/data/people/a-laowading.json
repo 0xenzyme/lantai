@@ -21,7 +21,8 @@
   "gender": "male",
   "activePlaces": [
     "changsha",
-    "guilin"
+    "guilin",
+    "beijing"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -44,6 +45,18 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "a-laowading",
+      "target": "a-li-hai-ya",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元十一年阿老瓦丁从阿里海牙军破潭州、静江诸郡，悉赖其造炮之力。（《元史·卷二百三·阿老瓦丁传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -61,7 +74,8 @@
         }
       ],
       "year": 1271,
-      "yearAccuracy": "exact"
+      "yearAccuracy": "exact",
+      "personalActivity": true
     },
     {
       "id": "tanzhou-jingjiang",
@@ -76,7 +90,16 @@
       ],
       "year": 1274,
       "yearAccuracy": "approx",
-      "yearNote": "至元十一年事，本传系于渡江前后。"
+      "yearNote": "至元十一年事，本传系于渡江前后。",
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "阿里海牙",
+            "personId": "a-li-hai-ya"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -90,6 +113,10 @@
     {
       "text": "亦思马因",
       "personId": "yi-simayin"
+    },
+    {
+      "text": "阿里海牙",
+      "personId": "a-li-hai-ya"
     }
   ],
   "proseLinks": {

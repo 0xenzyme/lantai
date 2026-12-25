@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -228
 deathAccuracy: exact
 deathNote: 《通鑑》始皇帝十九年前228年直記幽王卒、哀王立及負芻殺郝；兩項經歷及遇害均在同年。
+activePlaces:
+  - shouchun
 title: 楚哀王，在位两月遇害
 tags:
   - 楚国
@@ -56,6 +58,7 @@ experiences:
       - work: 資治通鑑
         part: 卷006
         kind: classic
+    personalActivity: true
   - id: chuaiwang-si
     label: 即位两月余遇害
     year: -228

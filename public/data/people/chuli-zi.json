@@ -19,6 +19,9 @@
     "qin"
   ],
   "gender": "male",
+  "activePlaces": [
+    "xianyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -93,6 +96,11 @@
   "events": [
     {
       "id": "hanguguan-zhizhan-318",
+      "activityDate": {
+        "year": -318,
+        "yearAccuracy": "exact",
+        "yearNote": "通鉴卷3慎靓王三年（前318）：『楚、趙、魏、韓、燕同伐秦，攻函谷關。秦人出兵逆之，五國之師皆敗走。』次年（前317）秦败韩师于修鱼、斩首八万级，首次合纵瓦解。"
+      },
       "roles": [
         "commander"
       ]
@@ -141,7 +149,8 @@
           "part": "秦本紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "chuli-zhou",

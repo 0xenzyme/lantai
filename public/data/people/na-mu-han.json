@@ -36,6 +36,30 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "an-tong",
+      "target": "na-mu-han",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "诏以右丞相安童佐皇子北平王那木罕统军备海都，至元十四年昔里吉劫那木罕并拘安童。（《元史·卷一百二十六·安童传》《卷一百二十七·伯颜传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "hai-du",
+      "target": "na-mu-han",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "那木罕统诸军驻阿力麻里备海都内向。（《元史·卷一百二十七·伯颜传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -52,7 +76,19 @@
           "part": "卷127·伯颜",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "安童",
+            "personId": "an-tong"
+          },
+          {
+            "text": "海都",
+            "personId": "hai-du"
+          }
+        ]
+      }
     },
     {
       "id": "na-mu-han-jie",
@@ -67,7 +103,16 @@
           "kind": "classic"
         }
       ],
-      "yearNote": "取本纪、列传纪年推得公历岁次，非精确月日。"
+      "yearNote": "取本纪、列传纪年推得公历岁次，非精确月日。",
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "安童",
+            "personId": "an-tong"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -83,6 +128,14 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "海都",
+      "personId": "hai-du"
+    },
+    {
+      "text": "安童",
+      "personId": "an-tong"
+    },
     {
       "text": "忽必烈",
       "personId": "hu-bi-lie"

@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -651
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷12僖公九年經記「宋公御說卒」；該年為前651年。《史記·宋微子世家》記桓公三十一年春卒，《十二諸侯年表》前681年元年，亦推至前651年。
+activePlaces:
+  - shangqiu
 title: 宋公，迎立卫文公
 sources:
   - work: 史記
@@ -34,6 +36,7 @@ experiences:
       - work: 史記
         part: 宋微子世家
         kind: classic
+    personalActivity: true
   - id: huangong-rangsi
     label: 拒改继承
     year: -652
@@ -43,6 +46,7 @@ experiences:
       - work: 史記
         part: 宋微子世家
         kind: classic
+    personalActivity: true
 ---
 
 宋桓公名御说，是宋湣公之弟。宋万弑湣公后，公子游一度被立；宋万之弟南宫牛围亳，萧地与宋国诸公子合力杀牛，又杀新君游，改立御说为桓公。宋万奔陈；宋人请求陈国交还他，并以贿赂相求，陈人用醇酒灌醉宋万、以皮革包裹送回，宋人将他醢死。桓公面对的是弑君后接连发生的围城与争位，政局尚未平定。桓公二年，诸侯伐宋至郊而去，新君即位后的外患并未立刻消失。

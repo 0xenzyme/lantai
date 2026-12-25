@@ -29,6 +29,7 @@ experiences:
       - work: 元史
         part: 伯颜传
         kind: classic
+    personalActivity: true
   - id: xi-li-ji-zousi
     label: 斡鲁欢河兵败走死
     yearAccuracy: unknown

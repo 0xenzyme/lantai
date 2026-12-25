@@ -106,6 +106,7 @@ experiences:
       - work: 隋书
         part: 卷02·纪第2 高祖纪下
         kind: classic
+    personalActivity: true
   - id: chen-wang-shuai-fu-gui-sui
     label: 陈亡衰服号哭，拜通直散骑常侍
     year: 589
@@ -119,6 +120,7 @@ experiences:
       - work: 隋书
         part: 卷02·纪第2 高祖纪下
         kind: classic
+    personalActivity: true
   - id: chu-mi-shu-cheng-zhi-qi-lin
     label: 除秘书丞，更制《七林》正定经史
     year: 597
@@ -129,6 +131,7 @@ experiences:
       - work: 隋书
         part: 卷58·列传第23 许善心传
         kind: classic
+    personalActivity: true
   - id: she-tai-chang-shao-qing-yi-liyue
     label: 摄太常少卿，与牛弘等议定礼乐
     year: 602
@@ -139,6 +142,7 @@ experiences:
       - work: 隋书
         part: 卷58·列传第23 许善心传
         kind: classic
+    personalActivity: true
   - id: jiangdu-yu-nan-xian-jie
     label: 江都之变独不诣贺，遇害谥文节
     year: 618

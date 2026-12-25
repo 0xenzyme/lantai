@@ -11,6 +11,8 @@ categories:
 primary: monarch
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - yinxu
 title: 商王，率众迁殷
 sources:
   - work: 尚書

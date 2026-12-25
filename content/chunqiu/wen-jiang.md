@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -673
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》庄公二十一年经记七月戊戌夫人姜氏薨；《十二诸侯年表》系该年于前673年。
+activePlaces:
+  - qufu
 title: 鲁桓公夫人，鲁庄公之母
 sources:
   - work: 春秋左傳正義
@@ -61,6 +63,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: visits-qi-with-duke-huan
     label: 随鲁桓公到齐，桓公死于齐
     year: -694
@@ -73,6 +76,7 @@ experiences:
       - work: 史記
         part: 齊太公世家
         kind: classic
+    personalActivity: true
   - id: meets-duke-xiang-at-zhuo
     label: 在禚与齐襄公会面
     year: -692
@@ -85,6 +89,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: asks-qi-to-send-wei-valuables
     label: 请齐国把卫国宝物交给鲁国
     year: -688
@@ -97,6 +102,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: dies-in-year-21-of-zhuang
     label: 鲁庄公二十一年去世
     year: -673

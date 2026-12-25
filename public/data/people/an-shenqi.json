@@ -44,6 +44,18 @@
       "topicIds": [
         "wudai"
       ]
+    },
+    {
+      "source": "shi-jingtang",
+      "target": "an-shenqi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "清泰末安审琦随杨光远降石敬瑭，后晋授天平军节度使兼侍卫马步军都指挥使。（《旧五代史·卷一百二十三·安审琦传》）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
     }
   ],
   "events": [],
@@ -62,7 +74,16 @@
           "part": "卷123·周书·安审琦传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "石敬瑭",
+            "personId": "shi-jingtang"
+          }
+        ]
+      }
     },
     {
       "id": "an-yang-he",
@@ -78,7 +99,8 @@
           "part": "卷123·周书·安审琦传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "zhen-xiangmian",
@@ -94,7 +116,8 @@
           "part": "卷123·周书·安审琦传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yu-hai",
@@ -122,6 +145,10 @@
     {
       "text": "后唐庄宗",
       "personId": "li-cunxu"
+    },
+    {
+      "text": "石敬瑭",
+      "personId": "shi-jingtang"
     }
   ]
 }

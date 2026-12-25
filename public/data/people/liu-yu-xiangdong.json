@@ -22,6 +22,9 @@
     "nan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "nanjing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -67,11 +70,27 @@
       "topicIds": [
         "nanbei"
       ]
+    },
+    {
+      "source": "liu-yu-xiangdong",
+      "target": "murong-baiyao",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "皇兴初慕容白曜受命征南，连克无盐、历城、东阳等地，与宋明帝争青冀淮北。（《魏书·慕容白曜传》）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
     }
   ],
   "events": [
     {
       "id": "yijia-zhiluan",
+      "activityDate": {
+        "year": 466,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -96,7 +115,8 @@
           "part": "明帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "liu-yu-jinghe-dengji",
@@ -111,7 +131,8 @@
           "part": "明帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "liu-yu-shou-jiwei",
@@ -126,7 +147,8 @@
           "part": "明帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "liu-yu-shibei",
@@ -140,7 +162,8 @@
           "part": "明帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

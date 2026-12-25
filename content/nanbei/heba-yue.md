@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 534
 deathAccuracy: exact
 deathNote: 「悅乃誘岳入營，共論兵事，令其壻元洪景斬岳於幕中」（周书·贺拔岳传），承永熙三年纪传系年。
+activePlaces:
+  - luoyang
+  - changan
 title: 关陇集团之奠基者，为侯莫陈悦诱杀于幕中
 tags:
   - 南北朝
@@ -34,6 +37,7 @@ experiences:
       - work: 周书
         part: 贺拔岳传
         kind: classic
+    personalActivity: true
   - id: heba-yue-guanzhong
     label: 关西平丑奴
     year: 530
@@ -44,6 +48,7 @@ experiences:
       - work: 周书
         part: 贺拔岳传
         kind: classic
+    personalActivity: true
   - id: heba-yue-dashoudu
     label: 授关中大行台
     year: 532
@@ -54,6 +59,7 @@ experiences:
       - work: 周书
         part: 贺拔岳传
         kind: classic
+    personalActivity: true
   - id: heba-yue-yusha
     label: 水洛遇弑
     year: 534

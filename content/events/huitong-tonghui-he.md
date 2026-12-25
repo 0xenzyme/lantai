@@ -21,6 +21,8 @@ people:
   - guo-shoujing
   - hu-bi-lie
 result: 京杭大运河截弯取直，漕运不由海运，京师之粟始有常经
+causes:
+  - yuan-haiyun-caoliang
 aliases:
   - 开会通河
   - 通惠河

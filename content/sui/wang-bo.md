@@ -57,6 +57,7 @@ experiences:
       - work: 资治通鉴
         part: 隋纪·大业九年
         kind: classic
+    personalActivity: true
   - id: liaocheng-cong-huaji
     label: 从宇文化及守聊城，倒戈纳窦建德
     year: 619
@@ -67,6 +68,7 @@ experiences:
       - work: 资治通鉴
         part: 唐纪·武德二年
         kind: classic
+    personalActivity: true
   - id: jiangtang-shou-qizhou
     label: 以地降唐，授齐州总管
     year: 619
@@ -77,6 +79,7 @@ experiences:
       - work: 资治通鉴
         part: 唐纪·武德二年
         kind: classic
+    personalActivity: true
   - id: xuchang-zhisi
     label: 从攻须昌，遇害潭州
     year: 622

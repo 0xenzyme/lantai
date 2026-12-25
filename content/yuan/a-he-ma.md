@@ -16,6 +16,9 @@ birthNote: 本传不载生年，1230 为通行推定约数。
 death: 1282
 deathAccuracy: exact
 deathNote: 本传系至元十九年三月益都千户王著锤杀；世祖询孛罗得其罪恶后剖棺戮尸。
+activePlaces:
+  - beijing
+  - shangdu-yuan
 title: 理财奸相
 tags:
   - 元
@@ -34,6 +37,7 @@ experiences:
       - work: 元史
         part: 阿合马传
         kind: classic
+    personalActivity: true
   - id: a-he-ma-shangshu-quan
     label: 平章尚书省专权
     year: 1270
@@ -44,6 +48,7 @@ experiences:
       - work: 元史
         part: 阿合马传
         kind: classic
+    personalActivity: true
   - id: a-he-ma-jiangnan-yanchao
     label: 议行江南盐钞
     year: 1275
@@ -54,6 +59,7 @@ experiences:
       - work: 元史
         part: 阿合马传
         kind: classic
+    personalActivity: true
   - id: a-he-ma-wangzhu-sha
     label: 王著锤杀伏诛
     year: 1282

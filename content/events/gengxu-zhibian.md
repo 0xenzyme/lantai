@@ -24,6 +24,8 @@ commanders:
 people:
   - zhu-houcong
 result: 俺答焚掠后引去
+consequences:
+  - anda-fenggong
 aliases:
   - 庚戌虏变
 sources:

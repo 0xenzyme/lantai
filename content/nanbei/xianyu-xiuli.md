@@ -29,6 +29,7 @@ experiences:
         part: 卷068·李崇传附李楷
         kind: classic
     note: 北镇流民反于定州西北左人城，屠村向州。
+    personalActivity: true
   - id: xianyu-xiuli-zheng
     label: 官军连年不克
     yearAccuracy: unknown

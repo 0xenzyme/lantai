@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 448
 deathAccuracy: exact
 deathNote: 「九年，謙之卒，葬以道士之禮」（魏书·释老志），系真君九年。
+activePlaces:
+  - datong
 title: 天师道改革者，得太武帝尊奉，北天师道之祖
 tags:
   - 南北朝
@@ -35,6 +37,7 @@ experiences:
       - work: 魏书
         part: 释老志
         kind: classic
+    personalActivity: true
   - id: kou-qianzhi-zhenjun-jiu-si
     label: 真君九年卒
     year: 448

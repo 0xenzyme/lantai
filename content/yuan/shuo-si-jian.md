@@ -28,6 +28,7 @@ experiences:
       - work: 元史
         part: 卷205·奸臣传·搠思监
         kind: classic
+    personalActivity: true
   - id: shuo-si-jian-death
     label: 被孳罗帖木儿所杀
     year: 1364

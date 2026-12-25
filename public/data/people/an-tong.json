@@ -20,6 +20,9 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -89,6 +92,18 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "an-tong",
+      "target": "na-mu-han",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "诏以右丞相安童佐皇子北平王那木罕统军备海都，至元十四年昔里吉劫那木罕并拘安童。（《元史·卷一百二十六·安童传》《卷一百二十七·伯颜传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -106,7 +121,8 @@
           "part": "安童传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "antong-chuzhen-beiping",
@@ -121,6 +137,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -143,7 +160,8 @@
           "part": "安童传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "antong-saishi",

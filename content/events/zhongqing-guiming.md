@@ -20,6 +20,8 @@ people:
   - lan-yu
   - mu-ying
 result: 元中庆路归明，改置云南府，府治在昆明
+causes:
+  - dadu-xianluo
 sources:
   - work: 明史
     part: 卷3·太祖本纪三

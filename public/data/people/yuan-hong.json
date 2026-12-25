@@ -220,6 +220,11 @@
   "events": [
     {
       "id": "longmen-shiku",
+      "activityDate": {
+        "year": 493,
+        "yearAccuracy": "approx",
+        "yearNote": "通以孝文迁洛（493）为龙门始凿之始，古阳洞约太和末年至宣武帝景明间动工，历东西魏、北齐以讫隋唐。"
+      },
       "roles": [
         "person"
       ]
@@ -232,6 +237,13 @@
     },
     {
       "id": "taihe-gaizhi",
+      "activityDate": {
+        "year": 484,
+        "yearAccuracy": "exact",
+        "yearNote": "班俸禄（太和八年 484）→均田令（九年 485）→立三长（十年 486），三步成套。",
+        "endYear": 486,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -245,6 +257,11 @@
     },
     {
       "id": "xiaowen-qiandu",
+      "activityDate": {
+        "year": 493,
+        "yearAccuracy": "exact",
+        "yearNote": "太和十七年（493）以南伐为名定迁都之计，十八年（494）正式定都；禁胡服、断北语、改姓元等汉化诏令延续至 496 年。"
+      },
       "roles": [
         "person"
       ]
@@ -272,6 +289,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -299,6 +317,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -326,7 +345,8 @@
           "part": "高祖纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "xiaowen-nanfa",

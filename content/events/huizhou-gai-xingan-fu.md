@@ -20,6 +20,8 @@ people:
   - zhu-yuanzhang
   - deng-yu-1377
 result: 徽州路改为兴安府，邓愈留守
+causes:
+  - yuanmo-qunxiong
 sources:
   - work: 明史
     part: 卷1·太祖本纪一

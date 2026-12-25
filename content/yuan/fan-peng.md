@@ -36,6 +36,7 @@ experiences:
       - work: 元史
         part: 虞集传附范梈
         kind: classic
+    personalActivity: true
   - id: wen-xiu-ju-bi
     label: 文绣局诗谏
     year: 1325
@@ -46,6 +47,7 @@ experiences:
       - work: 元史
         part: 虞集传附范梈
         kind: classic
+    personalActivity: true
 ---
 
 范梈字亨父，一字德机，清江人。家贫早孤，母熊氏守志教之；天资颖异，居则固穷守节，出则以阴阳术给旅食，耽诗工文用力精深。年三十六客京师有声，中丞董士选延家塾，授翰林编修；历海南、湖东廉访照磨，兴学雪冤，闽道知事时以诗陈文绣局取良家子之弊，廉访使上闻罢遣。移疾归里，天历二年授湖南岭北廉访经历，以养亲辞；母丧后于天历三年十月以疾卒，年五十九。

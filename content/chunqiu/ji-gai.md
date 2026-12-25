@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -476
 deathAccuracy: disputed
 deathNote: 《今本竹書紀年·晉紀》敬王四十四年“王陟”换算为前476年；《史記·十二諸侯年表》列前477年敬王四十三年甲子崩，《史記·周本紀》作四十二年崩。三说不合，保留竹书的前476年并标为有争议。
+activePlaces:
+  - luoyang
 title: 在位四十四年，先居泽、后奔晋
 tags:
   - 王子朝之乱
@@ -46,6 +48,7 @@ experiences:
       - work: 史记
         part: 周本纪
         kind: classic
+    personalActivity: true
   - id: jingwang-flee-jin
     label: 子朝余党再乱，敬王奔晋后复位
     yearAccuracy: unknown

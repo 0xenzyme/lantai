@@ -11,6 +11,8 @@ categories:
 primary: monarch
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - yinxu
 title: 商王，举傅说为相而复兴殷政
 aliases:
   - 武丁

@@ -22,6 +22,9 @@
     "nan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "nanjing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -39,6 +42,18 @@
       "directed": true,
       "notes": [
         "霸府引为书记，累迁台省，传载恩礼"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "shen-yue",
+      "target": "xu-mian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "昭明太子初立，梁武帝敕徐勉知宫事，与沈约、张充同侍东宫讲《孝经》。（《梁书·徐勉传》）"
       ],
       "topicIds": [
         "nanbei"
@@ -66,7 +81,8 @@
           "part": "徐勉传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "xu-mian-sangli",
@@ -81,7 +97,8 @@
           "part": "徐勉传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "xu-mian-wuli",
@@ -96,7 +113,8 @@
           "part": "徐勉传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -104,6 +122,12 @@
       "work": "梁书",
       "part": "徐勉传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "沈约",
+      "personId": "shen-yue"
     }
   ],
   "proseLinks": {

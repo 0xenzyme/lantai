@@ -22,6 +22,8 @@ partOf:
       - work: 魏書
         part: 卷4上 世祖紀
         kind: classic
+causes:
+  - wei-qin-helianchang
 aliases:
   - 赫连定被擒
   - 夏亡

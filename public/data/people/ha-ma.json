@@ -36,6 +36,18 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "ding-zhu",
+      "target": "ha-ma",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "至正十六年定住与桑哥失里等再劾左丞相哈麻罪恶，诏安置惠州并杖死。（《元史·卷四十四·顺帝纪》《卷二百五·哈麻传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -67,7 +79,8 @@
           "part": "卷205·奸臣传·哈麻",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "ha-ma-zhang-si",
@@ -89,6 +102,12 @@
       "work": "元史",
       "part": "卷205·奸臣传·哈麻",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "定住",
+      "personId": "ding-zhu"
     }
   ]
 }

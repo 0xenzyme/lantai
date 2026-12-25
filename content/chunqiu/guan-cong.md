@@ -11,6 +11,8 @@ categories:
 primary: qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - jiangling
 title: 楚卜尹，参与灵王之乱
 sources:
   - work: 春秋左傳正義

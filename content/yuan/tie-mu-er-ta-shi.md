@@ -34,6 +34,7 @@ experiences:
       - work: 元史
         part: 卷140·铁木儿塔识传
         kind: classic
+    personalActivity: true
   - id: tie-mu-er-ta-shi-zuoxiang
     label: 拜左丞相
     year: 1347
@@ -43,6 +44,7 @@ experiences:
       - work: 元史
         part: 卷140·铁木儿塔识传
         kind: classic
+    personalActivity: true
 ---
 
 铁木儿塔识字九龄，国王脱脱之子，资禀宏伟。幼补国子学诸生，读书颖悟绝人，事明宗于潜邸。文宗初由同知都护府事累迁礼部尚书，升参议中书省事，擢陕西行台侍御史，留奎章阁侍书学士，除大都留守，寻同知枢密院事；后至元六年拜中书右丞，至正改元升平章政事。

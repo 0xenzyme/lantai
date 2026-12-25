@@ -14,6 +14,10 @@ birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「元年十月，薨於位，年六十四」raw/北朝/周書/卷15.md:38
 death: 557
 deathAccuracy: exact
+activePlaces:
+  - shayuan
+  - luoyang
+  - changan
 title: 西魏柱国，战功称最
 tags:
   - 南北朝
@@ -40,6 +44,7 @@ experiences:
       - work: 周书
         part: 卷015·李弼传
         kind: classic
+    personalActivity: true
   - id: li-bi-heqiao
     label: 河桥被创得脱
     year: 538
@@ -50,6 +55,7 @@ experiences:
       - work: 周书
         part: 卷015·李弼传
         kind: classic
+    personalActivity: true
   - id: li-bi-xiaomin-si
     label: 孝闵元年薨
     year: 557

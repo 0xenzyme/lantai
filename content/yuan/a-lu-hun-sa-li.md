@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 1307
 deathAccuracy: exact
 deathNote: 大德十一年薨，年六十三。
+activePlaces:
+  - beijing
 title: 畏兀宰辅，历事两朝
 tags:
   - 元
@@ -31,6 +33,7 @@ experiences:
       - work: 元史
         part: 卷130·列传第十八
         kind: classic
+    personalActivity: true
   - id: pingzhang-zhengli
     label: 平章争止征理
     year: 1287
@@ -41,6 +44,7 @@ experiences:
       - work: 元史
         part: 卷130·列传第十八
         kind: classic
+    personalActivity: true
   - id: dacde-shisi
     label: 守司徒薨
     year: 1307

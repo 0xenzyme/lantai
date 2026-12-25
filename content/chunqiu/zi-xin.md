@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -568
 deathAccuracy: exact
 deathNote: 《春秋》鲁襄公五年（前568）记楚杀其大夫公子壬夫，《左传》指为令尹子辛。
+activePlaces:
+  - jiangling
 title: 楚令尹公子壬夫，因陈叛被追责
 sources:
   - work: 春秋左傳正義
@@ -35,6 +37,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十有六年
         kind: classic
+    personalActivity: true
   - id: joins-zheng-military-action-at-pengcheng
     label: 与郑皇辰攻宋，进至彭城
     year: -573
@@ -44,6 +47,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十有八年
         kind: classic
+    personalActivity: true
   - id: is-killed-after-chen-renounces-chu
     label: 任令尹时因陈叛楚被杀
     year: -568

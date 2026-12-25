@@ -63,6 +63,7 @@ experiences:
       - work: 後漢書
         part: 西羌傳
         kind: classic
+    personalActivity: true
   - id: qin-zhong-killed-by-rong
     label: 遇害于西戎
     year: -822

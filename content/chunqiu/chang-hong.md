@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -492
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷57哀公三年传记六月癸卯周人杀苌弘；该年为前492年。
+activePlaces:
+  - luoyang
 title: 周大夫，事刘文公
 sources:
   - work: 春秋左傳正義

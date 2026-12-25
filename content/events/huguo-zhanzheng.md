@@ -24,6 +24,7 @@ people:
 result: 洪宪帝制撤销，袁世凯死，帝制再遭失败
 causes:
   - hongxian-dizhi
+  - ershiyi-tiao
 aliases:
   - 护国运动
   - 洪宪帝制

@@ -17,6 +17,12 @@ people:
   - meng-ge
   - hu-bi-lie
 result: 汗位转入拖雷系
+causes:
+  - wokuotai-jiwei
+consequences:
+  - dali-zhanzheng
+  - xuliewu-xi-zheng
+  - diaoyucheng-zhizhan
 aliases:
   - 宪宗即位
 sources:

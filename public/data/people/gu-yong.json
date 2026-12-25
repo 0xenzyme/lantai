@@ -81,6 +81,72 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "gu-shao",
+      "target": "gu-yong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "顾邵为吴丞相顾雍长子，起家为豫章太守，早卒（《三国志》卷52·顾雍附顾邵传）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "gu-tan",
+      "target": "gu-yong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "顾谭为顾雍之孙，雍卒数月后拜太常代平尚书事（《三国志》卷52·顾雍附顾谭传）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "gu-yong",
+      "target": "zhang-wen-huishu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "孙权问张温当今与谁为比，太常顾雍称「温当今无辈」（《三国志》卷57·张温传）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "gu-rong",
+      "target": "gu-yong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "顾荣是顾雍之孙（父顾穆为顾雍次子）。（三国志卷五十二·顾雍传；晋书卷六十八·顾荣传）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "gu-yong",
+      "target": "gu-zhong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "顾众系吴郡顾氏同宗，祖父顾悌为顾雍族人。（三国志卷五十二·顾雍传注引吴录；晋书卷七十六·顾众传）"
+      ],
+      "topicIds": []
+    },
+    {
+      "source": "gu-he",
+      "target": "gu-yong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "顾和为顾荣族子，同属吴郡顾氏。（晋书卷八十三·顾和传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [
@@ -91,7 +157,10 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "wujun-gushi",
+    "wujun-zhangshi"
+  ],
   "aliases": [
     "顾雍",
     "顾元叹"
@@ -220,6 +289,17 @@
       "work": "资治通鉴",
       "part": "卷七十四·魏纪六",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "wujun-gushi",
+      "kind": "member"
+    },
+    {
+      "collectionId": "wujun-zhangshi",
+      "kind": "related",
+      "role": "同郡前辈：吴郡顾氏代表，孙权问张温人才时答以「温当今无辈」"
     }
   ],
   "bioLinks": [

@@ -47,6 +47,7 @@ experiences:
       - work: 旧唐书
         part: 哥舒翰传
         kind: classic
+    personalActivity: true
   - id: shibaocheng-zhizhan
     label: 统六万劲旅攻石堡城，血战三日拔石堡
     year: 749
@@ -57,6 +58,7 @@ experiences:
       - work: 旧唐书
         part: 哥舒翰传
         kind: classic
+    personalActivity: true
   - id: jianling-liangzhen
     label: 兼领陇右河西节度使，拜西平郡王
     year: 753
@@ -67,6 +69,7 @@ experiences:
       - work: 旧唐书
         part: 哥舒翰传
         kind: classic
+    personalActivity: true
   - id: anshi-zhiluan
     label: 抱病受命守天险，杨国忠催出关致灵宝大溃
     yearAccuracy: unknown
@@ -76,6 +79,7 @@ experiences:
       - work: 旧唐书
         part: 哥舒翰传
         kind: classic
+    personalActivity: true
 ---
 
 哥舒翰，西突厥突骑施首领哥舒部落的后裔，世居安西。翰为人豪侠倜傥，好博徒任侠，嗜酒仗气，家富于财，早年不拘小节。四十岁时其父去世，哥舒翰留客长安，因无官资遭长安县尉轻慢折辱。翰深以为耻，遂折节感慨发愤，精读《左氏春秋》《汉书》，慨然有横行天下立大功之志。毅然仗剑西入河西投军，隶于河西陇右节度使王忠嗣麾下。忠嗣识拔其奇才，命为大斗军副使。吐蕃大举寇掠苦拔海，王忠嗣遣翰引兵迎击，敌军列阵居高临下，翰持半截折枪横槊单骑突阵，左右驰突刺杀吐蕃骁将数人，吐蕃众大溃。陇西百姓感念其卫疆雄威，遂创作民歌传唱：“北斗七星高，哥舒夜带刀。至今窥牧马，不敢过临洮。”

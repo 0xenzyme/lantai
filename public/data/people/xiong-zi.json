@@ -21,6 +21,9 @@
     "chu"
   ],
   "gender": "male",
+  "activePlaces": [
+    "jiangling"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -107,12 +110,25 @@
   "events": [
     {
       "id": "chu-wen-beijin",
+      "activityDate": {
+        "year": -688,
+        "yearAccuracy": "approx",
+        "yearNote": "伐申过邓仅见《史記·楚世家》「文王二年，伐申過鄧」＝约前688（楚世家文王纪年可以左传校：文王六年伐蔡＝前684 即莘之役，相合）；灭息见《左傳·莊公十四年》（前680，孤传无经）；「實縣申、息」见《左傳·哀公十七年》追述；荆伐郑见《春秋·莊公十六年》（前678）。设县之年学界只能给出约前688—前680区间，故起讫皆系约年。",
+        "endYear": -678,
+        "endYearAccuracy": "approx",
+        "endYearNote": "《春秋·莊公十六年》「秋，荊伐鄭」、《傳》「楚伐鄭及櫟」＝前678；《楚世家》文王十二年（前678）「伐鄧，滅之」。取楚北进至汝水一线之年为事件终点。"
+      },
       "roles": [
         "commander"
       ]
     },
     {
       "id": "shen-zhizhan",
+      "activityDate": {
+        "year": -684,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·莊公十年》「秋，九月，荊敗蔡師於莘……以蔡侯獻舞歸」；《左傳》明言统帅为楚文王；莊公十年＝前684（与《楚世家》文王六年伐蔡相合）。"
+      },
       "roles": [
         "commander"
       ]
@@ -135,7 +151,8 @@
           "part": "楚世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "shen-zhizhan",
@@ -154,7 +171,8 @@
           "part": "卷07（莊公十年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "wenwang-fa-huang",

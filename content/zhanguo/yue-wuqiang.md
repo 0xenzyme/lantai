@@ -11,6 +11,8 @@ categories:
 primary: vassal
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - shaoxing
 title: 越王无彊，释齐伐楚后为楚威王所杀
 sources:
   - work: 史記

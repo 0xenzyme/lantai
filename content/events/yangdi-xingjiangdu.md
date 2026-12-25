@@ -18,6 +18,10 @@ polity:
 people:
   - yang-guang
 result: 上御龙舟幸江都，文武官五品以上给楼船，舳舻相接二百余里。
+causes:
+  - yanmen-zhiwei
+consequences:
+  - jiangdu-zhibian
 aliases:
   - 三下江都
   - 炀帝赴江都

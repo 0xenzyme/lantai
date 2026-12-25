@@ -21,7 +21,8 @@
   ],
   "gender": "male",
   "activePlaces": [
-    "taiyuan"
+    "taiyuan",
+    "gaoping"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -109,12 +110,22 @@
   "events": [
     {
       "id": "beihan-jianli",
+      "activityDate": {
+        "year": 951,
+        "yearAccuracy": "exact",
+        "yearNote": "通鉴系广顺元年正月刘崇即皇帝位于太原，与郭威称帝同月。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "gaoping-zhizhan",
+      "activityDate": {
+        "year": 954,
+        "yearAccuracy": "exact",
+        "yearNote": "通鉴系显德元年三月，周世宗亲征，战于高平；公历954。"
+      },
       "roles": [
         "commander"
       ]
@@ -139,6 +150,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -165,7 +177,8 @@
           "part": "卷70·东汉世家·刘旻",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "gaoping-zhizhan",
@@ -185,6 +198,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

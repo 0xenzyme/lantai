@@ -40,6 +40,18 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "wang-debang",
+      "target": "zuo-zongtang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "咸丰十年王德榜转归左宗棠节度，同治间援浙闽、平河州均在左军。（《清史稿·卷四百五十九·王德榜传》）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [],
@@ -49,6 +61,12 @@
       "work": "清史稿",
       "part": "卷459·王德榜传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "左宗棠",
+      "personId": "zuo-zongtang"
     }
   ]
 }

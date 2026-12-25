@@ -16,6 +16,10 @@
     "bei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "nanjing",
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -86,7 +90,8 @@
           "kind": "classic"
         }
       ],
-      "note": "梁国城南登坛，号孝基元年。"
+      "note": "梁国城南登坛，号孝基元年。",
+      "personalActivity": true
     },
     {
       "id": "yuan-hao-luoyang",
@@ -100,7 +105,8 @@
           "kind": "classic"
         }
       ],
-      "note": "改号建武，旋败走轘辕。"
+      "note": "改号建武，旋败走轘辕。",
+      "personalActivity": true
     },
     {
       "id": "yuan-hao-zhan",
@@ -141,6 +147,11 @@
         "text": "徐州",
         "kind": "place",
         "id": "xuzhou"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
       },
       {
         "text": "荥阳",

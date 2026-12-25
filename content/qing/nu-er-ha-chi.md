@@ -44,6 +44,7 @@ experiences:
       - work: 清史稿
         part: 卷1·太祖本纪
         kind: classic
+    personalActivity: true
   - id: houjin-jianguo
     label: 即位建元天命
     yearAccuracy: unknown
@@ -53,6 +54,7 @@ experiences:
       - work: 清史稿
         part: 卷1·太祖本纪
         kind: classic
+    personalActivity: true
   - id: mingqing-zhanzheng
     label: 以七大恨告天伐明
     yearAccuracy: unknown
@@ -62,6 +64,7 @@ experiences:
       - work: 清史稿
         part: 卷1·太祖本纪
         kind: classic
+    personalActivity: true
   - id: saerhu-zhizhan
     label: 破明四路进师于萨尔浒
     yearAccuracy: unknown
@@ -71,6 +74,7 @@ experiences:
       - work: 清史稿
         part: 卷1·太祖本纪
         kind: classic
+    personalActivity: true
   - id: nu-er-ha-chi-ru-shenyang
     label: 入沈阳下辽阳
     year: 1621

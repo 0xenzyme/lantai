@@ -30,6 +30,7 @@ experiences:
       - work: 元史
         part: 卷117·帖木儿不花传
         kind: classic
+    personalActivity: true
   - id: tie-mu-er-bu-hua-jianguo
     label: 诏监国城破死之
     year: 1368

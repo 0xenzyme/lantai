@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -279
 deathAccuracy: exact
 deathNote: 《史記三家註·六國年表》前279年齐栏直记「殺燕騎劫」；《田單列傳》记即墨燕军败后骑劫被杀。
+activePlaces:
+  - beijing
 title: 燕将，即墨败军者
 tags:
   - 燕国

@@ -32,6 +32,7 @@ experiences:
       - work: 元史
         part: 儒学一
         kind: classic
+    personalActivity: true
   - id: ding-yu-jiao-shou
     label: 定宇教授数十年
     year: 1320
@@ -42,6 +43,7 @@ experiences:
       - work: 元史
         part: 儒学一
         kind: classic
+    personalActivity: true
   - id: yuan-tong-zu
     label: 元统二年卒
     year: 1334

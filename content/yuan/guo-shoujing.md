@@ -128,6 +128,7 @@ experiences:
       - work: 元史
         part: 列传第五十一·郭守敬
         kind: classic
+    personalActivity: true
 ---
 
 字若思，顺德邢台人。生有异操，不为嬉戏之事；大父郭荣通五经、精于算数与水利，遣守敬从刘秉忠学于紫金山，打下历算与水利之学根基。

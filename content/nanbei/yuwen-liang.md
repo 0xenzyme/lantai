@@ -31,6 +31,7 @@ experiences:
       - work: 周书
         part: 卷031·韦孝宽传
         kind: classic
+    personalActivity: true
   - id: yuwen-liang-fan
     label: 豫州袭营见杀
     year: 580

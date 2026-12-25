@@ -808,6 +808,26 @@
     {
       "id": "gan-ning",
       "lane": "sunwu"
+    },
+    {
+      "id": "gu-shao",
+      "lane": "sunwu"
+    },
+    {
+      "id": "gu-tan",
+      "lane": "sunwu"
+    },
+    {
+      "id": "yu-fan",
+      "lane": "sunwu"
+    },
+    {
+      "id": "zhou-fang-ziyu",
+      "lane": "sunwu"
+    },
+    {
+      "id": "zhang-wen-huishu",
+      "lane": "sunwu"
     }
   ],
   "relationTypes": [
@@ -5152,6 +5172,123 @@
       "target": "gan-ning",
       "type": "peer",
       "note": "甘宁议取黄祖，张昭当席非难，宁反诘其居守而忧乱（《三国志》卷55·甘宁传：「國家以蕭何之任付君，君居守而憂亂，奚以希慕古人乎」）"
+    },
+    {
+      "source": "gu-yong",
+      "target": "gu-shao",
+      "type": "kin",
+      "note": "顾邵为吴丞相顾雍长子，起家为豫章太守，早卒（《三国志》卷52·顾雍附顾邵传）"
+    },
+    {
+      "source": "gu-shao",
+      "target": "gu-tan",
+      "type": "kin",
+      "note": "顾谭为豫章太守顾邵长子（《三国志》卷52·顾雍附顾谭传）"
+    },
+    {
+      "source": "gu-yong",
+      "target": "gu-tan",
+      "type": "kin",
+      "note": "顾谭为顾雍之孙，雍卒数月后拜太常代平尚书事（《三国志》卷52·顾雍附顾谭传）"
+    },
+    {
+      "source": "lu-xun",
+      "target": "gu-tan",
+      "type": "kin",
+      "note": "顾谭为陆逊外甥，二宫之争中舅甥先后上疏力陈嫡庶之分（《资治通鉴》卷74：「太常顾谭，逊之甥也」）"
+    },
+    {
+      "source": "sun-quan",
+      "target": "gu-shao",
+      "type": "ruler-subject",
+      "note": "孙权妻顾邵以兄孙策之女，年二十七起家拜豫章太守（《三国志》卷52·顾雍附顾邵传）"
+    },
+    {
+      "source": "sun-quan",
+      "target": "gu-tan",
+      "type": "ruler-subject",
+      "note": "顾谭代祖父顾雍平尚书事，后因疏争嫡庶及芍陂论功案为孙权徙交州（《三国志》卷52·顾雍附顾谭传）"
+    },
+    {
+      "source": "zhuge-ke",
+      "target": "gu-tan",
+      "type": "peer",
+      "note": "顾谭弱冠与诸葛恪等俱为太子孙登四友，赤乌中代恪为左节度（《三国志》卷52·顾雍附顾谭传）"
+    },
+    {
+      "source": "sun-ce",
+      "target": "yu-fan",
+      "type": "ruler-subject",
+      "note": "孙策征会稽后复命虞翻为功曹，待以交友之礼（《三国志》卷57·虞翻传）"
+    },
+    {
+      "source": "sun-quan",
+      "target": "yu-fan",
+      "type": "ruler-subject",
+      "note": "孙权以虞翻为骑都尉，因翻数犯颜直谏先后徙丹杨泾县及交州（《三国志》卷57·虞翻传）"
+    },
+    {
+      "source": "lv-meng",
+      "target": "yu-fan",
+      "type": "peer",
+      "note": "吕蒙西取南郡时托以医术请虞翻自随，翻劝蒙急入城持管籥以破伏计（《三国志》卷57·虞翻传）"
+    },
+    {
+      "source": "zhang-zhao",
+      "target": "yu-fan",
+      "type": "peer",
+      "note": "孙权与张昭论神仙，虞翻指昭直言世无仙人，由是触权积怒徙交州（《三国志》卷57·虞翻传）"
+    },
+    {
+      "source": "yu-jin",
+      "target": "yu-fan",
+      "type": "rival",
+      "note": "虞翻面斥魏降将于禁为降虏，欲抗鞭击之并请斩以令三军（《三国志》卷57·虞翻传）"
+    },
+    {
+      "source": "sun-quan",
+      "target": "zhou-fang-ziyu",
+      "type": "ruler-subject",
+      "note": "孙权密授周鲂断发诱曹休之计，石亭大捷后加鲂裨将军、赐爵关内侯（《三国志》卷60·周鲂传）"
+    },
+    {
+      "source": "lu-xun",
+      "target": "zhou-fang-ziyu",
+      "type": "peer",
+      "since": 228,
+      "note": "黄武七年周鲂七笺断发诱敌，陆逊督诸军破曹休于石亭（《三国志》卷60·周鲂传）"
+    },
+    {
+      "source": "cao-xiu",
+      "target": "zhou-fang-ziyu",
+      "type": "rival",
+      "since": 228,
+      "note": "周鲂作七笺断发诈降，诱魏大司马曹休深入石亭致败（《三国志》卷60·周鲂传）"
+    },
+    {
+      "source": "sun-quan",
+      "target": "zhang-wen-huishu",
+      "type": "ruler-subject",
+      "note": "孙权拜张温太子太傅、遣使蜀汉，后因暨艳案嫌其声名过盛斥还本郡（《三国志》卷57·张温传）"
+    },
+    {
+      "source": "gu-yong",
+      "target": "zhang-wen-huishu",
+      "type": "peer",
+      "note": "孙权问张温当今与谁为比，太常顾雍称「温当今无辈」（《三国志》卷57·张温传）"
+    },
+    {
+      "source": "zhang-zhao",
+      "target": "zhang-wen-huishu",
+      "type": "peer",
+      "note": "张温延见罢出，张昭执其手曰「老夫托意，君宜明之」（《三国志》卷57·张温传）"
+    },
+    {
+      "source": "zhuge-liang",
+      "target": "zhang-wen-huishu",
+      "type": "peer",
+      "since": 224,
+      "note": "黄武三年张温使蜀，诸葛亮深重其才；及温废黜，亮叹虞俊有先见（《三国志》卷57·张温传）"
     }
   ],
   "events": [

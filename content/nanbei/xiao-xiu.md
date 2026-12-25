@@ -35,6 +35,7 @@ experiences:
         part: 安成康王秀传
         kind: classic
     note: 建康平后镇南徐，惠爱大行。
+    personalActivity: true
   - id: xiao-xiu-jingzhou
     label: 荆州立学
     year: 508
@@ -45,6 +46,7 @@ experiences:
         part: 安成康王秀传
         kind: classic
     note: 镇荆州，立学校招隐逸。
+    personalActivity: true
   - id: xiao-xiu-si
     label: 卒于石梵
     year: 518

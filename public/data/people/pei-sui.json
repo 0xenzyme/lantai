@@ -44,6 +44,18 @@
       "topicIds": [
         "nanbei"
       ]
+    },
+    {
+      "source": "pei-shuye",
+      "target": "pei-sui",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "同出河东裴氏；寿阳刺史裴叔业降魏时，裴邃随众北徙，后自拔还梁。（《梁书·裴邃传》）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
     }
   ],
   "events": [],
@@ -71,7 +83,15 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "裴叔业",
+            "personId": "pei-shuye"
+          }
+        ]
+      }
     },
     {
       "id": "pei-sui-beifa-shouyang",
@@ -101,6 +121,12 @@
     {
       "collectionId": "hedong-peishi",
       "kind": "member"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "裴叔业",
+      "personId": "pei-shuye"
     }
   ]
 }

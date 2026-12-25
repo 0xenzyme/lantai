@@ -21,6 +21,11 @@
     "bei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "yecheng",
+    "taiyuan",
+    "qingzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -88,7 +93,8 @@
           "part": "卷008·后主幼主纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "gao-wei-mie",
@@ -139,8 +145,7 @@
       {
         "text": "青州",
         "kind": "place",
-        "id": "qingzhou",
-        "occurrence": 1
+        "id": "qingzhou"
       }
     ]
   }

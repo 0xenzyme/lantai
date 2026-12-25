@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -685
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷07鲁庄公九年经记九月“齐人取子纠，杀之”，传记在生窦被杀；鲁庄公九年对应前685。
+activePlaces:
+  - linzi
 title: 与小白争立的齐公子
 sources:
   - work: 春秋左傳正義
@@ -42,6 +44,7 @@ experiences:
       - work: 史記
         part: 齊太公世家
         kind: classic
+    personalActivity: true
   - id: jiu-si-shengdou
     label: 于生窦被杀
     year: -685

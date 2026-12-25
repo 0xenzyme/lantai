@@ -15,6 +15,7 @@ death: 606
 deathAccuracy: exact
 activePlaces:
   - changan
+  - luoyang
 title: 炀帝长子，大业元年立为皇太子，追尊孝成皇帝
 tags:
   - 隋
@@ -53,6 +54,7 @@ experiences:
       - work: 隋书
         part: 高祖纪
         kind: classic
+    personalActivity: true
   - id: xi-jin-wang
     label: 仁寿初徙晋王，拜内史令兼左卫大将军
     year: 601
@@ -63,6 +65,7 @@ experiences:
       - work: 隋书
         part: 炀帝诸子传·元德太子
         kind: classic
+    personalActivity: true
   - id: liu-shou-jing-shi
     label: 炀帝即位，留守京师
     year: 604
@@ -75,6 +78,7 @@ experiences:
       - work: 隋书
         part: 炀帝纪
         kind: classic
+    personalActivity: true
   - id: li-huang-taizi
     label: 大业元年立为皇太子
     year: 605
@@ -84,6 +88,7 @@ experiences:
       - work: 隋书
         part: 炀帝诸子传·元德太子
         kind: classic
+    personalActivity: true
   - id: hong-yu-xing-gong
     label: 大业二年薨于行宫
     year: 606

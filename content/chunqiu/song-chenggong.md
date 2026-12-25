@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -620
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷18文公七年經記夏四月「宋公王臣卒」；該年為前620年。《史記·宋微子世家》作成公十七年卒，《十二諸侯年表》前636年為成公元年，兩者相合。
+activePlaces:
+  - shangqiu
 title: 宋公，转楚亲晋
 sources:
   - work: 史記
@@ -37,6 +39,7 @@ experiences:
       - work: 史記
         part: 宋微子世家
         kind: classic
+    personalActivity: true
   - id: chenggong-qiujin
     label: 向晋告急
     year: -633
@@ -46,6 +49,7 @@ experiences:
       - work: 史記
         part: 宋微子世家
         kind: classic
+    personalActivity: true
 ---
 
 宋成公名王臣，是宋襄公之子。襄公在泓受伤后病重去世，王臣继位。《十二诸侯年表》以成公元年系于前636年。《史记》以襄公十四年记襄公卒、王臣立，以成公十七年记成公卒；《春秋》文公七年记宋公王臣卒。两书分别以父子纪年和鲁君纪年记下他的继位与卒年，构成现存传记可核的时间两端。

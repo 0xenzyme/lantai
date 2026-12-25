@@ -28,6 +28,8 @@ people:
   - liu-shou-guang
   - liu-ren-gong
 result: 晋三镇兵出飞狐，两年攻陷幽州，擒刘仁恭、刘守光父子，燕亡；次年正月斩守光于太原。
+consequences:
+  - youzhou-baowei
 aliases:
   - 后唐灭桀燕
   - 晋攻幽州之战

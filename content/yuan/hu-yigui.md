@@ -29,6 +29,7 @@ experiences:
       - work: 元史
         part: 儒学一·胡一桂
         kind: classic
+    personalActivity: true
   - id: hu-yigui-jiang-xue
     label: 退而讲学
     yearAccuracy: unknown

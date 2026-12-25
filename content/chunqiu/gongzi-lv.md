@@ -12,6 +12,8 @@ categories:
 primary: royal-kin
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - xinzheng
 title: 郑子封，谏庄公处段
 sources:
   - work: 春秋左傳正義

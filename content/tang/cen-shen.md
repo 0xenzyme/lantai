@@ -14,6 +14,8 @@ birthAccuracy: unknown
 birthNote: 《新唐书》岑氏世系表列其官职，未记生年、享年。
 deathAccuracy: unknown
 deathNote: 岑氏世系表未记卒年；《唐诗纪事》所录访僧诗也未系年。
+activePlaces:
+  - luoyang
 title: 写偃师访僧诗的嘉州都督
 tags:
   - 唐诗

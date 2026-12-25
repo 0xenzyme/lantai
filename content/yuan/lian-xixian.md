@@ -13,6 +13,11 @@ birth: 1231
 birthAccuracy: exact
 death: 1280
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - jiangling
+  - shangdu-yuan
+  - beijing
 title: 廉孟子，关陇柱石
 tags:
   - 元
@@ -30,6 +35,7 @@ experiences:
       - work: 元史
         part: 廉希宪传
         kind: classic
+    personalActivity: true
   - id: lian-xixian-zhongtong
     label: 中统定关陇
     year: 1260
@@ -39,6 +45,7 @@ experiences:
       - work: 元史
         part: 廉希宪传
         kind: classic
+    personalActivity: true
   - id: lian-xixian-jingnan
     label: 出镇荆南
     year: 1275
@@ -48,6 +55,7 @@ experiences:
       - work: 元史
         part: 廉希宪传
         kind: classic
+    personalActivity: true
   - id: lian-xixian-saishi
     label: 卒于上都
     year: 1280

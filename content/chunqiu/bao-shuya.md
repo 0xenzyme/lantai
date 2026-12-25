@@ -10,6 +10,8 @@ categories:
   - official
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - linzi
 title: 齐桓公从亡之臣，力荐管仲
 tags:
   - 齐国

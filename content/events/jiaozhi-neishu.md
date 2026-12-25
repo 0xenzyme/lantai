@@ -14,6 +14,8 @@ endYearAccuracy: exact
 polity:
   - ming
 result: 置交趾布政司，宣德二年放弃
+causes:
+  - jingnan-zhiyi
 aliases:
   - 平定安南
   - 弃交趾

@@ -11,6 +11,9 @@ categories:
 birthAccuracy: unknown
 death: -720
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - luoyang
 title: 东周第一位天子
 tags:
   - 平王东迁
@@ -72,6 +75,7 @@ experiences:
       - work: 今本竹書紀年
         part: 晉紀·平王
         kind: classic
+    personalActivity: true
   - id: feng-qin-xianggong
     label: 封秦襄公为诸侯
     yearAccuracy: unknown

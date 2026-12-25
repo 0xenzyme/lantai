@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -664
 deathAccuracy: exact
 deathNote: 《史记·秦本纪》载宣公在位十二年卒，《十二诸侯年表》以元年前675年、十二年前664年相系。
+activePlaces:
+  - fengxiang
 title: 秦德公长子，作密畤、胜晋师
 sources:
   - work: 史記
@@ -37,6 +39,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: establishes-mi-altar
     label: 作密畤
     year: -672
@@ -53,6 +56,7 @@ experiences:
       - work: 史記
         part: 封禪書
         kind: classic
+    personalActivity: true
   - id: wins-at-heyang
     label: 与晋战于河阳
     year: -672
@@ -62,6 +66,7 @@ experiences:
       - work: 史記
         part: 秦本紀
         kind: classic
+    personalActivity: true
   - id: dies-and-chenggong-succeeds
     label: 宣公卒，弟成公继位
     year: -664

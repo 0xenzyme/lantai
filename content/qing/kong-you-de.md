@@ -16,6 +16,8 @@ deathAccuracy: exact
 deathNote: 清史稿·卷234·孔有德传：顺治九年七月，李定国昼夜环攻桂林，有德躬守陴，矢中额仍指挥击敌，城陷，令其孥以火殉，遂自经，妻白氏、李氏皆死于火（死之，谥武壮）。卷5·世祖本纪：九年秋七月癸酉，故明将孙可望陷桂林，定南王孔有德死之。明降将，天聪七年率众来归。
 activePlaces:
   - guilin
+  - dengzhou
+  - shenyang
 title: 清初三藩之一
 aliases:
   - 恭顺王
@@ -46,6 +48,7 @@ experiences:
       - work: 清史稿
         part: 卷234·列传二十一·孔有德
         kind: classic
+    personalActivity: true
   - id: kongyoude-ruguan-xiazuo
     label: 从多尔衮入关、从多铎下江南
     year: 1644
@@ -55,6 +58,7 @@ experiences:
       - work: 清史稿
         part: 卷234·列传二十一·孔有德
         kind: classic
+    personalActivity: true
   - id: kongyoude-pingnan-dajiangjun
     label: 授平南大将军南征湖广
     year: 1646
@@ -64,6 +68,7 @@ experiences:
       - work: 清史稿
         part: 卷234·列传二十一·孔有德
         kind: classic
+    personalActivity: true
   - id: kongyoude-feng-dingnanwang
     label: 改封定南王、征广西拔桂林
     year: 1649

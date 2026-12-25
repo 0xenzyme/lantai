@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -574
 deathAccuracy: exact
 deathNote: 前574年取自《春秋左傳正義》卷28成公十七年经“晉殺其大夫郤錡、郤犨、郤至。”；同卷成公十七年传记长鱼矫以戈杀郤锜、郤犨，与经同年。
+activePlaces:
+  - quwo
 title: 晋卿，上军将，驹伯
 sources:
   - work: 春秋左傳正義
@@ -32,6 +34,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷27
         kind: classic
+    personalActivity: true
   - id: xiqi-command-army
     label: 领晋上军
     year: -575
@@ -41,6 +44,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷28
         kind: classic
+    personalActivity: true
   - id: xiqi-killed
     label: 三郤同遭杀害
     year: -574

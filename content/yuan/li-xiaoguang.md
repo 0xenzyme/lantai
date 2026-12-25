@@ -15,6 +15,8 @@ birthAccuracy: approx
 birthNote: 至正七年征召，明年升秘书监丞，卒于官，年五十三。明年为1348，虚岁上推生年1296。依据「至正七年，詔徵隱士，以祕書監著作郎召」（raw/元/元史/卷190.md:162）
 death: 1348
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 乐清隐士，召入秘阁
 sources:
   - work: 元史
@@ -36,6 +38,7 @@ experiences:
       - work: 元史
         part: 卷190·李孝光
         kind: classic
+    personalActivity: true
   - id: li-xiaoguang-xuan-wen
     label: 宣文阁进说
     year: 1347
@@ -45,6 +48,7 @@ experiences:
       - work: 元史
         part: 卷190·李孝光
         kind: classic
+    personalActivity: true
 ---
 
 李孝光，字季和，温州乐清人，早年隐居雁荡山五峰之下。求学者从远方前来，泰不华也执弟子礼。江南行御史台的监察御史曾共同具辞，荐他入馆阁。后来太平在朝中推荐隐士，列名的有完者笃、执礼哈郎、董立、张枢、李孝光。在这个名单里，李孝光既不是被偶然发现的山中隐者，也还不是朝廷的著作郎；他已经教了多年书，有学生，也有人把他的名字带到了中书。

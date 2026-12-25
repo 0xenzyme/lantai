@@ -22,7 +22,8 @@
   ],
   "gender": "male",
   "activePlaces": [
-    "changan"
+    "changan",
+    "taiyuan"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -114,7 +115,8 @@
           "part": "恭帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "zong-liu-jingshi",
@@ -128,7 +130,17 @@
           "part": "恭帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "yining-jihang",
@@ -143,6 +155,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -165,7 +178,8 @@
           "part": "恭帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "beng-nian-shiwu",
@@ -230,6 +244,11 @@
   ],
   "proseLinks": {
     "bio": [
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      },
       {
         "text": "唐朝",
         "kind": "era",

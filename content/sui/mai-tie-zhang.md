@@ -14,6 +14,10 @@ birthNote: 本传不书生年，所载最早事迹为陈太建中结聚为群盗
 death: 612
 deathAccuracy: exact
 deathNote: 大业八年辽东之役为前锋，渡辽桥未成，跳岸与贼战死，赠光禄大夫、宿国公，谥武烈（隋书·麦铁杖传）；炀帝纪下系「右屯卫大将军、左光禄大夫麦铁杖……皆死之」于大业八年，纪传两证。
+activePlaces:
+  - guangzhou
+  - taiyuan
+  - caizhou
 title: 日行五百里的骁将
 tags:
   - 隋
@@ -40,6 +44,7 @@ experiences:
       - work: 隋书
         part: 卷64·列传第二十九 麦铁杖
         kind: classic
+    personalActivity: true
   - id: chenwang-yangsu-jianjian
     label: 陈亡入隋，为杨素渡江侦察
     year: 589
@@ -51,6 +56,7 @@ experiences:
       - work: 隋书
         part: 卷64·列传第二十九 麦铁杖
         kind: classic
+    personalActivity: true
   - id: kaihuang-chuche
     label: 开皇十六年征除车骑将军
     year: 596
@@ -61,6 +67,7 @@ experiences:
       - work: 隋书
         part: 卷64·列传第二十九 麦铁杖
         kind: classic
+    personalActivity: true
   - id: ping-hanwang-liang
     label: 随杨素平汉王谅，进位柱国
     year: 604
@@ -72,6 +79,7 @@ experiences:
       - work: 隋书
         part: 卷64·列传第二十九 麦铁杖
         kind: classic
+    personalActivity: true
   - id: liaodong-qianfeng-zhansi
     label: 大业八年辽东之役为前锋战死
     year: 612

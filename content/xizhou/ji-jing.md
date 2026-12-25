@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -782
 deathAccuracy: approx
 deathNote: 《史记·周本纪》与《今本竹书纪年·周纪》均记宣王四十六年去世；前782年沿用既有王年换算，原典未直接记公元前年。
+activePlaces:
+  - changan
 title: 西周君主，在位四十六年
 tags:
   - 宣王中兴
@@ -51,6 +53,7 @@ experiences:
       - work: 今本竹書紀年
         part: 周紀·宣王
         kind: classic
+    personalActivity: true
   - id: xuanwang-fa-lu
     label: 伐鲁，立孝公
     yearAccuracy: unknown

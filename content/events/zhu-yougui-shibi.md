@@ -17,6 +17,8 @@ people:
   - zhu-wen
   - zhu-yougui
 result: 朱友珪与韩勍牙兵中夜斩关入寝殿弑朱温，矫诏即位；次年朱友贞倚杨师厚、袁象先诛友珪自立（梁末帝），后梁内乱自此始。
+consequences:
+  - weibo-zhibian
 aliases:
   - 郢王之乱
   - 朱温之死

@@ -35,6 +35,8 @@ causes:
 consequences:
   - liu-yuan-jian-han
   - yongjia-zhiluan
+  - zhaowang-lun-fei-jiahou
+  - huidi-beng-huaidi-jiwei
 tags:
   - civil-war
   - court-politics

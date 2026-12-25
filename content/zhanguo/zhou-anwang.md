@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -376
 deathAccuracy: exact
 deathNote: 《資治通鑑》卷001安王二十六年（前376）直記王崩、子烈王喜立；《史記·周本紀》亦記安王立二十六年崩。
+activePlaces:
+  - luoyang
 title: 周安王，田和受命与残晋分地
 tags:
   - 周室
@@ -38,6 +40,7 @@ experiences:
       - work: 史記
         part: 周本紀
         kind: classic
+    personalActivity: true
   - id: zhou-an-zhuoze
     label: 浊泽之会，王许田和之请
     year: -389
@@ -47,6 +50,7 @@ experiences:
       - work: 資治通鑑
         part: 卷001
         kind: classic
+    personalActivity: true
   - id: zhou-an-tianhe
     label: 田和列为诸侯
     year: -386
@@ -56,6 +60,7 @@ experiences:
       - work: 資治通鑑
         part: 卷001
         kind: classic
+    personalActivity: true
   - id: zhou-an-jin
     label: 三晋废晋靖公
     year: -376

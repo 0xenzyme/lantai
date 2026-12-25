@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -523
 deathAccuracy: exact
 deathNote: 《春秋左傳正義·昭公十有九年》传直书「是歲也，鄭駟偃卒」。《十二诸侯年表》鲁昭公十九年为前523年。
+activePlaces:
+  - xinzheng
 title: 郑大夫子游，卒后驷氏议立宗主
 aliases:
   - 子游
@@ -36,6 +38,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公十有六年
         kind: classic
+    personalActivity: true
   - id: dies-before-son-matures
     label: 驷偃卒，子丝尚幼
     year: -523

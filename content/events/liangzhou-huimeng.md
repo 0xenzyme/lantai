@@ -18,6 +18,8 @@ people:
   - kuo-duan
   - ba-si-ba
 result: 萨迦班智达与阔端议定归附之约，吐蕃纳入蒙古治下，政教格局由此立基
+consequences:
+  - basiba-xinzi
 sources:
   - work: 萨迦世系史
     part: 班智达贡噶坚赞纪

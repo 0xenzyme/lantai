@@ -24,6 +24,8 @@ people:
 result: 回部亦平
 causes:
   - zhungeer-zhanzheng
+consequences:
+  - zhanggeer-zhiluan
 sources:
   - work: 清史稿
     part: 卷七十六

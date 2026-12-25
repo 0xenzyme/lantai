@@ -45,6 +45,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷11（僖公二年傳）
         kind: classic
+    personalActivity: true
   - id: wengong-zheng-wei
     label: 轻赋平罪并劝农任能
     yearAccuracy: unknown

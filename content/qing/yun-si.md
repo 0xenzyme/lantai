@@ -37,6 +37,7 @@ experiences:
       - work: 清史稿
         part: 卷164·皇子世表四·圣祖系
         kind: classic
+    personalActivity: true
   - id: yunsi-feichu-mouli
     label: 废储后谋代立、削爵复爵
     year: 1708
@@ -49,6 +50,7 @@ experiences:
       - work: 清史稿
         part: 卷8·本纪八·圣祖本纪三
         kind: classic
+    personalActivity: true
   - id: yunsi-wen-jujiang
     label: 四十八年追问倡举、寻复贝勒
     year: 1709
@@ -58,6 +60,7 @@ experiences:
       - work: 清史稿
         part: 卷8·本纪八·圣祖本纪三
         kind: classic
+    personalActivity: true
   - id: yunsi-shoumoming
     label: 圣祖大渐同受末命
     year: 1722
@@ -67,6 +70,7 @@ experiences:
       - work: 清史稿
         part: 卷220·圣祖诸子·允禩传
         kind: classic
+    personalActivity: true
   - id: yunsi-lianqinwang-zongli
     label: 世宗即位总理事务、进封廉亲王
     year: 1722
@@ -79,6 +83,7 @@ experiences:
       - work: 清史稿
         part: 卷164·皇子世表四·圣祖系
         kind: classic
+    personalActivity: true
   - id: yunsi-xiaojue-jinjin
     label: 削爵圈禁、死于幽所
     year: 1726

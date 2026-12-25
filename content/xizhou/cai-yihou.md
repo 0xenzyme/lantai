@@ -43,6 +43,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: yihou-ershiba-nian-zu
     label: 在位二十八年而卒
     year: -810

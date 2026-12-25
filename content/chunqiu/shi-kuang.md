@@ -12,6 +12,8 @@ categories:
 primary: music
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - quwo
 title: 晋之乐师，以道事君
 tags:
   - 春秋

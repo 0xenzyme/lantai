@@ -12,6 +12,8 @@ primary: consort
 birthAccuracy: unknown
 death: 1281
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 世祖皇后察必
 tags:
   - 元
@@ -30,6 +32,7 @@ experiences:
       - work: 元史
         part: 后妃二
         kind: classic
+    personalActivity: true
   - id: zhi-yuan-ce-feng
     label: 至元授册尊号
     year: 1273
@@ -40,6 +43,7 @@ experiences:
       - work: 元史
         part: 后妃二
         kind: classic
+    personalActivity: true
   - id: zhi-yuan-shi-ba-beng
     label: 至元十八年崩
     year: 1281

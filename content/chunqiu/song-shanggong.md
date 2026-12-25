@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -710
 deathAccuracy: exact
 deathNote: 《春秋左传正义》卷04《桓公二年经》记正月戊申宋督弑其君与夷；桓公二年折合前710年。
+activePlaces:
+  - shangqiu
 title: 宋国国君
 sources:
   - work: 史记
@@ -31,6 +33,7 @@ experiences:
       - work: 史记
         part: 宋微子世家
         kind: classic
+    personalActivity: true
   - id: song-shanggong-dongmen
     label: 联合卫国伐郑
     yearAccuracy: unknown
@@ -40,6 +43,7 @@ experiences:
       - work: 史记
         part: 宋微子世家
         kind: classic
+    personalActivity: true
   - id: song-shanggong-yusi
     label: 华督弑君
     year: -710

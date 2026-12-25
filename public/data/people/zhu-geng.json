@@ -40,6 +40,18 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "shen-yiguan",
+      "target": "zhu-geng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "万历二十九年沈一贯请增阁臣而朱赓入阁；妖书案起朱赓致信沈一贯请勿株连。（《明史·卷二百一十九·朱赓传》）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [],
@@ -52,6 +64,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "沈一贯",
+      "personId": "shen-yiguan"
+    },
     {
       "text": "沈鲤",
       "personId": "shen-li"

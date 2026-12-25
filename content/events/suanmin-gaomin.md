@@ -17,6 +17,10 @@ people:
   - liu-che
   - zhang-tang
 result: 商贾须自报财产纳税，告发隐匿者可分得没收财物的一半
+causes:
+  - mobei-zhizhan
+consequences:
+  - yantie-huiyi
 sources:
   - work: 汉书
     part: 卷六·武帝纪

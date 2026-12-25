@@ -17,6 +17,7 @@ death: 1363
 deathAccuracy: exact
 activePlaces:
   - kaifeng
+  - yingzhou
 title: 红巾军首领
 tags:
   - 元
@@ -28,20 +29,26 @@ sources:
 experiences:
   - id: liu-futong-yingzhou
     label: 颍州举红巾
-    yearAccuracy: unknown
+    yearAccuracy: exact
     note: 至正十一年五月颍州妖人刘福通为乱，以红巾为号陷颍州，韩山童就擒，林儿与母杨氏逃武安。
     sources:
       - work: 元史
         part: 顺帝本纪
         kind: classic
+    year: 1351
+    yearNote: 《元史》卷42《顺帝纪》系于至正十一年（1351）五月辛亥。
+    personalActivity: true
   - id: liu-futong-xiaomingwang
     label: 迎立小明王
-    yearAccuracy: unknown
+    yearAccuracy: exact
     note: 自碭山迎韩林儿立为皇帝，号小明王，建都亳州，国号宋，改元龙凤，福通终居丞相后称太保。
     sources:
       - work: 元史
         part: 顺帝本纪
         kind: classic
+    year: 1355
+    yearNote: 《元史》卷44《顺帝纪》系于至正十五年（1355）二月己未。
+    personalActivity: true
 ---
 
 刘福通，见顺帝本纪。至正十一年五月，颍州妖人刘福通为乱，以红巾为号，陷颍州。初栾城人韩山童祖父以白莲会烧香惑众，至山童倡言天下大乱、弥勒佛下生，河南及江淮愚民翕然信之。福通与杜遵道、罗文素、盛文郁、王显忠、韩咬儿复鼓妖言，谓山童实宋徽宗八世孙当为中国主，杀白马黑牛誓告天地同起兵，事觉县官捕急，福通遂反；山童就擒，其妻杨氏、子韩林儿逃之武安。是月福通据硃皋，连破罗山、真阳、确山，犯舞阳、叶县；九月陷汝宁府及息州、光州，众至十万，与徐寿辉等并起，南北骚然。

@@ -33,6 +33,9 @@ partOf:
         kind: classic
 causes:
   - beiwei-tongyi-beifang
+  - xia-jianguo
+consequences:
+  - wei-qin-helianchang
 aliases:
   - 攻克统万
   - 统万城之战

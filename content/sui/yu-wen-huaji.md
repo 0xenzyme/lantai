@@ -48,6 +48,7 @@ experiences:
       - work: 隋书
         part: 卷五·恭帝纪
         kind: classic
+    personalActivity: true
   - id: limi-tongshan-juezhan
     label: 与李密决战童山
     year: 618
@@ -61,6 +62,7 @@ experiences:
       - work: 资治通鉴
         part: 卷一百八十五至一百八十七
         kind: classic
+    personalActivity: true
   - id: weixian-jianhao-xu
     label: 魏县僭号建许
     year: 618

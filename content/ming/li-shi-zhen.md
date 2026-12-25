@@ -16,6 +16,8 @@ birthNote: 《明史》卷299方伎传本传不载生年；1518 为通行考订�
 death: 1593
 deathAccuracy: approx
 deathNote: 本传不系卒年，仅记「書成，將上之朝，時珍遽卒。未幾，神宗詔修國史，購四方書籍」；詔修國史繫於萬曆二十二年三月（《明史》卷20神宗本紀「三月癸卯，詔修國史」），則卒年當在其前後；通行考訂作萬曆二十一年（1593），標 approx。
+activePlaces:
+  - jiangxia
 title: 《本草纲目》
 tags:
   - 明

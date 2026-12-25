@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 470
 deathAccuracy: exact
 deathNote: 「四年冬見誅……及將誅也，云謀反叛，時論冤之」（魏书·慕容白曜传），系皇兴四年。
+activePlaces:
+  - qingzhou
 title: 北魏名将，三年尽取青齐，以冤见诛
 tags:
   - 南北朝
@@ -35,6 +37,7 @@ experiences:
       - work: 魏书
         part: 慕容白曜传
         kind: classic
+    personalActivity: true
   - id: murong-baiyao-qingqi
     label: 略定青齐
     year: 469
@@ -45,6 +48,7 @@ experiences:
       - work: 魏书
         part: 慕容白曜传
         kind: classic
+    personalActivity: true
   - id: murong-baiyao-dongyang
     label: 克东阳擒文秀
     year: 470
@@ -55,6 +59,7 @@ experiences:
       - work: 魏书
         part: 慕容白曜传
         kind: classic
+    personalActivity: true
 ---
 
 慕容白曜，慕容元真之玄孙，父琚以廉清称，卒赠安南将军。白曜少为中书吏，以敦直给事东宫；高宗即位，北部执法不阿，迁尚书右仆射、南乡公，与乙浑同秉朝政；乙浑诛后仍预机务。刘宋薛安都、毕众敬内附，尉元东下彭城，而东平申纂据无盐、并州房崇吉守升城，阻王使。

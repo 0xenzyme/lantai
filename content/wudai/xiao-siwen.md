@@ -55,6 +55,7 @@ experiences:
       - work: 辽史
         part: 卷78·萧思温传
         kind: classic
+    personalActivity: true
   - id: yingli-jingzong
     label: 赴行在拥立景宗
     year: 969

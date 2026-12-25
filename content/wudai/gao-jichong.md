@@ -47,6 +47,7 @@ experiences:
       - work: 宋史
         part: 卷483·荆南世家·高继冲
         kind: classic
+    personalActivity: true
   - id: takes-over-jingnan
     label: 高保勖病重后暂掌军府
     year: 962
@@ -57,6 +58,7 @@ experiences:
       - work: 宋史
         part: 卷483·荆南世家·高继冲
         kind: classic
+    personalActivity: true
   - id: surrenders-jingnan
     label: 奉表纳土
     year: 963
@@ -70,6 +72,7 @@ experiences:
       - work: 新五代史
         part: 卷69·南平世家·高继冲·宋军借道
         kind: classic
+    personalActivity: true
   - id: appointed-to-xuzhou
     label: 入朝后赴任武宁军
     year: 963
@@ -83,6 +86,7 @@ experiences:
       - work: 新五代史
         part: 卷69·南平世家·高继冲·入朝
         kind: classic
+    personalActivity: true
 ---
 
 高继冲是高保融的长子。《宋史》称他字赞平，《新五代史》作成和。高氏自高季兴据江陵以来，拥有荆、归、峡三州；高继冲接手时，祖辈在夹于湖南、淮南与巴蜀之间的小国已传四代。他早在后周显德六年（959）以门荫任荆南节度副使。宋建隆三年（962），叔父高保勖病重，命他代理军府。高保勖去世后，宋廷于建隆四年正月授高继冲荆南节度使，并任他为江陵尹。

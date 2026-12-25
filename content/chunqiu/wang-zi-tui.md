@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -673
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷08庄公二十一年传记郑伯、虢叔杀王子颓；庄公二十一年为前673。
+activePlaces:
+  - luoyang
 title: 逐惠王而自立的周王子
 sources:
   - work: 春秋左傳正義

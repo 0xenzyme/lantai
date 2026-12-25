@@ -16,6 +16,8 @@ people:
   - tie-mu-dieer
   - bo-yan-quanchen
 result: 大蒙古国裂为钦察、察合台、窝阔台、伊利四汗国，奉元为宗主者号令不行
+causes:
+  - menggu-hanwei-zhi-zheng
 aliases:
   - 诸汗国分立
   - 蒙古帝国分裂

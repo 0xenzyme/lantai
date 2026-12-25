@@ -16,6 +16,7 @@ deathAccuracy: exact
 activePlaces:
   - nanjing
   - beijing
+  - shangdu-yuan
 title: 两都之战即位，倡文治
 tags:
   - 元
@@ -36,6 +37,7 @@ experiences:
       - work: 元史
         part: 文宗本纪
         kind: classic
+    personalActivity: true
   - id: tu-tiemuer-kuizhangge
     label: 立奎章阁学士院
     year: 1329
@@ -45,6 +47,7 @@ experiences:
       - work: 元史
         part: 文宗本纪
         kind: classic
+    personalActivity: true
   - id: tu-tiemuer-zhishun
     label: 改元至顺受尊号
     year: 1330
@@ -54,6 +57,7 @@ experiences:
       - work: 元史
         part: 文宗本纪
         kind: classic
+    personalActivity: true
 ---
 
 图帖睦尔为文宗圣明元孝皇帝，武宗次子，明宗之弟，母曰文献昭圣皇后唐兀氏。《文宗本纪》记大德三年武宗总兵北边时，帝以八年春正月癸亥生。武宗入继后仁宗立英宗为皇太子，武宗长子明宗出居朔漠。英宗即位后帝先居海南，泰定帝召还于琼州，止潭州，后封怀王并出居建康。

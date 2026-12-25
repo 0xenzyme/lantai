@@ -11,6 +11,8 @@ categories:
 primary: monarch
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - yinxu
 title: 盘庚之弟，继兄为商王
 sources:
   - work: 史記

@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -581
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷26魯成公十年經直記「丙午，晉侯獳卒」，魯成公十年為前581；《今本竹書紀年·晉紀》周簡王五年同記晉景公卒。《史記·晉世家》稱成公之子景公「據」，經作「獳」，名異而爵諡同。
+activePlaces:
+  - quwo
 title: 晋楚争衡中执政、复立赵武的晋君
 tags:
   - 邲之战
@@ -50,6 +52,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷24（宣公十五年傳）
         kind: classic
+    personalActivity: true
   - id: jinggong-ju-xike
     label: 拒郤克以私怨伐齐
     yearAccuracy: unknown

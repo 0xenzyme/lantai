@@ -25,7 +25,8 @@
   "birthPlaceId": "taiyuan",
   "activePlaces": [
     "luoyang",
-    "kaifeng"
+    "kaifeng",
+    "weizhou"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -65,6 +66,11 @@
   "events": [
     {
       "id": "fengxiang-zhibian",
+      "activityDate": {
+        "year": 934,
+        "yearAccuracy": "exact",
+        "yearNote": "通鉴卷279系应顺元年（934）：二月己卯徙潞王从珂镇河东激变，三月五镇合兵围凤翔、潞王登城泣诉、诸军倒戈；四月癸酉太后废少帝为鄂王、甲戌令潞王即位、乙亥即位于柩前；旧五代史卷46同（\"乙亥，监国赴西宫，柩前告奠即位\"）。事件跨二至四月，同在 934 年。"
+      },
       "roles": [
         "person"
       ]
@@ -98,7 +104,16 @@
           "part": "卷45·唐书·闵帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏州",
+            "kind": "place",
+            "id": "weizhou"
+          }
+        ]
+      }
     },
     {
       "id": "fengxiang-zhibian",
@@ -118,6 +133,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

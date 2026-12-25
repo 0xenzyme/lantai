@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -479
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷60哀公十六年记白公败后奔山自缢；《史記·楚世家》则记楚惠王之徒共攻杀之。卒年为前479年，死法两说并记。
+activePlaces:
+  - jiangling
 title: 楚王孙，白公之乱
 sources:
   - work: 春秋左傳正義

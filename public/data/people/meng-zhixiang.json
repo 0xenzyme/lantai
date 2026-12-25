@@ -100,6 +100,11 @@
   "events": [
     {
       "id": "houshu-jianli",
+      "activityDate": {
+        "year": 934,
+        "yearAccuracy": "exact",
+        "yearNote": "资治通鉴卷278系应顺元年（934）闰正月：蜀将吏劝蜀王知祥称帝，「己巳，知祥即皇帝位于成都」；新五代史卷64同（「明年閏正月，知祥乃即皇帝位，國號蜀」）。旧五代史卷46载其致后唐书自称「以今年四月十二日即皇帝位」，两说并存，从通鉴、新五代史系闰正月。"
+      },
       "roles": [
         "person"
       ]
@@ -126,7 +131,8 @@
           "part": "卷64·后蜀世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "meng-zhixiang-rebel",
@@ -141,7 +147,8 @@
           "part": "卷64·后蜀世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "meng-zhixiang-dongchuan",
@@ -156,7 +163,8 @@
           "part": "卷64·后蜀世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "houshu-jianli",
@@ -171,6 +179,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

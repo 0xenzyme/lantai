@@ -13,6 +13,8 @@ birth: 440
 birthAccuracy: exact
 death: 465
 deathAccuracy: exact
+activePlaces:
+  - datong
 title: 北魏文成帝，太武之孙
 tags:
   - 南北朝
@@ -35,6 +37,7 @@ experiences:
       - work: 魏书
         part: 高宗纪
         kind: classic
+    personalActivity: true
   - id: tuoba-jun-fotu
     label: 复佛法
     year: 452
@@ -45,6 +48,7 @@ experiences:
       - work: 魏书
         part: 高宗纪
         kind: classic
+    personalActivity: true
   - id: tuoba-jun-beng
     label: 和平崩逝
     year: 465

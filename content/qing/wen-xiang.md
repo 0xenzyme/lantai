@@ -16,6 +16,7 @@ deathNote: 清史稿·卷386·文祥传：光绪二年上自强密疏，"疏上�
 activePlaces:
   - beijing
   - shenyang
+  - rehe
 title: 军机大臣，总理衙门创办者
 sources:
   - work: 清史稿
@@ -44,6 +45,7 @@ experiences:
       - work: 清史稿
         part: 卷386·文祥传
         kind: classic
+    personalActivity: true
   - id: wen-xiang-shenjiying-jianren
     label: 密疏练八旗立神机营、荐沈葆桢刘蓉
     year: 1860

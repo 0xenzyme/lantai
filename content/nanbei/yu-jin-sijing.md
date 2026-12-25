@@ -37,6 +37,7 @@ experiences:
       - work: 周书
         part: 于谨传
         kind: classic
+    personalActivity: true
   - id: yu-jin-sijing-mangshan
     label: 邙山诱敌
     year: 543
@@ -47,6 +48,7 @@ experiences:
       - work: 周书
         part: 于谨传
         kind: classic
+    personalActivity: true
   - id: yu-jin-sijing-sanlao
     label: 拜三老问道
     year: 564
@@ -56,6 +58,7 @@ experiences:
       - work: 周书
         part: 于谨传
         kind: classic
+    personalActivity: true
 ---
 
 于谨字思敬，河南洛阳人，小名巨弥。性沉深有识量，博览经史，尤好孙子兵书；屏居闾里，太宰元穆见之叹曰「王佐材也」。正光四年从广阳王元深北伐，追破拔陵于郁对原十七战尽降其众；又于铁勒蹇至时散骑诱敌，精骑后击得入塞。单骑入山喻恩，西部铁勒乜列河等三万余户款附；又设伏破拔陵于郁对原。孝昌中与辛纂攻穰城萧懿，累擢都督；后随尔朱天光破万俟丑奴，入关投贺拔岳，太祖至夏州以谨为防城大都督。

@@ -45,6 +45,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷07·莊公九年
         kind: classic
+    personalActivity: true
   - id: guanzhong-gaige
     label: 采纳管仲改革齐政
     yearAccuracy: unknown
@@ -57,6 +58,7 @@ experiences:
       - work: 國語
         part: 卷06·齊語
         kind: classic
+    personalActivity: true
   - id: zhaoling-zhimeng
     label: 率诸侯伐楚，召陵结盟
     yearAccuracy: unknown
@@ -66,6 +68,7 @@ experiences:
       - work: 史记
         part: 卷032·齊太公世家
         kind: classic
+    personalActivity: true
   - id: kuiqiu-zhihui
     label: 葵丘受周赐，与诸侯会盟
     yearAccuracy: unknown
@@ -75,6 +78,7 @@ experiences:
       - work: 史记
         part: 卷032·齊太公世家
         kind: classic
+    personalActivity: true
   - id: qihuangong-wuzi
     label: 卒后五公子争立
     yearAccuracy: unknown

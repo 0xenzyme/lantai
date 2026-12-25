@@ -32,6 +32,7 @@ experiences:
       - work: 清史稿
         part: 卷281·列传六十八·佟国纲
         kind: classic
+    personalActivity: true
   - id: tongguogang-anbei-jiangjun
     label: 察哈尔布尔尼乱、以安北将军驻宣府
     year: 1675
@@ -41,6 +42,7 @@ experiences:
       - work: 清史稿
         part: 卷281·列传六十八·佟国纲
         kind: classic
+    personalActivity: true
   - id: tongguogang-xi-yidenggong
     label: 推恩孝康章皇后外家、袭一等公
     year: 1677
@@ -50,6 +52,7 @@ experiences:
       - work: 清史稿
         part: 卷281·列传六十八·佟国纲
         kind: classic
+    personalActivity: true
   - id: tongguogang-hanjun-dutong
     label: 授镶黄旗汉军都统、请改入满洲
     year: 1681
@@ -59,6 +62,7 @@ experiences:
       - work: 清史稿
         part: 卷281·列传六十八·佟国纲
         kind: classic
+    personalActivity: true
   - id: tongguogang-nibuchu-shijie
     label: 奉命赴尼布楚与俄罗斯议界
     year: 1689
@@ -71,6 +75,7 @@ experiences:
       - work: 清史稿
         part: 卷269·索额图传
         kind: classic
+    personalActivity: true
   - id: tongguogang-wulanbutong-zhenmo
     label: 乌阑布通之役中鸟枪没于阵
     year: 1690

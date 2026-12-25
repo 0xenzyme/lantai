@@ -22,6 +22,10 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "yehuling",
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -94,7 +98,8 @@
           "part": "木华黎传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "mu-huali-yehuling",
@@ -124,7 +129,8 @@
           "part": "木华黎传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "mu-huali-death",
@@ -163,6 +169,11 @@
         "text": "野狐岭",
         "kind": "place",
         "id": "yehuling"
+      },
+      {
+        "text": "北京",
+        "kind": "place",
+        "id": "beijing"
       },
       {
         "text": "凤翔",

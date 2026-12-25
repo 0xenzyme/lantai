@@ -26,6 +26,7 @@ result: 金亡
 parent: mengjin-zhanzheng
 causes:
   - sanfengshan-zhizhan
+  - wokuotai-jiwei
 consequences:
   - duanping-rulu
 aliases:

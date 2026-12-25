@@ -17,6 +17,9 @@
     "chu"
   ],
   "gender": "male",
+  "activePlaces": [
+    "jiangling"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -79,6 +82,11 @@
   "events": [
     {
       "id": "boju-zhizhan",
+      "activityDate": {
+        "year": -506,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·定公四年》「冬，十有一月，庚午，蔡侯以吳子及楚人戰于柏舉，楚師敗績…庚辰，吳入郢」；《史記·楚世家》昭王十年（前506）「五戰及郢…庚辰，吳人入郢」。定公四年＝前506。"
+      },
       "roles": [
         "commander"
       ]
@@ -99,7 +107,8 @@
           "part": "卷53",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "shen-yin-xu-jiao-wu",
@@ -114,7 +123,8 @@
           "part": "卷53",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "shen-yin-xu-boju",
@@ -128,7 +138,8 @@
           "part": "卷54",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

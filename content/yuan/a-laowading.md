@@ -16,6 +16,7 @@ deathNote: 皇庆元年卒紧接子富谋只袭职，主语两可，不作确卒
 activePlaces:
   - changsha
   - guilin
+  - beijing
 title: 回回砲匠，造砲破宋
 tags:
   - 元
@@ -33,6 +34,7 @@ experiences:
         kind: classic
     year: 1271
     yearAccuracy: exact
+    personalActivity: true
   - id: tanzhou-jingjiang
     label: 破潭州静江
     note: 从阿里海牙破潭州、静江，赖其砲力。
@@ -43,6 +45,7 @@ experiences:
     year: 1274
     yearAccuracy: approx
     yearNote: 至元十一年事，本传系于渡江前后。
+    personalActivity: true
 ---
 
 阿老瓦丁是回回氏，西域木发里人，以精熟造砲术见称。《元史·方技》记至元八年世祖遣使向宗王阿不哥徵砲匠，阿老瓦丁与亦思马因应诏至大都，造大炮竖于五门前试射，为人君所觀。至元十一年大军南下，他从阿里海牙军破潭州、静江诸郡，史载「悉赖其力」，即砲兵摧城为前锋。

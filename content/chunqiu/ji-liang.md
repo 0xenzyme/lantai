@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -652
 deathAccuracy: disputed
 deathNote: 《史記三家註·十二諸侯年表》前676年欄列惠王元年，前652年欄列二十五年、襄王立；《史記·周本紀》與《今本竹書紀年·晉紀》同記惠王二十五年崩、陟，故主取前652年。年表同欄集解引皇甫謐「二十四年惠王崩」，依同一元年換算則為前653年；兩說並存，前652年非無爭議的精確卒年。
+activePlaces:
+  - luoyang
 title: 周王；王子頹之亂後由鄭、虢納王
 tags:
   - 王子頹之亂

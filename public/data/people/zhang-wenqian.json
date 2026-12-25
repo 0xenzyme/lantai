@@ -64,6 +64,54 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "xu-heng",
+      "target": "zhang-wenqian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "张文谦蚤从刘秉忠、晚交许衡，与许衡、刘秉忠同定官制，又与窦默请立国学以许衡为祭酒。（《元史·卷一百五十七·张文谦传》《卷一百五十八·许衡传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "yao-shu",
+      "target": "zhang-wenqian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "世祖征大理将屠城，张文谦与刘秉忠、姚枢同谏请宥之，大理之民得以全活。（《元史·卷一百五十七·张文谦传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "a-li-bie",
+      "target": "zhang-wenqian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元元年至三年阿里别为中书右丞，与左丞张文谦同列中书。（《元史·卷一百一十二·宰相年表一》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "du-ying",
+      "target": "zhang-wenqian",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "张文谦宣抚河北时奏以杜瑛为怀孟等路提举学校官，瑛辞不就并致书执政。（《元史·卷一百九十九·杜瑛传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -84,7 +132,8 @@
           "part": "张文谦传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "zhang-wenqian-dasi",
@@ -98,7 +147,8 @@
           "part": "张文谦传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -112,6 +162,14 @@
     {
       "text": "刘秉忠",
       "personId": "liu-bingzhong"
+    },
+    {
+      "text": "姚枢",
+      "personId": "yao-shu"
+    },
+    {
+      "text": "许衡",
+      "personId": "xu-heng"
     }
   ],
   "proseLinks": {

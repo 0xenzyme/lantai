@@ -47,6 +47,18 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "rong-lu",
+      "target": "yuan-shikai",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "甲午战后荣禄奏保袁世凯编练新建陆军，庚子后统武卫右军先锋队。（《清史稿·兵志》《袁世凯传》）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
@@ -88,12 +100,22 @@
     },
     {
       "id": "qingdi-tuiwei",
+      "activityDate": {
+        "year": 1912,
+        "yearAccuracy": "approx",
+        "yearNote": "宣统三年十二月诏书遂逊位。十二月已入1912。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "wuxu-bianfa",
+      "activityDate": {
+        "year": 1898,
+        "yearAccuracy": "exact",
+        "yearNote": "光绪二十四年诏定国是，八月皇太后复垂帘于便殿训政。"
+      },
       "roles": [
         "person"
       ]
@@ -128,7 +150,15 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "荣禄",
+            "personId": "rong-lu"
+          }
+        ]
+      }
     },
     {
       "id": "wuxu-bianfa",
@@ -142,7 +172,8 @@
           "part": "卷24·德宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yuan-shikai-zhili-zongdu",
@@ -187,6 +218,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

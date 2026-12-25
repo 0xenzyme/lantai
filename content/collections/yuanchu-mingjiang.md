@@ -34,7 +34,7 @@ members:
     role: 平定荆湖、广西等地，攻克江陵与潭州等重镇
   - id: su-butai
     order: 7
-    role: 成吉思汗与窝阔台时期名将，征战西辽、西夏与欧洲诸役
+    role: 成吉思汗与窝阔台时期名将，征战河西、灭金及钦察与欧洲诸役
   - id: mu-huali
     order: 8
     role: 受封太师国王，独当一面经略华北，屡败金军
@@ -64,6 +64,18 @@ relations:
     target: zhang-rou
     type: kin
   - source: bo-yan
+    target: shi-tianze
+    type: peer
+  - source: bo-yan
+    target: dong-wenbing
+    type: peer
+  - source: dong-wenbing
+    target: zhang-hongfan
+    type: peer
+  - source: a-shu
+    target: zhang-hongfan
+    type: peer
+  - source: a-shu
     target: shi-tianze
     type: peer
 events:
@@ -106,13 +118,7 @@ sources:
     part: 卷一百四十七·列传第三十四·张柔
     kind: classic
   - work: 元史
-    part: 卷一百七十五·列传第六十二·张珪
-    kind: classic
-  - work: 元史
     part: 史天泽传
-    kind: classic
-  - work: 元史
-    part: 张柔传
     kind: classic
   - work: 元史
     part: 阿术传

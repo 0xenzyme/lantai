@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -529
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷46昭公十三年經書「楚公子棄疾殺公子比」，傳記子比受驚自殺，兩說皆在昭公十三年（前529）。
+activePlaces:
+  - jiangling
 title: 楚公子，字子干
 sources:
   - work: 春秋左傳正義
@@ -31,6 +33,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷41
         kind: classic
+    personalActivity: true
   - id: zibi-fanchu
     label: 返楚称王
     year: -529
@@ -40,6 +43,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷46
         kind: classic
+    personalActivity: true
   - id: zibi-zisha
     label: 惊惧自杀
     year: -529

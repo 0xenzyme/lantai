@@ -88,6 +88,12 @@
         "xu-huang"
       ],
       "result": "曹操佯攻关中、潜渡蒲阪，用贾诩离间计大破关中十部十万联军，马超韩遂奔凉州，关中平定",
+      "causes": [
+        "chibi-zhizhan"
+      ],
+      "consequences": [
+        "hanzhong-zhizhan"
+      ],
       "aliases": [
         "渭南之战",
         "潼关之役"
@@ -189,6 +195,9 @@
         "yao-hong"
       ],
       "result": "后秦灭亡，姚泓被执送建康；次年关中旋失于赫连勃勃，刘裕威望大增，为其代晋张本",
+      "causes": [
+        "liuyu-mie-nanyan"
+      ],
       "consequences": [
         "liu-yu-dai-jin"
       ],
@@ -306,7 +315,8 @@
         "liangshui-fa",
         "suiyang-baowei-zhan",
         "tubo-ru-changan",
-        "jingyuan-zhibian"
+        "jingyuan-zhibian",
+        "xiangjisi-zhizhan"
       ],
       "aliases": [
         "安禄山史思明之乱",
@@ -800,7 +810,8 @@
         "activePlaces": [
           "changan",
           "tongguan",
-          "luoyang"
+          "luoyang",
+          "shayuan"
         ],
         "lane": ""
       },
@@ -927,7 +938,8 @@
         "gender": "male",
         "activePlaces": [
           "changan",
-          "luoyang"
+          "luoyang",
+          "renshou-gong"
         ],
         "lane": ""
       },
@@ -1200,6 +1212,11 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "taiyuan",
+          "changan",
+          "xuzhou"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -1334,6 +1351,9 @@
           "tang"
         ],
         "gender": "female",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -2218,6 +2238,9 @@
             "tang"
           ],
           "gender": "male",
+          "activePlaces": [
+            "luoyang"
+          ],
           "lane": ""
         },
         {

@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 宣王十五年约前813年是《竹书》所记受命活动年，原典未载虢文公卒年；不能作卒年。
+activePlaces:
+  - changan
 title: 宣王卿士，谏不籍千亩
 tags:
   - 籍田

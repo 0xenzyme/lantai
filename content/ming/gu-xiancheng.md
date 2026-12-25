@@ -32,6 +32,50 @@ works:
       - work: 明史
         part: 卷98·艺文三
         kind: classic
+experiences:
+  - id: wanli-jieyuan
+    label: 万历四年举乡试第一
+    year: 1576
+    yearAccuracy: exact
+    note: 《明史》卷231载顾宪成万历四年举乡试第一。
+    sources:
+      - work: 明史
+        part: 卷231·顾宪成传
+        kind: classic
+    personalActivity: true
+  - id: wanli-jinshi-hubu
+    label: 万历八年成进士，授户部主事
+    year: 1580
+    yearAccuracy: exact
+    place: 北京
+    note: 万历八年成进士，初授户部主事；张居正病时朝士多祷，宪成独不从。
+    sources:
+      - work: 明史
+        part: 卷231·顾宪成传
+        kind: classic
+    personalActivity: true
+  - id: jingcha-zheguan
+    label: 万历十五年京察上疏，谪桂阳州判官
+    year: 1587
+    yearAccuracy: exact
+    place: 北京
+    note: 万历十五年京察中因不平上疏论时弊，被贬为桂阳州判官。
+    sources:
+      - work: 明史
+        part: 卷231·顾宪成传
+        kind: classic
+    personalActivity: true
+  - id: jingcha-zhu-nanxing
+    label: 万历二十一年京察助赵南星清黜执政私人
+    year: 1593
+    yearAccuracy: exact
+    place: 北京
+    note: 协助吏部尚书孙鑨、考功郎中赵南星尽黜执政私人，旋迁文选郎中，后因廷推王家屏削籍归。
+    sources:
+      - work: 明史
+        part: 卷231·顾宪成传
+        kind: classic
+    personalActivity: true
 ---
 
 顾宪成字叔时，无锡人。万历四年中乡试第一，八年成进士，初授户部主事。张居正患病时，朝士多人为他祈祷，顾宪成不从；同官代署其名，他亲手删去。张居正去世后，他改任吏部主事。此后他多次因不同意执政决策而发言，仕途也因而屡遭挫折。

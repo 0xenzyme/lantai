@@ -13,6 +13,8 @@ primary: monarch
 birthAccuracy: unknown
 death: 501
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 南齐东昏侯，永元三年被斩
 tags:
   - 南北朝
@@ -45,6 +47,7 @@ experiences:
       - work: 南齐书
         part: 东昏侯纪
         kind: classic
+    personalActivity: true
   - id: xiao-baojuan-handan
     label: 含德见斩
     year: 501

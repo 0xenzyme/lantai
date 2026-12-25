@@ -48,6 +48,7 @@ experiences:
       - work: 新五代史
         part: 卷29·桑维翰传
         kind: classic
+    personalActivity: true
   - id: warns-against-war
     label: 上七不可争疏
     yearAccuracy: unknown

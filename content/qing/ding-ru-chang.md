@@ -14,6 +14,9 @@ birthAccuracy: exact
 death: 1895
 deathAccuracy: exact
 deathNote: 威海卫围急，拒降而服鸦片自尽，事在光绪二十一年正月。
+activePlaces:
+  - tianjin
+  - weihai
 title: 北洋水师提督，威海仰药
 tags:
   - 清

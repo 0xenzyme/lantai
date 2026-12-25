@@ -44,6 +44,7 @@ experiences:
       - work: 隋书
         part: 卷六十四·列传第二十九 来护儿
         kind: classic
+    personalActivity: true
   - id: ping-jiangnan
     label: 从杨素平江南，连破高智慧、汪文进
     year: 590
@@ -60,6 +61,7 @@ experiences:
       - work: 资治通鉴
         part: 卷一百七十七至一百八十五
         kind: classic
+    personalActivity: true
   - id: sui-zheng-gaogouli
     label: 三征高句丽水军统帅
     yearAccuracy: unknown
@@ -72,6 +74,7 @@ experiences:
       - work: 资治通鉴
         part: 卷一百七十七至一百八十五
         kind: classic
+    personalActivity: true
   - id: hui-jun-jiu-dongdu
     label: 厉声议旋军，与宇文述击破杨玄感
     year: 613
@@ -85,6 +88,7 @@ experiences:
       - work: 资治通鉴
         part: 卷一百七十七至一百八十五
         kind: classic
+    personalActivity: true
   - id: jiangdu-zhinan
     label: 江都之难，宇文化及忌而害之
     year: 618

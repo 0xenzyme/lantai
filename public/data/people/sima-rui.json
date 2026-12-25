@@ -267,6 +267,67 @@
     },
     {
       "source": "sima-rui",
+      "target": "gu-rong",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 307,
+      "notes": [
+        "司马睿初镇江东，以顾荣为安东军司马、散骑常侍，招徕南土名士。（《晋书》卷六十八·顾荣传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-rui",
+      "target": "yu-tan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "元帝镇江左及即位，召虞潭为丞相军咨祭酒、右卫将军、宗正卿。（《晋书》卷七十六·虞潭传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-rui",
+      "target": "yu-yu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "元帝辟虞预为丞相行参军兼记室，除佐著作郎，太兴二年预上书直谏。（《晋书》卷八十二·虞预传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-rui",
+      "target": "zhou-zha",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "元帝以周札为吴兴内史、右将军、都督石头水陆军事。（《晋书》卷五十八·周处附周札传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-rui",
+      "target": "zhou-xie",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "元帝朝因顾忌周氏望重不穷治徐馥案，抚勰如旧。（《晋书》卷五十八·周处附周勰传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-rui",
       "target": "sima-yi",
       "type": "kin",
       "directed": false,
@@ -305,7 +366,10 @@
   "collections": [
     "kai-guo-huang-di",
     "henei-simashi",
-    "xingyang-zhengshi"
+    "huiji-yushi",
+    "wujun-gushi",
+    "xingyang-zhengshi",
+    "yixing-zhoushi"
   ],
   "aliases": [
     "司马睿",
@@ -337,6 +401,10 @@
           {
             "text": "王导",
             "personId": "wang-dao"
+          },
+          {
+            "text": "顾荣",
+            "personId": "gu-rong"
           }
         ]
       }
@@ -441,9 +509,24 @@
       "kind": "member"
     },
     {
+      "collectionId": "huiji-yushi",
+      "kind": "related",
+      "role": "君臣：东晋元帝重用虞潭并辟虞预为丞相行参军、佐著作郎"
+    },
+    {
+      "collectionId": "wujun-gushi",
+      "kind": "related",
+      "role": "君臣：东晋元帝初镇江东，倚顾荣为军司马招揽南土名士"
+    },
+    {
       "collectionId": "xingyang-zhengshi",
       "kind": "related",
       "role": "姻亲：郑阿春之夫；建武元年纳郑阿春为琅邪王夫人，即晋元帝"
+    },
+    {
+      "collectionId": "yixing-zhoushi",
+      "kind": "related",
+      "role": "君臣：既以周玘三定江南别置义兴郡，又忌周氏宗强而终扶抚周勰"
     }
   ],
   "bioLinks": [
@@ -454,6 +537,10 @@
     {
       "text": "王导",
       "personId": "wang-dao"
+    },
+    {
+      "text": "顾荣",
+      "personId": "gu-rong"
     },
     {
       "text": "王敦",

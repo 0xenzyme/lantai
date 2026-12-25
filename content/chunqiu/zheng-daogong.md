@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -585
 deathAccuracy: exact
 deathNote: 《左传》鲁成公六年（前585）直记六月郑悼公卒；《史记·郑世家》亦记悼公二年卒，由弟睔继位。
+activePlaces:
+  - xinzheng
 title: 郑悼公，楚晋之间求和
 sources:
   - work: 春秋左傳正義
@@ -40,6 +42,7 @@ experiences:
       - work: 史記
         part: 鄭世家
         kind: classic
+    personalActivity: true
   - id: alliances-with-jin-zhao-tong
     label: 与晋赵同盟于垂棘
     year: -586
@@ -49,6 +52,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公五年
         kind: classic
+    personalActivity: true
 ---
 
 郑悼公名㵒，是郑襄公之子。《史记·郑世家》另本作沸，三家注《索隐》也记录了这一异写。许国向楚控告郑国后，郑国需要解除楚国疑忌。《郑世家》说悼公元年派弟睔赴楚申辩，楚方认为郑国理曲，将睔拘留；悼公随后与晋求和、关系转亲，睔又私下与楚大夫子反相交，子反为他求情，楚才让睔归郑。

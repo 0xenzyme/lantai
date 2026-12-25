@@ -284,6 +284,42 @@
       ]
     },
     {
+      "source": "li-yuan",
+      "target": "chai-shao",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "柴绍从李渊太原起兵，破霍邑、定长安，唐建后累拜右骁卫、左卫大将军，封霍国公。（《旧唐书·卷五十八·柴绍传》）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-yuan",
+      "target": "li-shimin",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "武德元年封秦王、拜尚书令，统军平定中原，九年立为皇太子并内禅。（《旧唐书·卷一·高祖纪》《卷二·太宗纪》）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-yuan",
+      "target": "duan-zhixuan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "段志玄与父段偃师从李渊太原起兵，攻霍邑、破屈突通，为唐开国功臣。（《旧唐书·卷六十八·段志玄传》）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
       "source": "dugu-xin",
       "target": "li-yuan",
       "type": "kin",
@@ -317,6 +353,10 @@
   "events": [
     {
       "id": "jinyang-qibing",
+      "activityDate": {
+        "year": 617,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person",
         "commander"
@@ -324,12 +364,20 @@
     },
     {
       "id": "tang-jian-guo",
+      "activityDate": {
+        "year": 618,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "xuanwu-zhibian",
+      "activityDate": {
+        "year": 626,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -342,6 +390,11 @@
     },
     {
       "id": "zuyongdiao-zhidu",
+      "activityDate": {
+        "year": 624,
+        "yearAccuracy": "exact",
+        "yearNote": "武德七年。《旧唐书·高祖纪》「七年……夏四月庚子，大赦天下，颁行新律令」；《资治通鉴》卷190武德七年「三月，初定令」。《旧唐书·食货志上》「武德七年，始定律令……赋役之法：每丁岁入租粟二石。调则随乡土所产，绫、绢、絁各二丈，布加五分之一……凡丁，岁役二旬。若不役，则收其佣，每日三尺」。「租」、「调」与免役所收之佣即「庸」，「租庸调」之名为《通典》以后的概称，武德令文本身只分列租、调、役三项。"
+      },
       "roles": [
         "person"
       ]
@@ -371,6 +424,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -394,6 +448,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -417,6 +472,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -440,6 +496,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

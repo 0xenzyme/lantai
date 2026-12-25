@@ -18,6 +18,12 @@ deathNote: 至元十七年（1280）卒。《续资治通鉴》卷一百八十�
 activePlaces:
   - xiangyang
   - yashan
+  - jinan
+  - weizhou
+  - dingjiazhou
+  - nanjing
+  - yangzhou
+  - beijing
 title: 崖山海战的元军都元帅
 tags:
   - 元
@@ -74,6 +80,7 @@ experiences:
       - work: 元史
         part: 卷一百五十六·列传第四十三·张弘范
         kind: classic
+    personalActivity: true
   - id: zhang-hongfan-wupoling
     label: 授蒙古汉军都元帅南征，五坡岭俘文天祥
     year: 1278
@@ -87,6 +94,7 @@ experiences:
       - work: 元史
         part: 卷一百五十六·列传第四十三·张弘范
         kind: classic
+    personalActivity: true
   - id: yashan-zhizhan
     label: 崖山海战
     yearAccuracy: unknown

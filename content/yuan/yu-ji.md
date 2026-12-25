@@ -43,6 +43,7 @@ experiences:
       - work: 元史
         part: 卷181·列传第六十八 虞集
         kind: classic
+    personalActivity: true
   - id: yu-ji-liusheng
     label: 黜失礼诸生
     year: 1312
@@ -53,6 +54,7 @@ experiences:
       - work: 元史
         part: 卷181·列传第六十八 虞集
         kind: classic
+    personalActivity: true
   - id: yu-ji-jingshi
     label: 总裁经世大典
     year: 1331
@@ -63,6 +65,7 @@ experiences:
       - work: 元史
         part: 卷181·列传第六十八 虞集
         kind: classic
+    personalActivity: true
 ---
 
 虞集字伯生，宋丞相允文五世孙；宋亡侨居临川崇仁，父汲与吴澄为友，澄称其文清而醇。三岁能读书，干戈中无书册，母杨氏口授论语、孟子、左氏传与欧苏文，比还长沙则已通诸经大义；与弟槃受业家庭，又以契家子从吴澄游，授受具有源委。大德初至京师，大臣荐授大都路儒学教授，除国子助教、博士，以师道自任，诸馆生多诣集请益。

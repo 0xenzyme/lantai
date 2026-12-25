@@ -18,6 +18,7 @@ deathNote: 本传称其年卒官；炀帝纪系卒于大业八年冬十月甲寅
 activePlaces:
   - changan
   - luoyang
+  - renshou-gong
 title: 将作大匠、工部尚书，规划大兴城与东都洛阳
 tags:
   - 隋
@@ -89,6 +90,7 @@ experiences:
       - work: 隋书
         part: 卷二十四·食货志
         kind: classic
+    personalActivity: true
   - id: kaizao-guangtongqu
     label: 总督决渭达河，开凿广通渠
     year: 584
@@ -102,6 +104,7 @@ experiences:
       - work: 隋书
         part: 卷六十八·列传第三十三·宇文恺
         kind: classic
+    personalActivity: true
   - id: jianxiao-jiangzuo-dajiang
     label: 检校将作大匠，营仁寿宫
     year: 593
@@ -115,6 +118,7 @@ experiences:
       - work: 隋书
         part: 卷六十八·列传第三十三·宇文恺
         kind: classic
+    personalActivity: true
   - id: yingjian-dongdu
     label: 营建东都洛阳
     yearAccuracy: unknown
@@ -127,6 +131,7 @@ experiences:
       - work: 隋书
         part: 卷六十八·列传第三十三·宇文恺
         kind: classic
+    personalActivity: true
   - id: dazhang-guanfengdian
     label: 造大帐与观风行殿，规度长城
     year: 607
@@ -140,6 +145,7 @@ experiences:
       - work: 隋书
         part: 卷三·炀帝纪上
         kind: classic
+    personalActivity: true
 ---
 
 宇文恺，朔方夏州人，本出鲜卑，杞国公宇文忻之弟。家世武将，诸兄并以弓马自达，恺独好学，博览书记，解属文，多伎艺，号为「名父公子」。在周以功臣子，年三岁赐爵双泉伯，七岁进封安平郡公，邑二千户。初为千牛，累迁御正中大夫、仪同三司；杨坚为丞相，加上开府中大夫。及杨坚践阼，诛宇文氏，恺初亦在杀中，以其与周本别，兄忻有功于国，文帝使人驰赦之，仅而得免。后拜营宗庙副监、太子左庶子，庙成，别封甑山县公，邑千户。

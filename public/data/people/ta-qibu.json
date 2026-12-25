@@ -39,6 +39,18 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "ta-qibu",
+      "target": "zeng-guofan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "曾国藩校阅湖南官兵荐塔齐布忠勇可大用，咸丰五年青山会商九江进止。（《清史稿·卷四百九·塔齐布传》）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [],
@@ -51,6 +63,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "曾国藩",
+      "personId": "zeng-guofan"
+    },
     {
       "text": "李续宾",
       "personId": "li-xu-bin"

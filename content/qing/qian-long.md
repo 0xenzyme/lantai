@@ -79,6 +79,7 @@ experiences:
       - work: 清史稿
         part: 卷11·高宗本纪
         kind: classic
+    personalActivity: true
   - id: siku-quanshu
     label: 开四库全书馆
     yearAccuracy: unknown
@@ -88,6 +89,7 @@ experiences:
       - work: 清史稿
         part: 卷13·高宗本纪
         kind: classic
+    personalActivity: true
   - id: tulhute-guifu
     label: 受土尔扈特投诚
     yearAccuracy: unknown
@@ -97,6 +99,7 @@ experiences:
       - work: 清史稿
         part: 卷13·高宗本纪
         kind: classic
+    personalActivity: true
   - id: magani-shituan
     label: 万树园觐见马戛尔尼
     yearAccuracy: unknown
@@ -106,6 +109,7 @@ experiences:
       - work: 清史稿
         part: 卷15·高宗本纪
         kind: classic
+    personalActivity: true
 ---
 
 弘历是雍正帝第四子，康熙五十年八月十三日生于雍亲王府，幼年受学于福敏。雍正元年，父亲把其名密封藏在正大光明匾后；雍正十三年，弘历依密诏即皇帝位，改次年为乾隆元年。他在位六十年，晚年自号“十全老人”；即位后继续处置西北边务，并亲自决定用兵、议和和朝廷人事。

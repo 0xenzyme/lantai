@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -522
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》昭公二十年传记伍奢和伍尚被杀，《十二诸侯年表》亦在前522年楚平王七年明记此事。
+activePlaces:
+  - jiangling
 title: 楚太子建的太傅，与子伍尚遇害
 sources:
   - work: 春秋左傳正義

@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 508
 deathAccuracy: exact
 deathNote: 「勰大言曰：『皇天！忠而見殺』」（魏书·彭城王勰传），系永平元年高肇构杀。
+activePlaces:
+  - luoyang
 title: 彭城武宣王，孝文之弟、佐命之臣，高肇构杀之
 tags:
   - 南北朝
@@ -45,6 +47,7 @@ experiences:
       - work: 魏书
         part: 彭城王勰传
         kind: classic
+    personalActivity: true
   - id: yuan-xie-dengcheng
     label: 邓城大捷
     year: 498
@@ -54,6 +57,7 @@ experiences:
       - work: 魏书
         part: 彭城王勰传
         kind: classic
+    personalActivity: true
   - id: yuan-xie-shouyu
     label: 侍疾摄政
     year: 499
@@ -63,6 +67,7 @@ experiences:
       - work: 魏书
         part: 彭城王勰传
         kind: classic
+    personalActivity: true
   - id: yuan-xie-yongping
     label: 永平遇诛
     year: 508

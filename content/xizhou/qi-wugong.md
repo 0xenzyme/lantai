@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -825
 deathAccuracy: exact
 deathNote: 《齐太公世家》记武公二十四年宣王初立、二十六年卒；《十二诸侯年表》列宣王元年前827年、三年前825年，二十六年对应前825年；《今本竹书纪年》亦系其薨于宣王三年。
+activePlaces:
+  - linzi
 title: 齐武公
 tags:
   - 齐

@@ -1072,7 +1072,8 @@
       ],
       "gender": "male",
       "activePlaces": [
-        "changan"
+        "changan",
+        "renshou-gong"
       ],
       "lane": "",
       "bioLinks": [
@@ -1300,6 +1301,10 @@
           "personId": "gao-huaide"
         },
         {
+          "text": "慕容延钊",
+          "personId": "murong-yanzhao"
+        },
+        {
           "text": "潘美",
           "personId": "pan-mei"
         },
@@ -1497,6 +1502,10 @@
         {
           "text": "王导",
           "personId": "wang-dao"
+        },
+        {
+          "text": "顾荣",
+          "personId": "gu-rong"
         },
         {
           "text": "王敦",
@@ -1706,7 +1715,10 @@
       ],
       "gender": "male",
       "activePlaces": [
-        "datong"
+        "datong",
+        "shengle",
+        "canhepo",
+        "yecheng"
       ],
       "lane": "",
       "proseLinks": {
@@ -1936,7 +1948,8 @@
         "datong",
         "beijing",
         "hexi",
-        "lingwu"
+        "lingwu",
+        "yehuling"
       ],
       "lane": "",
       "bioLinks": [
@@ -2196,7 +2209,9 @@
       ],
       "gender": "male",
       "activePlaces": [
-        "beijing"
+        "beijing",
+        "shenyang",
+        "songshan-jinzhou"
       ],
       "lane": "",
       "bioLinks": [
@@ -2399,6 +2414,12 @@
         "chenqiao-bingbian",
         "shizong-zheng-nantang"
       ],
+      "consequences": [
+        "ping-jinghu",
+        "mie-houshu",
+        "mie-nanhan",
+        "mie-nantang"
+      ],
       "aliases": [
         "宋灭诸国",
         "宋平列国"
@@ -2429,7 +2450,16 @@
           "part": "卷4",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "平荆湖",
+            "kind": "event",
+            "id": "ping-jinghu"
+          }
+        ]
+      }
     },
     {
       "id": "chenqiao-bingbian",
@@ -2459,9 +2489,13 @@
         "han-tong"
       ],
       "result": "后周恭帝禅位，赵匡胤称帝，国号宋。",
+      "causes": [
+        "shizong-beifa"
+      ],
       "consequences": [
         "beijiu-shibingquan",
-        "beisong-tongyi"
+        "beisong-tongyi",
+        "jinkui-zhimeng"
       ],
       "aliases": [
         "陈桥驿兵变",
@@ -2552,7 +2586,8 @@
       "result": "铁木真称成吉思皇帝，蒙古汗权建立",
       "consequences": [
         "tie-mu-zhen-xi-zheng",
-        "mengxia-zhanzheng"
+        "mengxia-zhanzheng",
+        "wokuotai-jiwei"
       ],
       "aliases": [
         "太祖元年",
@@ -2636,7 +2671,8 @@
       "result": "定国号大清，改元崇德",
       "consequences": [
         "songjin-zhizhan",
-        "shanhaiguan-zhizhan"
+        "shanhaiguan-zhizhan",
+        "lifanyuan-sheli"
       ],
       "aliases": [
         "崇德改元"
@@ -2710,7 +2746,9 @@
       "consequences": [
         "linan-xiangbiao",
         "yuanri-zhanzheng",
-        "shizu-beng-chengzong-jiwei"
+        "shizu-beng-chengzong-jiwei",
+        "dadu-gaiming",
+        "naiyan-zhiluan"
       ],
       "aliases": [
         "至元建号",
@@ -2916,6 +2954,9 @@
       "causes": [
         "baqi-zhidu-queli"
       ],
+      "consequences": [
+        "mingqing-zhanzheng"
+      ],
       "aliases": [
         "天命建元"
       ],
@@ -3006,7 +3047,9 @@
         "shihuang-cheng-huangdi",
         "shutongwen",
         "mengtian-beiji-xiongnu",
-        "shiqiu-jiabeng"
+        "shiqiu-jiabeng",
+        "qin-nanzheng-baiyue",
+        "epang-gong-chidao"
       ],
       "dynasties": [
         "warring-states",
@@ -3137,7 +3180,8 @@
       ],
       "result": "韩擒虎入建康，陈后主被擒，陈亡，南北重归一统",
       "causes": [
-        "yang-jian-dai-zhou"
+        "yang-jian-dai-zhou",
+        "taijian-beifa"
       ],
       "aliases": [
         "灭陈一统",

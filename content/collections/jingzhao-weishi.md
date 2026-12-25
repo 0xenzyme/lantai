@@ -104,6 +104,15 @@ relations:
   - source: li-xian
     target: wei-an-shi
     type: ruler-subject
+  - source: li-xian
+    target: wei-juyuan
+    type: ruler-subject
+  - source: du-huang-shang
+    target: wei-zhi-yi
+    type: rival
+  - source: wei-an-shi
+    target: wei-huang-hou
+    type: rival
 events:
   - zhongli-zhizhan
 dynasties:

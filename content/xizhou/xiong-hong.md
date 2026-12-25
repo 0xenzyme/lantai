@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 《楚世家》未给挚红个人卒年；谯周异说也没有可换算的卒年，不能从后继熊延或熊勇的纪年倒推。
+activePlaces:
+  - wuchang
 title: 楚鄂王
 tags:
   - 楚

@@ -47,6 +47,18 @@
       "topicIds": [
         "nanbei"
       ]
+    },
+    {
+      "source": "shen-yue",
+      "target": "tao-hongjing",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "陶弘景隐居茅山，沈约为东阳太守时屡致书要之而不至。（《梁书·陶弘景传》）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
     }
   ],
   "events": [],
@@ -123,6 +135,12 @@
       "work": "梁书",
       "part": "陶弘景传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "沈约",
+      "personId": "shen-yue"
     }
   ]
 }

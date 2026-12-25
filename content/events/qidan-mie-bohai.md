@@ -22,6 +22,8 @@ commanders:
 people:
   - yelv-deguang
 result: 渤海降，阿保机置东丹国；还次夫余，道卒，契丹转入德光之世。
+causes:
+  - qidan-jianguo
 sources:
   - work: 辽史
     part: 太祖本纪

@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -556
 deathAccuracy: exact
 deathNote: 《左传》襄公十七年记「宋华阅卒」，系前556年。
+activePlaces:
+  - shangqiu
 title: 宋右师，会吴见贬
 sources:
   - work: 春秋左傳正義
@@ -42,6 +44,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十四年
         kind: classic
+    personalActivity: true
   - id: huayue-zushi
     label: 卒后家室受侵
     year: -556

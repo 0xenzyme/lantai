@@ -87,11 +87,28 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "suo-e-tu",
+      "target": "xiao-hui-zhang",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "康熙三十七年圣祖奉太后谒盛京诸陵，命索额图择洁地供孝惠太后遥祭父母。（《清史稿·卷二百一十四·孝惠章皇后传》）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
     {
       "id": "nibuchu-heyue",
+      "activityDate": {
+        "year": 1689,
+        "yearAccuracy": "exact",
+        "yearNote": "康熙二十八年与鄂罗斯立约，定尼布楚为界。"
+      },
       "roles": [
         "person"
       ]
@@ -111,7 +128,8 @@
           "part": "卷269·索额图传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "suoetu-nibuchu-shijie",
@@ -126,6 +144,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -158,6 +177,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -180,6 +200,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

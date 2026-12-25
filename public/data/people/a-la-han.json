@@ -18,6 +18,10 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "beijing",
+    "hangzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -39,6 +43,30 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "a-la-han",
+      "target": "li-heng-yuan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "临安降后朝廷命李恒与右丞阿剌罕、左丞董文炳合兵追益王。（《元史·卷一百二十九·李恒传》《阿剌罕传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "a-la-han",
+      "target": "gao-xing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "入闽追宋嗣秀王赵与檡时，阿剌罕与高兴渡水交锋四十余里共擒之。（《元史·卷一百二十九·阿剌罕传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -56,7 +84,8 @@
         }
       ],
       "year": 1262,
-      "yearAccuracy": "exact"
+      "yearAccuracy": "exact",
+      "personalActivity": true
     },
     {
       "id": "dutsong-jiang",
@@ -91,6 +120,12 @@
       "work": "元史",
       "part": "卷129·阿剌罕传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "高兴",
+      "personId": "gao-xing"
     }
   ],
   "proseLinks": {

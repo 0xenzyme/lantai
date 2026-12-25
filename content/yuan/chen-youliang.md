@@ -18,6 +18,9 @@ deathAccuracy: exact
 activePlaces:
   - poyanghu
   - nanchang
+  - caishi
+  - jiujiang
+  - wuchang
 title: 江汉割据
 tags:
   - 元
@@ -35,6 +38,7 @@ experiences:
         kind: classic
     year: 1360
     yearAccuracy: exact
+    personalActivity: true
   - id: poyang-zhansha
     label: 鄱阳湖战死
     note: 康郎山火攻破阵，泾江再战，中流矢贯晴及颅而死。

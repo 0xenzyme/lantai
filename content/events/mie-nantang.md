@@ -34,6 +34,11 @@ partOf:
       - work: 宋史
         part: 卷3
         kind: classic
+causes:
+  - beisong-tongyi
+  - libian-dai-wu
+consequences:
+  - wuyue-natu
 aliases:
   - 宋平江南
   - 伐江南

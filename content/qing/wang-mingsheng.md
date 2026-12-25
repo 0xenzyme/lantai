@@ -36,6 +36,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传二·王鸣盛
         kind: classic
+    personalActivity: true
   - id: wang-mingsheng-dakao-diyi-zuoguan
     label: 大考第一仕至内阁学士
     yearAccuracy: unknown

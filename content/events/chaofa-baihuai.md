@@ -16,6 +16,11 @@ polity:
 people:
   - shun-di
 result: 钞值日蹙，民以物易物，国用益屈而乱作
+causes:
+  - zhongtong-jiaozi
+  - yuanshundi-jiwei
+consequences:
+  - hongjin-qiyi
 aliases:
   - 至正交钞
   - 中统至元钞

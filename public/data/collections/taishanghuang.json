@@ -354,6 +354,26 @@
       "source": "zhao-gou",
       "target": "zhao-ji",
       "type": "kin"
+    },
+    {
+      "source": "li-yuan",
+      "target": "li-shimin",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "li-dan",
+      "target": "li-long-ji",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "li-long-ji",
+      "target": "li-heng",
+      "type": "ruler-subject"
+    },
+    {
+      "source": "zhao-gou",
+      "target": "zhao-shen",
+      "type": "ruler-subject"
     }
   ],
   "events": [
@@ -945,6 +965,10 @@
         {
           "text": "杨荣",
           "personId": "yang-rong"
+        },
+        {
+          "text": "薛瑄",
+          "personId": "xue-xuan"
         },
         {
           "text": "也先",
@@ -1634,6 +1658,42 @@
       ]
     },
     {
+      "source": "li-yuan",
+      "target": "li-shimin",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "武德元年封秦王、拜尚书令，统军平定中原，九年立为皇太子并内禅。（《旧唐书·卷一·高祖纪》《卷二·太宗纪》）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-dan",
+      "target": "li-long-ji",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "唐隆元年李隆基拥立睿宗并立为皇太子、监国，延和元年睿宗传位玄宗。（《旧唐书·卷七·睿宗纪》《卷八·玄宗纪》）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-long-ji",
+      "target": "li-heng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "开元二十六年立忠王李亨为皇太子，天宝十五载灵武即位遥尊玄宗为太上皇。（《旧唐书·卷九·玄宗纪》《卷十·肃宗纪》）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
       "source": "zhao-gou",
       "target": "zhao-ji",
       "type": "kin",
@@ -1652,6 +1712,18 @@
       "directed": false,
       "notes": [
         "养父子，高宗传孝宗"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "zhao-gou",
+      "target": "zhao-shen",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "绍兴三十二年高宗立赵昚为皇太子，六月禅位于孝宗，退居德寿宫称太上皇。（《宋史·卷三十二·高宗纪》《卷三十三·孝宗纪》）"
       ],
       "topicIds": [
         "song"
@@ -1716,7 +1788,8 @@
         "liangshui-fa",
         "suiyang-baowei-zhan",
         "tubo-ru-changan",
-        "jingyuan-zhibian"
+        "jingyuan-zhibian",
+        "xiangjisi-zhizhan"
       ],
       "aliases": [
         "安禄山史思明之乱",

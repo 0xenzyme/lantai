@@ -11,6 +11,8 @@ categories:
 primary: regent
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - qufu
 title: 鲁季氏家臣，曾掌鲁政
 aliases:
   - 阳货

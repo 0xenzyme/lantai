@@ -35,6 +35,7 @@ experiences:
       - work: 新五代史
         part: 卷24·唐臣传第十二·安重诲
         kind: classic
+    personalActivity: true
   - id: ren-yuan
     label: 与任圜争权
     yearAccuracy: unknown
@@ -53,6 +54,7 @@ experiences:
       - work: 新五代史
         part: 卷24·唐臣传第十二·安重诲
         kind: classic
+    personalActivity: true
   - id: hezhong-beisha
     label: 河中被杀
     year: 931

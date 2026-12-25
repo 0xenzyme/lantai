@@ -19,6 +19,8 @@ people:
 result: 刘秀在鄗南即皇帝位，东汉政权建立
 causes:
   - xin-mie
+consequences:
+  - dutian-ling
 aliases:
   - dh-chengdi
 sources:

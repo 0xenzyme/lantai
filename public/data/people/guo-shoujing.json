@@ -81,11 +81,30 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "liu-bingzhong",
+      "target": "guo-shoujing",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "郭荣遣孙郭守敬从刘秉忠学于紫金山，授以历算与水利之学。（《元史·卷一百六十四·郭守敬传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [
     {
       "id": "huitong-tonghui-he",
+      "activityDate": {
+        "year": 1289,
+        "yearAccuracy": "exact",
+        "yearNote": "至元二十六年开会通河，二十九年通惠河成，江淮之粟始可由海运入直沽、由内河入大都。详见《元史·河渠志》《世祖本纪》。",
+        "endYear": 1293,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -266,7 +285,8 @@
           "part": "列传第五十一·郭守敬",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -277,6 +297,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "刘秉忠",
+      "personId": "liu-bingzhong"
+    },
     {
       "text": "张文谦",
       "personId": "zhang-wenqian"

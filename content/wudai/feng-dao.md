@@ -53,6 +53,7 @@ experiences:
       - work: 旧五代史
         part: 卷126·周书·冯道传
         kind: classic
+    personalActivity: true
   - id: jiu-jing
     label: 与李愚倡刻监本九经
     event: guozijian-jiujing
@@ -65,6 +66,7 @@ experiences:
       - work: 资治通鉴
         part: 卷291·后周纪·广顺三年
         kind: classic
+    personalActivity: true
   - id: shi-qi-dan
     label: 奉后晋命出使契丹
     year: 937
@@ -78,6 +80,7 @@ experiences:
       - work: 资治通鉴
         part: 卷281·后晋纪·天福二年
         kind: classic
+    personalActivity: true
   - id: zhou-zhong-shu
     label: 后周任太师、中书令
     event: guo-wei-jian-zhou
@@ -87,6 +90,7 @@ experiences:
       - work: 旧五代史
         part: 卷126·周书·冯道传
         kind: classic
+    personalActivity: true
   - id: shan-ling
     label: 反对亲征，留办山陵
     year: 954

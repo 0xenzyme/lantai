@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -228
 deathAccuracy: exact
 deathNote: 《史記·魏世家》记景湣王十五年卒；《資治通鑑》卷006直系秦王政十九年前228年。
+activePlaces:
+  - kaifeng
 title: 魏王，秦置东郡之世
 tags:
   - 魏国
@@ -40,6 +42,7 @@ experiences:
       - work: 史記
         part: 魏世家
         kind: classic
+    personalActivity: true
   - id: weijin-east
     label: 秦拔二十城置东郡
     year: -242
@@ -64,6 +67,7 @@ experiences:
       - work: 資治通鑑
         part: 卷006
         kind: classic
+    personalActivity: true
   - id: weijin-loss
     label: 垣、蒲阳、衍失守
     year: -238

@@ -36,6 +36,7 @@ experiences:
       - work: 元史
         part: 卷205·奸臣传·哈麻
         kind: classic
+    personalActivity: true
   - id: ha-ma-zhang-si
     label: 杖死
     year: 1356

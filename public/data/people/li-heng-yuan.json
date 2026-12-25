@@ -20,6 +20,12 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "xiangyang",
+    "wuchang",
+    "guangzhou",
+    "yashan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -37,6 +43,42 @@
       "directed": true,
       "notes": [
         "从征江南，别将追二王入广"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "bo-yan",
+      "target": "li-heng-yuan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元十一年李恒从丞相伯颜东下伐宋，阳罗堡斩宋将夏松，克鄂、汉。（《元史·卷一百二十九·李恒传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "li-heng-yuan",
+      "target": "zhang-hongfan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元十五、十六年张弘范荐李恒为己贰，二人水陆合兵平崖山。（《元史·卷一百二十九·李恒传》《卷一百五十六·张弘范传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "a-la-han",
+      "target": "li-heng-yuan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "临安降后朝廷命李恒与右丞阿剌罕、左丞董文炳合兵追益王。（《元史·卷一百二十九·李恒传》《阿剌罕传》）"
       ],
       "topicIds": [
         "yuan"
@@ -59,7 +101,17 @@
           "part": "李恒传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
+          }
+        ]
+      }
     },
     {
       "id": "li-heng-yangluo",
@@ -74,7 +126,8 @@
           "part": "李恒传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "li-heng-yashan",
@@ -89,7 +142,15 @@
           "part": "李恒传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "张弘范",
+            "personId": "zhang-hongfan"
+          }
+        ]
+      }
     },
     {
       "id": "li-heng-jiaozhi",
@@ -118,12 +179,23 @@
       "kind": "classic"
     }
   ],
+  "bioLinks": [
+    {
+      "text": "张弘范",
+      "personId": "zhang-hongfan"
+    }
+  ],
   "proseLinks": {
     "bio": [
       {
         "text": "西夏",
         "kind": "era",
         "id": "xixia"
+      },
+      {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
       },
       {
         "text": "广州",

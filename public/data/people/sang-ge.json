@@ -20,6 +20,9 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -113,6 +116,18 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "chen-fu",
+      "target": "sang-ge",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "陈孚任国史院编修时，奏发冯子振誉桑哥之奸，令帝悟杨居宽等之冤。（《元史·卷一百九十·陈孚传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -154,6 +169,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -177,7 +193,8 @@
           "part": "卷205·列传第九十二 桑哥",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "sang-ge-fu-zhu",

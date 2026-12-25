@@ -15,6 +15,8 @@ birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「六年
 death: 508
 deathAccuracy: exact
 deathNote: 「六年春」承天监，即天监六年（507）春出守新安，视事期岁而卒，系天监七年，当 508。
+activePlaces:
+  - nanjing
 title: 梁文章宗匠，与沈约齐名
 sources:
   - work: 梁书
@@ -43,6 +45,7 @@ experiences:
       - work: 梁书
         part: 卷014·任昉
         kind: classic
+    personalActivity: true
   - id: ren-fang-xinan
     label: 新安太守卒于官
     year: 508

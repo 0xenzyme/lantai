@@ -15,7 +15,7 @@
   ],
   "summary": "汉水咽喉、南北必争重镇，三国攻防与宋元襄樊持久战的焦点。",
   "eventCount": 11,
-  "personCount": 73,
+  "personCount": 76,
   "dynasties": [
     "spring-autumn",
     "eastern-han",
@@ -285,7 +285,8 @@
       ],
       "result": "关羽围樊，汉水泛溢没于禁七军，降于禁斩庞德，威震华夏，曹操议徙许都；徐晃破围救樊，羽退军后荆州已失",
       "consequences": [
-        "lvmeng-xi-jingzhou"
+        "lvmeng-xi-jingzhou",
+        "shuiyan-qijun"
       ],
       "aliases": [
         "关羽围樊",
@@ -403,6 +404,12 @@
         "xu-huang"
       ],
       "result": "关羽俘于禁、斩庞德，威震华夏；徐晃解樊城围，吕蒙袭取江陵，孙刘联盟破裂",
+      "causes": [
+        "fancheng-zhizhan"
+      ],
+      "consequences": [
+        "lvmeng-xi-jingzhou"
+      ],
       "dynasties": [
         "eastern-han"
       ],
@@ -553,6 +560,9 @@
         "shen-yue"
       ],
       "result": "萧衍受禅称帝，国号梁，梁武帝时代开启",
+      "causes": [
+        "yongming-zhizhi"
+      ],
       "consequences": [
         "tianjian-zhizhi",
         "zhongli-zhizhan"
@@ -631,6 +641,9 @@
         "yue-fei"
       ],
       "result": "宋从伪齐和金军手里收回襄汉六郡，并设襄阳府路。唐、邓后来在绍兴和议中割走，襄阳仍在宋。",
+      "causes": [
+        "weiqi"
+      ],
       "aliases": [
         "襄阳六郡",
         "岳飞第一次北伐"
@@ -995,6 +1008,9 @@
           "qin"
         ],
         "gender": "male",
+        "activePlaces": [
+          "fengxiang"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -1026,6 +1042,9 @@
           "chu"
         ],
         "gender": "male",
+        "activePlaces": [
+          "jiangling"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -1056,6 +1075,9 @@
           "chu"
         ],
         "gender": "male",
+        "activePlaces": [
+          "jiangling"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -2563,7 +2585,8 @@
         "birthPlaceId": "nanjing",
         "activePlaces": [
           "xiangyang",
-          "shouchun"
+          "shouchun",
+          "nanjing"
         ],
         "lane": ""
       },
@@ -3528,7 +3551,11 @@
         ],
         "gender": "male",
         "activePlaces": [
-          "xiangyang"
+          "xiangyang",
+          "wuchang",
+          "jiangling",
+          "changsha",
+          "guilin"
         ],
         "lane": ""
       },
@@ -3536,6 +3563,78 @@
         "song",
         "xixia",
         "jin-chao",
+        "mongol",
+        "yuan"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
+        "id": "kuo-chu",
+        "name": "阔出",
+        "display": "阔出",
+        "birthAccuracy": "unknown",
+        "death": 1236,
+        "deathAccuracy": "exact",
+        "title": "太宗皇子，伐宋薨",
+        "bio": "太宗皇子，史或作曲出。七年乙未，遣诸王拔都及皇子贵由、皇侄蒙哥征西域，皇子阔端征秦巩，皇子阔出及胡土虎伐宋，唐古征高丽。是秋帝在八里里答阑答八思议自将伐宋，遣之。九月诸王口温不花获宋何太尉。冬十月阔出围枣阳，拔之，遂徇襄、邓，入郢，虏人民牛马数万而还。\n\n八年丙申春正月诸王各治具来会，万安宫落成。二月命应州郭胜、钧州孛术鲁九住、邓州赵祥从阔出充先锋伐宋。三月复修孔子庙及司天台。夏六月契勘大明历。秋帝复猎。是年冬十月薨；纪文成“曲出”者，与本传“史或作曲出”之说相合。阔出为太宗第二子，无别传，事迹唯见《太宗纪》。\n\n同年秋太宗自将伐宋，九月诸王口温不花获宋何太尉；七年战略上，拔都、贵由、蒙哥西征，阔端征秦巩，阔出与胡土虎专事江汉。围枣阳既拔，徇襄邓入郢，俘人民牛马数万而还，显示蒙古一方三面并进：西线取蜀关、南线压江汉、主力仍握和林政治典礼。阔出年位三十内外而薨，不能再帅第二役，然八年二月先锋之命已示太宗欲以其名望督全军前驱，与兄阔端各当方面，共成太宗朝对宋金残局之合击。纪文八年冬十月曲出薨与阔端入成都、招谕诸州同见八年条，故本传death取该年，并注纪作「曲出」之异文，以免读者混读兄弟二人行军方向。",
+        "categories": [
+          "royal-kin"
+        ],
+        "primary": "royal-kin",
+        "polity": [
+          "yuan"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xiangyang",
+          "jiangling"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "song",
+        "mongol"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
+        "id": "li-heng-yuan",
+        "name": "李恒",
+        "display": "李恒",
+        "birth": 1236,
+        "birthAccuracy": "approx",
+        "death": 1285,
+        "deathAccuracy": "exact",
+        "birthNote": "本传记卒时年五十，上推生年约一二三六年。",
+        "title": "崖山追讨之将",
+        "bio": "李恒字德卿，先世姓於弥氏，唐末赐姓李，世为西夏国主。《元史》记守兀纳剌城者不屈而死，其子惟忠方七岁求从父死，宗王合撒儿留养；淄川王分地，以惟忠为达鲁花赤。恒生有异质，王妃抚之犹己子。中统三年命为尚书断事官，恒让于其兄；李璮反，恒随父入告变，璮怒系阖门，璮诛乃出。世祖授淄莱路奥鲁总管，偿其所失家资。\n\n至元七年改益都淄莱新军万户从伐宋，筑堡万山扼城西，设伏败范文虎等，樊城破、襄阳降。十一年从伯颜东下，阳罗堡宋制置夏贵遣子松逆战，恒先陷阵，额中流矢仍力战射杀松；诸军渡江，自寅战至申，夏贵败走，鄂、汉俱下。后出江西，擒熊飞、下隆兴诸郡，得文天祥与吏民书焚之以安人心；有人欲发天祥坟墓迫降，恒以为王师只讨不服，无发人之墓之理。众议趋闽，恒以为宜夹攻广东，兵至梅岭果挫宋师；又潜至兴国追天祥至空坑，降其众二十万。\n\n十四年拜参知政事、行省江西。十五年益王殂而卫王昺守广东，诏恒为蒙古汉军都元帅经略之；弘范舟师未至时按兵不动，分略梅、循诸州，败凌震、王道夫而入广州。十六年二月与张弘范会于崖山，断宋军汲路，自北面逆行捣栅，世杰虽死战，弘范督南军合击，大溃之。陆秀夫沉妻子于海，抱卫王赴海死，从死者十余万人，岭海悉平；功成入觐，帝赏劳甚厚，预赐宴者二百余人。\n\n十七年拜中书左丞、行省荆湖，禁掠民为奴、赈五郡饥民，奏请猎户除籍一千户之外悉放散；十九年乞解军职，长子散木䚟袭为本军万户。占城役奉旨给粮饷器械、海舰百艘，久留瘴乡冒疾而还；后又从皇子镇南王征交趾，结筏渡海夺天长府，追袭海上得船二百艘，几获世子。盛夏军中疾作霖潦涨营，议者请班师，蛮兵追败后军，王改命恒殿后且战且行，毒矢贯膝，一卒负之行，至思明州毒发卒，年五十，后赠平章政事，谥武愍。",
+        "tags": [
+          "元"
+        ],
+        "categories": [
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "yuan"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xiangyang",
+          "wuchang",
+          "guangzhou",
+          "yashan"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "song",
         "mongol",
         "yuan"
       ],
@@ -3622,7 +3721,8 @@
         "gender": "male",
         "activePlaces": [
           "xiangyang",
-          "yangzhou"
+          "yangzhou",
+          "dingjiazhou"
         ],
         "lane": ""
       },
@@ -3754,7 +3854,13 @@
         ],
         "gender": "male",
         "activePlaces": [
-          "xiangyang"
+          "xiangyang",
+          "jinan",
+          "qingzhou",
+          "kaifeng",
+          "caizhou",
+          "diaoyucheng",
+          "beijing"
         ],
         "lane": ""
       },
@@ -3801,7 +3907,13 @@
         "gender": "male",
         "activePlaces": [
           "xiangyang",
-          "yashan"
+          "yashan",
+          "jinan",
+          "weizhou",
+          "dingjiazhou",
+          "nanjing",
+          "yangzhou",
+          "beijing"
         ],
         "lane": ""
       },
@@ -3846,7 +3958,11 @@
         ],
         "gender": "male",
         "activePlaces": [
-          "hangzhou"
+          "hangzhou",
+          "xiangyang",
+          "dingjiazhou",
+          "shangdu-yuan",
+          "beijing"
         ],
         "lane": ""
       },
@@ -3856,7 +3972,8 @@
         "yuan"
       ],
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "至元十一年受命统军伐宋，会师襄阳，十二月阳逻堡之战渡江",
       "sampleYear": 1274
@@ -3881,7 +3998,8 @@
         ],
         "gender": "male",
         "activePlaces": [
-          "xiangyang"
+          "xiangyang",
+          "beijing"
         ],
         "lane": ""
       },
@@ -3914,7 +4032,12 @@
         "gender": "male",
         "activePlaces": [
           "xiangyang",
-          "quanzhou"
+          "quanzhou",
+          "hangzhou",
+          "guangzhou",
+          "fuzhou",
+          "nanjing",
+          "zhancheng"
         ],
         "lane": ""
       },
@@ -3950,7 +4073,8 @@
         "gender": "male",
         "activePlaces": [
           "xiangyang",
-          "hangzhou"
+          "hangzhou",
+          "zhenjiang"
         ],
         "lane": ""
       },
@@ -3981,7 +4105,8 @@
         ],
         "gender": "male",
         "activePlaces": [
-          "xiangyang"
+          "xiangyang",
+          "dingjiazhou"
         ],
         "lane": ""
       },
@@ -4007,6 +4132,38 @@
         "tags": [
           "元"
         ],
+        "categories": [
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "yuan"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xiangyang",
+          "kaifeng"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "yuan"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
+        "id": "tai-bu-hua",
+        "name": "太不花",
+        "display": "太不花",
+        "birthAccuracy": "unknown",
+        "death": 1358,
+        "deathAccuracy": "approx",
+        "deathNote": "卒年约在1358，不作确年。依据「力薦太不花可大用，召入為中書平章政事」（raw/元/元史/卷141.md:19）",
+        "title": "元末将帅，骄愎伏诛",
+        "bio": "太不花，弘吉剌氏，世为外戚，沉厚有大度。累迁云南右丞、通政使、上都留守、辽阳平章；至正八年太平为相力荐其可用，召入中书平章。太平罢而脱脱复相，他党附脱脱谋害太平，众由是不平。十二年拜河南平章加太尉将兵，未期月平南阳、汝宁、唐、随及安陆、德安，又节制山东河北诸军，军声大振而骄纵虐民，被夺职率火赤温从征。\n\n后与还朝的太平有隙，击贼辄退兵养锐，汴梁危急亦按兵不进。至正十八年拜右丞相总兵讨山东，上疏请太平至军供粮，实欲害之；太平谮于帝，诏削官安置盖州。他夜驰求部将刘哈剌不花解救，哈剌不花反缚送京，未至父子皆被杀于路。\n\n汴梁求援时，守臣的使者前后往返达十次，太不花才带兵前去，到了又按兵不进。此时睢、亳和太康均已失守。部下提醒敌人可能顷刻而至，他仍不许人多言，却纵容自己的军队出掠。后来他率军渡河，声称要取曹、濮，实际停在彰德、卫辉，任凭战事蔓延到山西、河北。朝廷两度派重臣带密旨前来，向他交代用兵方略。他的儿子寿童当时也以同知枢密院事分兵山东，出师日久无功，入朝又因说话骄慢获罪于顺帝。正是这样一连串可以查见的调兵、求援和停军，使父子二人最后同时成为朝廷追责的对象。\n\n早年太平为相力荐召入，脱脱复相后他附其党而众议不平；十五年御史劾其慢功虐民，夺职从答失八都鲁出征。再拜湖广左丞相时尚不能平太平还朝，击贼辄退兵养锐，曹濮陷而按兵不渡，部将请援至十往反乃进，又以神算自矜纵军大掠。拜右丞相后上疏欲太平至军供粮而实怀杀害，帝听太平谮削其兵柄；求刘哈剌不花解救，而哈剌不花反缚送之，所著元末贵族将领由功转骄终伏诛之路甚明。太平初荐其才而终以谮罪削夺兵权，刘哈剌不花本承救解却纳投太平之语，议价而归，父子俱死于途，正与《元史》所载元季将相相轧之局相呼应，史臣列之法宗纪末尾以警后来。",
         "categories": [
           "general"
         ],
@@ -4139,6 +4296,7 @@
     "nanchao-kaiguo-huangdi",
     "yuanchu-mingjiang",
     "lanling-xiaoshi",
+    "wujun-zhangshi",
     "wuxing-shenshi"
   ],
   "collectionRecords": [
@@ -5195,7 +5353,11 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "hangzhou"
+            "hangzhou",
+            "xiangyang",
+            "dingjiazhou",
+            "shangdu-yuan",
+            "beijing"
           ],
           "lane": ""
         },
@@ -5226,7 +5388,13 @@
           "gender": "male",
           "activePlaces": [
             "xiangyang",
-            "yashan"
+            "yashan",
+            "jinan",
+            "weizhou",
+            "dingjiazhou",
+            "nanjing",
+            "yangzhou",
+            "beijing"
           ],
           "lane": ""
         },
@@ -5255,7 +5423,13 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "xiangyang"
+            "xiangyang",
+            "jinan",
+            "qingzhou",
+            "kaifeng",
+            "caizhou",
+            "diaoyucheng",
+            "beijing"
           ],
           "lane": ""
         }
@@ -5420,7 +5594,8 @@
           "birthPlaceId": "nanjing",
           "activePlaces": [
             "xiangyang",
-            "shouchun"
+            "shouchun",
+            "nanjing"
           ],
           "lane": ""
         },
@@ -5448,6 +5623,210 @@
           ],
           "gender": "male",
           "birthPlaceId": "xiangyang",
+          "lane": ""
+        }
+      ]
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "张翰",
+            "personId": "zhang-han-jiying"
+          },
+          {
+            "text": "张凭",
+            "personId": "zhang-ping"
+          },
+          {
+            "text": "张畅",
+            "personId": "zhang-chang-457"
+          },
+          {
+            "text": "张冲",
+            "personId": "zhang-chong"
+          },
+          {
+            "text": "张旭",
+            "personId": "zhang-xu-tang"
+          },
+          {
+            "text": "西晋",
+            "kind": "era",
+            "id": "western-jin"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "wujun-zhangshi",
+      "name": "吴郡张氏",
+      "aliases": [
+        "吴县张氏",
+        "苏州吴县张氏"
+      ],
+      "category": "era",
+      "summary": "吴郡张氏与顾、陆、朱并称「吴中四姓」，其风貌代有流变：孙吴张温以俊才使蜀而因清议败折，西晋张翰以「秋风莼鲈」之思见机辞归，东晋张凭以玄辩入朝称「理窟」；至宋齐之际张畅彭城雄辩、张冲死守郢城，盛唐则出「草圣」张旭，兼具辞令风骨与文艺绝艺。",
+      "tags": [
+        "世家大族",
+        "江东"
+      ],
+      "views": [
+        "overview",
+        "members",
+        "timeline",
+        "relations",
+        "events"
+      ],
+      "listType": "curated",
+      "dynasties": [
+        "three-kingdoms",
+        "western-jin",
+        "eastern-jin",
+        "northern-southern",
+        "tang"
+      ],
+      "memberSearchTerms": [
+        "张温",
+        "张惠恕",
+        "张翰",
+        "张季鹰",
+        "江东步兵",
+        "张凭",
+        "张长宗",
+        "张畅",
+        "张冲",
+        "张旭",
+        "张颠",
+        "孙权",
+        "吴大帝孙权",
+        "孙仲谋",
+        "吴大帝",
+        "顾雍",
+        "顾元叹",
+        "诸葛亮",
+        "诸葛孔明",
+        "武侯",
+        "司马冏",
+        "齐王司马冏",
+        "齐王冏",
+        "司马景治",
+        "顾荣",
+        "顾彦先",
+        "司马昱",
+        "晋简文帝司马昱",
+        "晋简文帝",
+        "贺知章",
+        "贺季真",
+        "季真",
+        "四明狂客",
+        "秘书外监",
+        "颜真卿",
+        "颜清臣",
+        "颜鲁公"
+      ],
+      "memberIds": [
+        "zhang-wen-huishu",
+        "zhang-han-jiying",
+        "zhang-ping",
+        "zhang-chang-457",
+        "zhang-chong",
+        "zhang-xu-tang"
+      ],
+      "memberCount": 6,
+      "featuredMembers": [
+        {
+          "id": "zhang-wen-huishu",
+          "name": "张温",
+          "display": "张温",
+          "birth": 193,
+          "birthAccuracy": "approx",
+          "deathAccuracy": "unknown",
+          "birthNote": "《三国志·张温传》载使蜀「时年三十二」，《吴主传》系使蜀于黄武三年（224），据虚岁逆推约生于193年。",
+          "deathNote": "《三国志·张温传》载斥还本郡「后六年，温病卒」，斥还事在黄武三至四年（224—225）间，未直载具体卒年。",
+          "title": "孙吴使蜀重臣、太子太傅，因暨艳案获罪斥还",
+          "bio": "张温字惠恕，吴郡吴人，父张允为孙权东曹掾。温少修节操，容貌奇伟。孙权尝问公卿温当今与谁为比，太常顾雍称「温当今无辈」；及延见占对，张昭亦执其手托以朝意，由是拜议郎、选曹尚书，迁太子太傅，甚见信重。\n\n黄武三年（224），张温时年三十二，以辅义中郎将出使蜀汉。临行孙权谓以吴方对曹魏权宜通聘，恐诸葛亮疑贰，故屈温远行；温至蜀诣阙拜章，文辞弘雅，蜀中群臣及诸葛亮皆深贵其才。归吴后复入豫章部伍出兵。\n\n张温素引同郡暨艳为选曹郎、累迁尚书。暨艳好清议，核选三署率贬高就下，一时怨愤盈路，又交恶于丞相孙邵；孙权亦阴衔温称美蜀政、嫌其声名太盛，适逢暨艳与选曹郎徐彪坐专用私情自杀，遂幽系张温，历数其罪而斥还吴郡本乡，以给厮吏。将军骆统上表切言其才可惜、罪可恕，权终不纳。余姚虞俊尝早叹温「才多智少，华而不实」，诸葛亮亦悟其失在「于清浊太明，善恶太分」。温斥还后六年病卒，二弟祗、白亦废；其妹先嫁顾雍孙顾承，后吴朝亦嘉温姊妹节行。",
+          "tags": [
+            "三国",
+            "孙吴",
+            "吴郡张氏"
+          ],
+          "categories": [
+            "diplomat",
+            "official",
+            "gentry"
+          ],
+          "primary": "diplomat",
+          "polity": [
+            "wu"
+          ],
+          "gender": "male",
+          "birthPlaceId": "suzhou",
+          "activePlaces": [
+            "chengdu",
+            "nanchang"
+          ],
+          "lane": ""
+        },
+        {
+          "id": "zhang-han-jiying",
+          "name": "张翰",
+          "display": "张翰",
+          "birthAccuracy": "unknown",
+          "deathAccuracy": "unknown",
+          "deathNote": "《晋书·张翰传》仅载「年五十七卒」，未直载卒年。",
+          "title": "西晋文士，世号「江东步兵」，以「莼鲈之思」见机辞归吴郡",
+          "bio": "张翰字季鹰，吴郡吴人，父张俨为吴大鸿胪。翰少有清才，善属文而纵任不拘，时人比之阮籍，号为「江东步兵」。会稽贺循赴洛经过吴门，在船中弹琴，张翰素未相识便登舟言谈，甚相钦悦，遂不告家人而随循同船北上洛阳。\n\n八王之乱中，齐王司马冏秉政，辟张翰为大司马东曹掾。翰察知时局危殆，劝同郡顾荣早为退计。太安元年（302）秋，张翰见洛阳秋风起，因思吴中菰菜、莼羹、鲈鱼脍，叹曰「人生贵得适志，何能羁宦数千里以要名爵乎」，遂作《首丘赋》命驾南归。未几齐王冏果败，时人称其见机明哲，然幕府亦以其擅去除吏名。\n\n归乡后，张翰任心自适，不求当世，或劝其顾念身后名，答曰「使我有身后名，不如即时一杯酒」。至孝笃行，后遭母忧哀毁过礼，年五十七卒，所著文笔数十篇行于世。",
+          "tags": [
+            "两晋",
+            "西晋",
+            "吴郡张氏"
+          ],
+          "categories": [
+            "literature",
+            "hermit",
+            "gentry"
+          ],
+          "primary": "literature",
+          "polity": [
+            "jin"
+          ],
+          "gender": "male",
+          "birthPlaceId": "suzhou",
+          "activePlaces": [
+            "luoyang",
+            "suzhou"
+          ],
+          "lane": ""
+        },
+        {
+          "id": "zhang-xu-tang",
+          "name": "张旭",
+          "display": "张旭",
+          "birthAccuracy": "unknown",
+          "deathAccuracy": "unknown",
+          "title": "盛唐草书名家，世称“张颠”",
+          "bio": "张旭，苏州吴人，盛唐草书名家。两《唐书》均未为他立独传，《旧唐书》附见《贺知章传》，《新唐书》附见《李白传》。张旭嗜酒，每逢大醉便呼叫狂走，然后索笔挥洒，甚至以头濡墨而书，变化无穷，若有神助；酒醒后自视其书，以为神妙不可复得，时人因此呼为“张颠”。\n\n张旭初仕为常熟尉，有老人屡次陈牒求判，张旭嫌其烦琐而加责问，老人答称只因公之笔迹奇妙，欲求以藏家。张旭遂问其家藏，老人尽出其父书迹，张旭见为天下奇笔，自此尽得其法。他自言平生初见公主与担夫争道、又闻鼓吹而得笔法之意，及观公孙大娘舞《剑器》而得其神韵。张旭与贺知章、李白、李适之、汝阳王李琎、崔宗之、苏晋、焦遂交游酣饮，时称“酒八仙人”。后世论唐代书法，于欧阳询、虞世南、褚遂良、陆柬之诸家各有异议，唯独于张旭无所非短；传其笔法者，史称惟崔邈与颜真卿。唐文宗时，下诏以李白歌诗、裴旻剑舞、张旭草书并称“三绝”。两《唐书》均未载其生卒年份，故生卒从阙。",
+          "tags": [
+            "张颠",
+            "三绝",
+            "酒八仙人"
+          ],
+          "categories": [
+            "calligraphy"
+          ],
+          "polity": [
+            "tang"
+          ],
+          "gender": "male",
+          "activePlaces": [
+            "suzhou",
+            "changan"
+          ],
           "lane": ""
         }
       ]

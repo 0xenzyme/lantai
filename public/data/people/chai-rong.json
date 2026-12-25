@@ -22,7 +22,8 @@
   "gender": "male",
   "activePlaces": [
     "kaifeng",
-    "shouchun"
+    "shouchun",
+    "gaoping"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -266,6 +267,11 @@
   "events": [
     {
       "id": "gaoping-zhizhan",
+      "activityDate": {
+        "year": 954,
+        "yearAccuracy": "exact",
+        "yearNote": "通鉴系显德元年三月，周世宗亲征，战于高平；公历954。"
+      },
       "roles": [
         "commander"
       ]
@@ -278,12 +284,24 @@
     },
     {
       "id": "shizong-beifa",
+      "activityDate": {
+        "year": 959,
+        "yearAccuracy": "exact",
+        "yearNote": "通鉴系显德六年四月至五月，取三关，莫、瀛、易三州降；谋取幽州，世宗不豫而还。公历959。"
+      },
       "roles": [
         "commander"
       ]
     },
     {
       "id": "shizong-zheng-nantang",
+      "activityDate": {
+        "year": 955,
+        "yearAccuracy": "exact",
+        "yearNote": "起显德二年（955）十一月始伐淮南，止显德五年（958）春李璟献江北之地、去帝号。淮上之役首尾三年，历四次用师。",
+        "endYear": 958,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -296,6 +314,13 @@
     },
     {
       "id": "xiande-gaige",
+      "activityDate": {
+        "year": 955,
+        "yearAccuracy": "exact",
+        "yearNote": "起于 955 年——显德二年五月世宗颁敕废非敕额寺院、禁私度僧尼（通鉴卷292；旧五代史卷115存敕全文，岁末存寺 2694、废寺 30336、僧尼系籍 61200），同年九月丙寅朔立监采铜铸钱、民间铜器佛像限期输官（通鉴卷292）；前奏为高平之战后（954）大简禁军（通鉴卷292）。改革整体延至显德末，止于 959 年（世宗卒年）。",
+        "endYear": 959,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -361,6 +386,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -382,7 +408,8 @@
           "part": "卷12·周本纪·世宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "zheng-huai-nan",
@@ -396,7 +423,8 @@
           "part": "卷12·周本纪·世宗",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "qu-guan-nan",
@@ -415,7 +443,8 @@
           "part": "卷119·周书·世宗纪六",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -491,6 +520,11 @@
         "text": "澶州",
         "kind": "place",
         "id": "chanzhou"
+      },
+      {
+        "text": "高平",
+        "kind": "place",
+        "id": "gaoping"
       }
     ]
   }

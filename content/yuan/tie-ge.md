@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 1313
 deathAccuracy: approx
 deathNote: 卒年约在1313，不作确年。依据「二十九年，進榮祿大夫、中書平章政事」（raw/元/元史/卷125.md:112）
+activePlaces:
+  - beijing
 title: 世祖近臣，官至平章
 sources:
   - work: 元史
@@ -29,6 +31,7 @@ experiences:
       - work: 元史
         part: 卷125·铁哥传
         kind: classic
+    personalActivity: true
   - id: tie-ge-pingzhang
     label: 进中书平章
     year: 1292
@@ -39,6 +42,7 @@ experiences:
       - work: 元史
         part: 卷125·铁哥传
         kind: classic
+    personalActivity: true
 ---
 
 铁哥姓伽乃氏，迦叶弥儿人；父斡脱赤与叔那摩学浮屠氏，同入见太宗，宪宗尊那摩为国师，斡脱赤贵用事。铁哥四岁颖悟不为嬉戏，从那摩入见，世祖命隶丞相孛罗备宿卫，旨以饮食先尝；十七年择贵家女妻之，他辞汉家女以不伤母心。历尚膳监、同知宣徽院，奏免高州捕兽充贡，谏止杀人偿畜、生割驼峰之刑；从猎滤杀误射名驼者，又贷盗秔、盗割驼峰者死罪。

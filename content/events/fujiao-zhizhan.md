@@ -41,6 +41,8 @@ partOf:
         kind: classic
 causes:
   - zuili-zhizhan
+consequences:
+  - ailing-zhizhan
 sources:
   - work: 春秋左傳正義
     part: 卷57（哀公元、二、五年經傳）

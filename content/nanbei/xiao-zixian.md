@@ -33,6 +33,7 @@ experiences:
         part: 卷035·萧子显传
         kind: classic
     note: 书成表奏，诏付秘阁。
+    personalActivity: true
   - id: xiao-zixian-xuan
     label: 掌选吏部
     year: 530
@@ -43,6 +44,7 @@ experiences:
         part: 卷035·萧子显传
         kind: classic
     note: 迁吏部尚书，举扇不交谈而为世所怪。
+    personalActivity: true
   - id: xiao-zixian-si
     label: 卒于吴兴
     year: 537

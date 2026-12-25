@@ -19,6 +19,10 @@ polity:
 people:
   - zhou-nanwang
   - ying-ji
+causes:
+  - yique-zhizhan
+consequences:
+  - qin-mie-liuguo
 sources:
   - work: 史记
     part: 卷五·卷004）＋秦本纪

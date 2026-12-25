@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -748
 deathAccuracy: exact
 deathNote: 《史记·宋微子世家》记武公在位十八年卒；《史記三家註·十二诸侯年表》在公元前748年宋栏列武公十八年，次年列宣公元年；《今本竹書紀年》记平王二十三年宋武公卒。卒年据年表所系公元前748年确定。
+activePlaces:
+  - shangqiu
 title: 宋国国君
 tags:
   - 宋
@@ -49,6 +51,7 @@ experiences:
       - work: 史記三家註
         part: 十二诸侯年表
         kind: classic
+    personalActivity: true
   - id: daughter-zhongzi-born
     label: 女仲子出生
     year: -748

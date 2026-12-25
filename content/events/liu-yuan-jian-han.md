@@ -22,6 +22,9 @@ people:
 result: 匈奴刘渊据离石、左国城称汉王，建国号汉（史称汉赵/前赵），成为此后覆灭西晋的主力，十六国之局自此开启
 causes:
   - baxia-zhiluan
+consequences:
+  - liuyuan-chengdi
+  - shile-jian-houzhao
 tags:
   - state-founding
   - xiongnu

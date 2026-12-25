@@ -18,6 +18,8 @@ polity:
 people:
   - hong-taiji
 result: 蒙古诸部事务由专署办理，蒙古衙门改称理藩院
+causes:
+  - daqing-jianguo
 sources:
   - work: 清史稿
     part: 卷一百一十五·职官志

@@ -16,6 +16,9 @@ birthNote: 《元史·宪宗本纪》载“岁戊辰十二月三日生帝”，�
 death: 1259
 deathAccuracy: exact
 deathNote: 《元史·宪宗本纪》载九年己未秋七月癸亥崩于钓鱼山，寿五十有二，在位九年；《宋史·理宗本纪》系于开庆元年，八月乙酉降人来报。
+activePlaces:
+  - mobei
+  - diaoyucheng
 title: 元宪宗，1251—1259 年在位
 tags:
   - 元
@@ -43,6 +46,7 @@ experiences:
       - work: 元史
         part: 宪宗本纪
         kind: classic
+    personalActivity: true
   - id: mengge-jiwei
     label: 蒙哥即位
     event: mengge-jiwei
@@ -52,6 +56,7 @@ experiences:
       - work: 元史
         part: 宪宗本纪
         kind: classic
+    personalActivity: true
   - id: ming-xuliewu-xizheng
     label: 命旭烈兀西征
     year: 1253
@@ -61,6 +66,7 @@ experiences:
       - work: 元史
         part: 宪宗本纪
         kind: classic
+    personalActivity: true
   - id: zi-jiang-fa-song
     label: 自将伐宋，由西蜀入
     year: 1258
@@ -71,6 +77,7 @@ experiences:
       - work: 元史
         part: 宪宗本纪
         kind: classic
+    personalActivity: true
   - id: diaoyucheng-zhizhan
     label: 钓鱼城之战
     event: diaoyucheng-zhizhan

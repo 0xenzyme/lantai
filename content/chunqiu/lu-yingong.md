@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -712
 deathAccuracy: exact
 deathNote: 《史记·鲁周公世家》记隐公十一年十一月被公子挥派人杀于蒍氏，隐公十一年为前712年。
+activePlaces:
+  - qufu
 title: 鲁国摄政者，遇害于蒍氏
 sources:
   - work: 史記
@@ -34,6 +36,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
   - id: luyin-hulang
     label: 在狐壤与郑战后脱囚
     yearAccuracy: unknown
@@ -51,6 +54,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
 ---
 
 鲁隐公名息，是鲁惠公与声子所生的儿子。惠公后来迎娶宋女，生子允，并立允为太子。惠公去世时允年幼，鲁人让息摄政，《史记》特意说明「不言即位」。隐公与后来的桓公允是同父异母兄弟；他拥有执政权，却把太子身份留给允。两人的关系是隐公晚年政争的关键。惠公虽然有较年长的息，却以宋女之子允为太子；鲁人使息摄政的理由正是允年幼。先定太子、再由兄摄政，这两个先后决定不能混为一次改立。

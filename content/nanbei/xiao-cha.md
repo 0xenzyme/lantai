@@ -64,6 +64,7 @@ experiences:
       - work: 周书
         part: 萧詧传
         kind: classic
+    personalActivity: true
   - id: xiao-cha-xiangyang-fan
     label: 襄陽稱藩附西魏
     year: 549

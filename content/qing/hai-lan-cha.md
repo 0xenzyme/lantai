@@ -27,6 +27,7 @@ experiences:
       - work: 清史稿
         part: 卷331·海兰察传
         kind: classic
+    personalActivity: true
   - id: hai-lan-cha-miandian-1767
     label: 从征缅甸先驱老官屯
     year: 1767
@@ -36,6 +37,7 @@ experiences:
       - work: 清史稿
         part: 卷331·海兰察传
         kind: classic
+    personalActivity: true
   - id: hai-lan-cha-meimeizhai-1772
     label: 金川合攻美美寨
     year: 1772
@@ -45,6 +47,7 @@ experiences:
       - work: 清史稿
         part: 卷331·海兰察传
         kind: classic
+    personalActivity: true
   - id: hai-lan-cha-jinchuan-hou-1776
     label: 金川平封一等超勇侯
     year: 1776
@@ -63,6 +66,7 @@ experiences:
       - work: 清史稿
         part: 卷331·海兰察传
         kind: classic
+    personalActivity: true
   - id: hai-lan-cha-taiwan-1787
     label: 渡台援嘉义解围
     year: 1787
@@ -72,6 +76,7 @@ experiences:
       - work: 清史稿
         part: 卷331·海兰察传
         kind: classic
+    personalActivity: true
 ---
 
 海兰察，多拉尔氏，满洲镶黄旗人，世居黑龙江。乾隆二十年，他以索伦马甲从征准噶尔；辉特台吉巴雅尔先降后又随阿睦尔撒纳叛，海兰察追入塔尔巴哈台山中，射落其马并生擒，因功赐号额尔克巴图鲁，后来升头等侍卫，获骑都尉兼云骑尉世职并图形紫光阁。乾隆三十二年，他以记名副都统身份随征缅甸，率轻骑先驱，在罕塔击杀、俘获敌军，继而攻老官屯、设伏再破敌。三十三年再征，越万仞关进攻戛鸠江、老官屯，战后奉命留军防边，先后调任蒙古副都统。

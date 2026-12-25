@@ -16,6 +16,11 @@
     "zhou"
   ],
   "gender": "male",
+  "activePlaces": [
+    "changan",
+    "muye",
+    "linzi"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -85,7 +90,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "牧野",
+            "kind": "place",
+            "id": "muye"
+          }
+        ]
+      }
     },
     {
       "id": "zhou-fenfeng",
@@ -116,6 +130,12 @@
         "text": "牧野之战",
         "kind": "event",
         "id": "muye-zhizhan"
+      },
+      {
+        "text": "牧野",
+        "kind": "place",
+        "id": "muye",
+        "occurrence": 1
       }
     ]
   }

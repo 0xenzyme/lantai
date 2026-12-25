@@ -35,6 +35,7 @@ experiences:
       - work: 梁书
         part: 王僧辩传
         kind: classic
+    personalActivity: true
   - id: wang-sengbian-zhibian
     label: 王僧辩之变
     yearAccuracy: unknown
@@ -44,6 +45,7 @@ experiences:
       - work: 梁书
         part: 王僧辩传
         kind: classic
+    personalActivity: true
   - id: wang-sengbian-baling
     label: 守巴陵败景
     year: 551
@@ -54,6 +56,7 @@ experiences:
       - work: 梁书
         part: 王僧辩传
         kind: classic
+    personalActivity: true
   - id: wang-sengbian-kejing
     label: 克复建康
     year: 552
@@ -64,6 +67,7 @@ experiences:
       - work: 梁书
         part: 王僧辩传
         kind: classic
+    personalActivity: true
 ---
 
 王僧辩字君才，右卫将军王神念之子，以天监中随父来奔梁朝。起家湘东王国左常侍，随萧绎历丹阳尹、会稽、荆州，迁武宁太守、广平太守，又代柳仲礼为竟陵太守。侯景反后，湘东王命僧辩假节总督舟师赴援，才至京都宫城已陷，天子蒙尘。僧辩与柳仲礼、赵伯超等不得已先屈膝于景，入宫后景收其军实而厚加绥抚，未几遣归竟陵；僧辩乃倍道兼行西就世祖，世祖承制授领军将军，倚为腹心。

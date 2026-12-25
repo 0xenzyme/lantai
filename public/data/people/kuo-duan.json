@@ -35,6 +35,30 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "kuo-duan",
+      "target": "wo-kuo-tai",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "阔端为元太宗窝阔台皇子，太宗七年命阔端征秦巩。（《元史·卷二·太宗纪》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "kuo-chu",
+      "target": "kuo-duan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "阔出与阔端同为元太宗窝阔台皇子，太宗七年分路伐宋。（《元史·卷二·太宗纪》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [
@@ -124,6 +148,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "窝阔台",
+      "personId": "wo-kuo-tai"
+    },
     {
       "text": "汪世显",
       "personId": "wang-shixian"

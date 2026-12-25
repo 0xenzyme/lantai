@@ -20,6 +20,10 @@
     "bei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "luoyang",
+    "changan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -89,6 +93,18 @@
       "topicIds": [
         "nanbei"
       ]
+    },
+    {
+      "source": "du-luozhou",
+      "target": "heba-yue",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "北魏末六镇起义时，贺拔岳亦曾隶属杜洛周军中。（《北史·杜洛周传》）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
     }
   ],
   "events": [],
@@ -110,7 +126,8 @@
           "part": "贺拔岳传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "heba-yue-guanzhong",
@@ -125,7 +142,8 @@
           "part": "贺拔岳传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "heba-yue-dashoudu",
@@ -141,6 +159,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

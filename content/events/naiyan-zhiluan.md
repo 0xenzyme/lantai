@@ -18,6 +18,8 @@ people:
   - nai-yan
   - hu-bi-lie
 result: 乃颜被讨平
+causes:
+  - dayuan-jianguo
 aliases:
   - 乃颜叛
 sources:

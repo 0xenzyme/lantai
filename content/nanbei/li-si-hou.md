@@ -32,6 +32,7 @@ experiences:
       - work: 魏书
         part: 卷013·显祖思皇后
         kind: classic
+    personalActivity: true
   - id: li-si-hou-huangxing-si
     label: 皇兴三年薨
     year: 469

@@ -19,6 +19,9 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -160,6 +163,18 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "da-la-ma-ba-la",
+      "target": "ren-zong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "顺宗答剌麻八剌为仁宗爱育黎拔力八达之父。（《元史·卷一百一十五·顺宗传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [
@@ -171,6 +186,11 @@
     },
     {
       "id": "yanyou-fuke",
+      "activityDate": {
+        "year": 1313,
+        "yearAccuracy": "exact",
+        "yearNote": "元史在皇庆二年十月先令中书议行，十一月甲辰行科举。诏内次年乡试、会试是日后安排。续资括注的1314年是编订者所加。"
+      },
       "roles": [
         "person"
       ]
@@ -204,7 +224,8 @@
           "part": "卷二十四·仁宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "ren-zong-dengji",
@@ -232,7 +253,8 @@
           "part": "卷二十四·仁宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -248,6 +270,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "答剌麻八剌",
+      "personId": "da-la-ma-ba-la"
+    },
     {
       "text": "海山",
       "personId": "hai-shan"

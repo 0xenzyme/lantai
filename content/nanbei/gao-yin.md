@@ -39,6 +39,7 @@ experiences:
       - work: 北齐书
         part: 废帝纪
         kind: classic
+    personalActivity: true
   - id: gao-yin-jichu
     label: 文宣崩即位
     year: 559
@@ -57,6 +58,7 @@ experiences:
       - work: 北齐书
         part: 废帝纪
         kind: classic
+    personalActivity: true
   - id: gao-yin-si
     label: 皇建二年殂
     year: 561

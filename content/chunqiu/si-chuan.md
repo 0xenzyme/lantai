@@ -11,6 +11,8 @@ categories:
 primary: qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - xinzheng
 title: 郑大夫子然，继子大叔执政
 aliases:
   - 子然

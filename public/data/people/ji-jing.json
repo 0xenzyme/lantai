@@ -18,6 +18,9 @@
     "zhou"
   ],
   "gender": "male",
+  "activePlaces": [
+    "changan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -321,6 +324,11 @@
   "events": [
     {
       "id": "xuanwang-fa-xianyun",
+      "activityDate": {
+        "year": -823,
+        "yearAccuracy": "exact",
+        "yearNote": "兮甲盘铭「隹五年三月既死霸庚寅，王初格伐玁狁」；宣王元年前827（断代工程），五年当前823。"
+      },
       "roles": [
         "commander"
       ]
@@ -374,6 +382,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

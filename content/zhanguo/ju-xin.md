@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -242
 deathAccuracy: disputed
 deathNote: 《史記·燕召公世家》燕王喜九年記秦王政初立（前246），十二年記劇辛被殺，依此為前243年；《史記·趙世家》趙悼襄王三年、《六國年表》燕王喜十三年與《資治通鑑·卷006》秦王政五年並繫於前242。兩說差一年，前242年僅作展示位，卒年精度標 disputed。
+activePlaces:
+  - beijing
 title: 由赵赴燕的将领，伐赵败亡
 tags:
   - 燕国
@@ -51,6 +53,7 @@ experiences:
       - work: 資治通鑑
         part: 卷003
         kind: classic
+    personalActivity: true
   - id: leyifa-qi
     label: 伐齐之役谏乐毅取边城
     yearAccuracy: unknown
@@ -60,6 +63,7 @@ experiences:
       - work: 資治通鑑
         part: 卷004
         kind: classic
+    personalActivity: true
   - id: juxin-zhao
     label: 率燕军伐赵遭庞煖击杀
     year: -242

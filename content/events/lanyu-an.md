@@ -17,6 +17,8 @@ people:
   - lan-yu
   - zhu-yuanzhang
 result: 蓝玉坐诛，颁逆臣录
+causes:
+  - buyuerhai-zhizhan
 aliases:
   - 蓝玉党案
 sources:

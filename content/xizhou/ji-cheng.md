@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -769
 deathAccuracy: exact
 deathNote: 《史记·鲁周公世家》记孝公二十七年卒；《十二诸侯年表》以前768年为鲁惠公元年，故孝公卒于前769年。前771年犬戎杀幽王为孝公二十五年，与此相合。
+activePlaces:
+  - qufu
 title: 鲁孝公，宣王所立
 tags:
   - 鲁
@@ -47,6 +49,7 @@ experiences:
       - work: 史記三家註
         part: 卷014·十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: xiaogong-er-shi-wu-nian
     label: 在位二十五年逢西周王室之变
     year: -771

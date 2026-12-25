@@ -33,6 +33,7 @@ people:
 result: 刘备破雒城（庞统中流矢死）、进围成都，刘璋出降；备兼并益州自领益州牧，跨有荆益
 consequences:
   - xiangshui-huajie
+  - hanzhong-zhizhan
 aliases:
   - 刘备入蜀
   - 刘备取益州

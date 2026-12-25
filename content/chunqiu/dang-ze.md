@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -576
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷27鲁成公十五年传记宋国人攻荡氏、杀子山，前文指荡泽，故前576年为本人死年；生年不载。
+activePlaces:
+  - shangqiu
 title: 宋司马，弱公室见杀
 sources:
   - work: 春秋左傳正義
@@ -28,6 +30,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷27
         kind: classic
+    personalActivity: true
   - id: dangze-sha-fei
     label: 杀公子肥
     year: -576
@@ -37,6 +40,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷27
         kind: classic
+    personalActivity: true
   - id: dangze-si
     label: 被国人攻杀
     year: -576

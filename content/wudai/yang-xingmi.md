@@ -43,6 +43,7 @@ experiences:
       - work: 十国春秋
         part: 卷001·吴一·太祖世家
         kind: classic
+    personalActivity: true
   - id: defeats-sun-ru
     label: 击败孙儒，重入扬州
     year: 892
@@ -53,6 +54,7 @@ experiences:
       - work: 新五代史
         part: 卷61·吴世家·杨行密·破孙儒
         kind: classic
+    personalActivity: true
   - id: defends-qingkou
     label: 于清口击败朱温军
     year: 897
@@ -63,6 +65,7 @@ experiences:
       - work: 新五代史
         part: 卷61·吴世家·杨行密·清口
         kind: classic
+    personalActivity: true
   - id: becomes-wu-king
     label: 唐廷封吴王
     event: yangwu-jianli
@@ -72,6 +75,7 @@ experiences:
       - work: 十国春秋
         part: 卷001·吴一·太祖世家·封吴王
         kind: classic
+    personalActivity: true
 ---
 
 杨行密字化源，庐州合肥人，初名行愍。据《新五代史》，他早年应募为州兵，曾戍朔方，升为队长。戍期满后，军吏又让他离乡出戍；他杀了军吏，聚集部众，自称八营都知兵马使，控制庐州。地方官怎样交出庐州，两书记法不同：《新五代史》说刺史郎幼复弃城，《十国春秋》说郎幼复制不住他，向淮南节度使高骈举荐，请他代领州事。

@@ -31,6 +31,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷12
         kind: classic
+    personalActivity: true
   - id: xuxigong-died
     label: 许男业卒
     year: -622

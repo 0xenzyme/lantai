@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -552
 deathAccuracy: exact
 deathNote: 《左传》鲁襄公二十一年（前552）记夏季楚子庚卒，楚王随后命薳子冯任令尹。
+activePlaces:
+  - jiangling
 title: 楚司马、令尹，庸浦败吴
 sources:
   - work: 春秋左傳正義
@@ -40,6 +42,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十二年
         kind: classic
+    personalActivity: true
   - id: defeats-wu-at-yongpu
     label: 庸浦设伏击败吴军
     year: -560
@@ -49,6 +52,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十三年
         kind: classic
+    personalActivity: true
   - id: succeeds-zinang-as-lingyin
     label: 接替子囊任令尹
     year: -558
@@ -58,6 +62,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十五年
         kind: classic
+    personalActivity: true
   - id: attacks-zheng-and-withdraws
     label: 试探性伐郑后遇雨损兵
     year: -555
@@ -67,6 +72,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十八年
         kind: classic
+    personalActivity: true
 ---
 
 子庚即楚公子午，杜注称他是楚庄王之子。他曾任楚司马。鲁襄公十二年，秦嬴归楚，子庚奉命出使秦国，代楚共王夫人行归宁之礼；传文称此举合礼。杜注又说明，诸侯夫人父母既没，归宁由卿代行。

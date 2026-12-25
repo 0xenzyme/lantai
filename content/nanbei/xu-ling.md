@@ -15,6 +15,9 @@ birthNote: 至德元年卒，年七十七，上推生年。
 death: 583
 deathAccuracy: exact
 deathNote: 「至德元年卒，時年七十七」（陈书·徐陵传），其时隋开皇三年，卒于隋世而不书隋年。
+activePlaces:
+  - nanjing
+  - yecheng
 title: 陈代文宗，编《玉台新咏》，聘周携庾信并世文名
 tags:
   - 南北朝
@@ -55,22 +58,26 @@ experiences:
         kind: classic
   - id: xu-ling-shiwei
     label: 使魏怼魏收
-    yearAccuracy: unknown
+    yearAccuracy: exact
     note: 太清二年使魏，魏收嘲今日之热，陵答曰王肃始制礼仪，使卿知寒暑。
     sources:
       - work: 陈书
         part: 徐陵传
         kind: classic
+    year: 548
+    yearNote: 《陈书》卷26《徐陵传》记太清二年（548）使魏。
+    personalActivity: true
   - id: xu-ling-beifa
     label: 举吴明彻北伐
-    year: 583
-    yearAccuracy: approx
-    yearNote: 太建朝议北伐，陵独举明彻为元帅。
+    year: 573
+    yearAccuracy: exact
+    yearNote: 《陈书》卷5《宣帝纪》记太建五年（573）三月分命吴明彻北伐；本传记徐陵极举明彻。
     note: 高宗问元帅，众推淳于量，陵称明彻熟淮南风俗，遂克淮南数州。
     sources:
       - work: 陈书
         part: 徐陵传
         kind: classic
+    personalActivity: true
   - id: xu-ling-death
     label: 至德元年卒
     year: 583

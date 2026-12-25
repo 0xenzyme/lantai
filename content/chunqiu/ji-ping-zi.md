@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -505
 deathAccuracy: exact
 deathNote: 《史记·鲁周公世家》记鲁定公五年季平子卒，系前505年。
+activePlaces:
+  - qufu
 title: 鲁执政，逐昭公出奔
 sources:
   - work: 春秋左傳正義
@@ -45,6 +47,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公二十五年
         kind: classic
+    personalActivity: true
   - id: jiping-jin
     label: 赴晋谢罪
     year: -511
@@ -54,6 +57,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公三十一年
         kind: classic
+    personalActivity: true
   - id: jiping-zushi
     label: 卒于定公五年
     year: -505

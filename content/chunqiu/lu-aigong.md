@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -468
 deathAccuracy: disputed
 deathNote: 《史記·魯周公世家》在哀公二十七年（前468）記其奔越後復歸而卒；《史記三家註·六國年表》卻於前467年明記「魯哀公卒」。《春秋左傳正義》卷60哀公二十七年傳只記出奔，疏文並否定其復歸卒於有山氏。保留原稿前468年作一說，卒年與返國情節待辨。
+activePlaces:
+  - qufu
 title: 鲁君，诔孔子而终与三桓失和
 tags:
   - 孔子
@@ -51,6 +53,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷60（哀公十六年傳）
         kind: classic
+    personalActivity: true
   - id: aigong-li-jing
     label: 立公子荆为太子
     yearAccuracy: unknown

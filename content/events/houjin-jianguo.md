@@ -16,6 +16,8 @@ people:
 result: 建元天命，定国号曰金
 causes:
   - baqi-zhidu-queli
+consequences:
+  - mingqing-zhanzheng
 aliases:
   - 天命建元
 sources:

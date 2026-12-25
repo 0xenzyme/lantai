@@ -33,6 +33,7 @@ experiences:
         part: 卷010·孝庄纪
         kind: classic
     note: 世隆停高都与兆会，共推长广王晔为主，大赦改称建明。
+    personalActivity: true
   - id: yuan-ye-putai
     label: 禅位广陵普泰
     year: 532
@@ -42,6 +43,7 @@ experiences:
         part: 卷011·废出三帝纪
         kind: classic
     note: 二月己巳晔至邙南，世隆等奉广陵王禅让即位，改建明二年为普泰元年。
+    personalActivity: true
   - id: yuan-ye-yuhai
     label: 东海王赐死
     year: 532

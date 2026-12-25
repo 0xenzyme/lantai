@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -607
 deathAccuracy: exact
 deathNote: 《史記三家註·十二諸侯年表》列前607年匡王六年「匡王崩」；《春秋左傳正義》魯宣公二年經記該年冬天王崩，《今本竹書紀年·晉紀》同記匡王六年王陟。
+activePlaces:
+  - luoyang
 title: 周匡王，遣臣赴晉處理王室爭訟
 tags:
   - 周王室
@@ -57,6 +59,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷19（文公十四年傳）
         kind: classic
+    personalActivity: true
   - id: kuangwang-qianshi-jin
     label: 不與王孫蘇，遣臣赴晉理訟
     year: -613
@@ -69,6 +72,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: kuangwang-beng
     label: 匡王崩
     year: -607

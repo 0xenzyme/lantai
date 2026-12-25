@@ -23,7 +23,11 @@
   ],
   "gender": "male",
   "activePlaces": [
-    "hangzhou"
+    "hangzhou",
+    "xiangyang",
+    "dingjiazhou",
+    "shangdu-yuan",
+    "beijing"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -353,17 +357,50 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "bo-yan",
+      "target": "dong-wenbing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元十一年董文炳会伯颜于安庆请为前锋，临安平后伯颜命文炳入城安抚，入朝奏其功居多。（《元史·卷一百五十六·董文炳传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "bo-yan",
+      "target": "li-heng-yuan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元十一年李恒从丞相伯颜东下伐宋，阳罗堡斩宋将夏松，克鄂、汉。（《元史·卷一百二十九·李恒传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [
     {
       "id": "dingjiazhou-zhizhan",
+      "activityDate": {
+        "year": 1275,
+        "yearAccuracy": "exact",
+        "yearNote": "德祐元年二月庚申。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "linan-xiangbiao",
+      "activityDate": {
+        "year": 1276,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "commander"
       ]
@@ -396,7 +433,8 @@
           "part": "卷一百九十二",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "bo-yan-nanzheng",
@@ -417,6 +455,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -426,6 +465,11 @@
           {
             "text": "阿术",
             "personId": "a-shu"
+          },
+          {
+            "text": "襄阳",
+            "kind": "place",
+            "id": "xiangyang"
           }
         ]
       }
@@ -448,6 +492,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -475,6 +520,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -578,6 +624,11 @@
         "id": "xingsheng-zhi"
       },
       {
+        "text": "襄阳",
+        "kind": "place",
+        "id": "xiangyang"
+      },
+      {
         "text": "丁家洲",
         "kind": "place",
         "id": "dingjiazhou"
@@ -586,6 +637,11 @@
         "text": "临安",
         "kind": "place",
         "id": "hangzhou"
+      },
+      {
+        "text": "上都",
+        "kind": "place",
+        "id": "shangdu-yuan"
       }
     ]
   }

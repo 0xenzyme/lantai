@@ -47,6 +47,7 @@ experiences:
       - work: 梁书
         part: 元帝纪
         kind: classic
+    personalActivity: true
   - id: xiao-yi-ping-houjing
     label: 平侯景传首江陵
     year: 551
@@ -56,6 +57,7 @@ experiences:
       - work: 梁书
         part: 元帝纪
         kind: classic
+    personalActivity: true
   - id: xiao-yi-ke-xiangzhou
     label: 克湘州斩河东王誉
     year: 550
@@ -66,6 +68,7 @@ experiences:
       - work: 梁书
         part: 元帝纪
         kind: classic
+    personalActivity: true
 ---
 
 高祖第七子，天监七年八月丁巳生。初生患眼，高祖亲为疗治，遂盲一目。及长博学属文，才辩敏速，与裴子野、刘显、萧子云、张缵诸才秀为布衣之交，著述辞章行于时，王府文翰日盛。普通以后历镇荆湘，教诱士庶，缮修城池，湘东国境内吏民多受其整饬；盲一目不减威仪，军中亦知其能断大事。

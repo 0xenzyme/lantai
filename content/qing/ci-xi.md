@@ -19,6 +19,7 @@ activePlaces:
   - datong
   - taiyuan
   - changan
+  - rehe
 title: 垂帘听政
 tags:
   - 清

@@ -11,6 +11,8 @@ categories:
 primary: consort
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - jiangling
 title: 息侯夫人，入楚后生堵敖与成王
 sources:
   - work: 春秋左傳正義

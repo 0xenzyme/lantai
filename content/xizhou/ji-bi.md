@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -826
 deathAccuracy: disputed
 deathNote: 《史记·鲁周公世家》记真公三十年卒；《十二诸侯年表》列前826年为真公三十年，《今本竹书纪年》记宣王二年鲁慎公薨，均可系于前826年。但年表在前841年又注明真公十五年一云十四年，按后一说推真公三十年为前825年，故标异说。
+activePlaces:
+  - qufu
 title: 鲁真公，献公之子
 tags:
   - 鲁

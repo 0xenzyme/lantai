@@ -21,9 +21,12 @@ people:
   - fan-zhi
   - han-tong
 result: 后周恭帝禅位，赵匡胤称帝，国号宋。
+causes:
+  - shizong-beifa
 consequences:
   - beijiu-shibingquan
   - beisong-tongyi
+  - jinkui-zhimeng
 aliases:
   - 陈桥驿兵变
   - 建宋

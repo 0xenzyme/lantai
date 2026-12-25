@@ -18,9 +18,12 @@ people:
 result: 耶律阿保机称帝，建元神册，国号契丹；北族王朝与五代、十国并立。
 causes:
   - zhu-wen-dai-tang
+  - zhudi-zhi-luan
 consequences:
   - nanbeimian-guanzhi
   - shi-jingtang-jie-bing
+  - qidan-daxiaozi
+  - qidan-mie-bohai
 sources:
   - work: 辽史
     part: 太祖本纪

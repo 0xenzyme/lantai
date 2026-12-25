@@ -35,6 +35,7 @@ experiences:
       - work: 魏书
         part: 孝庄帝纪
         kind: classic
+    personalActivity: true
   - id: yuan-baoju-daxi
     label: 受禅称帝
     year: 535

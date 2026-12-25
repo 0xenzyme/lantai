@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -551
 deathAccuracy: exact
 deathNote: 《左传》鲁襄公二十二年（前551）记楚王在朝杀令尹子南，车裂其宠臣观起。
+activePlaces:
+  - jiangling
 title: 楚令尹，见诛于朝
 sources:
   - work: 春秋左傳正義
@@ -34,6 +36,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十五年
         kind: classic
+    personalActivity: true
   - id: becomes-lingyin
     label: 接任楚令尹
     year: -552
@@ -43,6 +46,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十一年
         kind: classic
+    personalActivity: true
   - id: killed-at-chu-court
     label: 因偏宠观起而在朝被杀
     year: -551

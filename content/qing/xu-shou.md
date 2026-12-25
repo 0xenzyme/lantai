@@ -41,6 +41,7 @@ experiences:
       - work: 清史稿
         part: 卷505·艺术传·徐寿
         kind: classic
+    personalActivity: true
   - id: xu-shou-zao-huanghu-lunchuan
     label: 试造黄鹄轮船招入幕府
     year: 1865
@@ -51,6 +52,7 @@ experiences:
       - work: 清史稿
         part: 卷505·艺术传·徐寿
         kind: classic
+    personalActivity: true
   - id: xu-shou-caochuang-zhizaoju-yi-xishu
     label: 草创上海制造局创议译西书
     yearAccuracy: unknown
@@ -69,6 +71,7 @@ experiences:
       - work: 清史稿
         part: 卷505·艺术传·徐寿
         kind: classic
+    personalActivity: true
   - id: xu-shou-bu-yi-zhong
     label: 狷介不求仕进以布衣终
     year: 1884

@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -210
 deathAccuracy: approx
 deathNote: 沙丘之变后二世遣使赐死于阳周，系于始皇崩年之内，今从前 210 年。
+activePlaces:
+  - xianyang
 title: 秦内史，将三十万众北逐匈奴、筑长城
 tags:
   - 秦朝
@@ -47,6 +49,7 @@ experiences:
       - work: 史记
         part: 蒙恬列传
         kind: classic
+    personalActivity: true
   - id: mengtian-beiji-xiongnu
     label: 将三十万众北逐戎狄，收河南地
     yearAccuracy: unknown
@@ -59,6 +62,7 @@ experiences:
       - work: 史记
         part: 秦始皇本纪
         kind: classic
+    personalActivity: true
   - id: tong-dao-jiuyuan
     label: 除道九原抵甘泉，堑山堙谷千八百里
     year: -212
@@ -73,6 +77,7 @@ experiences:
       - work: 史记
         part: 秦始皇本纪
         kind: classic
+    personalActivity: true
   - id: yangzhou-ci-si
     label: 阳周赐死，吞药自杀
     year: -210

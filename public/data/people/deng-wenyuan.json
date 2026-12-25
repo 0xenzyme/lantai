@@ -22,7 +22,8 @@
   ],
   "gender": "male",
   "activePlaces": [
-    "hangzhou"
+    "hangzhou",
+    "beijing"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -41,6 +42,18 @@
       "directed": false,
       "notes": [
         "朵儿只与邓文原同官，邓文原等年长同僚均器重他。（《元史》卷139）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "deng-wenyuan",
+      "target": "yuan-jue",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "泰定元年邓文原与袁桷等同为经筵官，并列《元史》卷一百七十二儒臣传。（《元史·卷一百七十二·邓文原传》《袁桷传》）"
       ],
       "topicIds": [
         "yuan"
@@ -77,7 +90,8 @@
           "part": "邓文原传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "ba-cha-yun",
@@ -92,7 +106,8 @@
           "part": "邓文原传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "jing-yan-guan",
@@ -107,7 +122,8 @@
           "part": "邓文原传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -115,6 +131,12 @@
       "work": "元史",
       "part": "邓文原传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "袁桷",
+      "personId": "yuan-jue"
     }
   ]
 }

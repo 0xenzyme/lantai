@@ -11,6 +11,8 @@ categories:
   - historian
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - changan
 title: 周太史，劝郑桓公寄孥虢郐
 tags:
   - 太史

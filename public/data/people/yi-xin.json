@@ -23,7 +23,8 @@
   ],
   "gender": "male",
   "activePlaces": [
-    "beijing"
+    "beijing",
+    "tianjin"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -136,7 +137,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "天津",
+            "kind": "place",
+            "id": "tianjin"
+          }
+        ]
+      }
     },
     {
       "id": "zongliyamen-sheli",

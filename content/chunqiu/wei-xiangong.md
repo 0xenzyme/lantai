@@ -43,6 +43,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷32
         kind: classic
+    personalActivity: true
   - id: weixiangong-return
     label: 复归卫国
     year: -547
@@ -52,6 +53,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷37
         kind: classic
+    personalActivity: true
   - id: weixiangong-died
     label: 庚午去世
     year: -544

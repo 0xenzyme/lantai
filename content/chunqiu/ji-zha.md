@@ -10,6 +10,8 @@ categories:
   - vassal
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - suzhou
 title: 吴季札，让国而观周乐
 tags:
   - 春秋

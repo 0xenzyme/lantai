@@ -29,7 +29,8 @@
     "datong",
     "beijing",
     "hexi",
-    "lingwu"
+    "lingwu",
+    "yehuling"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -271,6 +272,11 @@
   "events": [
     {
       "id": "damengguguo-jianguo",
+      "activityDate": {
+        "year": 1206,
+        "yearAccuracy": "exact",
+        "yearNote": "金泰和六年。元史作九游白旗、斡难河、成吉思皇帝。续资作九进、鄂诺河、青吉斯皇帝。年份没有异说。"
+      },
       "roles": [
         "person"
       ]
@@ -295,6 +301,12 @@
     },
     {
       "id": "mengjin-zhanzheng",
+      "activityDate": {
+        "year": 1211,
+        "yearAccuracy": "exact",
+        "endYear": 1234,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "commander"
       ]
@@ -307,6 +319,13 @@
     },
     {
       "id": "tie-mu-zhen-xi-zheng",
+      "activityDate": {
+        "year": 1219,
+        "yearAccuracy": "exact",
+        "yearNote": "元史太祖本纪系十四年（1219）秋大会于也儿的石河，亲征花剌子模；二十一年（1225）东还。",
+        "endYear": 1225,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "commander"
       ]
@@ -345,7 +364,8 @@
           "part": "太祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "zijiang-nafajin",
@@ -365,6 +385,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -410,7 +431,8 @@
           "part": "太祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "zijiang-faxia",

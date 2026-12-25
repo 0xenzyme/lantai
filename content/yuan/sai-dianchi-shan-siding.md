@@ -15,6 +15,7 @@ deathAccuracy: exact
 activePlaces:
   - taiyuan
   - beijing
+  - kunming
 title: 回回重臣，抚治云南
 sources:
   - work: 元史
@@ -31,6 +32,7 @@ experiences:
       - work: 元史
         part: 卷125·赛典赤赡思丁传
         kind: classic
+    personalActivity: true
   - id: sai-dianchi-death
     label: 卒于云南追封
     year: 1279

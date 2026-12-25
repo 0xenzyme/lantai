@@ -24,6 +24,10 @@ commanders:
   - id: yelv-abaoji
     side: liao
 result: 契丹号称百万围幽州约二百日，李嗣源、李存审、阎宝步骑七万自易州潜行赴援，大破契丹，俘斩万计，围解。
+causes:
+  - houdang-mie-yan
+consequences:
+  - wangdu-zhizhan
 aliases:
   - 契丹围幽州
   - 李嗣源救幽州

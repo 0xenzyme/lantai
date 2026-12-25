@@ -23,6 +23,7 @@ people:
 result: 刘知远即位于太原，寻入汴，国号汉；五代第四朝立。
 causes:
   - qidan-mie-houjin
+  - qidan-gaihao-liao
 aliases:
   - 后汉建立
   - 刘知远称帝

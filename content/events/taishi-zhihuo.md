@@ -21,6 +21,10 @@ people:
   - shen-youzhi
   - xue-andu
 result: 宋失淮北四州及豫州淮西，南北防线由黄河退至淮河
+causes:
+  - yijia-zhiluan
+consequences:
+  - xiao-daocheng-dai-song
 aliases:
   - 宋失淮北
   - 泰始失淮北

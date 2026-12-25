@@ -21,6 +21,10 @@ polity:
   - yuan
 people:
   - bo-yan
+causes:
+  - dadu-gaiming
+consequences:
+  - huitong-tonghui-he
 sources:
   - work: 元史
     part: 卷093·食貨志·海運

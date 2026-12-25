@@ -11,6 +11,8 @@ categories:
 primary: qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - qufu
 title: 鲁叔孙宣伯，奔齐后奔卫
 aliases:
   - 叔孙宣伯

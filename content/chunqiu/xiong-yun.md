@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -626
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷17鲁文公元年经书十月丁未楚世子商臣弑君頵，传记成王自缢；《史記三家註·十二諸侯年表》以文公元年及楚成王四十六年系前626年，《史記·楚世家》亦记四十六年丁未自绞。经传与年表为本人卒年锚点。
+activePlaces:
+  - jiangling
 title: 北争中原的楚王，城濮败后死于宫变
 tags:
   - 召陵之盟
@@ -63,6 +65,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷11（僖公四年傳）
         kind: classic
+    personalActivity: true
   - id: hongshui-zhizhan
     label: 率楚师败宋于泓
     event: hongshui-zhizhan
@@ -75,6 +78,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷14（僖公二十二年經傳）
         kind: classic
+    personalActivity: true
   - id: chengpu-zhizhan
     label: 城濮前撤楚主力
     event: chengpu-zhizhan
@@ -90,6 +94,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷15（僖公二十八年傳）
         kind: classic
+    personalActivity: true
   - id: chengwang-zu
     label: 商臣围宫，成王自缢
     year: -626

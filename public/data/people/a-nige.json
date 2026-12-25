@@ -21,6 +21,9 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -38,6 +41,18 @@
       "directed": true,
       "notes": [
         "监建大都白塔，累官将作院使"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "ba-si-ba",
+      "target": "a-nige",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "中统元年八思巴建黄金塔于吐蕃，命阿尼哥监其役，塔成后祝发为八思巴弟子。（《元史·卷二百三·阿尼哥传》）"
       ],
       "topicIds": [
         "yuan"
@@ -60,7 +75,8 @@
           "part": "卷203·方技工藝",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "wanansi-baita",
@@ -75,7 +91,8 @@
           "part": "卷203·方技工藝",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "jiangzuo-yuan-shi",
@@ -90,7 +107,8 @@
           "part": "卷203·方技工藝",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -98,6 +116,12 @@
       "work": "元史",
       "part": "卷203·方技工藝",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "八思巴",
+      "personId": "ba-si-ba"
     }
   ]
 }

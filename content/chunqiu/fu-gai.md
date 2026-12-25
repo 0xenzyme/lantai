@@ -12,6 +12,8 @@ categories:
 primary: royal-kin
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - suzhou
 title: 吴王阖闾之弟，柏举之战将领
 sources:
   - work: 史記

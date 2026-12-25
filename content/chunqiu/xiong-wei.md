@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -529
 deathAccuracy: exact
 deathNote: 《史記三家註·楚世家》记五月癸丑死于申亥家；《春秋左傳正義》卷46昭公十三年傳记五月癸亥在申亥家自缢。两书干支与死法有异；经传链对应前529年。
+activePlaces:
+  - jiangling
 title: 弑郏敖即位，乾溪失众而死
 tags:
   - 章华台

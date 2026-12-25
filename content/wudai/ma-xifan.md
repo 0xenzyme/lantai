@@ -48,6 +48,7 @@ experiences:
       - work: 十国春秋
         part: 卷068·楚二·文昭王世家·继位
         kind: classic
+    personalActivity: true
   - id: opens-personal-headquarters
     label: 加天册上将军并开府
     year: 939
@@ -58,6 +59,7 @@ experiences:
       - work: 新五代史
         part: 卷66·楚世家第六·马希范任官
         kind: classic
+    personalActivity: true
   - id: raises-xizhou-pillar
     label: 溪州归降后立铜柱
     yearAccuracy: unknown

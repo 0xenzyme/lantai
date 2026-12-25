@@ -137,7 +137,8 @@
         "datong",
         "beijing",
         "hexi",
-        "lingwu"
+        "lingwu",
+        "yehuling"
       ],
       "lane": ""
     },
@@ -225,6 +226,10 @@
         "yuan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "beijing",
+        "shangdu-yuan"
+      ],
       "lane": ""
     },
     {
@@ -354,7 +359,9 @@
       "consequences": [
         "linan-xiangbiao",
         "yuanri-zhanzheng",
-        "shizu-beng-chengzong-jiwei"
+        "shizu-beng-chengzong-jiwei",
+        "dadu-gaiming",
+        "naiyan-zhiluan"
       ],
       "aliases": [
         "至元建号",
@@ -535,10 +542,13 @@
         }
       ],
       "causes": [
-        "jialu-zhihe"
+        "jialu-zhihe",
+        "chaofa-baihuai"
       ],
       "consequences": [
-        "yuanmo-qunxiong"
+        "yuanmo-qunxiong",
+        "hanliner-chengdi",
+        "chen-youliang-chengdi"
       ],
       "aliases": [
         "刘福通起兵",
@@ -647,7 +657,9 @@
         "hongwu-chengdi"
       ],
       "consequences": [
-        "weisuo-huangce"
+        "weisuo-huangce",
+        "zhongqing-guiming",
+        "buyuerhai-zhizhan"
       ],
       "aliases": [
         "元顺帝北走",
@@ -973,6 +985,9 @@
             "ming"
           ],
           "gender": "male",
+          "activePlaces": [
+            "jiangxia"
+          ],
           "lane": ""
         }
       ]
@@ -1113,7 +1128,7 @@
           "birthAccuracy": "approx",
           "death": 1666,
           "deathAccuracy": "approx",
-          "birthNote": "生年原典不载；1587 为后世推算之说。本地检索《明史》全书无宋应星传，艺文志亦不载《天工开物》，故按约略年处理。",
+          "birthNote": "生年原典不载；1587 为后世推算之说。本地检索《明史》全书无宋应星传，艺文志亦不载《天工开物》，故按约略年处理。江西奉新人，明代奉新县属南昌府（《明史·地理志》卷43）。",
           "deathNote": "卒年原典不载；1666 亦为后世推算之说。本地检索《明史》全书无宋应星传及散见记载，故按约略年处理，不作确年。",
           "title": "《天工开物》",
           "bio": "宋应星字长庚，江西奉新人，举人出身。崇祯间出任分宜县教谕，后官至知州。\n\n分宜教谕任内著成《天工开物》，崇祯十年（1637）自序刊行，凡十八篇：自五谷之耕获、蚕丝之缫染、酒曲之酿、丹青之制，至五金之冶铸、舟车之作，以暨珠玉之工，农工百业之法皆图说并列；一器一物，多身试手录得，不凭臆度。自序云：「天覆地载，物数号万，而事亦因之，曲成而不遗。」又戒枣梨之花未赏而臆度楚萍、釜鬵之范鲜经而侈谈莒鼎，盖自道其不苟也。\n\n明季士人竞逐帖括，应星独苦心工匠之事，其书一出即为世重，后世推为古代工艺百科之冠。然其书入清而隐，二百余年不甚显；近世自东瀛本转出，其名乃复盛。",
@@ -1129,6 +1144,7 @@
             "ming"
           ],
           "gender": "male",
+          "birthPlaceId": "nanchang",
           "lane": ""
         }
       ]
@@ -1566,7 +1582,8 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "changan"
+            "changan",
+            "renshou-gong"
           ],
           "lane": ""
         },
@@ -3017,6 +3034,10 @@
             "yuan"
           ],
           "gender": "male",
+          "activePlaces": [
+            "beijing",
+            "shangdu-yuan"
+          ],
           "lane": ""
         },
         {
@@ -3043,6 +3064,7 @@
             "yuan"
           ],
           "gender": "male",
+          "birthPlaceId": "xinzheng",
           "activePlaces": [
             "changan",
             "beijing"
@@ -3156,7 +3178,11 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "hangzhou"
+            "hangzhou",
+            "xiangyang",
+            "dingjiazhou",
+            "shangdu-yuan",
+            "beijing"
           ],
           "lane": ""
         },
@@ -3187,7 +3213,13 @@
           "gender": "male",
           "activePlaces": [
             "xiangyang",
-            "yashan"
+            "yashan",
+            "jinan",
+            "weizhou",
+            "dingjiazhou",
+            "nanjing",
+            "yangzhou",
+            "beijing"
           ],
           "lane": ""
         },
@@ -3216,7 +3248,13 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "xiangyang"
+            "xiangyang",
+            "jinan",
+            "qingzhou",
+            "kaifeng",
+            "caizhou",
+            "diaoyucheng",
+            "beijing"
           ],
           "lane": ""
         }
@@ -3305,6 +3343,10 @@
             "yuan"
           ],
           "gender": "male",
+          "birthPlaceId": "beijing",
+          "activePlaces": [
+            "beijing"
+          ],
           "lane": ""
         },
         {

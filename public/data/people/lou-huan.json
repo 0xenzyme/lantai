@@ -13,6 +13,10 @@
     "zhao"
   ],
   "gender": "male",
+  "activePlaces": [
+    "handan",
+    "xianyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -206,5 +210,14 @@
       "text": "虞卿",
       "personId": "yu-qing"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "邯郸",
+        "kind": "place",
+        "id": "handan"
+      }
+    ]
+  }
 }

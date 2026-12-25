@@ -16,6 +16,8 @@ polity:
 people:
   - liu-yan
 result: 刘岩称帝建大越，次年改国号汉（南汉），岭南独立政权成形，至 971 年亡于宋。
+consequences:
+  - mie-nanhan
 aliases:
   - 刘岩称帝
   - 南汉建立

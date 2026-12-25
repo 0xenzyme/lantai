@@ -57,6 +57,7 @@ experiences:
       - work: 旧五代史
         part: 卷99·汉书·高祖纪上
         kind: classic
+    personalActivity: true
   - id: ru-bian-gai-hao
     label: 入汴并改国号为汉
     year: 947

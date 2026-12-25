@@ -46,6 +46,7 @@ experiences:
       - work: 十国春秋
         part: 卷90·司空世家
         kind: classic
+    personalActivity: true
   - id: succeeds-wang-chao
     label: 继兄领福建军府
     year: 897
@@ -64,6 +65,7 @@ experiences:
       - work: 十国春秋
         part: 卷90·太祖世家
         kind: classic
+    personalActivity: true
   - id: dies-in-fuzhou
     label: 同光三年病卒
     year: 925

@@ -16,6 +16,8 @@ deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷16《僖公三十二年经》明记十二月己卯晋侯重耳卒；僖公三十二年通算前628年。
 activePlaces:
   - luoyang
+  - quwo
+  - chengpu
 title: 晋国国君，春秋霸主
 tags:
   - 晋国
@@ -48,6 +50,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷14
         kind: classic
+    personalActivity: true
   - id: jin-wengong-qinwang
     label: 归晋即位与勤王
     yearAccuracy: unknown
@@ -57,6 +60,7 @@ experiences:
       - work: 史记
         part: 晋世家
         kind: classic
+    personalActivity: true
   - id: chengpu-zhizhan
     label: 城濮破楚
     yearAccuracy: unknown
@@ -66,6 +70,7 @@ experiences:
       - work: 史记
         part: 晋世家
         kind: classic
+    personalActivity: true
   - id: jiantu-zhimeng
     label: 践土受伯命
     yearAccuracy: unknown
@@ -75,6 +80,7 @@ experiences:
       - work: 史记
         part: 晋世家
         kind: classic
+    personalActivity: true
 ---
 
 姬重耳是晋献公之子，母为大戎狐姬。年轻时，他亲近赵衰、狐偃、先轸、魏武子等士人。献公宠骊姬，先命重耳守蒲城；太子申生身死后，晋人奉命攻蒲。他不愿率蒲城人抵抗父君，出奔狄，狐偃、赵衰、魏武子、司空季子等随行。《史记》称他奔狄时四十三岁，《国语·晋语四》却称他出生十七年便出亡。两说差距很大，前697年只能作为依据《史记》年龄逆推的一说。

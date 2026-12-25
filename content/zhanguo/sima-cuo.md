@@ -10,6 +10,8 @@ categories:
   - general
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - xianyang
 title: 秦将，主张伐蜀并取楚黔中
 sources:
   - work: 史記

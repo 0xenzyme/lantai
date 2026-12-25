@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -659
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷10僖公元年记齐人取哀姜杀于夷；该年为前659年。
+activePlaces:
+  - qufu
 title: 鲁庄公夫人，庆父之乱
 sources:
   - work: 春秋左傳正義

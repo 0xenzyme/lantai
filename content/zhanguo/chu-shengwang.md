@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -402
 deathAccuracy: exact
 deathNote: 《通鑑》威烈王二十四年前402年直記盗殺楚声王；《楚世家》同事系聲王六年，兩書互證。
+activePlaces:
+  - jiangling
 title: 楚王，声王六年遇害
 tags:
   - 楚国
@@ -38,6 +40,7 @@ experiences:
       - work: 史記
         part: 卷040
         kind: classic
+    personalActivity: true
   - id: chushengwang-sanjin
     label: 三晋列为诸侯
     year: -403

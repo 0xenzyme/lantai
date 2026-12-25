@@ -21,6 +21,9 @@
     "nan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "yangzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -102,7 +105,8 @@
           "part": "卷079·竟陵王诞传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -117,5 +121,14 @@
       "text": "江夏王",
       "personId": "liu-yigong"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

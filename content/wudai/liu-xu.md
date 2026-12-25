@@ -44,6 +44,7 @@ experiences:
       - work: 新五代史
         part: 卷55·刘昫传
         kind: classic
+    personalActivity: true
   - id: cancels-arrears
     label: 清理三司积欠
     year: 934
@@ -53,6 +54,7 @@ experiences:
       - work: 旧五代史
         part: 卷89·刘昫传
         kind: classic
+    personalActivity: true
   - id: dies-after-khitan-withdrawal
     label: 契丹北还后病卒
     year: 947

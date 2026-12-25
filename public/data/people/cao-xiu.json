@@ -140,6 +140,19 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "cao-xiu",
+      "target": "zhou-fang-ziyu",
+      "type": "rival",
+      "directed": false,
+      "since": 228,
+      "notes": [
+        "周鲂作七笺断发诈降，诱魏大司马曹休深入石亭致败（《三国志》卷60·周鲂传）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
     }
   ],
   "events": [
@@ -270,6 +283,10 @@
       "proseLinks": {
         "note": [
           {
+            "text": "周鲂",
+            "personId": "zhou-fang-ziyu"
+          },
+          {
             "text": "陆逊",
             "personId": "lu-xun"
           }
@@ -369,6 +386,10 @@
     {
       "text": "朱然",
       "personId": "zhu-ran"
+    },
+    {
+      "text": "周鲂",
+      "personId": "zhou-fang-ziyu"
     },
     {
       "text": "陆逊",

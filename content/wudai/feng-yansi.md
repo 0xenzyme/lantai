@@ -59,6 +59,7 @@ experiences:
       - work: 十国春秋
         part: 卷26·冯延巳传
         kind: classic
+    personalActivity: true
   - id: opposes-hunan-peace
     label: 阻止对湖南罢兵
     year: 951
@@ -68,6 +69,7 @@ experiences:
       - work: 十国春秋
         part: 卷26·冯延巳传
         kind: classic
+    personalActivity: true
   - id: loses-office-after-huainan
     label: 淮南失地后罢相
     year: 958
@@ -78,6 +80,7 @@ experiences:
       - work: 十国春秋
         part: 卷26·冯延巳传
         kind: classic
+    personalActivity: true
 ---
 
 冯延巳又名延嗣，字正中，广陵人。他的父亲冯令頵在南唐烈祖麾下任军吏。少年时，歙州军中有人作乱，十四岁的冯延巳奉父命探问患病的刺史，出面安抚将吏。成年后，他以文雅得名，未有官身即谒见烈祖，被授秘书郎。李璟尚为吴王、领元帅职时，任他为掌书记。冯延巳结交陈觉，由陈觉联络宋齐丘，排挤同府资位较高的人。烈祖曾听常梦锡劝谏，准备调离他，却在决定前病故。李璟继位，冯延巳由旧王府文臣进入朝廷要位。

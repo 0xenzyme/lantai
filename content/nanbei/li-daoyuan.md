@@ -55,6 +55,7 @@ experiences:
       - work: 魏书
         part: 郦道元传
         kind: classic
+    personalActivity: true
   - id: li-daoyuan-shuijing
     label: 水经注成书
     event: shuijingzhu
@@ -64,6 +65,7 @@ experiences:
       - work: 魏书
         part: 郦道元传
         kind: classic
+    personalActivity: true
   - id: li-daoyuan-yinpan
     label: 死于阴盘驿
     year: 527

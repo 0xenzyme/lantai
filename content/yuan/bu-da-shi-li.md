@@ -14,6 +14,9 @@ birthAccuracy: unknown
 death: 1340
 deathAccuracy: approx
 deathNote: 卒年约在1340，不作确年。依据《元史·后妃一》元统尊太后及至元六年安置东安州。
+activePlaces:
+  - nanjing
+  - beijing
 title: 文宗皇后，定立顺帝
 tags:
   - 元
@@ -35,6 +38,7 @@ experiences:
       - work: 元史
         part: 后妃一
         kind: classic
+    personalActivity: true
   - id: hu-sheng-si
     label: 助建大承天护圣寺
     year: 1329
@@ -45,6 +49,7 @@ experiences:
       - work: 元史
         part: 后妃一
         kind: classic
+    personalActivity: true
   - id: li-shun-di
     label: 宁宗崩后迎立顺帝
     year: 1333

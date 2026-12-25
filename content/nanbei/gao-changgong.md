@@ -15,6 +15,8 @@ death: 573
 deathAccuracy: exact
 activePlaces:
   - taiyuan
+  - luoyang
+  - yecheng
 title: 兰陵王，邙山破周军，饮鸩而死
 tags:
   - 北朝
@@ -38,6 +40,7 @@ experiences:
       - work: 北史
         part: 卷52·兰陵王
         kind: classic
+    personalActivity: true
   - id: gao-changgong-taibai
     label: 迁太尉尚书令
     year: 565
@@ -48,6 +51,7 @@ experiences:
       - work: 北史
         part: 卷52·兰陵王
         kind: classic
+    personalActivity: true
   - id: gao-changgong-du
     label: 武平赐死
     year: 573

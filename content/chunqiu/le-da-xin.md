@@ -11,6 +11,8 @@ categories:
 primary: qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - shangqiu
 title: 宋右师，奔曹据萧
 sources:
   - work: 春秋左傳正義

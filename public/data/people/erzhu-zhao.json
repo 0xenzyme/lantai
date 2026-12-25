@@ -22,7 +22,8 @@
   ],
   "gender": "male",
   "activePlaces": [
-    "taiyuan"
+    "taiyuan",
+    "luoyang"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -139,7 +140,8 @@
           "part": "尔朱兆传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "erzhu-zhao-ziyi",
@@ -184,6 +186,11 @@
         "text": "晋阳",
         "kind": "place",
         "id": "taiyuan"
+      },
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
       }
     ]
   }

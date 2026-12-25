@@ -15,6 +15,7 @@ death: 955
 deathAccuracy: exact
 activePlaces:
   - taiyuan
+  - gaoping
 title: 北汉世祖，据晋阳立汉祀
 tags:
   - 十国
@@ -42,6 +43,7 @@ experiences:
       - work: 旧五代史
         part: 卷135·世袭列传·刘崇
         kind: classic
+    personalActivity: true
   - id: beihan-jianli
     label: 太原称帝，建立北汉
     event: beihan-jianli
@@ -54,6 +56,7 @@ experiences:
       - work: 新五代史
         part: 卷70·东汉世家·刘旻
         kind: classic
+    personalActivity: true
   - id: gaoping-zhizhan
     label: 高平之战
     event: gaoping-zhizhan
@@ -66,6 +69,7 @@ experiences:
       - work: 新五代史
         part: 卷70·东汉世家·刘旻
         kind: classic
+    personalActivity: true
 ---
 
 刘崇是后汉高祖刘知远的亲族，早年进入河东军。两部正史对亲属关系记载不同：《旧五代史》称他是刘知远的从弟，《新五代史》称同母弟。刘知远镇守河东时，他任军中都指挥使；刘知远建汉并南下后，刘崇留守太原，逐渐掌握河东军政。后汉隐帝在位时，他加官中书令。郭威执掌枢密，与他素有嫌隙。刘崇听从判官郑珙的建议，停止向朝廷输送赋税，招集人众，扩充军队，把晋阳经营为自保之地。

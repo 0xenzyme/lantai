@@ -40,6 +40,18 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "chen-fu",
+      "target": "sang-ge",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "陈孚任国史院编修时，奏发冯子振誉桑哥之奸，令帝悟杨居宽等之冤。（《元史·卷一百九十·陈孚传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -58,7 +70,8 @@
           "part": "儒学二",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "shi-an-nan",
@@ -73,7 +86,8 @@
           "part": "儒学二",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "jiu-dai-tai-zhou",
@@ -106,6 +120,12 @@
       "work": "元史",
       "part": "卷190·陈孚",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "桑哥",
+      "personId": "sang-ge"
     }
   ]
 }

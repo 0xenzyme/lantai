@@ -33,8 +33,11 @@ partOf:
         kind: classic
 causes:
   - jialu-zhihe
+  - chaofa-baihuai
 consequences:
   - yuanmo-qunxiong
+  - hanliner-chengdi
+  - chen-youliang-chengdi
 aliases:
   - 刘福通起兵
   - 红军

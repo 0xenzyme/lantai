@@ -41,6 +41,18 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "chuang-wu-er",
+      "target": "hai-du",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "大德元年床兀儿袭父职渡金山破海都援将，累败海都、都哇诸部。（《元史·卷一百二十八·床兀儿传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -60,11 +72,16 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
             "text": "土土哈",
             "personId": "tu-tu-ha"
+          },
+          {
+            "text": "海都",
+            "personId": "hai-du"
           }
         ]
       }
@@ -116,6 +133,10 @@
     {
       "text": "土土哈",
       "personId": "tu-tu-ha"
+    },
+    {
+      "text": "海都",
+      "personId": "hai-du"
     }
   ]
 }

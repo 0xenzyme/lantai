@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -851
 deathAccuracy: approx
 deathNote: 《今本竹書紀年》系於厲王三年；《齊太公世家》記獻公九年卒，與武公十年共和元年、厲王十三年攝政相互對讀，約當前851年。此為跨王年與年表的換算，不是原典直記公元前年。
+activePlaces:
+  - linzi
 title: 齐献公，袭杀胡公而立
 tags:
   - 齐
@@ -53,6 +55,7 @@ experiences:
       - work: 史記三家註
         part: 卷014·十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: qi-xiangong-death
     label: 献公卒，子武公继立
     year: -851

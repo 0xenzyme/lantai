@@ -13,6 +13,8 @@ polity:
 people:
   - liu-xiu
 result: 州郡奉诏核实垦田亩数、户口和年龄，长吏因隐报受查
+causes:
+  - guangwu-dengji
 sources:
   - work: 后汉书
     part: 卷一下·光武帝纪下

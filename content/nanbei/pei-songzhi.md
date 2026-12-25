@@ -64,6 +64,7 @@ experiences:
       - work: 宋书
         part: 裴松之传
         kind: classic
+    personalActivity: true
   - id: pei-songzhi-yongjia
     label: 出守永嘉
     year: 432

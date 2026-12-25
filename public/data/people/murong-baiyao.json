@@ -20,6 +20,9 @@
     "bei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "qingzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -37,6 +40,18 @@
       "directed": true,
       "notes": [
         "显祖诏白曜征南取青齐"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "liu-yu-xiangdong",
+      "target": "murong-baiyao",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "皇兴初慕容白曜受命征南，连克无盐、历城、东阳等地，与宋明帝争青冀淮北。（《魏书·慕容白曜传》）"
       ],
       "topicIds": [
         "nanbei"
@@ -70,7 +85,8 @@
           "part": "慕容白曜传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "murong-baiyao-qingqi",
@@ -85,7 +101,8 @@
           "part": "慕容白曜传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "murong-baiyao-dongyang",
@@ -100,7 +117,8 @@
           "part": "慕容白曜传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -109,5 +127,20 @@
       "part": "慕容白曜传",
       "kind": "classic"
     }
-  ]
+  ],
+  "bioLinks": [
+    {
+      "text": "刘彧",
+      "personId": "liu-yu-xiangdong"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "青州",
+        "kind": "place",
+        "id": "qingzhou"
+      }
+    ]
+  }
 }

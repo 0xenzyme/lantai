@@ -11,6 +11,8 @@ categories:
 primary: vassal
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - qufu
 title: 鲁末主，楚灭鲁后迁为家人
 sources:
   - work: 史記

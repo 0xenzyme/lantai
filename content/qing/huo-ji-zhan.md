@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 1759
 deathAccuracy: exact
 deathNote: 《清史稿》卷529记乾隆二十四年，霍集占与博罗尼都在巴达克山被杀。
+activePlaces:
+  - kashgar
 title: 小和卓，回部叛酋
 sources:
   - work: 清史稿

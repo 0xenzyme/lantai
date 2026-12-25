@@ -34,6 +34,8 @@ commanders:
 people:
   - xiong-zhen
 result: 吴师大败楚军，五战及郢、攻破郢都，楚昭王出奔，令尹子常奔郑
+causes:
+  - zhuanzhu-ciwangliao
 consequences:
   - qin-jiuchu
 aliases:

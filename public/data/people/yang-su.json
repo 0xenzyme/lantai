@@ -407,6 +407,14 @@
   "events": [
     {
       "id": "kaihuang-lv",
+      "activityDate": {
+        "year": 581,
+        "yearAccuracy": "exact",
+        "yearNote": "开皇元年（581）诏高颎、杨素等更定新律；三年（583）再定，成十二卷五百条定本，两端均有《隋書》卷二五 刑法志系年。",
+        "endYear": 583,
+        "endYearAccuracy": "exact",
+        "endYearNote": "开皇三年定本十二卷五百条，据《隋書》卷二五 刑法志系年。"
+      },
       "roles": [
         "person"
       ]
@@ -419,6 +427,13 @@
     },
     {
       "id": "sui-mie-chen",
+      "activityDate": {
+        "year": 588,
+        "yearAccuracy": "exact",
+        "yearNote": "开皇八年（588）十月誓师多路南下，九年（589）正月贺若弼、韩擒虎渡江入建康。",
+        "endYear": 589,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person",
         "commander"
@@ -426,6 +441,14 @@
     },
     {
       "id": "yingjian-dongdu",
+      "activityDate": {
+        "year": 605,
+        "yearAccuracy": "exact",
+        "yearNote": "大业元年（605）三月丁未诏营建东京，据《隋書》卷三 煬帝紀上。",
+        "endYear": 606,
+        "endYearAccuracy": "exact",
+        "endYearNote": "大业二年（606）正月辛酉东京成，据《隋書》卷三 煬帝紀上。"
+      },
       "roles": [
         "person"
       ]
@@ -490,7 +513,8 @@
           "part": "卷25·志第二十 刑法志",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "sui-mie-chen",
@@ -504,7 +528,8 @@
           "part": "卷48·列传第十三 杨素",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "lingzhou-po-datou",
@@ -557,6 +582,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

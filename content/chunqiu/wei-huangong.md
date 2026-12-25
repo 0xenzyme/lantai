@@ -40,6 +40,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: banishes-zhouyu
     label: 据《史记》，黜公子州吁
     year: -733
@@ -52,6 +53,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: murdered-by-zhouyu
     label: 州吁弑桓公而自立
     year: -719

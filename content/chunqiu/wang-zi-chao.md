@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -505
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷55定公五年传记“王人殺子朝于楚”；定公五年为前505。
+activePlaces:
+  - luoyang
 title: 与敬王争立、奔楚的周王子
 sources:
   - work: 春秋左傳正義

@@ -75,6 +75,13 @@
     },
     {
       "id": "yuanjia-beifa",
+      "activityDate": {
+        "year": 430,
+        "yearAccuracy": "exact",
+        "yearNote": "三次北伐（430、450、452），以 430 年第一次为起点。",
+        "endYear": 452,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -98,6 +105,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -119,7 +127,8 @@
           "part": "檀道济传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "tandaoji-zhisi",

@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -273
 deathAccuracy: exact
 deathNote: 《史記·韓世家》记釐王二十三年卒；《資治通鑑》赧王四十二年（前273年）记韩釐王薨，子桓惠王立。
+activePlaces:
+  - xinzheng
 title: 韩王，伊阙与华阳之世
 tags:
   - 韩国

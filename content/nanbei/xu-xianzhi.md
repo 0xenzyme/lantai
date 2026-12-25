@@ -46,6 +46,7 @@ experiences:
       - work: 宋书
         part: 徐羡之传
         kind: classic
+    personalActivity: true
   - id: xu-xianzhi-zijing
     label: 元嘉自刭
     year: 426

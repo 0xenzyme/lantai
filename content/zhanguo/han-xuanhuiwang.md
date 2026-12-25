@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -312
 deathAccuracy: exact
 deathNote: 《史記·韓世家》记宣惠王二十一年卒；《資治通鑑》赧王三年（前312年）记韩宣惠王薨，子襄王仓立。
+activePlaces:
+  - xinzheng
 title: 韩王，修鱼与丹阳之世
 tags:
   - 韩国
@@ -54,6 +56,7 @@ experiences:
       - work: 資治通鑑
         part: 卷003
         kind: classic
+    personalActivity: true
   - id: hanxuan-anmen
     label: 岸门战败
     year: -314
@@ -67,6 +70,7 @@ experiences:
       - work: 資治通鑑
         part: 卷003
         kind: classic
+    personalActivity: true
   - id: hanxuan-danyang
     label: 与秦攻楚
     year: -312
@@ -80,6 +84,7 @@ experiences:
       - work: 資治通鑑
         part: 卷003
         kind: classic
+    personalActivity: true
 ---
 
 韩宣惠王是昭侯之子。昭侯二十六年卒，宣惠王继立。韩国地处四战之地，苏秦游说宣惠王时称：“韩地方九百余里，带甲数十万，天下之强弓、劲弩、利剑皆从韩出。”又赞“韩卒超足而射，百发不暇止”，以“宁为鸡口，无为牛后”劝韩王勿事强秦，韩王从其言，韩国由此被卷入合纵连横的角逐。

@@ -15,6 +15,8 @@ death: 592
 deathAccuracy: exact
 activePlaces:
   - nanjing
+  - caishi
+  - changan
 title: 上柱国，夜渡采石，先入建康
 tags:
   - 隋
@@ -47,6 +49,7 @@ experiences:
       - work: 资治通鉴
         part: 卷一百七十三
         kind: classic
+    personalActivity: true
   - id: sui-mie-chen
     label: 先锋宵济采石，直入朱雀执陈叔宝
     yearAccuracy: unknown
@@ -59,6 +62,7 @@ experiences:
       - work: 隋书
         part: 高祖纪下
         kind: classic
+    personalActivity: true
   - id: jinwei-shangzhuguo
     label: 献俘争功进上柱国，坐劾不加爵邑
     year: 589

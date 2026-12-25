@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -379
 deathAccuracy: exact
 deathNote: 《史記三家註·六國年表》前379年栏直记康公卒；《田敬仲完世家》记同年绝后、奉邑归田氏。
+activePlaces:
+  - linzi
 title: 姜齐末君，迁居海上
 tags:
   - 齐国
@@ -41,6 +43,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: kang-sea
     label: 被迁海上
     yearAccuracy: unknown

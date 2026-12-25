@@ -18,6 +18,10 @@ deathAccuracy: exact
 deathNote: 《元史》本传叙事至成宗即位之年后明书「冬十二月丙申……己亥……庚子，伯顏薨，年五十九」，即卒于至元三十一年十二月庚子，按公历已在1295年初（约1295-01-11）；《续资治通鉴》卷一百九十一于至元三十一年（甲午，1294）明载「十二月，太傅、知樞密院事巴延薨」。口径：按年号纪年系于至元三十一年（1294）十二月，公历已跨入1295年，故 death 取 1295；《成宗纪》元贞元年十二月庚子朔与本传丙申、己亥、庚子同月连排不相容，元贞元年五月又已以伯颜之子买的僉书枢密院事「欲令代其父官」，旧稿误系元贞元年，今改。
 activePlaces:
   - hangzhou
+  - xiangyang
+  - dingjiazhou
+  - shangdu-yuan
+  - beijing
 title: 下临安的元军统帅
 tags:
   - 元
@@ -49,6 +53,7 @@ experiences:
       - work: 续资治通鉴
         part: 卷一百九十二
         kind: classic
+    personalActivity: true
   - id: bo-yan-nanzheng
     label: 至元十一年受命统军伐宋，会师襄阳，十二月阳逻堡之战渡江
     year: 1274
@@ -62,6 +67,7 @@ experiences:
       - work: 续资治通鉴
         part: 卷一百八十
         kind: classic
+    personalActivity: true
   - id: dingjiazhou-zhizhan
     label: 丁家洲之战
     yearAccuracy: unknown
@@ -74,6 +80,7 @@ experiences:
       - work: 宋史
         part: 卷四十七·本纪第四十七·瀛国公
         kind: classic
+    personalActivity: true
   - id: linan-xiangbiao
     label: 临安降元
     yearAccuracy: unknown
@@ -86,6 +93,7 @@ experiences:
       - work: 宋史
         part: 卷四十七·本纪第四十七·瀛国公
         kind: classic
+    personalActivity: true
   - id: bo-yan-zu-chengzong
     label: 至元三十一年世祖崩，伯颜总百官以听；佐成宗即位，拜太傅、录军国重事
     year: 1294

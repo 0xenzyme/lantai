@@ -35,6 +35,7 @@ experiences:
         part: 后妃传·明恭王皇后
         kind: classic
     note: 元嘉二十五年拜淮阳王妃。
+    personalActivity: true
   - id: wang-zhenfeng-luoti
     label: 讳内裸婢之戏
     yearAccuracy: unknown

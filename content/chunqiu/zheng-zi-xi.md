@@ -12,6 +12,8 @@ primary: qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 他人在鲁襄公二十九年提到子西，不能证明他卒于该年。
+activePlaces:
+  - xinzheng
 title: 郑卿公孙夏，与子展共理国政
 sources:
   - work: 春秋左傳正義

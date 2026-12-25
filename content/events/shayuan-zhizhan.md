@@ -26,6 +26,10 @@ people:
   - yuwen-tai
   - gao-huan
 result: 西魏以少胜多，俘东魏卒七万，关陇政权自此站稳
+causes:
+  - beiwei-fenlie
+consequences:
+  - yubi-zhizhan
 aliases:
   - 沙苑渭曲之战
 sources:

@@ -159,6 +159,10 @@
   "events": [
     {
       "id": "beiqi-jianli",
+      "activityDate": {
+        "year": 550,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -209,7 +213,8 @@
           "part": "文宣纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "beifa-ruxiong",

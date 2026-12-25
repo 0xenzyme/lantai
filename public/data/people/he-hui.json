@@ -19,6 +19,10 @@
     "wudai"
   ],
   "gender": "male",
+  "activePlaces": [
+    "kaifeng",
+    "gaoping"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -69,6 +73,11 @@
   "events": [
     {
       "id": "gaoping-zhizhan",
+      "activityDate": {
+        "year": 954,
+        "yearAccuracy": "exact",
+        "yearNote": "通鉴系显德元年三月，周世宗亲征，战于高平；公历954。"
+      },
       "roles": [
         "person"
       ]
@@ -88,7 +97,8 @@
           "part": "卷113·周书·太祖纪四",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "gaoping-zhizhan",
@@ -103,6 +113,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

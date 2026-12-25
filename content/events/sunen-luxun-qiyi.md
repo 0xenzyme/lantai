@@ -24,6 +24,8 @@ people:
   - liu-laozhi
   - xie-yan
 result: 历时十二年之乱终被镇压，三吴残破；刘裕以北府兵屡破孙恩卢循，威权骤升，为日后代晋奠基
+consequences:
+  - huanxuan-cuanwei
 tags:
   - revolt
   - peasant-uprising

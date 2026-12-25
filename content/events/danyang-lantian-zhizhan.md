@@ -21,6 +21,8 @@ people:
   - xiong-huai
   - zhang-yi
 result: 秦两败楚军于丹阳、蓝田，楚失汉中，国势由此转衰
+consequences:
+  - yanying-zhizhan
 sources:
   - work: 资治通鉴
     kind: classic

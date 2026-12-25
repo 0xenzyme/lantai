@@ -53,6 +53,7 @@ experiences:
       - work: 史記
         part: 卷040
         kind: classic
+    personalActivity: true
   - id: chudaowang-qi
     label: 三晋破楚边地
     year: -391
@@ -75,6 +76,7 @@ experiences:
       - work: 資治通鑑
         part: 卷001
         kind: classic
+    personalActivity: true
   - id: chudaowang-wq
     label: 悼王去世，吴起遇害
     year: -381

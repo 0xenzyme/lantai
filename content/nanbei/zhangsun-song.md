@@ -28,6 +28,7 @@ experiences:
         part: 卷025·长孙嵩传
         kind: classic
     yearNote: 刘显谋难，嵩率七百余家叛显归太祖于三汉亭。
+    personalActivity: true
   - id: zhangsun-song-chuwei
     label: 定策立焘
     year: 409
@@ -38,6 +39,7 @@ experiences:
         part: 卷025·长孙嵩传
         kind: classic
     yearNote: 太宗寝疾问后事，嵩请立长子贤，定策禁中。
+    personalActivity: true
   - id: zhangsun-song-taiwei
     label: 太尉薨
     year: 437

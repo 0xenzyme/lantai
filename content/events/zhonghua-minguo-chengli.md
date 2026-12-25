@@ -19,6 +19,8 @@ people:
 result: 中华民国成立于南京，两千余年帝制告终
 causes:
   - wuchang-qiyi
+consequences:
+  - erci-geming
 aliases:
   - 中华民国成立
   - 南京临时政府

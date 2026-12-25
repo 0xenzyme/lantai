@@ -33,6 +33,7 @@
 | [henei-simashi](collections/henei-simashi.md) | 河内司马氏 | era | 7 |
 | [heqin-gongzhu](collections/heqin-gongzhu.md) | 和亲公主 | politics | 5 |
 | [hongnong-yangshi](collections/hongnong-yangshi.md) | 弘农杨氏 | era | 17 |
+| [huiji-yushi](collections/huiji-yushi.md) | 会稽虞氏 | era | 6 |
 | [jianan-qizi](collections/jianan-qizi.md) | 建安七子 | literature | 7 |
 | [jiangnan-sida-caizi](collections/jiangnan-sida-caizi.md) | 江南四大才子 | literature | 4 |
 | [jin-chu-kaiguo-nanzheng](collections/jin-chu-kaiguo-nanzheng.md) | 金初开国与南征 | military | 10 |
@@ -91,7 +92,9 @@
 | [wanqing-yangwu](collections/wanqing-yangwu.md) | 晚清洋务重臣 | politics | 11 |
 | [wenjing-zhizhi](collections/wenjing-zhizhi.md) | 文景之治 | politics | 12 |
 | [wudai-kaiguo-huangdi](collections/wudai-kaiguo-huangdi.md) | 五代开国皇帝 | politics | 5 |
+| [wujun-gushi](collections/wujun-gushi.md) | 吴郡顾氏 | era | 7 |
 | [wujun-lushi](collections/wujun-lushi.md) | 吴郡陆氏 | era | 5 |
+| [wujun-zhangshi](collections/wujun-zhangshi.md) | 吴郡张氏 | era | 6 |
 | [wuxing-shenshi](collections/wuxing-shenshi.md) | 吴兴沈氏 | era | 6 |
 | [wuxu-bianfa](collections/wuxu-bianfa.md) | 戊戌变法 | politics | 15 |
 | [xi-han-ming-jiang](collections/xi-han-ming-jiang.md) | 西汉名将 | military | 10 |
@@ -104,6 +107,7 @@
 | [yingchuan-xunshi](collections/yingchuan-xunshi.md) | 颍川荀氏 | era | 6 |
 | [yingchuan-yushi](collections/yingchuan-yushi.md) | 颍川庾氏 | era | 5 |
 | [yingchuan-zhongshi](collections/yingchuan-zhongshi.md) | 颍川钟氏 | era | 3 |
+| [yixing-zhoushi](collections/yixing-zhoushi.md) | 义兴周氏 | era | 6 |
 | [yuan-sijia](collections/yuan-sijia.md) | 元四家 | literature | 4 |
 | [yuanchu-mingchen](collections/yuanchu-mingchen.md) | 元代政治与治世名臣 | politics | 9 |
 | [yuanchu-mingjiang](collections/yuanchu-mingjiang.md) | 蒙元开国与平宋名将 | military | 9 |

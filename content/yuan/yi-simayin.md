@@ -15,6 +15,7 @@ deathAccuracy: exact
 deathNote: 至元十一年以疾卒，即1274。依据「至元八年與阿老瓦丁至京師」（raw/元/元史/卷203.md:79）
 activePlaces:
   - xiangyang
+  - beijing
 title: 回回炮匠，破襄阳城
 sources:
   - work: 元史
@@ -31,6 +32,7 @@ experiences:
       - work: 元史
         part: 方技·工艺
         kind: classic
+    personalActivity: true
   - id: ysmyn-xiangyang
     label: 襄阳置炮城降
     year: 1273
@@ -41,6 +43,7 @@ experiences:
       - work: 元史
         part: 方技·工艺
         kind: classic
+    personalActivity: true
 ---
 
 亦思马因，回回氏，西域旭烈人也，善造炮。至元八年，世祖遣使征炮匠于宗王阿不哥，王以亦思马因与阿老瓦丁应诏，二人举家驰驿至京师，给以官舍，首造大炮竖于五门前，帝命试之，各赐衣段。此为蒙元攻城利器入中原之始，亦思马因遂与阿老瓦丁并列《元史·方技》之首。

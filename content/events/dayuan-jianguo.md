@@ -24,6 +24,8 @@ consequences:
   - linan-xiangbiao
   - yuanri-zhanzheng
   - shizu-beng-chengzong-jiwei
+  - dadu-gaiming
+  - naiyan-zhiluan
 aliases:
   - 至元建号
   - 大元

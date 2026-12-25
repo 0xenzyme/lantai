@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -548
 deathAccuracy: exact
 deathNote: 《春秋左傳正義·襄公二十五年》经书五月乙亥齐崔杼弑其君光，《十二诸侯年表》系前548年。
+activePlaces:
+  - linzi
 title: 灵公之子，由崔杼迎立，后被崔杼弑杀
 tags:
   - 崔杼迎立
@@ -43,6 +45,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: aids-luan-ying
     label: 厚待栾盈，助其回晋
     yearAccuracy: unknown

@@ -34,6 +34,7 @@ experiences:
       - work: 北史
         part: 卷051·平秦王归彦
         kind: classic
+    personalActivity: true
   - id: gao-guiyan-fan
     label: 据冀州谋反
     year: 562
@@ -44,6 +45,7 @@ experiences:
       - work: 北史
         part: 卷051·平秦王归彦
         kind: classic
+    personalActivity: true
 ---
 
 高归彦字仁英，神武族弟。父徽为西域大使死于河州，归彦九岁神武迎养于清河王岳家，初质扑以孝闻，稍长好声伎，宴饮无度，妻魏元天穆女貌丑而妒，屡求离不允。天保封平秦王，讨侯景别封长乐郡公，领军加大，文宣诛高德正而金宝尽赐之。乾明初拜司徒，仍总知禁卫，与长广王诛杨愔等，孝昭将入云龙门，成休宁列仗拒而不内，归彦谕之乃得入。孝昭、武成即位皆倚为心腹，赐纱帽、听带刀入仗，立法特宠宗王，而言语陵侮傍若无人。

@@ -863,6 +863,11 @@
   "events": [
     {
       "id": "bachu-baijia",
+      "activityDate": {
+        "year": -134,
+        "yearAccuracy": "disputed",
+        "yearNote": "《漢書》武帝紀系贤良策问于元光元年五月（前 134 年）；《资治通鉴》系于建元元年（前 140 年），对策年份学界有争议，此从《漢書》本纪。"
+      },
       "roles": [
         "person"
       ]
@@ -899,12 +904,21 @@
     },
     {
       "id": "mayi-zhimou",
+      "activityDate": {
+        "year": -133,
+        "yearAccuracy": "exact",
+        "yearNote": "元光二年（前 133 年）六月，本纪纪年直接可查。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "mobei-zhizhan",
+      "activityDate": {
+        "year": -119,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -935,6 +949,11 @@
     },
     {
       "id": "wudi-tuogu",
+      "activityDate": {
+        "year": -87,
+        "yearAccuracy": "exact",
+        "yearNote": "后元二年（前 87 年）二月丁卯武帝崩于五柞宫，纪传互证。"
+      },
       "roles": [
         "person"
       ]
@@ -1000,6 +1019,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -1026,6 +1046,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -1048,6 +1069,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -1108,6 +1130,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

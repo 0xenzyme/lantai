@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -512
 deathAccuracy: exact
 deathNote: 《史記·晉世家》记顷公十四年卒；《今本竹書紀年·晉紀》周敬王八年记卒，《史記三家註·十二諸侯年表》对应前512年。
+activePlaces:
+  - quwo
 title: 晋君，周王室争立与六卿扩权
 tags:
   - 晋国

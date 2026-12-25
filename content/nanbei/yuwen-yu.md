@@ -15,6 +15,8 @@ birthNote: 武成二年崩，年二十七，上推生年。
 death: 560
 deathAccuracy: exact
 deathNote: 「辛丑，崩於延壽殿，時年二十七，諡曰明皇帝」（周书·明帝纪），系武成二年。
+activePlaces:
+  - changan
 title: 北周明帝，武成二年为宇文护所毒
 tags:
   - 南北朝
@@ -37,6 +39,7 @@ experiences:
       - work: 周书
         part: 明帝纪
         kind: classic
+    personalActivity: true
   - id: yuwen-yu-wucheng
     label: 武成改元
     year: 559
@@ -57,6 +60,7 @@ experiences:
       - work: 周书
         part: 明帝纪
         kind: classic
+    personalActivity: true
 ---
 
 世宗明皇帝讳毓，小名统万突，太祖长子，母姚夫人。永熙三年生于统万城，因以名焉。大统十四年封宁都郡公，先镇岐州，寻行宜州，有美政，百姓怀之。孝闵帝废，晋公护遣使迎帝于岐州，群臣固请，是日即天王位，大赦天下。初政即求亲亲之礼，赦元氏坐赵贵事没官口者。

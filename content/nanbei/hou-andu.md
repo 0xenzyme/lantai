@@ -15,6 +15,8 @@ birthNote: 天嘉四年赐死，年四十四，上推生年。
 death: 563
 deathAccuracy: exact
 deathNote: 「明日，於西省賜死，時年四十四」（陈书·侯安都传），系天嘉四年。
+activePlaces:
+  - nanjing
 title: 陈朝开国宿将，拥立文帝，天嘉四年坐骄横赐死
 tags:
   - 南北朝
@@ -37,6 +39,7 @@ experiences:
       - work: 陈书
         part: 侯安都传
         kind: classic
+    personalActivity: true
   - id: hou-andu-yongli
     label: 拥立文帝
     year: 560

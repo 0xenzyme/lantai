@@ -32,6 +32,7 @@ experiences:
       - work: 北史
         part: 卷004·肃宗纪
         kind: classic
+    personalActivity: true
   - id: du-luozhou-bing
     label: 为葛荣所并
     year: 528
@@ -41,6 +42,7 @@ experiences:
       - work: 北史
         part: 卷004·肃宗纪
         kind: classic
+    personalActivity: true
 ---
 
 杜洛周，柔玄镇人。孝昌元年朝廷纪称柔玄镇人反于上谷，洛周为其帅，众至数万，年号真王，与鲜于修礼、葛荣等一时并起，攻掠幽、定诸州，官吏不能制。北魏末年镇兵镇民久苦戍役，正光已后饥馑并起，朝廷虽数遣大军北讨，而鲜于修礼、葛荣等起义首尾相望，河北遂成战场。洛周势盛时陷幽州，执刺史王延年及行台常景，北边官军屡失其利。

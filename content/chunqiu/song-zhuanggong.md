@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -692
 deathAccuracy: exact
 deathNote: 《春秋左傳正義·莊公二年》经书宋公馮卒，为前692年。《史记》记在位十九年，《十二诸侯年表》以前710年为宋公冯元年，十九年也是前692年。
+activePlaces:
+  - shangqiu
 title: 宋穆公之子，华督从郑迎立
 aliases:
   - 公子冯
@@ -45,6 +47,7 @@ experiences:
       - work: 春秋左傳正義
         part: 隱公三年
         kind: classic
+    personalActivity: true
   - id: huadu-installs-feng
     label: 华督从郑迎立公子冯
     year: -710
@@ -73,6 +76,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: dies-in-nineteenth-year
     label: 宋庄公去世
     year: -692

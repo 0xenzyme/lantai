@@ -13,6 +13,9 @@ primary: general
 birthAccuracy: unknown
 death: 1362
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
+  - qingzhou
 title: 元末北方长城
 tags:
   - 元
@@ -33,6 +36,7 @@ experiences:
       - work: 元史
         part: 察罕帖木儿传
         kind: classic
+    personalActivity: true
   - id: cha-han-bianliang
     label: 攻破汴梁城
     year: 1359
@@ -43,6 +47,7 @@ experiences:
       - work: 元史
         part: 察罕帖木儿传
         kind: classic
+    personalActivity: true
   - id: cha-han-yidu
     label: 围益都时遇刺
     year: 1362

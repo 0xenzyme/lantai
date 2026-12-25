@@ -42,6 +42,7 @@ experiences:
       - work: 新五代史
         part: 卷63·前蜀世家·王建
         kind: classic
+    personalActivity: true
   - id: xi-chuan
     label: 取得成都，领西川节度
     year: 891
@@ -52,6 +53,7 @@ experiences:
       - work: 新五代史
         part: 卷63·前蜀世家·王建
         kind: classic
+    personalActivity: true
   - id: dong-chuan
     label: 破梓州，兼据两川
     year: 897
@@ -71,6 +73,7 @@ experiences:
       - work: 新五代史
         part: 卷63·前蜀世家·王建
         kind: classic
+    personalActivity: true
 ---
 
 王建字光图。《新五代史》称他是许州舞阳人，《旧五代史》则记陈州项城。早年生计并不安定，后来入忠武军，由兵卒升任队将。黄巢攻入长安、唐僖宗出奔后，王建在忠武军八都中领一都，曾随鹿晏弘西行。鹿晏弘转而东归时，王建和韩建等带兵投奔蜀中的僖宗，成为随驾五都之一。掌禁军的田令孜收他为养子。僖宗再赴兴元，王建任清道使，负玺扈从，还曾牵马护僖宗越过起火的栈道。

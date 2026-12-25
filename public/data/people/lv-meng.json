@@ -195,6 +195,18 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "lv-meng",
+      "target": "yu-fan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "吕蒙西取南郡时托以医术请虞翻自随，翻劝蒙急入城持管籥以破伏计（《三国志》卷57·虞翻传）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
     }
   ],
   "events": [
@@ -226,7 +238,8 @@
     }
   ],
   "collections": [
-    "dongwu-mingjiang"
+    "dongwu-mingjiang",
+    "huiji-yushi"
   ],
   "aliases": [
     "吕蒙",
@@ -415,6 +428,13 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "huiji-yushi",
+      "kind": "related",
+      "role": "同僚：托以医术请虞翻自随取南郡，采纳翻策急入城持管籥"
+    }
+  ],
   "bioLinks": [
     {
       "text": "孙策",
@@ -459,6 +479,10 @@
     {
       "text": "陆逊",
       "personId": "lu-xun"
+    },
+    {
+      "text": "虞翻",
+      "personId": "yu-fan"
     },
     {
       "text": "朱然",

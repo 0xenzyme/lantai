@@ -12,6 +12,8 @@ categories:
 primary: qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - xinzheng
 title: 郑行人，善外交辞令
 sources:
   - work: 春秋左傳正義

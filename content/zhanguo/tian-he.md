@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -385
 deathAccuracy: exact
 deathNote: 《資治通鑑·卷001》周安王十六年（前386）记初命田和为诸侯，次年安王十七年（前385）直记「齊太公薨，子桓公午立」；《史記·田敬仲完世家》亦记太公和立二年卒。卒年定前385，与受命前386分列，非享年逆推。
+activePlaces:
+  - linzi
 title: 田齐首君，迁康公并请命为侯
 tags:
   - 齐国
@@ -41,6 +43,7 @@ experiences:
       - work: 資治通鑑
         part: 卷001
         kind: classic
+    personalActivity: true
   - id: tianhe-zhuoze
     label: 濁泽会魏文侯请为诸侯
     year: -389
@@ -53,6 +56,7 @@ experiences:
       - work: 資治通鑑
         part: 卷001
         kind: classic
+    personalActivity: true
   - id: tianhe-zhou
     label: 受周王命列为诸侯
     year: -386
@@ -65,6 +69,7 @@ experiences:
       - work: 資治通鑑
         part: 卷001
         kind: classic
+    personalActivity: true
   - id: tianshi-daiqi
     label: 田氏代齐
     yearAccuracy: unknown
@@ -77,6 +82,7 @@ experiences:
       - work: 資治通鑑
         part: 卷001
         kind: classic
+    personalActivity: true
   - id: tianhe-death
     label: 太公和卒，桓公午继位
     year: -385

@@ -11,6 +11,8 @@ categories:
 primary: minister
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - jiangling
 title: 哭秦庭乞师，楚复国后辞赏
 tags:
   - 春秋

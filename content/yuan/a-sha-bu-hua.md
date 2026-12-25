@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 1309
 deathAccuracy: exact
 deathNote: 至大二年十月薨于位，年四十七。
+activePlaces:
+  - beijing
 title: 康里直臣，位至右丞相
 tags:
   - 元
@@ -34,6 +36,7 @@ experiences:
       - work: 元史
         part: 卷136·列传第二十三
         kind: classic
+    personalActivity: true
   - id: ye-ma-chuan-ying
     label: 野马川迎武宗
     year: 1307
@@ -44,6 +47,7 @@ experiences:
       - work: 元史
         part: 卷136·列传第二十三
         kind: classic
+    personalActivity: true
   - id: you-cheng-xiang-si
     label: 右丞相薨
     year: 1309

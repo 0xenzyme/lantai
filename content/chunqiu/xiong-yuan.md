@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -541
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》昭公元年经书楚子麇卒，传记其被公子围所杀；《十二诸侯年表》系前541年。《左传》记十一月，《史记》记十二月，年份相同。
+activePlaces:
+  - jiangling
 title: 楚康王之子，在位时被令尹公子围杀害
 tags:
   - 为公子围所杀
@@ -49,6 +51,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: king-while-uncle-wei-leads-chu
     label: 公子围担任令尹
     year: -542

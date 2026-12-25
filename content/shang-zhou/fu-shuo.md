@@ -11,6 +11,8 @@ categories:
 primary: chancellor
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - yinxu
 title: 武丁所举之相，出身傅险
 aliases:
   - 傅說

@@ -40,6 +40,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十有八年
         kind: classic
+    personalActivity: true
   - id: returns-to-lu-court
     label: 次年再赴鲁国朝见
     year: -572
@@ -49,6 +50,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公元年
         kind: classic
+    personalActivity: true
   - id: is-taken-by-jin-after-meeting
     label: 参加溴梁之会，随后被晋国扣押
     year: -557

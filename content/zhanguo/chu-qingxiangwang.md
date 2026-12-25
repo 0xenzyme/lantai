@@ -40,6 +40,7 @@ experiences:
       - work: 史記
         part: 卷040
         kind: classic
+    personalActivity: true
   - id: chuqingxiangwang-he
     label: 与秦昭王会宛
     year: -285
@@ -49,6 +50,7 @@ experiences:
       - work: 史記
         part: 卷040
         kind: classic
+    personalActivity: true
   - id: chuqingxiangwang-ying
     label: 秦军攻取郢都
     year: -278
@@ -67,6 +69,7 @@ experiences:
       - work: 史記
         part: 卷040
         kind: classic
+    personalActivity: true
   - id: chuqingxiangwang-si
     label: 顷襄王去世
     year: -263

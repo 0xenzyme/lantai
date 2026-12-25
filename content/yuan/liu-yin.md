@@ -14,6 +14,8 @@ birth: 1249
 birthAccuracy: exact
 death: 1293
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 静修先生
 tags:
   - 元
@@ -48,6 +50,7 @@ experiences:
       - work: 元史
         part: 卷171·刘因
         kind: classic
+    personalActivity: true
   - id: liu-yin-ci-zheng
     label: 再征固辞
     year: 1291
@@ -58,6 +61,7 @@ experiences:
       - work: 元史
         part: 卷171·刘因
         kind: classic
+    personalActivity: true
 ---
 
 刘因字梦吉，保定容城人，世为儒家，幼承父述性理之学。天资绝人，三岁识书，日记千百言，究周程张邵朱吕之旨，家居教授，师道尊严，弟子皆有成就。性不苟合，虽家贫非义一介不取，公卿过保定多欲谒，因多逊避，不知者或以为傲，弗恤也。尝爱诸葛静以修身之语，表所居曰静修。不忽木以学行荐，至元十九年诏征，擢承德郎、右赞善大夫，继王恂教裕宗弟子，未几以母疾辞归，丁内艰。

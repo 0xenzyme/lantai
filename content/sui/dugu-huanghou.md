@@ -12,8 +12,12 @@ primary: consort
 birth: 544
 birthAccuracy: disputed
 birthNote: 享年异说：《隋书》本传作崩时年五十，上推553年生；《北史》卷14作年五十九，上推544年生。隋书一说推嫁年约566，而父独孤信已死于557年，与其主婚相矛盾；北史一说十四岁当557年，与之相合。二说并存，取北史。
+birthPlaceId: luoyang
 death: 602
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - renshou-gong
 title: 隋文帝皇后，宫中称二圣，废勇立广皆出其谋
 tags:
   - 隋
@@ -57,6 +61,7 @@ experiences:
       - work: 隋书
         part: 高祖纪
         kind: classic
+    personalActivity: true
   - id: renshou-gong-fengbo
     label: 仁寿宫妒杀尉迟氏
     year: 599
@@ -71,6 +76,7 @@ experiences:
       - work: 资治通鉴
         part: 卷178
         kind: classic
+    personalActivity: true
   - id: fei-yong-li-guang
     label: 谋废太子勇立晋王广
     year: 600

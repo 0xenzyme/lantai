@@ -47,6 +47,7 @@ experiences:
       - work: 资治通鉴
         part: 卷174
         kind: classic
+    personalActivity: true
   - id: kaiguang-shangce
     label: 开皇元年上书献离强合弱之策
     year: 581
@@ -56,6 +57,7 @@ experiences:
       - work: 隋书
         part: 卷51·列传第十六 长孙晟传
         kind: classic
+    personalActivity: true
   - id: hu-ranqin-ruzhao
     label: 开皇十九年护染干入朝，立启民可汗
     year: 599
@@ -65,6 +67,7 @@ experiences:
       - work: 隋书
         part: 卷51·列传第十六 长孙晟传
         kind: classic
+    personalActivity: true
   - id: du-shui-po-datou
     label: 开皇二十年毒水上流退达头
     year: 600
@@ -84,6 +87,7 @@ experiences:
       - work: 隋书
         part: 卷51·列传第十六 长孙晟传
         kind: classic
+    personalActivity: true
 ---
 
 长孙晟，字季晟，性通敏，略涉书记，善弹工射，趫捷过人。年十八为司卫上士，唯杨坚一见深嗟异，谓人曰：「长孙郎武艺逸群，适与其言，又多奇略。后之名将，非此子邪？」周宣帝时摄图请婚，周以赵王招女妻之，遣晟副宇文神庆送千金公主至其牙。使者数十辈摄图多不礼，独爱晟，共游猎留之竟岁。尝有二雕争肉，摄图以两箭请射，晟遇雕相攫，一发双贯。其弟处罗侯号突利设，为摄图所忌，阴与晟盟；晟因之尽知山川形势、部众强弱。杨坚作相，晟以状白之，迁奉车都尉。

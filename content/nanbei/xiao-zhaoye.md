@@ -47,6 +47,7 @@ experiences:
       - work: 南齐书
         part: 郁林王纪
         kind: classic
+    personalActivity: true
   - id: xiao-zhaoye-xinong
     label: 西弄遇弑
     year: 494

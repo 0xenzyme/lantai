@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -548
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷36襄公二十五年经记十二月吴子遏伐楚、门于巢而卒，对应前548年；传称诸樊被巢人射杀。
+activePlaces:
+  - suzhou
 title: 吴王诸樊，吴子遏
 sources:
   - work: 史記
@@ -37,6 +39,7 @@ experiences:
       - work: 史記三家註
         part: 卷014
         kind: classic
+    personalActivity: true
   - id: wuzhufan-died
     label: 攻巢被射卒
     year: -548

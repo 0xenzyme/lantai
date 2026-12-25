@@ -23,7 +23,8 @@
   ],
   "gender": "male",
   "activePlaces": [
-    "kaifeng"
+    "kaifeng",
+    "yingzhou"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -136,7 +137,7 @@
     {
       "id": "liu-futong-yingzhou",
       "label": "颍州举红巾",
-      "yearAccuracy": "unknown",
+      "yearAccuracy": "exact",
       "note": "至正十一年五月颍州妖人刘福通为乱，以红巾为号陷颍州，韩山童就擒，林儿与母杨氏逃武安。",
       "sources": [
         {
@@ -145,6 +146,9 @@
           "kind": "classic"
         }
       ],
+      "year": 1351,
+      "yearNote": "《元史》卷42《顺帝纪》系于至正十一年（1351）五月辛亥。",
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -154,8 +158,7 @@
           {
             "text": "颍州",
             "kind": "place",
-            "id": "yingzhou",
-            "occurrence": 1
+            "id": "yingzhou"
           }
         ]
       }
@@ -163,7 +166,7 @@
     {
       "id": "liu-futong-xiaomingwang",
       "label": "迎立小明王",
-      "yearAccuracy": "unknown",
+      "yearAccuracy": "exact",
       "note": "自碭山迎韩林儿立为皇帝，号小明王，建都亳州，国号宋，改元龙凤，福通终居丞相后称太保。",
       "sources": [
         {
@@ -172,6 +175,9 @@
           "kind": "classic"
         }
       ],
+      "year": 1355,
+      "yearNote": "《元史》卷44《顺帝纪》系于至正十五年（1355）二月己未。",
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -212,8 +218,7 @@
       {
         "text": "颍州",
         "kind": "place",
-        "id": "yingzhou",
-        "occurrence": 1
+        "id": "yingzhou"
       },
       {
         "text": "汴梁",

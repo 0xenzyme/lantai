@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 卒年不详；前777年仅是幽王五年“作都于向”的约略活动锚点，不可作卒年。
+activePlaces:
+  - changan
 title: 幽王时卿士
 aliases:
   - 皇父

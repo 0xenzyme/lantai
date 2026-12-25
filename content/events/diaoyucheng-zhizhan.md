@@ -22,6 +22,8 @@ people:
   - wang-jian-1264
 result: 蒙哥死于钓鱼山，东路围鄂州的蒙古军北还，宋蒙战争中断。
 parent: mengsong-zhanzheng
+causes:
+  - mengge-jiwei
 consequences:
   - menggu-hanwei-zhi-zheng
 aliases:

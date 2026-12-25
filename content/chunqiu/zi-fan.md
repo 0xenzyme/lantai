@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -575
 deathAccuracy: exact
 deathNote: 《左传》鲁成公十六年（前575）经书「楚杀其大夫公子侧」，传记子反败归自言失师当死、楚王遣人阻止未及而卒；死亡同年，细节经传写法不同。
+activePlaces:
+  - jiangling
 title: 楚司马，鄢陵败后卒
 sources:
   - work: 春秋左傳正義
@@ -38,6 +40,7 @@ experiences:
       - work: 春秋左傳正義
         part: 宣公十五年
         kind: classic
+    personalActivity: true
   - id: commands-middle-at-yanling
     label: 鄢陵之役将楚中军
     year: -575
@@ -47,6 +50,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十六年
         kind: classic
+    personalActivity: true
 ---
 
 子反是楚公子侧，曾任司马。在邲之役中，楚军由子重将左、子反将右，拟战后饮马于河而归；此处记载表明子反早已参与楚军指挥。宋国被围时，他与华元交涉；鄢陵之役则明确记载司马子反将楚中军。

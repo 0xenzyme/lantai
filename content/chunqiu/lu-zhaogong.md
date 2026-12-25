@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -510
 deathAccuracy: exact
 deathNote: 《史记·鲁周公世家》记昭公三十二年卒于乾侯；昭公元年前541年，三十二年为前510年。
+activePlaces:
+  - qufu
 title: 鲁君，出奔齐后卒于乾侯
 sources:
   - work: 史記
@@ -31,6 +33,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
   - id: luzhao-zhanghua
     label: 往贺楚灵王章华台
     year: -534
@@ -40,6 +43,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
   - id: luzhao-ji
     label: 伐季氏并奔齐
     year: -517
@@ -49,6 +53,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
 ---
 
 鲁昭公名裯，是鲁襄公之子。襄公去世后，原定的太子也在同年九月去世，鲁人于是立裯。穆叔认为他不是嫡嗣，且居丧时喜色外露，反对直接拥立；季武子没有听从，最终使裯继位。《史记》又记昭公在丧葬期间多次更换丧服。季武子帮助他登位，是昭公与鲁卿的早期关系，不能与后来季平子的冲突混作一事。

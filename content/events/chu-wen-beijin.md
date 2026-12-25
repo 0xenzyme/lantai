@@ -27,6 +27,8 @@ commanders:
   - id: xiong-zi
     side: chu
 result: 楚灭息、县申息，境拓至汝水一线，又伐郑、灭邓
+causes:
+  - chuwu-fa-sui
 aliases:
   - 楚文王县申息
   - 荆伐郑

@@ -554,41 +554,99 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "zhao-gou",
+      "target": "zhao-shen",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "绍兴三十二年高宗立赵昚为皇太子，六月禅位于孝宗，退居德寿宫称太上皇。（《宋史·卷三十二·高宗纪》《卷三十三·孝宗纪》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "zhao-gou",
+      "target": "meng-zhonghou",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "孟忠厚迎奉隆祐太后护驾南渡，高宗朝历任枢密使、信安郡王、判福州。（《宋史·外戚下》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
     {
       "id": "caishi-zhizhan",
+      "activityDate": {
+        "year": 1161,
+        "yearAccuracy": "exact",
+        "yearNote": "绍兴三十一年十一月丙子。完颜亮同月乙未被弑。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "jinjun-dujiang",
+      "activityDate": {
+        "year": 1129,
+        "yearAccuracy": "exact",
+        "yearNote": "建炎三年十一月兀术入建康，十二月高宗航海；建炎四年五月金人焚建康北归。战役跨年。",
+        "endYear": 1130,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "linan-dingdu",
+      "activityDate": {
+        "year": 1138,
+        "yearAccuracy": "exact",
+        "yearNote": "绍兴八年二月戊寅至临安，本纪于是岁书始定都于杭，没有单独的定都诏日。点事件。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "nansong-jianli",
+      "activityDate": {
+        "year": 1127,
+        "yearAccuracy": "exact",
+        "yearNote": "建炎元年五月庚寅朔。续资卷098标题作建炎元年、金天会五年，未印公元。1127是这一年的通行纪年。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "shaoxing-heyi",
+      "activityDate": {
+        "year": 1141,
+        "yearAccuracy": "exact",
+        "yearNote": "宋绍兴十一年立盟书，续资系于十一月：淮水中流、割唐邓、银绢各二十五万。金皇统二年（1142）二月曹勋许同样岁币和画淮，三月册宋帝，四月以臣宋告中外，盟约至此完成。",
+        "endYear": 1142,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "shaoxing-shoubing",
+      "activityDate": {
+        "year": 1141,
+        "yearAccuracy": "exact",
+        "yearNote": "绍兴十一年四月壬辰韩世忠、张俊为枢密使，岳飞为枢密副使；乙未罢三宣抚司。点事件。"
+      },
       "roles": [
         "person"
       ]
@@ -618,6 +676,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -641,6 +700,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -678,6 +738,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -709,6 +770,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -731,6 +793,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -758,6 +821,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

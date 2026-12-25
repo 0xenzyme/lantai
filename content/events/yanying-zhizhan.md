@@ -26,6 +26,8 @@ commanders:
 result: 白起拔鄢郢、烧夷陵，楚迁陈郢，郢都置秦南郡
 causes:
   - shangyang-bianfa
+  - qin-mie-bashu
+  - danyang-lantian-zhizhan
 consequences:
   - changping-zhizhan
 aliases:

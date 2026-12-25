@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -586
 deathAccuracy: exact
 deathNote: 《史記·周本紀》系楚莊王問鼎於定王元年，《春秋左傳正義》卷21系於魯宣公三年（前606年）；《今本竹書紀年·晉紀》記定王元年乙卯、二十一年王陟。以同一元年順推，定王二十一年為前586年。
+activePlaces:
+  - luoyang
 title: 周王；遣王孫滿答楚莊王問鼎
 tags:
   - 楚莊王問鼎

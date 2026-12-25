@@ -31,6 +31,7 @@ experiences:
       - work: 清史稿
         part: 卷21·穆宗本纪一
         kind: classic
+    personalActivity: true
   - id: lwg-dean-1866
     label: 德安之败
     year: 1866
@@ -40,6 +41,7 @@ experiences:
       - work: 清史稿
         part: 卷21·穆宗本纪一
         kind: classic
+    personalActivity: true
   - id: lwg-gaoyou-1868
     label: 高邮被获诛死，东捻平
     year: 1868

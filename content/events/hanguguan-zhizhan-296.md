@@ -26,6 +26,8 @@ belligerents:
 people:
   - mengchang-jun
 result: 齐魏韩联军攻入函谷关，秦求和归还韩魏河外之地
+consequences:
+  - yique-zhizhan
 sources:
   - work: 资治通鉴
     kind: classic

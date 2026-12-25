@@ -29,6 +29,10 @@ partOf:
       - work: 中国抗日战争史
         part: 台儿庄战役相关章节
         kind: modern
+causes:
+  - nanjing-xianluo
+consequences:
+  - wuhan-huizhan
 aliases:
   - 台儿庄大捷
 sources:

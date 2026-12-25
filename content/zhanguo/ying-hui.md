@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -387
 deathAccuracy: exact
 deathNote: 《資治通鑑》卷001安王十五年（前387）直記秦惠公薨、子出公立；《史記·秦本紀》作惠公十三年卒、出子立。《史記三家註·六國年表》系惠公元年於前399，十三年即前387，與《通鑑》相合。
+activePlaces:
+  - fengxiang
 title: 秦公，出子之父
 tags:
   - 秦国
@@ -37,6 +39,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: qin-hui-yiyang
     label: 伐韩宜阳取六邑
     year: -391
@@ -46,6 +49,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: qin-hui-wucheng
     label: 与晋战武城、置陕县
     year: -390
@@ -55,6 +59,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: qin-hui-nanzheng
     label: 秦伐蜀取南郑
     year: -387
@@ -67,6 +72,7 @@ experiences:
       - work: 資治通鑑
         part: 卷001
         kind: classic
+    personalActivity: true
   - id: qin-hui-death
     label: 惠公卒，出子立
     year: -387

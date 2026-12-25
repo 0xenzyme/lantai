@@ -29,6 +29,8 @@ partOf:
         kind: modern
 causes:
   - songhu-huizhan
+consequences:
+  - taierzhuang-zhanyi
 aliases:
   - 南京失守
 sources:

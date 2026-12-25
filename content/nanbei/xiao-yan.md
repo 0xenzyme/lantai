@@ -18,6 +18,7 @@ deathAccuracy: exact
 activePlaces:
   - xiangyang
   - shouchun
+  - nanjing
 title: 梁武帝，在位四十八年，饿死台城
 tags:
   - 南朝
@@ -81,6 +82,7 @@ experiences:
       - work: 梁书
         part: 武帝纪
         kind: classic
+    personalActivity: true
   - id: tianjian-zhizhi
     label: 天监开国，制礼作乐
     yearAccuracy: unknown
@@ -90,6 +92,7 @@ experiences:
       - work: 梁书
         part: 武帝纪
         kind: classic
+    personalActivity: true
   - id: shenmielun-zhizheng
     label: 神灭论之争
     yearAccuracy: unknown
@@ -114,6 +117,7 @@ experiences:
       - work: 资治通鉴
         part: 卷153
         kind: classic
+    personalActivity: true
   - id: houjing-zhi-luan
     label: 侯景之乱，崩于净居殿
     yearAccuracy: unknown

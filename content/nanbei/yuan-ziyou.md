@@ -15,6 +15,8 @@ birthAccuracy: approx
 birthNote: 永安三年崩，年二十四，上推生年。
 death: 530
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 北魏孝庄帝，尔朱兆迁杀于晋阳
 tags:
   - 南北朝
@@ -36,6 +38,7 @@ experiences:
       - work: 魏书
         part: 孝庄纪
         kind: classic
+    personalActivity: true
   - id: yuan-ziyou-dengji
     label: 永安即位
     year: 528
@@ -46,6 +49,7 @@ experiences:
       - work: 魏书
         part: 孝庄纪
         kind: classic
+    personalActivity: true
   - id: yuan-ziyou-zhu-rong
     label: 谋诛尔朱荣
     year: 530
@@ -55,6 +59,7 @@ experiences:
       - work: 魏书
         part: 孝庄纪
         kind: classic
+    personalActivity: true
   - id: yuan-ziyou-jinyang
     label: 迁杀晋阳
     year: 530

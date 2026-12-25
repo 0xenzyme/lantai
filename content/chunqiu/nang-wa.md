@@ -11,6 +11,8 @@ categories:
 primary: qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - jiangling
 title: 楚令尹，柏举败后奔郑
 sources:
   - work: 春秋左傳正義

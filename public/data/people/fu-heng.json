@@ -107,6 +107,13 @@
   "events": [
     {
       "id": "daxiaojinchuan-zhizhi",
+      "activityDate": {
+        "year": 1747,
+        "yearAccuracy": "exact",
+        "yearNote": "乾隆十二年，大金川土司莎罗奔攻小金川及明正土司，清用兵西南；四十一年索诺木降而事定。中间中辍者十余年，故用兵之岁实两起。",
+        "endYear": 1776,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -151,7 +158,8 @@
           "part": "卷301·傅恒传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "fu-heng-zhengmian-jinglue",
@@ -166,6 +174,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

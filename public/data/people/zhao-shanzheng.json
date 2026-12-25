@@ -43,6 +43,18 @@
       "topicIds": [
         "wudai"
       ]
+    },
+    {
+      "source": "zheng-longdan",
+      "target": "zhao-shanzheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "赵善政曾仕大长和郑氏为清平官，天成三年杨干贞杀郑隆亶后推立善政。（《南诏野史》《滇考》）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
     }
   ],
   "events": [],
@@ -70,7 +82,15 @@
           "part": "大天兴·赵氏",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "郑隆亶",
+            "personId": "zheng-longdan"
+          }
+        ]
+      }
     },
     {
       "id": "deposed-by-yang",
@@ -113,6 +133,10 @@
     {
       "text": "杨干贞",
       "personId": "yang-ganzhen"
+    },
+    {
+      "text": "郑隆亶",
+      "personId": "zheng-longdan"
     }
   ]
 }

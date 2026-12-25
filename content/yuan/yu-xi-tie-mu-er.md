@@ -12,6 +12,9 @@ primary: general
 birthAccuracy: unknown
 death: 1295
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - shangdu-yuan
 title: 博尔术后，定策元勋
 sources:
   - work: 元史
@@ -31,6 +34,7 @@ experiences:
       - work: 元史
         part: 博尔术传附玉昔帖木儿
         kind: classic
+    personalActivity: true
   - id: yxtme-naiyan
     label: 擒乃颜献阙
     year: 1287
@@ -41,6 +45,7 @@ experiences:
       - work: 元史
         part: 博尔术传附玉昔帖木儿
         kind: classic
+    personalActivity: true
   - id: yxtme-dingce
     label: 上都定策立成宗
     year: 1294
@@ -51,6 +56,7 @@ experiences:
       - work: 元史
         part: 博尔术传附玉昔帖木儿
         kind: classic
+    personalActivity: true
 ---
 
 玉昔帖木儿为四杰博尔术之孙，世祖时宠以不名，赐号月吕鲁那演，犹华言能官也。弱冠袭爵，统按台部众，器量宏达；世祖闻其贤，驿召赴阙，见其风骨庞厚，解御服银貂赐之，特命领太官内膳，侍宴内殿则为诸王妃答礼，恩宠绝于诸将。

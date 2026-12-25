@@ -20,6 +20,8 @@ people:
   - yang-jian
   - yang-su
 result: 文帝崩于仁寿宫，杨广继位，弑逆之说留疑
+causes:
+  - li-yangguang-weishitaizi
 consequences:
   - dayunhe-kaozhuo
   - sui-ping-tuyuhun

@@ -36,6 +36,7 @@ experiences:
       - work: 陈书
         part: 衡阳献王昌传
         kind: classic
+    personalActivity: true
   - id: chen-chang-drowning
     label: 济江溺薨
     year: 560

@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -255
 deathAccuracy: exact
 deathNote: 《史記·燕召公世家》明記孝王三年卒，子今王喜立；《資治通鑑》卷006昭襄王五十二年（前255）直記孝王薨、子喜立。孝王與王喜是父子二人。
+activePlaces:
+  - beijing
 title: 燕孝王，武成王之子、王喜之父
 tags:
   - 燕国
@@ -40,6 +42,7 @@ experiences:
       - work: 資治通鑑
         part: 卷005
         kind: classic
+    personalActivity: true
   - id: yan-xiao-handan
     label: 秦围邯郸之师解去
     year: -257

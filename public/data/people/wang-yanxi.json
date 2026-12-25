@@ -16,6 +16,9 @@
     "shiguo"
   ],
   "gender": "male",
+  "activePlaces": [
+    "fuzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -105,11 +108,17 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
             "text": "王延政",
             "personId": "wang-yanzheng"
+          },
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
           }
         ]
       }
@@ -172,6 +181,11 @@
         "text": "建州",
         "kind": "place",
         "id": "jianzhou-fujian"
+      },
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
       }
     ]
   }

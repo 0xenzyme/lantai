@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -771
 deathAccuracy: exact
 deathNote: 《今本竹书纪年》与《国语·周语上》都记幽王十一年灭亡，《史记·周本纪》记其死于骊山下；竹书以庚午纪末年，前771年沿用既有纪年换算。
+activePlaces:
+  - changan
 title: 西周末代天子
 tags:
   - 镐京陷落

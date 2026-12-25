@@ -12,6 +12,9 @@ birthAccuracy: unknown
 death: 619
 deathAccuracy: exact
 deathNote: 武德二年卒，两书三处系年同；卒月异说——《旧唐书·突厥传》系二月，《通鉴》卷187系闰二月，《旧唐书·高祖纪》记于夏四月之间。
+activePlaces:
+  - tongwancheng
+  - taiyuan
 title: 突厥可汗，围炀帝于雁门
 tags:
   - 突厥
@@ -73,6 +76,7 @@ experiences:
       - work: 资治通鉴
         part: 卷182·隋纪六
         kind: classic
+    personalActivity: true
   - id: li-liuwuzhou
     label: 立刘武周为定杨可汗，遗梁师都狼头纛
     year: 617
@@ -86,6 +90,7 @@ experiences:
       - work: 旧唐书
         part: 卷56·列传第六·梁师都
         kind: classic
+    personalActivity: true
   - id: duhe-hui-shidu
     label: 渡河会梁师都谋入抄掠，是月病卒
     year: 619

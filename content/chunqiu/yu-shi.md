@@ -13,6 +13,7 @@ birthAccuracy: unknown
 deathAccuracy: unknown
 activePlaces:
   - xuzhou
+  - shangqiu
 title: 宋国左师，奔楚后复入彭城
 sources:
   - work: 春秋左傳正義

@@ -15,6 +15,7 @@ death: 1262
 deathAccuracy: exact
 activePlaces:
   - jinan
+  - qingzhou
 title: 益都行省，济南之叛
 tags:
   - 元
@@ -32,6 +33,7 @@ experiences:
         kind: classic
     year: 1262
     yearAccuracy: exact
+    personalActivity: true
   - id: daminghu-shoufu
     label: 大明湖被擒
     note: 城破，自投大明湖水浅被获，斩于军前。

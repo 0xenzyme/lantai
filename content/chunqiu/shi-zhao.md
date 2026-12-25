@@ -11,6 +11,8 @@ categories:
 primary: scholar
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - quwo
 title: 论陈国兴亡与鲁昭公去位的晋太史
 sources:
   - work: 春秋左傳正義

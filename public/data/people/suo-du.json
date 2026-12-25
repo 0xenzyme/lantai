@@ -17,7 +17,12 @@
   "gender": "male",
   "activePlaces": [
     "xiangyang",
-    "quanzhou"
+    "quanzhou",
+    "hangzhou",
+    "guangzhou",
+    "fuzhou",
+    "nanjing",
+    "zhancheng"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -70,7 +75,8 @@
           "part": "卷129·唆都",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "suo-du-death",
@@ -117,9 +123,19 @@
         "id": "guangzhou"
       },
       {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      },
+      {
         "text": "泉州",
         "kind": "place",
         "id": "quanzhou"
+      },
+      {
+        "text": "占城",
+        "kind": "place",
+        "id": "zhancheng"
       }
     ]
   }

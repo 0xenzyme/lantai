@@ -23,7 +23,8 @@
   ],
   "gender": "male",
   "activePlaces": [
-    "changan"
+    "changan",
+    "renshou-gong"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -449,12 +450,25 @@
     },
     {
       "id": "kaihuang-lv",
+      "activityDate": {
+        "year": 581,
+        "yearAccuracy": "exact",
+        "yearNote": "开皇元年（581）诏高颎、杨素等更定新律；三年（583）再定，成十二卷五百条定本，两端均有《隋書》卷二五 刑法志系年。",
+        "endYear": 583,
+        "endYearAccuracy": "exact",
+        "endYearNote": "开皇三年定本十二卷五百条，据《隋書》卷二五 刑法志系年。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "keju-kaishi",
+      "activityDate": {
+        "year": 587,
+        "yearAccuracy": "disputed",
+        "yearNote": "隋书·高祖纪载开皇七年（587）正月制诸州岁贡三人，为分科举人的通行起点。进士科之设另有大业元年（605）、大业三年（607）诸说，唐以后始成定制。年份取开皇七年。"
+      },
       "roles": [
         "person"
       ]
@@ -479,12 +493,23 @@
     },
     {
       "id": "sui-mie-chen",
+      "activityDate": {
+        "year": 588,
+        "yearAccuracy": "exact",
+        "yearNote": "开皇八年（588）十月誓师多路南下，九年（589）正月贺若弼、韩擒虎渡江入建康。",
+        "endYear": 589,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "yang-jian-dai-zhou",
+      "activityDate": {
+        "year": 581,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -527,6 +552,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -549,7 +575,8 @@
           "part": "高祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "keju-kaishi",
@@ -563,7 +590,8 @@
           "part": "高祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "sui-mie-chen",
@@ -577,7 +605,8 @@
           "part": "高祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "renshou-gongbian",

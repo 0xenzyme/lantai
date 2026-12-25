@@ -72,6 +72,10 @@
   "events": [
     {
       "id": "jiangling-zhixian",
+      "activityDate": {
+        "year": 554,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person",
         "commander"
@@ -98,6 +102,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -120,7 +125,8 @@
           "part": "于谨传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yu-jin-sijing-sanlao",
@@ -134,7 +140,8 @@
           "part": "于谨传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

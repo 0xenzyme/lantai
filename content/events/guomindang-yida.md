@@ -16,6 +16,7 @@ polity:
 result: 国民党改组，第一次国共合作形成
 consequences:
   - beifa-zhanzheng
+  - guogong-hezuo
 aliases:
   - 第一次国共合作
   - 国民党改组

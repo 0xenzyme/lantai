@@ -13,6 +13,8 @@ birthAccuracy: unknown
 deathAccuracy: unknown
 activePlaces:
   - yangzhou
+  - zhancheng
+  - nanjing
 title: 刘宋名将，乘风破浪
 sources:
   - work: 宋书

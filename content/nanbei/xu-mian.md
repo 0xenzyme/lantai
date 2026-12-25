@@ -15,6 +15,8 @@ birthNote: 大同元年卒，年七十，上推生年。
 death: 535
 deathAccuracy: exact
 deathNote: 「大同元年，卒，時年七十」（梁书·徐勉传）。
+activePlaces:
+  - nanjing
 title: 梁尚书仆射，居选曹而成一代仪制
 tags:
   - 南北朝
@@ -38,6 +40,7 @@ experiences:
       - work: 梁书
         part: 徐勉传
         kind: classic
+    personalActivity: true
   - id: xu-mian-sangli
     label: 请三日大敛
     year: 520
@@ -48,6 +51,7 @@ experiences:
       - work: 梁书
         part: 徐勉传
         kind: classic
+    personalActivity: true
   - id: xu-mian-wuli
     label: 总摄五礼
     year: 525
@@ -58,6 +62,7 @@ experiences:
       - work: 梁书
         part: 徐勉传
         kind: classic
+    personalActivity: true
 ---
 
 徐勉字修仁，东海郯人，幼孤贫而励志。六岁能属文，王俭为祭酒，称有宰辅之量；射策高第，入梁武霸府管书记，践阼后累迁至吏部尚书。天监中北伐军书填委，勉参掌机要，数日一还家，群犬惊吠，因叹“忧国忘家”；吏部任上应对如流，虽宾客充室而手不停笔，时称“今夕只谈风月”以却请托，清操与干练并著。

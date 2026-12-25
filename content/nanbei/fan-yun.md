@@ -15,6 +15,8 @@ birthNote: 天监二年卒，年五十三，上推生年。
 death: 503
 deathAccuracy: exact
 deathNote: 「二年，卒，時年五十三」（梁书·范云传），系天监二年。
+activePlaces:
+  - nanjing
 title: 佐梁武建国的谋主，天监初居尚书右仆射
 tags:
   - 南北朝
@@ -44,6 +46,7 @@ experiences:
       - work: 梁书
         part: 范云传
         kind: classic
+    personalActivity: true
   - id: fan-yun-shoutui
     label: 受禅佐命
     year: 502
@@ -53,6 +56,7 @@ experiences:
       - work: 梁书
         part: 范云传
         kind: classic
+    personalActivity: true
   - id: fan-yun-tianjian
     label: 天监二年卒
     year: 503

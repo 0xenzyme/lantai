@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 卒年不详；宣王四年来朝是可见活动年，不作为卒年或寿数。
+activePlaces:
+  - changan
 title: 宣王时韩侯
 tags:
   - 韩

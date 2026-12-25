@@ -11,6 +11,8 @@ categories:
 primary: strategist
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - fengxiang
 title: 秦国谋士，由戎入秦
 sources:
   - work: 史記

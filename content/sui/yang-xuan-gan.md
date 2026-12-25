@@ -80,6 +80,7 @@ experiences:
       - work: 隋书
         part: 卷70·列传第三十五 杨玄感
         kind: classic
+    personalActivity: true
   - id: wenxiang-bibai
     label: 阌乡兵败，磔尸枭氏
     year: 613

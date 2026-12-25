@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -636
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷14僖公二十四年傳記重耳入晋後「戊申，使殺懷公於高梁」，僖公二十四年為前636；《今本竹書紀年·晉紀》周襄王十六年亦記「晉殺子圉」。
+activePlaces:
+  - quwo
 title: 秦质归晋、拒重耳而被杀的晋君
 tags:
   - 秦纳重耳

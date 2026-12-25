@@ -13,6 +13,10 @@ birthAccuracy: unknown
 death: 618
 deathAccuracy: exact
 deathNote: 内史侍郎，专典机密，与苏威、宇文述、裴矩、裴蕴参掌朝政。传文：「宇文化及杀逆也，世基乃见害焉」（隋书·虞世基传）；恭帝纪系于三月丙辰，宇文化及杀太上皇于江都宫，并点名「内史侍郎虞世基……皆遇害」，宇文化及传书义宁二年三月，纪传两证。
+activePlaces:
+  - nanjing
+  - changan
+  - yangzhou
 title: 炀帝朝专典机密的内史侍郎
 tags:
   - 隋
@@ -76,6 +80,7 @@ experiences:
       - work: 隋书
         part: 卷02·纪第2 高祖纪下
         kind: classic
+    personalActivity: true
   - id: liaodong-jinwei-jinzi
     label: 辽东之役进位金紫光禄大夫
     year: 612
@@ -89,6 +94,7 @@ experiences:
       - work: 隋书
         part: 卷63·列传第28 卫玄传
         kind: classic
+    personalActivity: true
   - id: yanmen-xiance
     label: 雁门被围，献重赏抚循之策
     year: 615
@@ -103,6 +109,7 @@ experiences:
       - work: 隋书
         part: 卷67·列传第32 裴矩传
         kind: classic
+    personalActivity: true
   - id: jiangdu-nan-yuhai
     label: 江都之变遇害
     year: 618

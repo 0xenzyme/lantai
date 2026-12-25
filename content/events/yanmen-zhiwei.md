@@ -21,6 +21,8 @@ commanders:
   - id: yang-guang
     side: sui
 result: 突厥解围北去，隋对突厥由攻势转为守势
+consequences:
+  - yangdi-xingjiangdu
 aliases:
   - 始毕围雁门
   - 雁门被围

@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -491
 deathAccuracy: exact
 deathNote: 《史记·秦本纪》记惠公立十年卒，《十二诸侯年表》列前500年为惠公元年、前491年为十年并记薨。
+activePlaces:
+  - fengxiang
 title: 秦夷公之子，在位十年
 sources:
   - work: 史記
@@ -37,6 +39,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: dies-daogong-succeeds
     label: 在位十年而卒
     year: -491

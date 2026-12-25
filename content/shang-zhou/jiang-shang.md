@@ -13,6 +13,10 @@ categories:
 primary: general
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - changan
+  - muye
+  - linzi
 title: 辅佐文武克商，受封营丘建齐
 aliases:
   - 姜尚

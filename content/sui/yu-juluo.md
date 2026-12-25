@@ -55,6 +55,7 @@ experiences:
       - work: 隋书
         part: 卷3·帝纪第三 炀帝纪上
         kind: classic
+    personalActivity: true
   - id: lingzhou-dao-po-tujue
     label: 母忧起从杨素击突厥于灵州道
     year: 599
@@ -75,6 +76,7 @@ experiences:
       - work: 资治通鉴
         part: 卷178·隋纪二
         kind: classic
+    personalActivity: true
   - id: jieshi-dao-zheng-gaoju
     label: 为碣石道军将重征高丽
     year: 613
@@ -85,6 +87,7 @@ experiences:
       - work: 隋书
         part: 卷64·列传第二十九 鱼俱罗
         kind: classic
+    personalActivity: true
   - id: tao-liuyuanjin-zhu-dongdu
     label: 讨刘元进，坐斩东都市
     year: 613

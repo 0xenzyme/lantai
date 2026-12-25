@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -576
 deathAccuracy: exact
 deathNote: 《春秋左传正义》卷27记鲁成公十五年六月宋共公卒；本地该书总页纪年索引对应前576年。《史记》共公十三年卒可互证。
+activePlaces:
+  - shangqiu
 title: 宋国国君
 sources:
   - work: 史记
@@ -37,6 +39,7 @@ experiences:
       - work: 史记
         part: 宋微子世家
         kind: classic
+    personalActivity: true
   - id: song-gonggong-huayuan
     label: 华元合晋楚之成
     yearAccuracy: unknown

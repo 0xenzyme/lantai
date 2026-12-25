@@ -14,6 +14,8 @@ birth: 510
 birthAccuracy: exact
 death: 528
 deathAccuracy: exact
+activePlaces:
+  - luoyang
 title: 北魏孝明帝，母后临朝，崩于武泰之乱
 tags:
   - 北朝
@@ -46,6 +48,7 @@ experiences:
       - work: 魏书
         part: 肃宗纪
         kind: classic
+    personalActivity: true
   - id: yuan-xu-wutai
     label: 武泰之崩
     year: 528
@@ -66,6 +69,7 @@ experiences:
       - work: 魏书
         part: 肃宗纪
         kind: classic
+    personalActivity: true
 ---
 
 世宗宣武皇帝第二子，永平三年三月丙戌生于宣光殿东北，母胡充华，初生有光照于庭，延昌元年立为皇太子。延昌四年正月宣武帝崩，丁巳夜五岁肃宗入继大统，戊午大赦，命高阳王雍、任城王澄分决庶政，百官总己听于二王，史称幼主嗣位而老臣夹辅。冲龄践祚，群臣奏请皇太后临朝称制，九月乙巳胡氏亲览万机，下诏勉百官各竭忠匡辅，军国实权在宫闱。

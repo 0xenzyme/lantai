@@ -17,6 +17,8 @@ people:
   - xiao-yan
   - shen-yue
 result: 萧衍受禅称帝，国号梁，梁武帝时代开启
+causes:
+  - yongming-zhizhi
 consequences:
   - tianjian-zhizhi
   - zhongli-zhizhan

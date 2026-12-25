@@ -12,6 +12,8 @@ categories:
 primary: general
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - quwo
 title: 晋卿、下军将，栾书之子
 sources:
   - work: 春秋左傳正義

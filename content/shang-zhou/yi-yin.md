@@ -12,6 +12,8 @@ categories:
 primary: chancellor
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - ming-tiao
 title: 佐汤建国，摄政后归政太甲
 aliases:
   - 阿衡

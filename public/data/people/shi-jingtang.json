@@ -204,6 +204,30 @@
       "topicIds": [
         "wudai"
       ]
+    },
+    {
+      "source": "liu-zhiyuan",
+      "target": "shi-jingtang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "二人俱事后唐明宗为偏将，德胜之战石敬瑭马甲断，刘知远以所乘马授之并殿后还。（《新五代史·卷十·汉本纪高祖》）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
+    },
+    {
+      "source": "shi-jingtang",
+      "target": "an-shenqi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "清泰末安审琦随杨光远降石敬瑭，后晋授天平军节度使兼侍卫马步军都指挥使。（《旧五代史·卷一百二十三·安审琦传》）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
     }
   ],
   "events": [
@@ -215,12 +239,25 @@
     },
     {
       "id": "houjin-jianli",
+      "activityDate": {
+        "year": 936,
+        "yearAccuracy": "exact",
+        "yearNote": "通鉴卷280系丙申（936）十一月：契丹主作册书命敬瑭为大晋皇帝，筑坛柳林，是日即皇帝位，己亥改长兴七年为天福元年；旧五代史卷75载册文\"天显九年岁次丙申十一月丙戌朔十二日丁酉\"，新五代史卷8书\"十一月丁酉，皇帝即位，国号晋\"。三书系日一致。此处只记册立、称帝、改元，军事经过（张敬达围太原、晋安寨、团柏谷、唐亡）从略。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "jinyang-zhiwei",
+      "activityDate": {
+        "year": 936,
+        "yearAccuracy": "exact",
+        "yearNote": "通鉴卷280系于天福元年（936）：五月丙午以张敬达为太原四面兵马都部署围晋阳，九月辛丑契丹主将五万骑至晋阳、大破唐兵，敬达退保晋安寨；辽史·太宗纪称「在围八十余日」。闰十一月甲子杨光远杀张敬达以寨降。通鉴纪年皆为936，故系年936；甲子按历推算约当公历937年1月上旬，故战事尾端跨入 937 年。",
+        "endYear": 937,
+        "endYearAccuracy": "approx",
+        "endYearNote": "晋安寨降（闰十一月甲子）按历推算约当公历937年1月上旬，结束年从公历取 937；农历仍在天福元年之内。"
+      },
       "roles": [
         "person"
       ]
@@ -312,7 +349,8 @@
           "part": "卷280·后晋纪·天福元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "jian-jin",
@@ -332,6 +370,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

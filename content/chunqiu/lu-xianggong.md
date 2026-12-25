@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -542
 deathAccuracy: exact
 deathNote: 《史记·鲁周公世家》记襄公三十一年六月卒；襄公元年前572年，三十一年为前542年。
+activePlaces:
+  - qufu
 title: 鲁君，幼年即位并朝晋
 sources:
   - work: 史記
@@ -34,6 +36,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
   - id: luxiang-crown
     label: 在卫举行冠礼
     year: -564
@@ -43,6 +46,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
   - id: luxiang-jinping
     label: 朝见晋平公
     year: -552
@@ -52,6 +56,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
 ---
 
 鲁襄公名午，是鲁成公之子。成公十八年去世，午继位，当时年仅三岁。幼年即位意味着襄公最初的政务需要鲁国卿族维持；《史记》没有记他三岁时亲自决策。季文子曾相鲁国三君，襄公五年去世。季文子的资历和后来季氏继续掌政，说明襄公前期的政治环境，但不能把这位老臣的节俭事迹写成幼年襄公的功绩。

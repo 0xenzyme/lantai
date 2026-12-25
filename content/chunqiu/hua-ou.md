@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -611
 deathAccuracy: exact
 deathNote: 《左传》文公十六年记宋文公即位后华耦卒，系前611年。
+activePlaces:
+  - shangqiu
 title: 宋司马，华督曾孙
 sources:
   - work: 春秋左傳正義
@@ -31,6 +33,7 @@ experiences:
       - work: 春秋左傳正義
         part: 文公十五年
         kind: classic
+    personalActivity: true
   - id: huaou-cian
     label: 宴中自辞
     year: -612
@@ -40,6 +43,7 @@ experiences:
       - work: 春秋左傳正義
         part: 文公十五年
         kind: classic
+    personalActivity: true
   - id: huaou-zushi
     label: 卒，荡虺继任
     year: -611

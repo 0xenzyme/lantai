@@ -29,6 +29,10 @@ people:
   - lu-xun
   - xu-huang
 result: 关羽俘于禁、斩庞德，威震华夏；徐晃解樊城围，吕蒙袭取江陵，孙刘联盟破裂
+causes:
+  - fancheng-zhizhan
+consequences:
+  - lvmeng-xi-jingzhou
 sources:
   - work: 三国志
     part: 蜀书·关羽传

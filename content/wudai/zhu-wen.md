@@ -49,6 +49,7 @@ experiences:
       - work: 旧唐书
         part: 僖宗本纪、黄巢传
         kind: classic
+    personalActivity: true
   - id: shangyuanyi-zhibian
     label: 设宴汴州上源驿，夜袭李克用结世仇
     year: 884
@@ -78,6 +79,7 @@ experiences:
       - work: 旧五代史
         part: 太祖纪
         kind: classic
+    personalActivity: true
   - id: zhu-yougui-shibi
     label: 晚年猜忌狂暴，次子友珪弑于寝殿
     yearAccuracy: unknown
@@ -87,6 +89,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百六十八 后梁纪三
         kind: classic
+    personalActivity: true
 ---
 
 宋州砀山午沟里人。朱温少孤贫，随母佣食萧县刘崇家，其性凶悍桀黠，不事农产，乡里皆厌恶之。乾符四年投奔黄巢起义军，以勇敢多智屡立战功，黄巢入长安称帝，封朱温为东南面行营先锋使、同州防御使。中和二年，眼见唐诸道藩镇重兵围困长安，黄巢渐现败势，朱温杀大齐监军严实，率所部投降唐朝。唐僖宗得降表大喜过望，曰「是天赐予也」，赐名「全忠」，诏授左金吾卫大将军、充河中行营副招讨使，寻制授宣武军节度使，出镇汴州。

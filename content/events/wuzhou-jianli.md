@@ -21,6 +21,7 @@ causes:
   - fei-wang-li-wu
 consequences:
   - shenlong-zhibian
+  - beiting-duhufu
 aliases:
   - tang-wu
 sources:

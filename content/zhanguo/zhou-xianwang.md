@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -321
 deathAccuracy: exact
 deathNote: 《史記·周本紀》記顯王四十八年崩，子慎靚王立；《資治通鑑·卷002》顯王四十八年標前321年並直記王崩，故定前321年。
+activePlaces:
+  - luoyang
 title: 周王，秦称伯、称王时期在位
 tags:
   - 周室
@@ -39,6 +41,7 @@ experiences:
       - work: 資治通鑑
         part: 卷002
         kind: classic
+    personalActivity: true
   - id: zhouxian-cinbo
     label: 向秦孝公致文武胙并致伯
     yearAccuracy: unknown

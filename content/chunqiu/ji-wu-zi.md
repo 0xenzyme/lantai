@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -535
 deathAccuracy: exact
 deathNote: 《左传》昭公七年十一月记季孙宿卒，系前535年。
+activePlaces:
+  - qufu
 title: 鲁卿，作三军分公室
 sources:
   - work: 春秋左傳正義
@@ -40,6 +42,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十一年
         kind: classic
+    personalActivity: true
   - id: jiwu-jiutai
     label: 救台入郓
     year: -561
@@ -49,6 +52,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十二年
         kind: classic
+    personalActivity: true
   - id: jiwu-linzhong
     label: 作林钟记功
     yearAccuracy: unknown

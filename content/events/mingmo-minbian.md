@@ -30,6 +30,7 @@ causes:
   - kuangshui-liaoxiang
 consequences:
   - jiashen-zhibian
+  - zhangxianzhong-daxi
 aliases:
   - 流贼
   - 李自成起兵

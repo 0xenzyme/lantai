@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -694
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷06于鲁桓公十八年（前694）明记齐人车裂高渠弥。
+activePlaces:
+  - xinzheng
 title: 郑大夫，弑郑昭公
 sources:
   - work: 春秋左傳正義
@@ -31,6 +33,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷05
         kind: classic
+    personalActivity: true
   - id: gaoqumi-sha-zhaogong
     label: 弑昭公立子亹
     year: -695
@@ -40,6 +43,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷06
         kind: classic
+    personalActivity: true
   - id: gaoqumi-qi-bei-sha
     label: 赴齐会而被车裂
     year: -694

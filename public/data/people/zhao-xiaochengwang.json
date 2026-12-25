@@ -20,6 +20,9 @@
     "zhao"
   ],
   "gender": "male",
+  "activePlaces": [
+    "handan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -166,12 +169,24 @@
   "events": [
     {
       "id": "changping-zhizhan",
+      "activityDate": {
+        "year": -260,
+        "yearAccuracy": "exact",
+        "yearNote": "《史記·白起王翦列傳》昭王四十七年（前260）四月王齕攻趙、秦陰使武安君白起為上將軍，大破趙軍；《史記·秦本紀》四十七年「大破趙於長平，四十餘萬盡殺之」；《資治通鑑》卷5赧王五十五年（前260）同。《呂氏春秋·卷18》「秦雖大勝於長平，三年然後決」——自前262上黨降趙起對峙約三年，主錨取決戰之年。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "handan-zhizhan",
+      "activityDate": {
+        "year": -259,
+        "yearAccuracy": "exact",
+        "yearNote": "《史記·白起王翦列傳》「其九月，秦復發兵，使五大夫王陵攻趙邯鄲」（昭王四十八年，前259）；《資治通鑑》卷5赧王五十八年（前257）「魏公子無忌大破秦師於邯鄲下，王齕解邯鄲圍走」。主錨取围城之始前259，解围在257。",
+        "endYear": -257,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -215,7 +230,8 @@
           "part": "趙世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "zhaoxiao-handan",
@@ -230,6 +246,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

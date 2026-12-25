@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 1358
 deathAccuracy: approx
 deathNote: 卒年约在1358，不作确年。依据「力薦太不花可大用，召入為中書平章政事」（raw/元/元史/卷141.md:19）
+activePlaces:
+  - xiangyang
 title: 元末将帅，骄愎伏诛
 sources:
   - work: 元史
@@ -32,6 +34,7 @@ experiences:
       - work: 元史
         part: 卷141·太不花传
         kind: classic
+    personalActivity: true
   - id: tai-bu-hua-death
     label: 杀于路
     year: 1358

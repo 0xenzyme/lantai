@@ -52,6 +52,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: receives-award-for-recommending-xi-que
     label: 因举荐郤缺获赏先茅县
     year: -627
@@ -61,6 +62,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公三十有三年
         kind: classic
+    personalActivity: true
   - id: attacks-wei-with-xian-qieju
     label: 与先且居攻卫
     year: -626
@@ -73,6 +75,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
 ---
 
 胥臣是晋国大夫，又称臼季、司空季子。《左传》追叙重耳出亡奔狄时，将司空季子列为随行者；重耳后来即位为晋文公。鲁僖公二十八年（前632年），胥臣任晋国下军副将，城濮交战时率军先攻陈、蔡，陈、蔡败退后，楚国右军也随之溃败。这是传文中对其军职记载最清楚的一次战事。

@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -520
 deathAccuracy: exact
 deathNote: 《春秋左传正义》鲁昭公二十二年经记「夏四月乙丑，天王崩」，传明记景王崩于荣锜氏；鲁昭公二十二年为前520年。此卒年直接据鲁经年锚定，不以《史记》景王二十年与《今本竹书纪年》景王二十五年相加换算。
+activePlaces:
+  - luoyang
 title: 周王，身后王室争立
 tags:
   - 王子朝之乱
@@ -49,6 +51,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷50（昭公二十一、二十二年經傳）
         kind: classic
+    personalActivity: true
   - id: succession-of-zichao
     label: 拟立王子朝
     year: -520
@@ -58,6 +61,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷50（昭公二十一、二十二年經傳）
         kind: classic
+    personalActivity: true
   - id: death-of-jingwang
     label: 景王崩，王室争立
     year: -520

@@ -11,6 +11,8 @@ categories:
 primary: general
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - fengxiang
 title: 秦将，殽败后复受重用
 sources:
   - work: 春秋左傳正義

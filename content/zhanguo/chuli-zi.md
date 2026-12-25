@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -300
 deathAccuracy: exact
 deathNote: 《史記三家註·六國年表》前300年秦欄直書「七 樗里疾卒」；《史記·樗里子甘茂列傳》亦記昭王七年卒，故卒年 exact。
+activePlaces:
+  - xianyang
 title: 秦惠王庶弟，历惠文、武、昭三朝
 tags:
   - 秦国
@@ -57,6 +59,7 @@ experiences:
       - work: 史記
         part: 秦本紀
         kind: classic
+    personalActivity: true
   - id: chuli-zhou
     label: 武王朝任相并入周
     yearAccuracy: unknown

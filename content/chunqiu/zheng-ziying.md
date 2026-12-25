@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -680
 deathAccuracy: exact
 deathNote: 《春秋左传正义》鲁庄公十四年（前680）记六月甲子傅瑕杀郑子及其二子、纳郑厉公；《史记·郑世家》亦载此事，作“甫假”。
+activePlaces:
+  - xinzheng
 title: 郑子婴，被傅瑕杀于厉公复入之际
 sources:
   - work: 春秋左傳正義
@@ -37,6 +39,7 @@ experiences:
       - work: 史記
         part: 鄭世家
         kind: classic
+    personalActivity: true
   - id: killed-on-ligong-return
     label: 傅瑕纳厉公时与二子遭杀
     year: -680

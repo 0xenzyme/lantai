@@ -15,6 +15,9 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "nanchang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -32,6 +35,18 @@
       "directed": false,
       "notes": [
         "至顺二年，全岳柱延聘何中为龙兴郡学师。（元史卷一百九十九·何中传）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "he-zhong",
+      "target": "wu-cheng",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "何中学问宏深该博，同郡吴澄及程钜夫、姚燧、揭傒斯等皆推服之。（《元史·卷一百九十九·何中传》）"
       ],
       "topicIds": [
         "yuan"
@@ -55,6 +70,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -87,6 +103,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "吴澄",
+      "personId": "wu-cheng"
+    },
     {
       "text": "全岳柱",
       "personId": "quan-yuezhu"

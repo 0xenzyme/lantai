@@ -14,6 +14,8 @@ polity:
 people:
   - qian-long
 result: 土尔扈特投诚
+causes:
+  - zhungeer-zhanzheng
 aliases:
   - 土尔扈特归来
 sources:

@@ -46,6 +46,18 @@
       "topicIds": [
         "tang"
       ]
+    },
+    {
+      "source": "wu-sansi",
+      "target": "yi-xing",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "武三思慕僧一行学行请结交，一行逃匿不赴而隐于嵩山。（《旧唐书·卷一百九十一·方伎》）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
     }
   ],
   "events": [
@@ -104,6 +116,12 @@
       "work": "旧唐书",
       "part": "卷191·方伎",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "武三思",
+      "personId": "wu-sansi"
     }
   ],
   "proseLinks": {

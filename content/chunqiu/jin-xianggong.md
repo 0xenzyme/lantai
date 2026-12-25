@@ -53,6 +53,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷16（僖公三十三年傳）
         kind: classic
+    personalActivity: true
   - id: xianggong-she-qinshuai
     label: 應文嬴之請釋秦三帥
     year: -627
@@ -65,6 +66,7 @@ experiences:
       - work: 史記
         part: 晉世家
         kind: classic
+    personalActivity: true
   - id: ji-zhizhan
     label: 箕之戰
     yearAccuracy: unknown
@@ -74,6 +76,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷16（僖公三十三年傳）
         kind: classic
+    personalActivity: true
   - id: xianggong-ming-xian-qieju
     label: 命先且居將中軍
     year: -627
@@ -83,6 +86,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷16（僖公三十三年傳）
         kind: classic
+    personalActivity: true
   - id: xianggong-yu-pengya
     label: 御秦師於彭衙
     year: -625
@@ -92,6 +96,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷17（文公元年至二年傳）
         kind: classic
+    personalActivity: true
 ---
 
 晉襄公名驩，是晉文公之子。《史記·晉世家》記文公去世後，他繼承晉侯之位；《春秋》僖公三十二年記文公卒，《十二諸侯年表》將此事列於前628年，次年前627年才稱襄公元年。他的生年無可核的個人紀年，不能由繼位年份倒推。父親留下的諸侯盟主地位，使他即位後很快面對秦、晉關係的轉折。

@@ -513,6 +513,18 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "zhao-kuangyin",
+      "target": "murong-yanzhao",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "宋太祖即位后，拜慕容延钊殿前都点检、西南面兵马都部署，讨平李筠叛乱。（《宋史·卷二百五十一·慕容延钊传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
@@ -686,6 +698,10 @@
       "proseLinks": {
         "note": [
           {
+            "text": "慕容延钊",
+            "personId": "murong-yanzhao"
+          },
+          {
             "text": "潘美",
             "personId": "pan-mei"
           },
@@ -783,6 +799,10 @@
     {
       "text": "高怀德",
       "personId": "gao-huaide"
+    },
+    {
+      "text": "慕容延钊",
+      "personId": "murong-yanzhao"
     },
     {
       "text": "潘美",

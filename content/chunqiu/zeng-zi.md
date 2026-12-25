@@ -14,6 +14,8 @@ birthNote: 《史记·仲尼弟子列传》记曾参少孔子四十六岁，前5
 death: -435
 deathAccuracy: approx
 deathNote: 卒年无确载，前 435 为通行推定约数，诸家推算不一。
+activePlaces:
+  - qufu
 title: 孔门弟子，以孝著称
 tags:
   - 孝经

@@ -39,6 +39,7 @@ experiences:
       - work: 辽史
         part: 卷6·穆宗本纪·受封、即位
         kind: classic
+    personalActivity: true
   - id: succeeds-ruan
     label: 世宗遇害后即位
     year: 951
@@ -63,6 +64,7 @@ experiences:
       - work: 资治通鉴
         part: 卷291·后周纪二·显德元年高平
         kind: classic
+    personalActivity: true
   - id: loses-passes
     label: 后周北伐，失三关二州
     year: 959
@@ -75,6 +77,7 @@ experiences:
       - work: 新五代史
         part: 卷73·四夷附录·周世宗北伐
         kind: classic
+    personalActivity: true
   - id: killed-at-huaizhou
     label: 在怀州行宫遇弑
     year: 969

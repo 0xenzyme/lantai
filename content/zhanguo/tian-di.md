@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -284
 deathAccuracy: exact
 deathNote: 《史記·田敬仲完世家》系遇害于湣王四十年；《資治通鑑》列济西败与湣王遇害于赧王三十一年（前284）。两书纪年同系此事，前284可定，保留 exact。
+activePlaces:
+  - linzi
 title: 齐湣王，攻宋后遭合纵伐齐
 tags:
   - 齐国

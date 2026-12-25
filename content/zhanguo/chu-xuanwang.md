@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -340
 deathAccuracy: exact
 deathNote: 《资治通鉴》显王二十九年（前340）直记「楚宣王薨，子威王商立」；《楚世家》系于宣王三十年，由此上推宣王元年为前369。生年不详。
+activePlaces:
+  - jiangling
 title: 楚国国君，肃王之弟、威王之父
 tags:
   - 楚国
@@ -40,6 +42,7 @@ experiences:
       - work: 資治通鑑
         part: 卷001
         kind: classic
+    personalActivity: true
   - id: chu-xuanwang-zhou-he
     label: 周天子贺秦献公
     year: -364
@@ -62,6 +65,7 @@ experiences:
       - work: 資治通鑑
         part: 卷002
         kind: classic
+    personalActivity: true
   - id: chu-xuanwang-nanqin
     label: 秦封卫鞅，南侵楚
     year: -340

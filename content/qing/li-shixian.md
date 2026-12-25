@@ -13,6 +13,8 @@ primary: rebel
 birthAccuracy: unknown
 death: 1865
 deathAccuracy: exact
+activePlaces:
+  - poyanghu
 title: 太平天国侍王
 sources:
   - work: 清史稿
@@ -28,6 +30,7 @@ experiences:
       - work: 清史稿
         part: 卷412·左宗棠传
         kind: classic
+    personalActivity: true
   - id: lsx-yuhuatai-1862
     label: 还救江宁，突犯雨花台
     year: 1862
@@ -49,6 +52,7 @@ experiences:
       - work: 清史稿
         part: 卷475·洪秀全传
         kind: classic
+    personalActivity: true
   - id: lsx-death-1865
     label: 被汪海洋所杀
     year: 1865

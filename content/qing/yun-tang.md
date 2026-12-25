@@ -33,6 +33,7 @@ experiences:
       - work: 清史稿
         part: 卷220·圣祖诸子·允禟传
         kind: classic
+    personalActivity: true
   - id: yuntang-feng-beizi
     label: 康熙四十八年封贝子
     year: 1709
@@ -42,6 +43,7 @@ experiences:
       - work: 清史稿
         part: 卷220·圣祖诸子·允禟传
         kind: classic
+    personalActivity: true
   - id: yuntang-chuzhu-xining
     label: 雍正元年奉命出驻西宁
     year: 1723
@@ -51,6 +53,7 @@ experiences:
       - work: 清史稿
         part: 卷220·圣祖诸子·允禟传
         kind: classic
+    personalActivity: true
   - id: yuntang-duojue-youjin
     label: 雍正三年夺爵幽禁西宁
     year: 1725
@@ -60,6 +63,7 @@ experiences:
       - work: 清史稿
         part: 卷220·圣祖诸子·允禟传
         kind: classic
+    personalActivity: true
   - id: yuntang-xiaozongji-zu
     label: 削宗籍改名塞思黑、卒于保定
     year: 1726

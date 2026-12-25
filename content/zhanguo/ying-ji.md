@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -251
 deathAccuracy: exact
 deathNote: 《史記·秦本紀》载昭襄王五十六年秋卒；《資治通鑑》系昭襄王五十六年于前251，故定前251。
+activePlaces:
+  - xianyang
 title: 秦昭襄王，伊阙、长平与西周归秦时在位
 tags:
   - 秦国
@@ -44,6 +46,7 @@ experiences:
       - work: 史記
         part: 秦本紀
         kind: classic
+    personalActivity: true
   - id: yingji-westzhou
     label: 派摎攻西周
     yearAccuracy: unknown

@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -541
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷41昭公元年傳記趙孟於十二月庚戌卒；昭公元年為前541年。傳文先述其赴溫祭祖，後記庚戌卒。
+activePlaces:
+  - quwo
 title: 晋国正卿，宋盟弭兵的晋方主事者
 tags:
   - 赵氏
@@ -45,6 +47,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷38
         kind: classic
+    personalActivity: true
   - id: zhaowu-jian-laoren
     label: 任用绛县老人并罢舆尉
     yearAccuracy: unknown

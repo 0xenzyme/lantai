@@ -12,6 +12,8 @@ birth: -507
 birthAccuracy: approx
 birthNote: 《史记·仲尼弟子列传》记子夏小孔子四十四岁。《孔子世家》及《十二诸侯年表》将孔子生年系在鲁襄公二十二年（前551），据此推为约前507；若依《公羊传》鲁襄公二十一年（前552）说，则约前508。两年都是推算，并非出生年实录。
 deathAccuracy: unknown
+activePlaces:
+  - qufu
 title: 孔门文学弟子，西河教授
 aliases:
   - 卜商

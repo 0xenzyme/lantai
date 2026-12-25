@@ -34,6 +34,7 @@ experiences:
       - work: 清史稿
         part: 卷16·仁宗本纪
         kind: classic
+    personalActivity: true
   - id: lq-huaxian-plot-1813
     label: 与李文成谋约内外相应
     year: 1813

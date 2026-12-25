@@ -36,6 +36,7 @@ experiences:
         part: 卫王直传
         kind: classic
     yearNote: 天和中华皎来附，直督诸将战沌口不利，元定投陈，直坐免官。
+    personalActivity: true
   - id: yuwen-zhi-zhuhu
     label: 谋诛宇文护
     year: 572
@@ -46,6 +47,7 @@ experiences:
         part: 卫王直传
         kind: classic
     yearNote: 与帝谋诛护，直匿户内先行，护诛后为大司徒。
+    personalActivity: true
   - id: yuwen-zhi-fan
     label: 京师举兵见诛
     year: 574

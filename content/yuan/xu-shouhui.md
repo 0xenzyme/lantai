@@ -31,6 +31,7 @@ experiences:
       - work: 明史
         part: 卷123·陈友谅传
         kind: classic
+    personalActivity: true
   - id: hongjin-qiyi
     label: 红巾起义
     yearAccuracy: unknown
@@ -40,6 +41,7 @@ experiences:
       - work: 明史
         part: 卷122·韩林儿传
         kind: classic
+    personalActivity: true
   - id: yuanmo-qunxiong
     label: 元末群雄
     yearAccuracy: unknown
@@ -49,6 +51,7 @@ experiences:
       - work: 明史
         part: 卷123·陈友谅传
         kind: classic
+    personalActivity: true
 ---
 
 徐寿辉，罗田人，又名真一，业贩布。元末盗起，袁州僧彭莹玉以妖术与麻城邹普胜聚众为乱，用红巾为号，奇寿辉状貌，遂推为主。

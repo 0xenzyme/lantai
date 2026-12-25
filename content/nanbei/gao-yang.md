@@ -49,6 +49,7 @@ experiences:
       - work: 北齐书
         part: 文宣纪
         kind: classic
+    personalActivity: true
   - id: beifa-ruxiong
     label: 北讨柔然契丹
     year: 552

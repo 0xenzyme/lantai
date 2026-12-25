@@ -23,6 +23,7 @@ people:
   - jin-huaigong
 causes:
   - liji-zhiluan
+  - hanyuan-zhizhan
 aliases:
   - 重耳归国即位
   - 晋文公勤王

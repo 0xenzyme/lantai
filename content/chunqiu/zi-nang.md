@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -559
 deathAccuracy: exact
 deathNote: 《左传》鲁襄公十四年（前559）记子囊伐吴归而卒，临终嘱子庚“必城郢”。
+activePlaces:
+  - jiangling
 title: 楚令尹，遗言城郢
 sources:
   - work: 春秋左傳正義
@@ -40,6 +42,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公五年
         kind: classic
+    personalActivity: true
   - id: attacks-song-with-zheng-zier
     label: 与郑子耳伐宋
     year: -563
@@ -49,6 +52,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十年
         kind: classic
+    personalActivity: true
   - id: proposes-gong-posthumous-title
     label: 主张共王谥号为“共”
     year: -560
@@ -58,6 +62,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十三年
         kind: classic
+    personalActivity: true
 ---
 
 子囊是楚公子贞，庄王之子。鲁襄公五年，楚任子囊为令尹，他随即率军伐陈。鲁襄公十年，子囊与郑子耳联合伐宋，驻师訾毋，又进攻宋桐门。两次记载分别见于楚、郑围绕陈、宋展开的战事，也显示他既主持楚政，又直接领兵。

@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -855
 deathAccuracy: disputed
 deathNote: 《史记·鲁周公世家》记鲁真公十四年逢周厉王出奔。《十二诸侯年表》在前841年鲁栏作真公十五年，一云十四年。依真公元年逆推，献公卒年有前856年与前855年两说；此处以前855年展示，不作确年。
+activePlaces:
+  - qufu
 title: 鲁献公，厉公之弟
 tags:
   - 鲁

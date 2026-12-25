@@ -1,0 +1,243 @@
+{
+  "id": "zhou-zha",
+  "name": "周札",
+  "display": "周札",
+  "birthAccuracy": "unknown",
+  "death": 324,
+  "deathAccuracy": "exact",
+  "deathNote": "《资治通鉴》卷九十三系太宁二年（324）正月王敦遣兵袭杀周札于会稽。",
+  "title": "东晋会稽内史，周处幼子，一门五侯而终为王敦所杀",
+  "bio": "周札字宣季，义兴阳羡人，周处幼子、周玘之弟。早年以豪右自居，尝入齐王冏府参军，随兄周玘讨平钱璯后赐爵漳浦亭侯。徐馥之乱中，玘子周勰欲奉札为主，札拒之并告乱于义兴太守孔侃；乱平后改封东迁县侯，累拜右将军、都督石头水陆军事、加散骑常侍。\n\n永昌元年（322），王敦举兵东下攻建康，周札镇守石头城，临阵开门纳敦，致晋廷官军大溃。王敦入京专权后转札为光禄勋、尚书，出为会稽内史。时周氏一门五侯并居列位，吴人宗仰莫与为比，遂深为王敦、沈充所忌。\n\n太宁二年（324）正月，王敦纳钱凤之计，诬告周札及其诸侄与道士李脱谋反，先在军中杀周筵等，再遣兵袭击会稽。周札临危犹吝惜府库精良兵仗，士卒不为之用，兵散见杀。王敦平定后，卞壸、郗鉴以为札石头开门延寇不应加赠，司徒王导力辩札本意在除刘隗、刁协而未图敦逆，朝廷终从导议追赠周札卫尉。",
+  "tags": [
+    "两晋",
+    "东晋",
+    "义兴周氏"
+  ],
+  "categories": [
+    "general",
+    "official",
+    "gentry"
+  ],
+  "primary": "general",
+  "polity": [
+    "jin"
+  ],
+  "gender": "male",
+  "activePlaces": [
+    "nanjing",
+    "shaoxing"
+  ],
+  "contractVersion": 1,
+  "profile": "full",
+  "topics": [
+    {
+      "id": "liangjin",
+      "title": "两晋 · 十六国",
+      "lane": "dongjin"
+    }
+  ],
+  "relations": [
+    {
+      "source": "zhou-chu",
+      "target": "zhou-zha",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "周札为周处幼子。（《晋书》卷五十八·周处传：「有三子：玘、靖、札」）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "zhou-qi",
+      "target": "zhou-zha",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "周札为周玘亲弟。（《晋书》卷五十八·周处附周札传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "zhou-xie",
+      "target": "zhou-zha",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "周勰为周札兄子，徐馥之乱中勰欲奉札为主，札拒之告官。（《晋书》卷五十八·周处附周勰传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-rui",
+      "target": "zhou-zha",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "元帝以周札为吴兴内史、右将军、都督石头水陆军事。（《晋书》卷五十八·周处附周札传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "wang-dun",
+      "target": "zhou-zha",
+      "type": "rival",
+      "directed": false,
+      "since": 324,
+      "notes": [
+        "周札虽尝于石头开门纳王敦，后因一门五侯强盛见忌，太宁二年正月为敦遣兵袭杀。（《晋书》卷五十八·周处附周札传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "wang-dao",
+      "target": "zhou-zha",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "王敦平后王导力辩周札死于为义，朝廷从导议追赠卫尉。（《晋书》卷五十八·周处附周札传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "zhou-fang-ziyu",
+      "target": "zhou-zha",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "周札是周处幼子、周鲂之孙。（晋书卷五十八·周处传附周札传）"
+      ],
+      "topicIds": []
+    }
+  ],
+  "events": [],
+  "collections": [
+    "yixing-zhoushi"
+  ],
+  "aliases": [
+    "周札",
+    "周宣季"
+  ],
+  "experiences": [
+    {
+      "id": "zhouzha-shitou-322",
+      "label": "永昌元年王敦攻石头，周札开门应敦",
+      "year": 322,
+      "yearAccuracy": "exact",
+      "place": "建康",
+      "note": "札时为右将军、都督石头水陆军事，王敦举兵攻建康时开门纳敦，官军遂溃；敦得志后以札为光禄勋、尚书、会稽内史。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷五十八·周处附周札传",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王敦",
+            "personId": "wang-dun"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zhouzha-death-324",
+      "label": "太宁二年因宗族强盛为王敦忌杀",
+      "year": 324,
+      "yearAccuracy": "exact",
+      "place": "会稽",
+      "note": "时周氏一门五侯，与吴兴沈充权势相侔；钱凤密劝王敦除周氏，敦遂假托道士李脱案先杀其从子周筵，进军袭杀周札于会稽。敦平后朝廷采王导议追赠卫尉。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷五十八·周处附周札传",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷九十三·晋纪十五",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "王敦",
+            "personId": "wang-dun"
+          },
+          {
+            "text": "王导",
+            "personId": "wang-dao"
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "part": "卷五十八·周处附周札传",
+      "kind": "classic"
+    },
+    {
+      "work": "资治通鉴",
+      "part": "卷九十三·晋纪十五",
+      "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "yixing-zhoushi",
+      "kind": "member"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "周处",
+      "personId": "zhou-chu"
+    },
+    {
+      "text": "周玘",
+      "personId": "zhou-qi"
+    },
+    {
+      "text": "周勰",
+      "personId": "zhou-xie"
+    },
+    {
+      "text": "王敦",
+      "personId": "wang-dun"
+    },
+    {
+      "text": "王导",
+      "personId": "wang-dao"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
+}

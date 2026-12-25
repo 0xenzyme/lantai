@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -530
 deathAccuracy: exact
 deathNote: 《左传》鲁昭公十二年（前530）三月壬申直记郑伯嘉卒；《郑世家》记简公三十六年卒，子定公寧立。
+activePlaces:
+  - xinzheng
 title: 郑简公，晋楚之间的郑君
 sources:
   - work: 春秋左傳正義

@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -544
 deathAccuracy: disputed
 deathNote: 《春秋左傳正義》卷39襄公二十九年（前544）记阍弑吴子余祭；《史記·吳太伯世家》及年表从前547元年起记十七年卒，则推至前531。两说差十三年，主轴从《左传》前544。
+activePlaces:
+  - suzhou
 title: 吴国君主，阍人所弑
 sources:
   - work: 史記
@@ -37,6 +39,7 @@ experiences:
       - work: 史記三家註
         part: 卷014
         kind: classic
+    personalActivity: true
   - id: wuyuji-send-jizha
     label: 使季札聘鲁
     year: -544
@@ -49,6 +52,7 @@ experiences:
       - work: 史記三家註
         part: 卷014
         kind: classic
+    personalActivity: true
   - id: wuyuji-killed
     label: 阍人弑余祭
     year: -544

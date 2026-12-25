@@ -84,6 +84,7 @@ experiences:
       - work: 资治通鉴
         part: 卷187·唐纪三
         kind: classic
+    personalActivity: true
   - id: po-faxing-du-yuhang
     label: 破沈法兴徙都余杭
     year: 620

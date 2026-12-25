@@ -19,6 +19,9 @@
     "zhou"
   ],
   "gender": "male",
+  "activePlaces": [
+    "changan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -163,6 +166,11 @@
   "events": [
     {
       "id": "guoren-baodong",
+      "activityDate": {
+        "year": -841,
+        "yearAccuracy": "exact",
+        "yearNote": "厉王奔彘与共和元年同为前841，《史记·周本纪》与《竹书纪年》一致，为中国确切纪年之始。"
+      },
       "roles": [
         "person"
       ]
@@ -250,7 +258,8 @@
           "part": "周紀·厲王",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "si-yu-zhi",

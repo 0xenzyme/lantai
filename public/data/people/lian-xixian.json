@@ -19,6 +19,12 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "changan",
+    "jiangling",
+    "shangdu-yuan",
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -64,6 +70,18 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "lian-xixian",
+      "target": "yao-shu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "廉希宪宣抚京兆时，暇日从许衡、姚枢辈咨询治道。（《元史·卷一百二十六·廉希宪传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -84,6 +102,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -105,7 +124,8 @@
           "part": "廉希宪传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "lian-xixian-jingnan",
@@ -119,7 +139,17 @@
           "part": "廉希宪传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "江陵",
+            "kind": "place",
+            "id": "jiangling"
+          }
+        ]
+      }
     },
     {
       "id": "lian-xixian-saishi",
@@ -149,8 +179,21 @@
       "personId": "xu-heng"
     },
     {
+      "text": "姚枢",
+      "personId": "yao-shu"
+    },
+    {
       "text": "阿合马",
       "personId": "a-he-ma"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "北京",
+        "kind": "place",
+        "id": "beijing"
+      }
+    ]
+  }
 }

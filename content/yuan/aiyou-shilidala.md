@@ -48,6 +48,7 @@ experiences:
       - work: 元史
         part: 卷042·顺帝本纪五
         kind: classic
+    personalActivity: true
   - id: yuce-taizi
     label: 授玉册为皇太子
     year: 1355
@@ -58,6 +59,7 @@ experiences:
       - work: 元史
         part: 卷044·顺帝本纪七
         kind: classic
+    personalActivity: true
   - id: zongbing-zhao
     label: 诏总天下兵马
     year: 1367
@@ -68,6 +70,7 @@ experiences:
       - work: 元史
         part: 卷047·顺帝本纪十
         kind: classic
+    personalActivity: true
 ---
 
 爱猷识理达腊是元顺帝长子，母为奇皇后。《宗室世系表》记顺帝另有二子，均早卒。爱猷识理达腊少年时学畏吾儿文字，后来奉父命学习汉文书，李好文任谕德，归旸任赞善，张冲任文学。至正九年十月，他入端本堂读书，脱脱领端本堂事。在堂上，皇太子和师傅分别面向东西，相对授受，属官按次序在下列坐；正中的座位一直空着，预备顺帝自己来时入座。

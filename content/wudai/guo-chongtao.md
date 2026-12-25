@@ -14,6 +14,10 @@ birthAccuracy: unknown
 death: 926
 deathAccuracy: exact
 deathNote: 同光四年（926）正月，刘皇后私令李继岌在成都杀郭崇韬。
+activePlaces:
+  - weizhou
+  - luoyang
+  - chengdu
 title: 后唐枢密使，献策灭梁、领兵入蜀
 tags:
   - 五代
@@ -42,6 +46,7 @@ experiences:
       - work: 新五代史
         part: 卷24·唐臣传·郭崇韬
         kind: classic
+    personalActivity: true
   - id: fortifies-bozhou
     label: 在博州东岸筑垒
     year: 923
@@ -55,6 +60,7 @@ experiences:
       - work: 新五代史
         part: 卷24·唐臣传·郭崇韬·筑垒博州
         kind: classic
+    personalActivity: true
   - id: conquest-of-shu
     label: 以招讨使随军伐蜀
     event: houtang-mie-qianshu
@@ -67,6 +73,7 @@ experiences:
       - work: 资治通鉴
         part: 卷274·后唐纪·同光三年·王衍出降
         kind: classic
+    personalActivity: true
   - id: killed-at-chengdu
     label: 在成都被杀
     year: 926

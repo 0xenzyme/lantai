@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -785
 deathAccuracy: exact
 deathNote: 《今本竹書紀年·周紀》记周宣王四十三年杀大夫杜伯；《史记三家注·十二诸侯年表》将宣王四十三年列于前785年，故此为杜伯遇害年，未载卒日。
+activePlaces:
+  - changan
 title: 周宣王大夫，前785年遇害
 tags:
   - 大夫

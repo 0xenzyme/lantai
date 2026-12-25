@@ -30,6 +30,7 @@ causes:
   - gaopingling-zhibian
 consequences:
   - jin-jian-guo
+  - simazhao-shijun
 sources:
   - work: 三国志
     part: 魏书·诸葛诞传

@@ -55,6 +55,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百八十八·乾祐元年
         kind: classic
+    personalActivity: true
   - id: jinganjun-liyankou
     label: 浚胡芦河，筑李晏口为静安军
     year: 955
@@ -71,6 +72,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百九十二
         kind: classic
+    personalActivity: true
   - id: houzhou-gong-houshu
     label: 西南面行营马步军都虞候，围凤州断蜀饷道
     yearAccuracy: unknown
@@ -86,6 +88,7 @@ experiences:
       - work: 旧五代史
         part: 卷一百一十五
         kind: classic
+    personalActivity: true
   - id: beizheng-bafu
     label: 北伐陆路都部署，班师拜侍卫亲军副都指挥使
     year: 959
@@ -102,6 +105,7 @@ experiences:
       - work: 旧五代史
         part: 卷一百一十九
         kind: classic
+    personalActivity: true
   - id: chenqiao-bingbian
     label: 陈桥兵变谋御，为王彦升所害
     yearAccuracy: unknown

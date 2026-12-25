@@ -38,6 +38,18 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "bo-luo-tie-mu-er",
+      "target": "zhang-zhu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "孛罗帖木儿入京师命张翥草诏削夺扩廓帖木儿官爵，翥拒曰「吾臂可断笔不能操也」。（《元史·卷一百八十六·张翥传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -67,7 +79,15 @@
           "part": "张翥传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "孛罗帖木儿",
+            "personId": "bo-luo-tie-mu-er"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -80,6 +100,12 @@
       "work": "元史",
       "part": "张翥传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "孛罗帖木儿",
+      "personId": "bo-luo-tie-mu-er"
     }
   ],
   "proseLinks": {

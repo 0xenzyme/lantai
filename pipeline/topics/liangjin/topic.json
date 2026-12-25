@@ -1089,6 +1089,42 @@
     {
       "id": "chang-qu",
       "lane": "wen"
+    },
+    {
+      "id": "gu-rong",
+      "lane": "dongjin"
+    },
+    {
+      "id": "gu-zhong",
+      "lane": "dongjin"
+    },
+    {
+      "id": "yu-tan",
+      "lane": "dongjin"
+    },
+    {
+      "id": "yu-xi",
+      "lane": "wen"
+    },
+    {
+      "id": "yu-yu",
+      "lane": "wen"
+    },
+    {
+      "id": "zhou-zha",
+      "lane": "dongjin"
+    },
+    {
+      "id": "zhou-xie",
+      "lane": "dongjin"
+    },
+    {
+      "id": "zhang-han-jiying",
+      "lane": "wen"
+    },
+    {
+      "id": "zhang-ping",
+      "lane": "wen"
     }
   ],
   "relationTypes": [
@@ -4506,6 +4542,231 @@
       "target": "chang-qu",
       "type": "ruler-subject",
       "note": "《晋书·李势载记》记常璩为成汉散骑常侍，桓温兵临成都时参与劝李势出降。"
+    },
+    {
+      "source": "gu-rong",
+      "target": "gu-zhong",
+      "type": "kin",
+      "note": "顾众为顾荣族弟，同出吴郡顾氏。（《晋书》卷七十六·顾众传：「顾众，字长始，吴郡吴人，荣之族弟也」）"
+    },
+    {
+      "source": "gu-rong",
+      "target": "gu-he",
+      "type": "kin",
+      "note": "顾和为顾荣族子，荣谓其「此吾家麒麟，兴吾宗者，必此子也」。（《晋书》卷八十三·顾和传）"
+    },
+    {
+      "source": "gu-zhong",
+      "target": "gu-he",
+      "type": "kin",
+      "note": "顾和为侍中顾众族子，同属吴郡顾氏。（《晋书》卷八十三·顾和传：「顾和，字君孝，侍中众之族子也」）"
+    },
+    {
+      "source": "lu-ji",
+      "target": "gu-rong",
+      "type": "peer",
+      "note": "吴平后顾荣与陆机、陆云同入洛阳，时人号为「三俊」。（《晋书》卷六十八·顾荣传）"
+    },
+    {
+      "source": "lu-yun",
+      "target": "gu-rong",
+      "type": "peer",
+      "note": "吴平后顾荣与陆云、陆机同入洛阳，时人号为「三俊」。（《晋书》卷六十八·顾荣传）"
+    },
+    {
+      "source": "chen-min",
+      "target": "gu-rong",
+      "type": "rival",
+      "note": "陈敏据江东反，顾荣佯受官而密联周玘、甘卓反正灭敏。（《晋书》卷六十八·顾荣传）"
+    },
+    {
+      "source": "zhou-qi",
+      "target": "gu-rong",
+      "type": "peer",
+      "note": "陈敏之乱，顾荣与周玘、甘卓同起义兵破敏于建康。（《晋书》卷六十八·顾荣传；卷五十八·周玘传）"
+    },
+    {
+      "source": "sima-rui",
+      "target": "gu-rong",
+      "type": "ruler-subject",
+      "since": 307,
+      "note": "司马睿初镇江东，以顾荣为安东军司马、散骑常侍，招徕南土名士。（《晋书》卷六十八·顾荣传）"
+    },
+    {
+      "source": "sima-jiong",
+      "target": "gu-rong",
+      "type": "ruler-subject",
+      "note": "齐王冏以顾荣为大司马主簿，荣沉机饮酒避祸。（《晋书》卷六十八·顾荣传）"
+    },
+    {
+      "source": "gu-rong",
+      "target": "zhang-han-jiying",
+      "type": "peer",
+      "note": "同郡相知，齐王冏执权时张翰劝顾荣早自防虑，荣怆然言欲与翰共饮三江水。（《晋书》卷九十二·张翰传）"
+    },
+    {
+      "source": "sima-jiong",
+      "target": "zhang-han-jiying",
+      "type": "ruler-subject",
+      "note": "齐王冏辟张翰为大司马东曹掾，翰见秋风起思莼鲈辞归。（《晋书》卷九十二·张翰传）"
+    },
+    {
+      "source": "sima-yan-cheng",
+      "target": "gu-zhong",
+      "type": "ruler-subject",
+      "note": "咸和年间成帝以顾众为义兴太守、五郡大督护讨苏峻，功封鄱阳县伯。（《晋书》卷七十六·顾众传）"
+    },
+    {
+      "source": "su-jun",
+      "target": "gu-zhong",
+      "type": "rival",
+      "since": 327,
+      "note": "苏峻之乱，顾众于吴中起义兵督护五郡军事讨平贼党。（《晋书》卷七十六·顾众传）"
+    },
+    {
+      "source": "yu-tan",
+      "target": "gu-zhong",
+      "type": "peer",
+      "since": 328,
+      "note": "苏峻之乱，吴兴太守虞潭与督护顾众东西并势讨贼。（《晋书》卷七十六·虞潭传、顾众传）"
+    },
+    {
+      "source": "yu-tan",
+      "target": "yu-xi",
+      "type": "kin",
+      "note": "虞喜为会稽余姚人、「光禄潭之族也」。（《晋书》卷九十一·虞喜传）"
+    },
+    {
+      "source": "yu-xi",
+      "target": "yu-yu",
+      "type": "kin",
+      "note": "虞预为征士虞喜亲弟。（《晋书》卷八十二·虞预传：「虞预，字叔宁，征士喜之弟也」）"
+    },
+    {
+      "source": "yu-tan",
+      "target": "yu-yu",
+      "type": "kin",
+      "note": "虞预为虞喜之弟，喜为光禄大夫虞潭同族。（《晋书》卷九十一·虞喜传；卷八十二·虞预传）"
+    },
+    {
+      "source": "chen-min",
+      "target": "yu-tan",
+      "type": "rival",
+      "note": "陈敏反，虞潭东下讨敏弟陈赞于江州并平陈恢。（《晋书》卷七十六·虞潭传）"
+    },
+    {
+      "source": "wang-dun",
+      "target": "yu-tan",
+      "type": "rival",
+      "since": 324,
+      "note": "太宁二年王含、沈充攻逼京都，虞潭于余姚起义兵万余人讨平充。（《晋书》卷七十六·虞潭传）"
+    },
+    {
+      "source": "su-jun",
+      "target": "yu-tan",
+      "type": "rival",
+      "since": 327,
+      "note": "苏峻反，虞潭以吴兴太守督三吴五郡军事击破峻将韩晃。（《晋书》卷七十六·虞潭传）"
+    },
+    {
+      "source": "tao-kan",
+      "target": "yu-tan",
+      "type": "peer",
+      "since": 328,
+      "note": "讨苏峻时陶侃立行台，假虞潭节监扬州浙江西军事协同作战。（《晋书》卷七十六·虞潭传）"
+    },
+    {
+      "source": "sima-rui",
+      "target": "yu-tan",
+      "type": "ruler-subject",
+      "note": "元帝镇江左及即位，召虞潭为丞相军咨祭酒、右卫将军、宗正卿。（《晋书》卷七十六·虞潭传）"
+    },
+    {
+      "source": "sima-yu",
+      "target": "yu-xi",
+      "type": "ruler-subject",
+      "note": "永和初朝廷就太庙祧迁之礼遣使往会稽谘访虞喜。（《晋书》卷九十一·虞喜传；卷十九·礼志上）"
+    },
+    {
+      "source": "sima-rui",
+      "target": "yu-yu",
+      "type": "ruler-subject",
+      "note": "元帝辟虞预为丞相行参军兼记室，除佐著作郎，太兴二年预上书直谏。（《晋书》卷八十二·虞预传）"
+    },
+    {
+      "source": "su-jun",
+      "target": "yu-yu",
+      "type": "rival",
+      "since": 327,
+      "note": "苏峻作乱，虞预参会稽太守王舒军讨贼，峻平进爵平康县侯。（《晋书》卷八十二·虞预传）"
+    },
+    {
+      "source": "zhou-chu",
+      "target": "zhou-zha",
+      "type": "kin",
+      "note": "周札为周处幼子。（《晋书》卷五十八·周处传：「有三子：玘、靖、札」）"
+    },
+    {
+      "source": "zhou-qi",
+      "target": "zhou-zha",
+      "type": "kin",
+      "note": "周札为周玘亲弟。（《晋书》卷五十八·周处附周札传）"
+    },
+    {
+      "source": "zhou-qi",
+      "target": "zhou-xie",
+      "type": "kin",
+      "note": "周勰为周玘长子，嗣爵乌程公，临终受玘遗言。（《晋书》卷五十八·周处附周勰传）"
+    },
+    {
+      "source": "zhou-chu",
+      "target": "zhou-xie",
+      "type": "kin",
+      "note": "周勰为周处之孙。（《晋书》卷五十八·周处附周勰传）"
+    },
+    {
+      "source": "zhou-zha",
+      "target": "zhou-xie",
+      "type": "kin",
+      "note": "周勰为周札兄子，徐馥之乱中勰欲奉札为主，札拒之告官。（《晋书》卷五十八·周处附周勰传）"
+    },
+    {
+      "source": "sima-rui",
+      "target": "zhou-zha",
+      "type": "ruler-subject",
+      "note": "元帝以周札为吴兴内史、右将军、都督石头水陆军事。（《晋书》卷五十八·周处附周札传）"
+    },
+    {
+      "source": "wang-dun",
+      "target": "zhou-zha",
+      "type": "rival",
+      "since": 324,
+      "note": "周札虽尝于石头开门纳王敦，后因一门五侯强盛见忌，太宁二年正月为敦遣兵袭杀。（《晋书》卷五十八·周处附周札传）"
+    },
+    {
+      "source": "wang-dao",
+      "target": "zhou-zha",
+      "type": "peer",
+      "note": "王敦平后王导力辩周札死于为义，朝廷从导议追赠卫尉。（《晋书》卷五十八·周处附周札传）"
+    },
+    {
+      "source": "wang-dao",
+      "target": "zhou-xie",
+      "type": "rival",
+      "since": 315,
+      "note": "建兴三年周勰受父周玘遗言，结徐馥以讨王导、刁协为名谋起兵。（《晋书》卷五十八·周处附周勰传）"
+    },
+    {
+      "source": "sima-rui",
+      "target": "zhou-xie",
+      "type": "ruler-subject",
+      "note": "元帝朝因顾忌周氏望重不穷治徐馥案，抚勰如旧。（《晋书》卷五十八·周处附周勰传）"
+    },
+    {
+      "source": "sima-yu",
+      "target": "zhang-ping",
+      "type": "ruler-subject",
+      "note": "刘惔荐张凭于抚军将军司马昱，昱叹为「张凭勃窣为理窟」，历博士、吏部郎、御史中丞。（《晋书》卷七十五·张凭传）"
     }
   ],
   "events": [

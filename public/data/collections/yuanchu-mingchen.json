@@ -198,7 +198,7 @@
     {
       "id": "zhang-yanghao",
       "order": 9,
-      "role": "关中大旱时出任陕西行台治书侍御史赈济灾民，以散曲名世兼擅政论"
+      "role": "关中大旱时特拜陕西行台中丞赈济灾民，以散曲名世兼擅政论"
     }
   ],
   "relations": [
@@ -230,6 +230,31 @@
     {
       "source": "lian-xixian",
       "target": "xu-heng",
+      "type": "peer"
+    },
+    {
+      "source": "liu-bingzhong",
+      "target": "guo-shoujing",
+      "type": "mentor"
+    },
+    {
+      "source": "liu-bingzhong",
+      "target": "xu-heng",
+      "type": "peer"
+    },
+    {
+      "source": "xu-heng",
+      "target": "zhang-wenqian",
+      "type": "peer"
+    },
+    {
+      "source": "yao-shu",
+      "target": "zhang-wenqian",
+      "type": "peer"
+    },
+    {
+      "source": "lian-xixian",
+      "target": "yao-shu",
       "type": "peer"
     }
   ],
@@ -314,7 +339,7 @@
       "kind": "classic"
     }
   ],
-  "body": "蒙古初入中原时，耶律楚材力陈「天下虽马上得之，不可以马上治」，在赋税、吏制与文化保存上确立基本法式。到忽必烈潜邸与建元时期，刘秉忠、姚枢、张文谦等围绕立国规模筹划朝仪、国号与都城；廉希宪在地方与中枢推行法度，许衡则以国子学与理学教育塑造官僚根基。\n\n元代治世事业并不止于朝堂纲纪。郭守敬承许衡之学，主持大都天文台观测与历法测算，《授时历》精密推行并惠及农时水利。元中后期，张养浩在灾荒与民困面前反复上疏请命，脱脱于至正年间更化并总领辽、金、宋三史修撰，为元代政治留下复杂的收场。",
+  "body": "蒙古初入中原时，耶律楚材劝太宗以儒臣治天下，在赋税、吏制与文化保存上确立基本法式；刘秉忠随后亦向忽必烈进言「以马上取天下，不可以马上治」，并与姚枢、张文谦等在潜邸与建元时期围绕立国规模筹划朝仪、国号与都城；廉希宪在地方与中枢推行法度，许衡则以国子学与理学教育塑造官僚根基。\n\n元代治世事业并不止于朝堂纲纪。郭守敬承许衡之学，主持大都天文台观测与历法测算，《授时历》精密推行并惠及农时水利。元中后期，张养浩在灾荒与民困面前反复上疏请命，脱脱于至正年间更化并总领辽、金、宋三史修撰，为元代政治留下复杂的收场。",
   "contractVersion": 1,
   "people": [
     {
@@ -380,13 +405,30 @@
         "yuan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "beijing",
+        "shangdu-yuan"
+      ],
       "lane": "",
       "bioLinks": [
         {
           "text": "姚枢",
           "personId": "yao-shu"
+        },
+        {
+          "text": "许衡",
+          "personId": "xu-heng"
         }
-      ]
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "上都",
+            "kind": "place",
+            "id": "shangdu-yuan"
+          }
+        ]
+      }
     },
     {
       "id": "xu-heng",
@@ -412,6 +454,7 @@
         "yuan"
       ],
       "gender": "male",
+      "birthPlaceId": "xinzheng",
       "activePlaces": [
         "changan",
         "beijing"
@@ -425,6 +468,14 @@
         {
           "text": "窦默",
           "personId": "dou-mo"
+        },
+        {
+          "text": "刘秉忠",
+          "personId": "liu-bingzhong"
+        },
+        {
+          "text": "张文谦",
+          "personId": "zhang-wenqian"
         },
         {
           "text": "郭守敬",
@@ -494,6 +545,12 @@
         "yuan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "changan",
+        "jiangling",
+        "shangdu-yuan",
+        "beijing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -501,10 +558,23 @@
           "personId": "xu-heng"
         },
         {
+          "text": "姚枢",
+          "personId": "yao-shu"
+        },
+        {
           "text": "阿合马",
           "personId": "a-he-ma"
         }
-      ]
+      ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "北京",
+            "kind": "place",
+            "id": "beijing"
+          }
+        ]
+      }
     },
     {
       "id": "zhang-wenqian",
@@ -532,6 +602,14 @@
         {
           "text": "刘秉忠",
           "personId": "liu-bingzhong"
+        },
+        {
+          "text": "姚枢",
+          "personId": "yao-shu"
+        },
+        {
+          "text": "许衡",
+          "personId": "xu-heng"
         }
       ],
       "proseLinks": {
@@ -569,7 +647,8 @@
       "gender": "male",
       "activePlaces": [
         "beijing",
-        "xuzhou"
+        "xuzhou",
+        "dali"
       ],
       "lane": "",
       "proseLinks": {
@@ -611,6 +690,10 @@
       "lane": "",
       "bioLinks": [
         {
+          "text": "刘秉忠",
+          "personId": "liu-bingzhong"
+        },
+        {
           "text": "张文谦",
           "personId": "zhang-wenqian"
         }
@@ -645,6 +728,11 @@
         "yuan"
       ],
       "gender": "male",
+      "birthPlaceId": "jinan",
+      "activePlaces": [
+        "changan",
+        "beijing"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -739,6 +827,66 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "liu-bingzhong",
+      "target": "guo-shoujing",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "郭荣遣孙郭守敬从刘秉忠学于紫金山，授以历算与水利之学。（《元史·卷一百六十四·郭守敬传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "liu-bingzhong",
+      "target": "xu-heng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "世祖朝许衡与太保刘秉忠、左丞张文谦同定官制，历考古今分并统属之序奏上。（《元史·卷一百五十八·许衡传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "xu-heng",
+      "target": "zhang-wenqian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "张文谦蚤从刘秉忠、晚交许衡，与许衡、刘秉忠同定官制，又与窦默请立国学以许衡为祭酒。（《元史·卷一百五十七·张文谦传》《卷一百五十八·许衡传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "yao-shu",
+      "target": "zhang-wenqian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "世祖征大理将屠城，张文谦与刘秉忠、姚枢同谏请宥之，大理之民得以全活。（《元史·卷一百五十七·张文谦传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "lian-xixian",
+      "target": "yao-shu",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "廉希宪宣抚京兆时，暇日从许衡、姚枢辈咨询治道。（《元史·卷一百二十六·廉希宪传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "eventRecords": [
@@ -772,7 +920,9 @@
       "consequences": [
         "linan-xiangbiao",
         "yuanri-zhanzheng",
-        "shizu-beng-chengzong-jiwei"
+        "shizu-beng-chengzong-jiwei",
+        "dadu-gaiming",
+        "naiyan-zhiluan"
       ],
       "aliases": [
         "至元建号",
@@ -845,6 +995,9 @@
         "hu-bi-lie"
       ],
       "result": "京杭大运河截弯取直，漕运不由海运，京师之粟始有常经",
+      "causes": [
+        "yuan-haiyun-caoliang"
+      ],
       "aliases": [
         "开会通河",
         "通惠河"

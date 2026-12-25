@@ -14,6 +14,10 @@ primary: royal-kin
 birthAccuracy: unknown
 death: 680
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - heyuan
+  - lhasa
 title: 唐宗室女，贞观十五年入藏和亲
 tags:
   - 唐

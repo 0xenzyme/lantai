@@ -11,6 +11,8 @@ categories:
 primary: minister
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - quwo
 title: 执晋政、处置鲁宋事务的范献子
 sources:
   - work: 春秋左傳正義

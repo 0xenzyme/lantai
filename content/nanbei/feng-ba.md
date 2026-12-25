@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 430
 deathAccuracy: exact
 deathNote: 「跋驚怖而死，文通襲位」（魏书·海夷冯跋传），承泰常五年和龙赤气之异后纪传系年，事在泰常五年（430）。
+activePlaces:
+  - longcheng
 title: 北燕文成帝，长乐信都人，据和龙而存燕绪
 tags:
   - 南北朝
@@ -36,6 +38,7 @@ experiences:
       - work: 魏书
         part: 海夷冯跋传
         kind: classic
+    personalActivity: true
   - id: feng-ba-chengwang
     label: 自立天王
     year: 409

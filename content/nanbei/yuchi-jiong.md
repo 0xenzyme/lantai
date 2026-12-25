@@ -35,6 +35,7 @@ experiences:
       - work: 周书
         part: 尉迟迥传
         kind: classic
+    personalActivity: true
   - id: yuchi-jiong-xiangzhou
     label: 出镇相州
     year: 579
@@ -45,6 +46,7 @@ experiences:
       - work: 周书
         part: 尉迟迥传
         kind: classic
+    personalActivity: true
   - id: yuchi-jiong-qibing
     label: 邺城起兵
     year: 580
@@ -55,6 +57,7 @@ experiences:
       - work: 周书
         part: 尉迟迥传
         kind: classic
+    personalActivity: true
 ---
 
 尉迟迥字薄居罗，代人，尉迟部之裔。父俟兜尚太祖姊昌乐长公主，病卒抚二子曰“汝等并有贵相”。迥少聪敏，美容仪，有大志，好施爱士；尚魏文帝女金明公主，从太祖复弘农、破沙苑，历尚书左仆射、领军，太祖深委仗之。性至孝，在京每退朝先候大长公主起居，所得甘味先荐然后敢尝；蜀平后蜀人感德立碑。

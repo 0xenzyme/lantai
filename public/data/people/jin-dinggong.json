@@ -21,6 +21,9 @@
     "jin-guo"
   ],
   "gender": "male",
+  "activePlaces": [
+    "quwo"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -107,12 +110,25 @@
   "events": [
     {
       "id": "huangchi-zhihui",
+      "activityDate": {
+        "year": -482,
+        "yearAccuracy": "exact",
+        "yearNote": "左传哀公十三年（前482）「秋，七月，辛丑，盟，吳晉爭先」；史记两世家皆系定公三十年/夫差十四年，年份一致。惟争先结果三说：左传「乃先晉人」、吴太伯世家「乃長晉定公」、晋世家「卒長吳」（国语吴语作吴公先歃）。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "jinyang-zhizhan",
+      "activityDate": {
+        "year": -497,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·定公十三年》「晉趙鞅入于晉陽以叛」；《左傳》秋七月范氏、中行氏伐趙氏之宮，趙鞅奔晉陽，晉人圍之。定公十三年＝前497。《史記·晉世家》系定公十五年/二十二年，晉世家年数错乱，不取。",
+        "endYear": -490,
+        "endYearAccuracy": "exact",
+        "endYearNote": "《左傳·哀公五年》「晉圍柏人，荀寅、士吉射奔齊」——范氏中行氏出奔为战争终点。哀公五年＝前490。"
+      },
       "roles": [
         "person"
       ]
@@ -140,7 +156,8 @@
           "part": "十二諸侯年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "jinyang-juece",
@@ -155,6 +172,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -196,7 +214,8 @@
           "part": "卷19·吳語",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "dinggong-zu",

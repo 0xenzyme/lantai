@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -561
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷31襄公十二年经记九月吴子乘卒，对应前561；《史記》记寿梦二十五年卒，年表前585为元年。
+activePlaces:
+  - suzhou
 title: 吴始称王，吴子乘
 sources:
   - work: 史記
@@ -40,6 +42,7 @@ experiences:
       - work: 史記三家註
         part: 卷014
         kind: classic
+    personalActivity: true
   - id: wushoumeng-wuchen
     label: 巫臣教吴兵法
     year: -584
@@ -49,6 +52,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷26
         kind: classic
+    personalActivity: true
   - id: wushoumeng-died
     label: 九月去世
     year: -561

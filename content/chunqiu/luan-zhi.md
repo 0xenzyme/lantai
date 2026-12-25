@@ -49,6 +49,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公二十七年
         kind: classic
+    personalActivity: true
   - id: luanzhi-chengpu
     label: 城濮之战诈退诱楚
     year: -632
@@ -58,6 +59,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公二十八年
         kind: classic
+    personalActivity: true
   - id: luanzhi-xiao
     label: 殽役反对击秦
     year: -627
@@ -67,6 +69,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公三十三年
         kind: classic
+    personalActivity: true
 ---
 
 栾枝是晋国卿大夫，谥贞，故称栾贞子。《左传正义》注称他是栾宾之孙。晋文公组建三军时，赵衰先举荐他为卿；栾枝受命统领下军，先轸为佐。此后他随晋军参与文公建立霸权的关键战事。《晋世家》列出三军将佐时，把他的职掌与中军郤縠、上军狐氏分开了。

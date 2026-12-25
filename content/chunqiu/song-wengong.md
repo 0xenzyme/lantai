@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -589
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷25成公二年经记“八月，壬午，宋公鲍卒”；成公二年为前589。
+activePlaces:
+  - shangqiu
 title: 楚围宋而议和的宋君
 sources:
   - work: 史记

@@ -15,6 +15,8 @@ birthAccuracy: unknown
 death: 937
 deathAccuracy: disputed
 deathNote: 卒年异说：《南诏野史》一说落败后在万剑树自缢，《滇载记》亦作败走而死，取该说以兵败年 937 为约略参考；胡本正文另记 939 年赦为僧，则卒在其后，具体时间不详。
+activePlaces:
+  - dali
 title: 弑主拥立复自代，大义宁之暴
 tags:
   - 云南
@@ -45,6 +47,7 @@ experiences:
       - work: 滇载记
         part: 赵氏及杨氏·大义宁
         kind: classic
+    personalActivity: true
   - id: takes-throne
     label: 废赵善政，建立大义宁
     year: 929
@@ -60,6 +63,7 @@ experiences:
       - work: 滇载记
         part: 赵氏及杨氏·大义宁
         kind: classic
+    personalActivity: true
   - id: loses-dayining
     label: 段思平起兵后出奔
     year: 937
@@ -76,6 +80,7 @@ experiences:
       - work: 滇载记
         part: 赵氏及杨氏·大义宁
         kind: classic
+    personalActivity: true
 ---
 
 杨干贞是萂村人，曾在郑氏大长和任职，官至东川节度使。《滇载记》作杨于真，《明史》写作杨干贞的异体。关于他的母亲与南诏蒙氏的关系，《南诏野史》保留了地方传闻；谈到可核查的政治经历，两书都记他先借东川节度使的地位除掉郑氏君主，而后拥立赵善政。

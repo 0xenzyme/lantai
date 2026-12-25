@@ -38,6 +38,7 @@ experiences:
         part: 豫章文献王嶷传
         kind: classic
     note: 停仪迎、蠲逋负、更定市格，百姓甚悦。
+    personalActivity: true
   - id: xiao-yi-yuzhang-yang
     label: 授扬州为豫章王
     year: 480
@@ -47,6 +48,7 @@ experiences:
         part: 豫章文献王嶷传
         kind: classic
     note: 建元元年封豫章郡王，都督扬南徐二州。
+    personalActivity: true
   - id: xiao-yi-yuzhang-si
     label: 薨于永明十年
     year: 492

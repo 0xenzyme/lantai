@@ -21,6 +21,8 @@ people:
   - yue-fei
   - wanyan-zongbi
 result: 岳飞在郾城击败兀术，随即奉诏从郾城班师，颍昌、蔡、郑复为金有。
+consequences:
+  - shaoxing-heyi
 aliases:
   - 郾城大捷
 sources:

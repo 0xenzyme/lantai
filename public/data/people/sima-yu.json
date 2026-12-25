@@ -162,10 +162,37 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "sima-yu",
+      "target": "yu-xi",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "永和初朝廷就太庙祧迁之礼遣使往会稽谘访虞喜。（《晋书》卷九十一·虞喜传；卷十九·礼志上）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-yu",
+      "target": "zhang-ping",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "刘惔荐张凭于抚军将军司马昱，昱叹为「张凭勃窣为理窟」，历博士、吏部郎、御史中丞。（《晋书》卷七十五·张凭传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "huiji-yushi",
+    "wujun-zhangshi"
+  ],
   "aliases": [
     "司马昱",
     "晋简文帝"
@@ -278,6 +305,18 @@
       "work": "资治通鉴",
       "part": "卷103·晋纪二十五",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "huiji-yushi",
+      "kind": "related",
+      "role": "君臣：简文帝为抚军执政时，朝廷遣使至会稽就虞喜谘访祧庙礼"
+    },
+    {
+      "collectionId": "wujun-zhangshi",
+      "kind": "related",
+      "role": "君臣：晋简文帝赞吴郡张凭「勃窣为理窟」，拔于清言之座"
     }
   ],
   "bioLinks": [

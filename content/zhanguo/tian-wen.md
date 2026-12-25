@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -279
 deathAccuracy: approx
 deathNote: 列传只记「文卒，謚爲孟嘗君。諸子爭立」（raw/先秦-西汉/史記/卷075-孟嘗君列傳.md:43），无年。台账取前279，记 approx，不另考。
+activePlaces:
+  - linzi
 title: 齐相，好客，号孟尝君
 tags:
   - 齐国
@@ -47,6 +49,7 @@ experiences:
       - work: 资治通鉴
         part: 卷003
         kind: classic
+    personalActivity: true
   - id: hezong-gong-qin
     label: 合韩魏攻秦，兵至盐氏
     year: -296
@@ -61,6 +64,7 @@ experiences:
       - work: 资治通鉴
         part: 卷004
         kind: classic
+    personalActivity: true
   - id: tian-jia-chu-ben
     label: 田甲劫王被疑，出奔后谢病归薛
     yearAccuracy: unknown
@@ -82,6 +86,7 @@ experiences:
       - work: 资治通鉴
         part: 卷004
         kind: classic
+    personalActivity: true
 ---
 
 田文是靖郭君田婴之子。田婴为齐威王少子、齐宣王庶弟，宣王九年相齐，湣王即位三年后封于薛，有子四十余人。文为贱妾所生，以五月五日生，田婴以"五月子者，长与户齐，将不利其父母"令勿举，其母窃举之。及长，文问父"人生受命于天乎？将受命于户邪"，又说"必受命于户，则可高其户耳，谁能至者"，田婴默然。久之，文谏父：君用事相齐至今三王，齐不加广而私家富累万金，门下不见一贤者，"将门必有将，相门必有相"。于是田婴乃礼文，使主家待宾客，宾客日进，名声闻于诸侯，诸侯皆请立文为太子。田婴卒，文代立于薛，是为孟尝君。

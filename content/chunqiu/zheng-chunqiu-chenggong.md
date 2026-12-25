@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -571
 deathAccuracy: exact
 deathNote: 《左传》鲁襄公二年（前571）经、传均记郑伯睔卒；经作六月庚辰，传作七月庚辰，月分有异。《郑世家》记成公十四年卒、子惲立。
+activePlaces:
+  - xinzheng
 title: 郑成公，赴晋被执
 sources:
   - work: 春秋左傳正義
@@ -52,6 +54,7 @@ experiences:
       - work: 史記
         part: 鄭世家
         kind: classic
+    personalActivity: true
 ---
 
 郑成公睔是悼公的弟弟。即位后的郑国仍处于晋、楚两强之间。《郑世家》记成公三年楚共王遣人来与成公结盟，成公私下应允；当年秋他朝晋，晋国以他暗中与楚讲和为由，将他拘于铜鞮，并派栾书伐郑。《左传》也记郑伯赴晋后因“贰于楚”被执。两书都把受执系于晋郑、郑楚关系，而不是一次无由的拘捕。

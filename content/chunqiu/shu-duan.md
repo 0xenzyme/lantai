@@ -11,6 +11,8 @@ categories:
 primary: royal-kin
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - xinzheng
 title: 郑庄公之弟，京败后出奔共
 aliases:
   - 京城大叔

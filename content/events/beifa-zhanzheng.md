@@ -18,6 +18,9 @@ polity:
 result: 国民革命军克两湖、取京津，北洋政权结束
 causes:
   - guomindang-yida
+  - huangpu-jianjun
+consequences:
+  - dongbei-yizhi
 aliases:
   - 国民革命军北伐
   - 国民革命

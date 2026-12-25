@@ -29,6 +29,7 @@ experiences:
         part: 卷013·皇后列传
         kind: classic
     note: 太宗以后礼纳姚兴女，后为夫人。
+    personalActivity: true
   - id: yao-zhaoai-taichang-5
     label: 泰常五年薨
     year: 420

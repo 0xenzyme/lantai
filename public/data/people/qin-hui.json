@@ -204,6 +204,18 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "moqi-xie",
+      "target": "qin-hui",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "万俟卨迎合秦桧意旨主审岳飞冤狱，后入参知政事。（《宋史·万俟卨传》《岳飞传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
@@ -346,6 +358,10 @@
       "proseLinks": {
         "note": [
           {
+            "text": "万俟卨",
+            "personId": "moqi-xie"
+          },
+          {
             "text": "岳飞",
             "personId": "yue-fei"
           }
@@ -419,6 +435,10 @@
     {
       "text": "张俊",
       "personId": "zhang-jun-1086"
+    },
+    {
+      "text": "万俟卨",
+      "personId": "moqi-xie"
     },
     {
       "text": "宋孝宗",

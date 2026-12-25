@@ -15,6 +15,10 @@ birthNote: 从《旧五代史》卷43、卷64系卒年为 932，卷64记年六�
 death: 932
 deathAccuracy: exact
 deathNote: 《旧五代史》卷43、卷64均记长兴三年（932）卒于青州，卷43有八月辛亥纪日。《新五代史》本传在定州战后叙“是岁卒”，系年较含混；原字段 928 为受命招讨之年。
+activePlaces:
+  - luoyang
+  - kaifeng
+  - qingzhou
 title: 后唐招讨使，破契丹
 sources:
   - work: 资治通鉴
@@ -37,6 +41,7 @@ experiences:
       - work: 旧五代史
         part: 卷64·唐书四十·王晏球传·后梁
         kind: classic
+    personalActivity: true
   - id: renders-to-later-tang
     label: 至封丘后解甲降唐
     year: 923
@@ -66,6 +71,7 @@ experiences:
       - work: 资治通鉴
         part: 卷276·后唐纪五·天成三年唐河
         kind: classic
+    personalActivity: true
   - id: takes-dingzhou
     label: 守将马让能开城，收复定州
     year: 929

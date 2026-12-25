@@ -11,6 +11,8 @@ categories:
 primary: consort
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - shangqiu
 title: 宋襄公夫人，卷入昭公之乱
 sources:
   - work: 史記

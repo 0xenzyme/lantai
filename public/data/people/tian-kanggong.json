@@ -19,6 +19,9 @@
     "qi"
   ],
   "gender": "male",
+  "activePlaces": [
+    "linzi"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -72,7 +75,8 @@
           "part": "六國年表",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "kang-sea",
@@ -166,5 +170,14 @@
       "text": "田和",
       "personId": "tian-he"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "临淄",
+        "kind": "place",
+        "id": "linzi"
+      }
+    ]
+  }
 }

@@ -30,6 +30,8 @@ partOf:
       - work: 宋史
         part: 卷四百八十六
         kind: classic
+causes:
+  - yuanfeng-songxia-zhanzheng
 aliases:
   - 永乐之败
 sources:

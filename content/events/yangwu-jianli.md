@@ -16,6 +16,8 @@ people:
   - yang-xingmi
   - xu-wen
 result: 杨行密进封吴王，都扬州；江淮之别为一国，史称杨吴。
+consequences:
+  - libian-dai-wu
 sources:
   - work: 资治通鉴
     part: 唐纪·天复二年

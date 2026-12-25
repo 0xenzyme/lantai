@@ -38,6 +38,7 @@ experiences:
       - work: 宋书
         part: 文帝纪
         kind: classic
+    personalActivity: true
   - id: yuanjia-beifa
     label: 元嘉北伐
     yearAccuracy: unknown
@@ -47,6 +48,7 @@ experiences:
       - work: 宋书
         part: 文帝纪
         kind: classic
+    personalActivity: true
   - id: tandaoji-zhisi
     label: 檀道济之死
     yearAccuracy: unknown
@@ -74,6 +76,7 @@ experiences:
       - work: 宋书
         part: 文帝纪
         kind: classic
+    personalActivity: true
 ---
 
 太祖文皇帝讳义隆，小字车儿，武帝第三子，义熙三年生于京口。少封宜都王、食邑三千户，镇荆州，是岁入朝，时年十四，长七尺五寸，博涉经史，善隶书。景平二年少帝废，百官奉迎，行台至江陵进玺绂，义隆还于中堂即皇帝位；改元元嘉，大赦天下，追尊生母胡婕妤为皇太后，谥曰章后。

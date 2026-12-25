@@ -67,6 +67,40 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "zhou-chu",
+      "target": "zhou-zha",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "周札为周处幼子。（《晋书》卷五十八·周处传：「有三子：玘、靖、札」）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "zhou-chu",
+      "target": "zhou-xie",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "周勰为周处之孙。（《晋书》卷五十八·周处附周勰传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "zhou-chu",
+      "target": "zhou-fang-ziyu",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "周处是吴鄱阳太守周鲂之子。（晋书卷五十八·周处传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [
@@ -77,7 +111,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "yixing-zhoushi"
+  ],
   "aliases": [
     "周处",
     "周子隐"
@@ -154,7 +190,17 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "yixing-zhoushi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "周鲂",
+      "personId": "zhou-fang-ziyu"
+    },
     {
       "text": "陆云",
       "personId": "lu-yun"

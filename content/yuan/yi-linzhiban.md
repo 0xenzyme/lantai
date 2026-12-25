@@ -34,6 +34,7 @@ experiences:
       - work: 元史
         part: 明宗本纪
         kind: classic
+    personalActivity: true
   - id: yilinzhiban-feng-e
     label: 封鄜王
     year: 1330
@@ -44,6 +45,7 @@ experiences:
       - work: 元史
         part: 宁宗本纪
         kind: classic
+    personalActivity: true
   - id: yilinzhiban-jiwei
     label: 至顺三年即位
     year: 1332

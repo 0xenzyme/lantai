@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -535
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷44于鲁昭公七年（前535）明记正月壬寅公孙段卒。
+activePlaces:
+  - xinzheng
 title: 郑卿，伯石
 sources:
   - work: 春秋左傳正義
@@ -40,6 +42,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷39
         kind: classic
+    personalActivity: true
   - id: gongsunduan-baiqing
     label: 受命为郑卿
     year: -543
@@ -49,6 +52,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷40
         kind: classic
+    personalActivity: true
   - id: gongsunduan-rujin
     label: 相郑伯赴晋
     year: -539
@@ -58,6 +62,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷42
         kind: classic
+    personalActivity: true
   - id: gongsunduan-zu
     label: 正月壬寅卒
     year: -535

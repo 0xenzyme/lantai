@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -514
 deathAccuracy: exact
 deathNote: 《左传》鲁昭公二十八年（前514）四月丙戌直记郑伯甯卒。另《郑世家》记定公十三年卒；若由简公前530卒后顺推定公元年，十三年应为前517，与经传不合，故以直接纪年为准。
+activePlaces:
+  - xinzheng
 title: 郑定公，参与晋周之议
 sources:
   - work: 春秋左傳正義

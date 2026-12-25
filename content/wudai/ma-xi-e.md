@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 955
 deathAccuracy: approx
 deathNote: 《资治通鉴》卷291载广顺二年（952）马希萼入朝，南唐留之，后数年卒于金陵；以此约系 955 年，不作确年。原字段 950 是进入长沙之年。
+activePlaces:
+  - changsha
+  - nanjing
 title: 楚恭孝王，朗州起兵
 sources:
   - work: 资治通鉴
@@ -35,6 +38,7 @@ experiences:
       - work: 资治通鉴
         part: 卷289·后汉纪四·乾祐三年
         kind: classic
+    personalActivity: true
   - id: captures-changsha
     label: 攻占长沙并接掌楚国
     year: 950
@@ -48,6 +52,7 @@ experiences:
       - work: 新五代史
         part: 卷66·楚世家第六·兄弟争国
         kind: classic
+    personalActivity: true
   - id: is-deposed-and-sent-to-hengshan
     label: 兵变后被拘衡山
     year: 951
@@ -58,6 +63,7 @@ experiences:
       - work: 新五代史
         part: 卷66·楚世家第六·端阳门之变
         kind: classic
+    personalActivity: true
   - id: remains-in-jinling
     label: 入朝后留居金陵
     year: 952
@@ -74,6 +80,7 @@ experiences:
       - work: 十国春秋
         part: 卷069·楚三·恭孝王世家·保大十年
         kind: classic
+    personalActivity: true
 ---
 
 马希萼是马殷的庶子，曾任武平节度使。开运四年（947），兄长马希范去世，一些将领认为希萼在诸弟中年龄最长，应当继位，军府最后却由弟弟马希广掌管。希萼来长沙奔丧，只获准在碧湘宫成服，未能面见希广，就被送回朗州。他向后汉请求另设进奏务，朝廷以湖南已有进奏务为由拒绝。马希萼认定后汉偏向希广，转向南唐称藩请兵，南唐命何敬洙支援。

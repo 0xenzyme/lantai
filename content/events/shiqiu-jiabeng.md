@@ -22,6 +22,7 @@ causes:
   - qin-yitong
 consequences:
   - daizexiang-qiyi
+  - li-si-bei-sha
 aliases:
   - 沙丘之谋
 sources:

@@ -29,6 +29,7 @@ experiences:
         part: 卷019下·景穆十二王列传下
         kind: classic
     note: 熙起兵失败，略潜渡江左，萧衍封中山王、后改衡州刺史。
+    personalActivity: true
   - id: yuan-lue-peng
     label: 彭城为鉴所破
     year: 527
@@ -38,6 +39,7 @@ experiences:
         part: 卷019下·景穆十二王列传下
         kind: classic
     note: 法僧叛，衍令略诣彭城，为安乐王鉴所破，唯数十骑入城。
+    personalActivity: true
   - id: yuan-lue-heyin
     label: 河阴遇害
     year: 528

@@ -11,6 +11,8 @@ categories:
 primary: qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - quwo
 title: 晋卿，鄢陵之战后参与弑厉公
 sources:
   - work: 史記

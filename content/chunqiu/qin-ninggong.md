@@ -34,6 +34,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: moves-to-pingyang
     label: 迁居平阳，伐荡社
     year: -714
@@ -46,6 +47,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: destroys-dangshe
     label: 与亳战并灭荡社
     year: -713
@@ -58,6 +60,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: dies-and-succession-changes
     label: 宁公卒，三父等改立出子
     year: -704

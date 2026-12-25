@@ -170,6 +170,42 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "han-shizhong",
+      "target": "liu-guangshi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "南渡初刘光世与韩世忠权相敌且持私隙，绍兴三年换镇时世忠遣兵袭其后，高宗书寇恂、贾复事赐之和解。（《宋史·卷三百六十九·刘光世传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "han-shizhong",
+      "target": "miao-fu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "苗刘兵变后韩世忠率军勤王，临平之战大破苗傅、刘正彦军。（《宋史·苗傅传》《韩世忠传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "han-shizhong",
+      "target": "liu-zhengyan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "苗刘兵变后韩世忠率勤王军至临平击败刘正彦等，平定叛乱。（《宋史·刘正彦传》《韩世忠传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [
@@ -246,7 +282,19 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "苗傅",
+            "personId": "miao-fu"
+          },
+          {
+            "text": "刘正彦",
+            "personId": "liu-zhengyan"
+          }
+        ]
+      }
     },
     {
       "id": "jinjun-dujiang",
@@ -342,6 +390,14 @@
     {
       "text": "康王赵构",
       "personId": "zhao-gou"
+    },
+    {
+      "text": "苗傅",
+      "personId": "miao-fu"
+    },
+    {
+      "text": "刘正彦",
+      "personId": "liu-zhengyan"
     },
     {
       "text": "完颜宗弼",

@@ -21,6 +21,8 @@ belligerents:
 people:
   - meng-ge
 result: 木剌夷、阿拔斯俱亡，叙利亚残破，伊利汗国建于波斯
+causes:
+  - mengge-jiwei
 sources:
   - work: 元史
     part: 宪宗本纪

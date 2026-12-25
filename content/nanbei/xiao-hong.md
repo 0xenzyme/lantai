@@ -35,6 +35,7 @@ experiences:
         part: 临川王宏传
         kind: classic
     note: 普通五年北伐，军次洛口。
+    personalActivity: true
   - id: xiao-hong-luokou
     label: 洛口夜溃
     year: 506
@@ -45,6 +46,7 @@ experiences:
         part: 临川王宏传
         kind: classic
     note: 闻魏军大至，弃甲遁还，为世讥。
+    personalActivity: true
   - id: xiao-hong-si
     label: 薨于建康
     year: 526

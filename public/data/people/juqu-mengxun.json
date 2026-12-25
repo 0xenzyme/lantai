@@ -45,6 +45,18 @@
       "topicIds": [
         "nanbei"
       ]
+    },
+    {
+      "source": "cui-hao",
+      "target": "juqu-mengxun",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "北凉沮渠蒙逊遣使朝贡请封爵，北魏太武帝命崔浩拟册文封之为凉王。（《魏书·沮渠蒙逊传》）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
     }
   ],
   "events": [
@@ -82,6 +94,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -110,6 +123,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -133,7 +147,8 @@
           "part": "沮渠蒙逊传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "juqu-mengxun-si",
@@ -161,6 +176,10 @@
     {
       "text": "河西王",
       "personId": "juqu-muqian"
+    },
+    {
+      "text": "崔浩",
+      "personId": "cui-hao"
     }
   ],
   "proseLinks": {

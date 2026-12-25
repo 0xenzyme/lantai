@@ -22,6 +22,8 @@ people:
   - zhou-dinggong
 causes:
   - guoren-baodong
+consequences:
+  - xuanwang-jiwei
 aliases:
   - 周召共和
   - 共和元年

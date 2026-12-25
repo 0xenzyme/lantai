@@ -12,6 +12,9 @@ primary: minister
 birthAccuracy: unknown
 death: 1365
 deathAccuracy: exact
+activePlaces:
+  - datong
+  - beijing
 title: 顺帝御史大夫，伏诛
 sources:
   - work: 元史
@@ -34,6 +37,7 @@ experiences:
       - work: 元史
         part: 卷045·顺帝八
         kind: classic
+    personalActivity: true
   - id: bei-luotie-1364
     label: 随孛罗帖木儿犯阙
     year: 1364
@@ -44,6 +48,7 @@ experiences:
       - work: 元史
         part: 卷141·扩廓帖木儿传
         kind: classic
+    personalActivity: true
 ---
 
 至正二十三年六月，帖里帖木儿与老的沙并为御史大夫；九月老的沙迁中书平章政事兼兀良海牙指挥使。老的沙为顺帝母舅，与知枢密院事秃坚帖木儿得罪皇太子，二十三年十二月御史大夫老的沙与秃坚帖木儿皆奔大同，为孛罗帖木儿所匿。帝数次为皇太子寝其事而不从，传旨密令子罗帖木儿隐其迹；丞相搠思监、宦者朴不花附皇太子，必穷究之。

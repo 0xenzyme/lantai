@@ -12,6 +12,10 @@ birthAccuracy: unknown
 death: 1665
 deathAccuracy: exact
 deathNote: 清史稿·卷237·洪承畴传（贰臣传）：圣祖即位后乞致仕，"康熙四年二月，卒，谥文襄"。松山被俘降清，招抚江南、经略湖广云南，武英殿大学士。明降臣，叙事脉络在清初宰辅。
+activePlaces:
+  - songshan-jinzhou
+  - nanjing
+  - beijing
 title: 清初大学士，明降臣
 sources:
   - work: 清史稿
@@ -27,6 +31,7 @@ experiences:
       - work: 清史稿
         part: 卷237·洪承畴传
         kind: classic
+    personalActivity: true
   - id: songjin-zhizhan
     label: 松山城破被俘受降
     yearAccuracy: unknown
@@ -36,6 +41,7 @@ experiences:
       - work: 清史稿
         part: 卷237·洪承畴传
         kind: classic
+    personalActivity: true
   - id: hong-chengchou-shangshu-jizang
     label: 从入关佐理机务
     year: 1644
@@ -45,6 +51,7 @@ experiences:
       - work: 清史稿
         part: 卷237·洪承畴传
         kind: classic
+    personalActivity: true
   - id: hong-chengchou-zhaofu-jiangnan
     label: 招抚江南各省
     year: 1645
@@ -54,6 +61,7 @@ experiences:
       - work: 清史稿
         part: 卷237·洪承畴传
         kind: classic
+    personalActivity: true
   - id: hong-chengchou-jinglue-wusheng
     label: 经略湖广云贵五省
     year: 1653
@@ -63,6 +71,7 @@ experiences:
       - work: 清史稿
         part: 卷237·洪承畴传
         kind: classic
+    personalActivity: true
   - id: hong-chengchou-zu
     label: 乞致仕卒谥文襄
     year: 1665

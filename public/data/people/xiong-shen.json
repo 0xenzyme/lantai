@@ -21,6 +21,9 @@
     "chu"
   ],
   "gender": "male",
+  "activePlaces": [
+    "jiangling"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -113,6 +116,11 @@
     },
     {
       "id": "yanling-zhizhan",
+      "activityDate": {
+        "year": -575,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·成公十六年》「甲午晦，晉侯及楚子、鄭伯戰於鄢陵。楚子、鄭師敗績」；《左傳》呂錡射共王中目；《史記·晉世家》厲公六年「射中楚共王目，楚兵敗於鄢陵」。成公十六年＝前575。"
+      },
       "roles": [
         "commander"
       ]
@@ -140,7 +148,8 @@
           "part": "卷28（成公十六年經傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yanling-zhao-zifan",

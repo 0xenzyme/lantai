@@ -66,6 +66,7 @@ experiences:
       - work: 資治通鑑
         part: 卷006
         kind: classic
+    personalActivity: true
   - id: wei-yuanjun-death
     label: 在位二十五年卒，君角继立
     year: -231

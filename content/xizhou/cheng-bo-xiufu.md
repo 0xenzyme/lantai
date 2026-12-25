@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 卒年不详。《今本竹書紀年》宣王六年所记从王伐徐戎为可见活动，年表所列前822年不作卒年。
+activePlaces:
+  - changan
 title: 宣王司马
 tags:
   - 司马

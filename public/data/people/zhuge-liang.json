@@ -485,6 +485,19 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "zhang-wen-huishu",
+      "target": "zhuge-liang",
+      "type": "peer",
+      "directed": false,
+      "since": 224,
+      "notes": [
+        "黄武三年张温使蜀，诸葛亮深重其才；及温废黜，亮叹虞俊有先见（《三国志》卷57·张温传）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
     }
   ],
   "events": [
@@ -543,7 +556,8 @@
     "chibi-zhizhan",
     "shuhan-sixiang",
     "lidai-fuzheng-dachen",
-    "langya-zhugeshi"
+    "langya-zhugeshi",
+    "wujun-zhangshi"
   ],
   "aliases": [
     "诸葛亮",
@@ -797,6 +811,11 @@
     {
       "collectionId": "langya-zhugeshi",
       "kind": "member"
+    },
+    {
+      "collectionId": "wujun-zhangshi",
+      "kind": "related",
+      "role": "交际：张温使蜀时深重其才，温败后方悟其过于分辨清浊"
     }
   ],
   "bioLinks": [

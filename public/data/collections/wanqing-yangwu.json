@@ -448,7 +448,8 @@
       ],
       "gender": "male",
       "activePlaces": [
-        "beijing"
+        "beijing",
+        "tianjin"
       ],
       "lane": "",
       "bioLinks": [
@@ -496,7 +497,8 @@
       "birthPlaceId": "shenyang",
       "activePlaces": [
         "beijing",
-        "shenyang"
+        "shenyang",
+        "rehe"
       ],
       "lane": "",
       "bioLinks": [
@@ -511,6 +513,11 @@
       ],
       "proseLinks": {
         "bio": [
+          {
+            "text": "热河",
+            "kind": "place",
+            "id": "rehe"
+          },
           {
             "text": "总理衙门设立",
             "kind": "event",
@@ -553,6 +560,10 @@
         {
           "text": "彭玉麟",
           "personId": "peng-yu-lin"
+        },
+        {
+          "text": "塔齐布",
+          "personId": "ta-qibu"
         },
         {
           "text": "曾国荃",
@@ -647,7 +658,13 @@
       ],
       "gender": "male",
       "activePlaces": [
-        "jiuquan"
+        "jiuquan",
+        "changsha",
+        "poyanghu",
+        "hangzhou",
+        "fuzhou",
+        "nanjing",
+        "beijing"
       ],
       "lane": "",
       "bioLinks": [

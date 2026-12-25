@@ -15,6 +15,8 @@ birthNote: 《十国春秋》卷080记宝正三年（928）七月，许氏生弘
 death: 947
 deathAccuracy: exact
 deathNote: 《资治通鉴》卷287、《十国春秋》卷080同载 947 年六月卒，后书记年二十。
+activePlaces:
+  - hangzhou
 title: 吴越忠献王，年二十卒
 sources:
   - work: 资治通鉴
@@ -40,6 +42,7 @@ experiences:
       - work: 十国春秋
         part: 卷080·吴越四·忠献王世家·天福六年
         kind: classic
+    personalActivity: true
   - id: sends-relief-to-fuzhou
     label: 派张筠、赵承泰救援福州
     year: 946
@@ -50,6 +53,7 @@ experiences:
       - work: 十国春秋
         part: 卷080·吴越四·忠献王世家·开运三年
         kind: classic
+    personalActivity: true
   - id: garrisons-fuzhou
     label: 援军取胜后遣兵戍福州
     year: 947
@@ -60,6 +64,7 @@ experiences:
       - work: 十国春秋
         part: 卷080·吴越四·忠献王世家·开运四年
         kind: classic
+    personalActivity: true
 ---
 
 钱弘佐字元祐，是钱元瓘第六子，母为许氏。兄长、嗣子钱弘僔早死，钱弘佐获任镇海、镇东节度副使。天福六年（941），钱元瓘病重，因弘佐年少，曾想另择年长宗室继承。内都监章德安劝他不要改立。钱元瓘去世后，戴恽被告涉嫌拥立养子钱弘侑，章德安等除掉戴恽，废弘侑为庶人。将吏依钱元瓘遗命迎立钱弘佐，由丞相曹仲达代掌政务。即位时军中因赏赐不均而持兵抗议，曹仲达亲自解释才解散。钱弘佐随后赦境内、免一年赋役，减去关梁禁制，并免除原隶道观佛寺田园的赋税。钱弘佐当时十三岁或十四岁，两书记岁不同。

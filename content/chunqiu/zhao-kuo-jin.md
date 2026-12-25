@@ -55,6 +55,7 @@ experiences:
       - work: 春秋左傳正義
         part: 宣公十有二年
         kind: classic
+    personalActivity: true
   - id: banishes-yingqi-to-qi
     label: 与赵同放逐赵婴齐
     year: -586
@@ -64,6 +65,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公五年
         kind: classic
+    personalActivity: true
   - id: executed-with-zhao-tong
     label: 与赵同一同被晋国讨杀
     year: -583

@@ -301,6 +301,11 @@
   "events": [
     {
       "id": "jiangdu-zhibian",
+      "activityDate": {
+        "year": 618,
+        "yearAccuracy": "exact",
+        "yearNote": "大业十四年（618）三月，宇文化及等率骁果于江都宫弑炀帝；隋亡以此变为断限，同年五月李渊受禅建唐。"
+      },
       "roles": [
         "person"
       ]
@@ -328,7 +333,8 @@
           "part": "卷五·恭帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "limi-tongshan-juezhan",
@@ -349,6 +355,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

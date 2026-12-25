@@ -35,6 +35,7 @@ experiences:
         part: 咸阳王禧传
         kind: classic
     note: 太和九年封，加侍中、骠骑大将军、中都大官，后历冀豫诸州、太尉。
+    personalActivity: true
   - id: yuan-xi-fuzheng
     label: 高祖崩受遗辅政
     year: 499

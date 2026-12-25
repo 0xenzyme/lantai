@@ -29,6 +29,10 @@ people:
   - wei-anxiwang
   - meng-ao
 result: 信陵君率五国联军河外破秦、追至函谷关，秦兵不敢出
+causes:
+  - handan-zhizhan
+consequences:
+  - wuguo-fuqin
 sources:
   - work: 资治通鉴
     part: 卷六

@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -402
 deathAccuracy: exact
 deathNote: 《史記·周本紀》载威烈王二十三年命三家为诸侯、二十四年崩；《資治通鑑》系二十三年前403、二十四年前402，故定前402。
+activePlaces:
+  - luoyang
 title: 周威烈王，命韩魏赵为诸侯
 tags:
   - 周室
@@ -47,6 +49,7 @@ experiences:
       - work: 資治通鑑
         part: 卷001
         kind: classic
+    personalActivity: true
   - id: zhouwei-death
     label: 二十四年崩
     yearAccuracy: unknown

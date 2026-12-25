@@ -32,6 +32,7 @@ experiences:
       - work: 元史
         part: 后妃一
         kind: classic
+    personalActivity: true
   - id: ju-kun-de
     label: 居坤德殿自持
     yearAccuracy: approx
@@ -42,6 +43,7 @@ experiences:
       - work: 元史
         part: 后妃一
         kind: classic
+    personalActivity: true
   - id: ba-si-wu
     label: 至正二十五年崩
     year: 1365

@@ -96,12 +96,22 @@
   "events": [
     {
       "id": "suimo-nongmin-qiyi",
+      "activityDate": {
+        "year": 611,
+        "yearAccuracy": "exact",
+        "yearNote": "大业七年（611）邹平民王薄据长白山举兵，作《无向辽东浪死歌》相号召；此后瓦岗、河北、江淮诸路并起，至 618 年炀帝被弑而隋亡。年份取首义之年。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "wagang-xingluocang",
+      "activityDate": {
+        "year": 617,
+        "yearAccuracy": "exact",
+        "yearNote": "《隋書》纪事自大业十三年（617）陷兴洛仓始；瓦岗初起于大业七年（611）为《资治通鉴》所记，故年份取 617。"
+      },
       "roles": [
         "person"
       ]
@@ -125,6 +135,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -172,7 +183,8 @@
           "part": "卷一百八十三·隋纪七",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "mi-sha-rang",

@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -796
 deathAccuracy: approx
 deathNote: 前796年沿用既有王年换算；《国语》记宣王三十二年春伐鲁、立孝公，《史记》记伯御即位十一年、宣王伐鲁杀之，原典未直记公元前年。
+activePlaces:
+  - qufu
 title: 鲁伯御，宣王所杀
 tags:
   - 鲁

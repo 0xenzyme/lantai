@@ -16,6 +16,8 @@ polity:
 people:
   - qian-long
 result: 洋船回粤贸易
+consequences:
+  - magani-shituan
 aliases:
   - 一口通商
 sources:

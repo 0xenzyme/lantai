@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -256
 deathAccuracy: exact
 deathNote: 《史記·周本紀》记赧王五十九年与西周君同卒；《資治通鑑》系该年于前256，秦昭襄王五十一年亦与之相合。七年后秦庄襄王元年另灭东周君国。
+activePlaces:
+  - luoyang
 title: 东周末王，西周君献邑后卒
 tags:
   - 周室

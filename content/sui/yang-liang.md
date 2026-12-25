@@ -13,6 +13,10 @@ birthAccuracy: unknown
 death: 604
 deathAccuracy: disputed
 deathNote: 資治通鑑·卷180 繫仁壽四年（604）「除名為民，絕其屬籍，竟以幽死」（raw/通代/資治通鑑/卷180.md:70）；隋書·卷45、北史·卷71 只書「竟以幽死」而無年，他書或繫大業初，取 604 一說並存異。
+activePlaces:
+  - taiyuan
+  - mayi
+  - changan
 title: 隋文帝第五子，汉王，并州起兵败亡
 tags:
   - 隋
@@ -53,6 +57,7 @@ experiences:
       - work: 隋书
         part: 卷45·列传第十 文四子
         kind: classic
+    personalActivity: true
   - id: chu-zhen-bingzhou
     label: 出镇并州
     year: 597
@@ -63,6 +68,7 @@ experiences:
       - work: 隋书
         part: 卷45·列传第十 文四子
         kind: classic
+    personalActivity: true
   - id: liaodong-zhi-yi
     label: 为元帅伐高丽
     year: 598
@@ -89,6 +95,7 @@ experiences:
       - work: 隋书
         part: 卷53·列传第十八 史万岁
         kind: classic
+    personalActivity: true
   - id: bingzhou-qibing-baiwang
     label: 并州起兵败亡
     year: 604

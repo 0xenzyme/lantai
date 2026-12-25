@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -307
 deathAccuracy: exact
 deathNote: 《資治通鑑》卷003赧王八年（前307）記武王與孟說舉鼎絕脈而薨；《史記·秦本紀》作絕臏、八月死。兩書死因字異，卒年相同。
+activePlaces:
+  - xianyang
 title: 秦王，四年而绝膑
 tags:
   - 秦国
@@ -44,6 +46,7 @@ experiences:
       - work: 資治通鑑
         part: 卷003
         kind: classic
+    personalActivity: true
   - id: qin-wu-yiyang
     label: 秦拔宜阳
     year: -307
@@ -56,6 +59,7 @@ experiences:
       - work: 資治通鑑
         part: 卷003
         kind: classic
+    personalActivity: true
   - id: qin-wu-death
     label: 举鼎受伤去世
     year: -307

@@ -24,6 +24,7 @@ causes:
   - yehuling-zhizhan
 consequences:
   - zhongdu-zhiyi
+  - hongaojun-qiyi
 sources:
   - work: 金史
     part: 宣宗本纪

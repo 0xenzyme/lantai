@@ -19,6 +19,9 @@
     "yan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -69,6 +72,14 @@
   "events": [
     {
       "id": "leyifa-qi",
+      "activityDate": {
+        "year": -284,
+        "yearAccuracy": "exact",
+        "yearNote": "通鉴卷4赧王三十一年（前284）『燕王悉起兵，以樂毅為上將軍……戰於濟西，齊師大敗』；史记·田敬仲完世家湣王四十年、乐毅列传互证。战役本身同年完成（济西决战→入临淄），其后攻略齐城延续至前279。",
+        "endYear": -279,
+        "endYearAccuracy": "approx",
+        "endYearNote": "战争下限取田单复齐（前279）之年；济西破齐在前284年。"
+      },
       "roles": [
         "commander"
       ]
@@ -98,6 +109,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -124,6 +136,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

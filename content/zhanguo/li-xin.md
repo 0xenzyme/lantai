@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -221
 deathAccuracy: approx
 deathNote: 《史記·白起王翦列傳》末記李信與王賁破定燕、齊地；《資治通鑑》卷007前226記其追燕丹、前225記伐楚敗。《通鑑》前221記王賁攻齊、齊王降，但未言李信當年在場；以前221作破定齊地相關事跡的約位，非李信確年或卒年。
+activePlaces:
+  - xianyang
 title: 秦将，追燕丹、伐楚后定燕齐
 tags:
   - 秦国
@@ -40,6 +42,7 @@ experiences:
       - work: 資治通鑑
         part: 卷007
         kind: classic
+    personalActivity: true
   - id: lixin-chu
     label: 率二十万伐楚而败
     year: -225
@@ -52,6 +55,7 @@ experiences:
       - work: 資治通鑑
         part: 卷007
         kind: classic
+    personalActivity: true
   - id: lixin-yanqi
     label: 与王贲破定燕、齐地
     yearAccuracy: unknown

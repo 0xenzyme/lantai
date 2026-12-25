@@ -16,6 +16,12 @@ polity:
 people:
   - li-bian
 result: 李昪受杨溥禅让称帝于金陵，杨吴亡、南唐立，江南政权更替完成。
+causes:
+  - yangwu-jianli
+consequences:
+  - nantang-mie-min
+  - nantang-mie-chu
+  - mie-nantang
 aliases:
   - 李昪受禅
   - 南唐建立

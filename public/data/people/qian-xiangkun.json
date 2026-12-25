@@ -42,6 +42,30 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "he-ruchong",
+      "target": "qian-xiangkun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "崇祯二年十二月何如宠与周延儒、钱象坤并命兼东阁大学士入阁辅政。（《明史·卷二百五十一·何如宠传》）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "qian-xiangkun",
+      "target": "wei-zhongxian",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "天启六年廷推南京礼部尚书，钱象坤被魏忠贤私人指为缪昌期党而削职闲住。（《明史·卷二百五十一·钱象坤传》）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [],
@@ -89,6 +113,14 @@
     {
       "text": "叶向高",
       "personId": "ye-xianggao"
+    },
+    {
+      "text": "魏忠贤",
+      "personId": "wei-zhongxian"
+    },
+    {
+      "text": "何如宠",
+      "personId": "he-ruchong"
     }
   ]
 }

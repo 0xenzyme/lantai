@@ -20,6 +20,9 @@
     "shiguo"
   ],
   "gender": "male",
+  "activePlaces": [
+    "fuzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -92,7 +95,8 @@
           "part": "卷91·嗣王世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "proclaims-min-kingship",
@@ -106,7 +110,8 @@
           "part": "卷91·嗣王世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "killed-by-brothers",
@@ -160,6 +165,11 @@
         "text": "泉州",
         "kind": "place",
         "id": "quanzhou"
+      },
+      {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
       }
     ]
   }

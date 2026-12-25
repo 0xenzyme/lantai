@@ -14,6 +14,7 @@ deathAccuracy: approx
 deathNote: 《史记三家注·越王句践世家》索隐引《纪年》记晋出公十年十一月句践卒；依专题晋君纪年链换算约为前465年，非原典直接记载的绝对年。
 activePlaces:
   - suzhou
+  - shaoxing
 title: 越王，灭吴
 tags:
   - 越国
@@ -50,6 +51,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷56（定公十四年傳）
         kind: classic
+    personalActivity: true
   - id: fujiao-zhizhan
     label: 夫椒之战
     yearAccuracy: unknown
@@ -59,6 +61,7 @@ experiences:
       - work: 史记
         part: 越王勾践世家
         kind: classic
+    personalActivity: true
   - id: yue-xi-wu-482
     label: 越袭吴都
     yearAccuracy: unknown
@@ -68,6 +71,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷59（哀公十三年傳）
         kind: classic
+    personalActivity: true
   - id: lize-zhizhan
     label: 笠泽之战
     yearAccuracy: unknown
@@ -77,6 +81,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷60（哀公十七、二十二年傳）
         kind: classic
+    personalActivity: true
   - id: yue-mie-wu
     label: 越灭吴
     yearAccuracy: unknown
@@ -86,6 +91,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷60（哀公十七、二十二年傳）
         kind: classic
+    personalActivity: true
 ---
 
 勾践是越王允常之子。允常去世后，勾践继位，吴王阖闾乘丧兴兵。越军在槜李列阵，先遣敢死之士诱敌，又令罪人持剑自刭，使吴军注目，随即进攻。吴军战败，阖闾受伤后死去。夫差继承吴王之位，以报父仇为念。这场胜利并没有结束吴越冲突，反使新立的越王面对一个专志复仇的对手。经传记下勾践御吴的战阵细节，《史记》则把它写作他即位后的首场大胜。

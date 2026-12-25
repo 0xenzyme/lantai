@@ -13,6 +13,11 @@ birthAccuracy: unknown
 death: 616
 deathAccuracy: exact
 deathNote: 本传只书江都遇疾而薨；炀帝纪系于大业十二年冬十月己丑，时官开府仪同三司、左翊卫大将军、光禄大夫、许公。
+activePlaces:
+  - shouchun
+  - nanjing
+  - changan
+  - luoyang
 title: 许国公、左翊卫大将军，晋王夺宗主谋
 tags:
   - 隋
@@ -47,6 +52,7 @@ experiences:
       - work: 隋书
         part: 高祖纪
         kind: classic
+    personalActivity: true
   - id: duo-zong
     label: 晋王夺宗主谋
     year: 600
@@ -60,6 +66,7 @@ experiences:
       - work: 隋书
         part: 高祖纪
         kind: classic
+    personalActivity: true
   - id: sui-zheng-gaogouli
     label: 隋征高句丽
     yearAccuracy: unknown
@@ -69,6 +76,7 @@ experiences:
       - work: 隋书
         part: 宇文述传
         kind: classic
+    personalActivity: true
   - id: yang-xuangan-zhiluan
     label: 杨玄感之乱
     yearAccuracy: unknown
@@ -78,6 +86,7 @@ experiences:
       - work: 隋书
         part: 宇文述传
         kind: classic
+    personalActivity: true
   - id: yanmen
     label: 雁门之围请溃围
     year: 615
@@ -91,6 +100,7 @@ experiences:
       - work: 隋书
         part: 炀帝纪
         kind: classic
+    personalActivity: true
 ---
 
 宇文述字伯通，代郡武川人。本姓破野头，其先役属鲜卑俟豆归，后从其主改姓宇文氏。父宇文盛，仕周官至上柱国。述少骁锐，便弓马，十一岁时有相者对他说：「公子善自爱，后当位极人臣。」周武帝时以父军功起家拜开府。性恭谨沈密，周大冢宰宇文护甚爱之，以本官领护亲信；武帝亲总万机后召为左宫伯，累迁英果中大夫，赐爵博陵郡公，寻改封濮阳郡公。

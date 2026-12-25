@@ -36,6 +36,7 @@ experiences:
         part: 后妃传·孝武文穆王皇后
         kind: classic
     note: 元嘉二十年拜武陵王妃。
+    personalActivity: true
   - id: wang-xianyuan-cansang
     label: 率六宫躬桑
     year: 460
@@ -45,6 +46,7 @@ experiences:
         part: 后妃传·孝武文穆王皇后
         kind: classic
     note: 大明四年率六宫躬桑于西郊。
+    personalActivity: true
   - id: wang-xianyuan-beng
     label: 崩于含章殿
     year: 464

@@ -10,8 +10,11 @@ categories:
   - literature
 primary: literature
 birthAccuracy: unknown
+birthPlaceId: weizhou
 death: 1322
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 大名文家，首任考官
 sources:
   - work: 元史
@@ -39,6 +42,7 @@ experiences:
       - work: 元史
         part: 元明善传
         kind: classic
+    personalActivity: true
   - id: yms-yansheng
     label: 正孔氏宗法封衍圣公
     yearAccuracy: unknown

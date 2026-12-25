@@ -14,6 +14,7 @@ death: 433
 deathAccuracy: exact
 activePlaces:
   - jiangling
+  - nanjing
 title: 刘宋北伐主将，丧师而还
 tags:
   - 南北朝
@@ -39,6 +40,7 @@ experiences:
       - work: 南史
         part: 卷025·到彦之传
         kind: classic
+    personalActivity: true
   - id: dao-yanzhi-beif
     label: 元嘉北伐败还
     year: 430
@@ -49,6 +51,7 @@ experiences:
       - work: 南史
         part: 卷025·到彦之传
         kind: classic
+    personalActivity: true
 ---
 
 到彦之字道豫，彭城武原人，自云楚大夫屈到之后。宋武帝讨孙恩，乡里乐从，每有战功。义旗将起时家在广陵，闻桓弘平驰归而仓卒晚渡，见武帝被责不自陈，故未加官。义熙六年与檀道济掩循辎重，战荀林败而免官，后以军功封佷山县子，为太尉中兵参军。驃骑道怜镇江陵，彦之辅佐近二十年，威信为士庶所怀。文帝入奉大统，羡之等惧其握兵，征为中领军；彦之谓不宜以兵前驱开嫌隙，会褚叔度卒乃权镇襄阳。至杨口步赴江陵深结谢晦，留马及利剑以安其心。

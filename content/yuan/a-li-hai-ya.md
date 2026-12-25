@@ -17,6 +17,10 @@ deathAccuracy: exact
 deathNote: 至元二十三年入朝，加光禄大夫、湖广行省左丞相，即卒，年六十。
 activePlaces:
   - xiangyang
+  - wuchang
+  - jiangling
+  - changsha
+  - guilin
 title: 经略荆湖南北
 tags:
   - 元
@@ -35,6 +39,7 @@ experiences:
       - work: 元史
         part: 阿里海牙传
         kind: classic
+    personalActivity: true
   - id: a-li-hai-ya-shou-e
     label: 戍鄂定荆南
     year: 1275
@@ -45,6 +50,7 @@ experiences:
       - work: 元史
         part: 阿里海牙传
         kind: classic
+    personalActivity: true
   - id: a-li-hai-ya-tanzhou
     label: 攻潭州存全州民
     year: 1276
@@ -55,6 +61,7 @@ experiences:
       - work: 元史
         part: 阿里海牙传
         kind: classic
+    personalActivity: true
   - id: a-li-hai-ya-jingjiang
     label: 破静江定广西
     year: 1277
@@ -65,6 +72,7 @@ experiences:
       - work: 元史
         part: 阿里海牙传
         kind: classic
+    personalActivity: true
 ---
 
 阿里海牙，畏吾儿人也。初生胞中剖出，父以为不祥将弃之，母不忍；比长果聪辨，有胆略。家贫尝躬耕，舍耒叹曰：「大丈夫当立功朝廷，何至效细民事畎亩乎！」去求其国书读之，逾月又弃而去。用荐者得事世祖于潜邸。世祖即位，渐见擢用，由左右司郎中迁参议中书省事；至元二年立诸路行中书省，进佥河南行省事。

@@ -33,6 +33,9 @@ partOf:
       - work: 宋史
         part: 卷2
         kind: classic
+causes:
+  - beisong-tongyi
+  - houshu-jianli
 aliases:
   - 宋平后蜀
   - 伐蜀

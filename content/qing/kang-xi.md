@@ -90,6 +90,7 @@ experiences:
       - work: 清史稿
         part: 卷8·圣祖本纪
         kind: classic
+    personalActivity: true
   - id: nibuchu-heyue
     label: 与俄罗斯定界尼布楚
     yearAccuracy: unknown
@@ -99,6 +100,7 @@ experiences:
       - work: 清史稿
         part: 卷8·圣祖本纪
         kind: classic
+    personalActivity: true
   - id: zhaomoduo-zhizhan
     label: 亲征噶尔丹昭莫多告捷
     yearAccuracy: unknown
@@ -108,6 +110,7 @@ experiences:
       - work: 清史稿
         part: 卷7·圣祖本纪
         kind: classic
+    personalActivity: true
 ---
 
 玄烨是顺治帝第三子，顺治十一年三月生于景仁宫。顺治十八年正月，他八岁即位，同年改元康熙，由索尼、苏克萨哈、遏必隆、鳌拜四大臣辅政。康熙八年，他令年轻侍卫、拜唐阿习扑击之戏，鳌拜入见时即被擒拿，交廷臣审讯。案列罪三十，原拟族诛；康熙念其多年效力、屡立战功，免死改为籍没拘禁。本纪记其后设善扑营，由近臣统领。

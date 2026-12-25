@@ -144,6 +144,21 @@
       "source": "liu-qi-1098",
       "target": "zhang-jun-1086",
       "type": "rival"
+    },
+    {
+      "source": "han-shizhong",
+      "target": "liu-guangshi",
+      "type": "rival"
+    },
+    {
+      "source": "liu-guangshi",
+      "target": "liu-qi-1098",
+      "type": "peer"
+    },
+    {
+      "source": "liu-guangshi",
+      "target": "yue-fei",
+      "type": "peer"
     }
   ],
   "events": [
@@ -333,6 +348,14 @@
           "personId": "zhao-gou"
         },
         {
+          "text": "苗傅",
+          "personId": "miao-fu"
+        },
+        {
+          "text": "刘正彦",
+          "personId": "liu-zhengyan"
+        },
+        {
           "text": "完颜宗弼",
           "personId": "wanyan-zongbi"
         },
@@ -513,6 +536,10 @@
         {
           "text": "吕颐浩",
           "personId": "lv-yihao"
+        },
+        {
+          "text": "韩世忠",
+          "personId": "han-shizhong"
         },
         {
           "text": "张俊",
@@ -704,6 +731,42 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "han-shizhong",
+      "target": "liu-guangshi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "南渡初刘光世与韩世忠权相敌且持私隙，绍兴三年换镇时世忠遣兵袭其后，高宗书寇恂、贾复事赐之和解。（《宋史·卷三百六十九·刘光世传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "liu-guangshi",
+      "target": "liu-qi-1098",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "绍兴十年金人围顺昌，宋廷拜刘光世为太保、三京招抚处置使，率兵东进以援刘锜。（《宋史·卷三百六十九·刘光世传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "liu-guangshi",
+      "target": "yue-fei",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "建炎四年楚州急时诏刘光世出兵援岳飞而光世不敢前；绍兴六年光世与张俊同奏召岳飞兵东下。（《宋史·卷三百六十五·岳飞传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "eventRecords": [
@@ -763,6 +826,9 @@
             }
           ]
         }
+      ],
+      "causes": [
+        "jinjun-dujiang"
       ],
       "aliases": [
         "黄天荡之役"
@@ -905,6 +971,9 @@
         "wanyan-zongbi"
       ],
       "result": "岳飞在郾城击败兀术，随即奉诏从郾城班师，颍昌、蔡、郑复为金有。",
+      "consequences": [
+        "shaoxing-heyi"
+      ],
       "aliases": [
         "郾城大捷"
       ],

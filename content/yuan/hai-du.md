@@ -43,6 +43,7 @@ experiences:
       - work: 元史
         part: 宪宗本纪
         kind: classic
+    personalActivity: true
   - id: hai-du-da-de-wu
     label: 大德末战
     year: 1301

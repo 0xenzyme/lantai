@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -236
 deathAccuracy: exact
 deathNote: 《資治通鑑》卷006始皇帝十一年前236年直記趙悼襄王薨、子王遷立；《史記·趙世家》同記悼襄王九年卒。舊稿僅逆推約年，此次以直接絕對年錨改 exact。
+activePlaces:
+  - handan
 title: 赵悼襄王，李牧、庞煖攻燕时在位
 tags:
   - 赵国
@@ -38,6 +40,7 @@ experiences:
       - work: 資治通鑑
         part: 卷006
         kind: classic
+    personalActivity: true
   - id: zhao-dao-li-mu
     label: 李牧攻燕
     yearAccuracy: unknown

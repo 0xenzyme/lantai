@@ -64,6 +64,7 @@ experiences:
       - work: 國語
         part: 晉語四
         kind: classic
+    personalActivity: true
   - id: xiao-zhizhan
     label: 力主击秦于崤
     event: xiao-zhizhan
@@ -76,6 +77,7 @@ experiences:
       - work: 史記
         part: 晉世家
         kind: classic
+    personalActivity: true
   - id: ji-zhizhan
     label: 箕之战入狄师而死
     event: ji-zhizhan
@@ -85,6 +87,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷16（僖公三十三年傳）
         kind: classic
+    personalActivity: true
 ---
 
 先轸是晋文公重耳早年结交的士人之一。《史记·晋世家》把他列在重耳所亲近的贤士中；《左传》又称他为原轸。晋文公为解宋国之围而整军时，先轸任下军之佐。郤縠去世后，《左传》记原轸升任中军将。这说明他由谋臣进入晋军主将之列，却不能据重耳的年龄推算先轸的生年；现存材料没有记他的出生时间。

@@ -52,6 +52,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: relocated-to-baiyu
     label: 许国迁到白羽
     year: -524
@@ -61,6 +62,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公十有八年
         kind: classic
+    personalActivity: true
   - id: dies-after-taking-heirs-medicine
     label: 饮太子止所进的药后去世
     year: -523

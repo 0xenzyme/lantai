@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -272
 deathAccuracy: exact
 deathNote: 《史記·燕召公世家》记「惠王七年卒」，未系公元；《資治通鑑》赧王四十三年（前272年）明记「燕惠王薨，子武成王立」，本年取通鉴所系。
+activePlaces:
+  - beijing
 title: 燕王，疑乐毅，骑劫代将
 tags:
   - 燕国
@@ -44,6 +46,7 @@ experiences:
       - work: 資治通鑑
         part: 卷004
         kind: classic
+    personalActivity: true
   - id: jihui-leyi
     label: 以骑劫代乐毅
     year: -279
@@ -56,6 +59,7 @@ experiences:
       - work: 資治通鑑
         part: 卷004
         kind: classic
+    personalActivity: true
   - id: jihui-jimo
     label: 即墨败绩
     year: -279
@@ -81,6 +85,7 @@ experiences:
       - work: 資治通鑑
         part: 卷004
         kind: classic
+    personalActivity: true
   - id: jihui-fayan
     label: 韩魏楚共伐燕，惠王卒
     year: -272

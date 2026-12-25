@@ -12,6 +12,8 @@ primary: scholar
 birthAccuracy: unknown
 death: 1332
 deathAccuracy: exact
+activePlaces:
+  - nanchang
 title: 乐安学者，通鉴测海
 sources:
   - work: 元史
@@ -28,6 +30,7 @@ experiences:
       - work: 元史
         part: 隐逸·何中
         kind: classic
+    personalActivity: true
   - id: he-zhong-zu
     label: 以疾卒
     year: 1332

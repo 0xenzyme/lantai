@@ -37,6 +37,18 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "miao-fu",
+      "target": "zhao-fu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "建炎三年三月苗傅、刘正彦兵变逼宋高宗逊位于三岁皇子魏国公赵旉。（《宋史·宗室三》《苗傅传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [],
@@ -46,6 +58,12 @@
       "work": "宋史",
       "part": "宗室三",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "苗傅",
+      "personId": "miao-fu"
     }
   ]
 }

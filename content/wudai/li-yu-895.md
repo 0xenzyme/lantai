@@ -43,6 +43,7 @@ experiences:
       - work: 新五代史
         part: 卷54·杂传第四十二·李愚
         kind: classic
+    personalActivity: true
   - id: mingzong-chengxiang
     label: 任后唐宰相
     year: 931
@@ -55,6 +56,7 @@ experiences:
       - work: 资治通鉴
         part: 卷277·后唐纪六·长兴二年
         kind: classic
+    personalActivity: true
   - id: qingtai-er-nian
     label: 清泰二年病卒
     year: 935

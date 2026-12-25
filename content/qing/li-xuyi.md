@@ -28,6 +28,7 @@ experiences:
       - work: 清史稿
         part: 卷408·李续宜传
         kind: classic
+    personalActivity: true
   - id: li-xuyi-ke-hukou-fu-huangan
     label: 克湖口、复黄安
     year: 1858
@@ -37,6 +38,7 @@ experiences:
       - work: 清史稿
         part: 卷408·李续宜传
         kind: classic
+    personalActivity: true
   - id: li-xuyi-baoqing-jiewei
     label: 宝庆解围
     year: 1859
@@ -46,6 +48,7 @@ experiences:
       - work: 清史稿
         part: 卷408·李续宜传
         kind: classic
+    personalActivity: true
   - id: li-xuyi-guachehe-jiaji
     label: 挂车河与多隆阿夹击陈玉成
     year: 1860
@@ -55,6 +58,7 @@ experiences:
       - work: 清史稿
         part: 卷408·李续宜传
         kind: classic
+    personalActivity: true
   - id: li-xuyi-anhui-xunfu
     label: 擢安徽巡抚、复孝感德安、授湖北巡抚
     year: 1861

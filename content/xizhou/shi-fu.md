@@ -10,6 +10,8 @@ categories:
   - qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - quwo
 title: 晋大夫，论嫡庶与曲沃分封
 tags:
   - 晋

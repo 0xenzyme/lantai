@@ -45,6 +45,7 @@ experiences:
       - work: 清史稿
         part: 卷266·列传·王士禛
         kind: classic
+    personalActivity: true
   - id: wang-shizhen-libu-zhushi
     label: 交章论荐内擢礼部主事
     year: 1664
@@ -54,6 +55,7 @@ experiences:
       - work: 清史稿
         part: 卷266·列传·王士禛
         kind: classic
+    personalActivity: true
   - id: wang-shizhen-dian-sichuan
     label: 典四川乡试
     year: 1672
@@ -63,6 +65,7 @@ experiences:
       - work: 清史稿
         part: 卷266·列传·王士禛
         kind: classic
+    personalActivity: true
   - id: wang-shizhen-nanshufang
     label: 入对懋勤殿改侍讲入直南书房
     yearAccuracy: unknown
@@ -80,6 +83,7 @@ experiences:
       - work: 清史稿
         part: 卷266·列传·王士禛
         kind: classic
+    personalActivity: true
   - id: wang-shizhen-wangwu-qianba
     label: 坐王五、吴谦狱罢官
     year: 1704

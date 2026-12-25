@@ -12,6 +12,9 @@ primary: general
 birthAccuracy: unknown
 death: 1281
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - hangzhou
 title: 灭宋名将，卒于征日军中
 tags:
   - 元
@@ -29,6 +32,7 @@ experiences:
         kind: classic
     year: 1262
     yearAccuracy: exact
+    personalActivity: true
   - id: dutsong-jiang
     label: 独松关下宋
     note: 进独松关，追斩杀国信使张濡。

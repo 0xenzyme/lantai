@@ -33,6 +33,7 @@ experiences:
         part: 卷065·邢峦传
         kind: classic
     note: 夏侯道迁内附，峦督征梁汉，开地七百里，获郡十四，逼涪城。
+    personalActivity: true
   - id: xing-luan-xuyi
     label: 平宿豫兖州
     year: 506
@@ -43,6 +44,7 @@ experiences:
         part: 卷065·邢峦传
         kind: classic
     note: 都督东讨，大破萧衍军，宿豫既平，淮阳亦退。
+    personalActivity: true
   - id: xing-luan-yanshi-3
     label: 延昌三年卒
     year: 514

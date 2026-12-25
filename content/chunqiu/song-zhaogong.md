@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -611
 deathAccuracy: exact
 deathNote: 《春秋左傳正義·文公十有六年》经书「宋人弑其君杵臼」，为前611年；传记王姬命帅甸在将猎孟诸时杀之。
+activePlaces:
+  - shangqiu
 title: 宋成公少子，宋文公鲍之兄
 sources:
   - work: 春秋左傳正義
@@ -37,6 +39,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: killed-before-hunt
     label: 将猎孟诸时遇杀
     year: -611

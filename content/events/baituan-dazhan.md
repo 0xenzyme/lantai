@@ -29,6 +29,8 @@ partOf:
       - work: 中国抗日战争史
         part: 百团大战相关章节
         kind: modern
+causes:
+  - wuhan-huizhan
 aliases:
   - 百团大破袭战
 sources:

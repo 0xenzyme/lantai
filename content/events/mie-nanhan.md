@@ -33,6 +33,9 @@ partOf:
       - work: 宋史
         part: 卷2
         kind: classic
+causes:
+  - liuyan-chengdi
+  - beisong-tongyi
 aliases:
   - 宋平南汉
   - 伐广南

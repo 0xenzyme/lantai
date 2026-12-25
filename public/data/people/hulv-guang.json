@@ -21,6 +21,10 @@
     "bei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "luoyang",
+    "yecheng"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -77,7 +81,8 @@
           "part": "斛律金传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "hulv-guang-yiyang",
@@ -92,7 +97,8 @@
           "part": "斛律金传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "hulv-guang-zhu",
@@ -126,5 +132,14 @@
       "text": "周武帝",
       "personId": "yuwen-yong"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      }
+    ]
+  }
 }

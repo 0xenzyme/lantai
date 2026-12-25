@@ -16,6 +16,9 @@ birthAccuracy: approx
 birthNote: 《旧五代史》《新五代史》记显德二年（955）卒，年五十八；按虚岁逆推约生于898年。
 death: 955
 deathAccuracy: exact
+activePlaces:
+  - huliubei
+  - kaifeng
 title: 曲子相公
 tags:
   - 五代
@@ -108,6 +111,7 @@ experiences:
       - work: 资治通鉴
         part: 卷270·后梁纪·贞明四年十二月
         kind: classic
+    personalActivity: true
   - id: hou-jin-bai-xiang
     label: 拜后晋宰相
     year: 940
@@ -125,6 +129,7 @@ experiences:
       - work: 新五代史
         part: 卷56·杂传·和凝传
         kind: classic
+    personalActivity: true
   - id: kong-ming-xuan-chi
     label: 请留空名宣敕以备襄州之变
     year: 941
@@ -138,6 +143,7 @@ experiences:
       - work: 新五代史
         part: 卷56·杂传·和凝传
         kind: classic
+    personalActivity: true
   - id: hou-jin-ba-xiang
     label: 罢相，仍任右仆射
     year: 945
@@ -155,6 +161,7 @@ experiences:
         part: 卷284·后晋纪·开运二年
         note: 少帝四月还大梁，据此推定罢相地点。
         kind: classic
+    personalActivity: true
   - id: zhen-zhou-nan-gui
     label: 自镇州归后汉
     year: 947

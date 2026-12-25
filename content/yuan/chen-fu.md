@@ -37,6 +37,7 @@ experiences:
       - work: 元史
         part: 儒学二
         kind: classic
+    personalActivity: true
   - id: shi-an-nan
     label: 副使安南
     year: 1292
@@ -47,6 +48,7 @@ experiences:
       - work: 元史
         part: 儒学二
         kind: classic
+    personalActivity: true
   - id: jiu-dai-tai-zhou
     label: 宣抚劾帅赈饥
     year: 1303

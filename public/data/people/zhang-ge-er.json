@@ -16,6 +16,9 @@
     "huibu"
   ],
   "gender": "male",
+  "activePlaces": [
+    "kashgar"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -73,6 +76,30 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "cao-zhenyong",
+      "target": "zhang-ge-er",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "道光八年张格尔被擒平定回疆，军机首辅曹振镛因赞襄功晋太傅、绘像紫光阁。（《清史稿·卷三百六十三·曹振镛传》）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "chang-ling",
+      "target": "zhang-ge-er",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "道光六年张格尔入卡占喀什噶尔等四城，长龄授扬威将军率军讨平并擒之。（《清史稿·卷三百六十七·长龄传》）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [],
@@ -96,6 +123,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -118,7 +146,17 @@
           "part": "卷529·属国四·浩罕",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "喀什",
+            "kind": "place",
+            "id": "kashgar"
+          }
+        ]
+      }
     },
     {
       "id": "zhang-ge-er-xian-xisicheng-1826",
@@ -138,8 +176,7 @@
           {
             "text": "喀什",
             "kind": "place",
-            "id": "kashgar",
-            "occurrence": 1
+            "id": "kashgar"
           }
         ]
       }
@@ -164,6 +201,10 @@
       ],
       "proseLinks": {
         "note": [
+          {
+            "text": "长龄",
+            "personId": "chang-ling"
+          },
           {
             "text": "那彦成",
             "personId": "na-yancheng"
@@ -190,8 +231,7 @@
       {
         "text": "喀什",
         "kind": "place",
-        "id": "kashgar",
-        "occurrence": 1
+        "id": "kashgar"
       }
     ]
   }

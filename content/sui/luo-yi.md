@@ -15,6 +15,8 @@ birthNote: 生年史无明文，本传径叙其大业时以军功官至虎贲郎
 death: 627
 deathAccuracy: exact
 deathNote: 《资治通鉴》卷一百九十二·唐纪八系艺反于贞观元年（627）正月辛丑，寻败奔突厥，至乌氏，左右斩之，传首长安。
+activePlaces:
+  - beijing
 title: 幽州骁将，晚节反叛
 tags:
   - 隋末
@@ -62,6 +64,7 @@ experiences:
       - work: 资治通鉴
         part: 卷183·隋纪七
         kind: classic
+    personalActivity: true
   - id: zhanshi-guitang
     label: 斩宇文化及使者，归唐封燕郡王赐姓李
     year: 619
@@ -78,6 +81,7 @@ experiences:
       - work: 旧唐书
         part: 卷56·列传第六 罗艺
         kind: classic
+    personalActivity: true
   - id: shou-youzhou
     label: 力拒窦建德，保全幽州
     year: 620
@@ -104,6 +108,7 @@ experiences:
       - work: 资治通鉴
         part: 卷190·唐纪六
         kind: classic
+    personalActivity: true
   - id: jingzhou-panluan
     label: 矫诏据泾州反，败死乌氏
     year: 627

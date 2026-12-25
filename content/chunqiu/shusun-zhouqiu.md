@@ -11,6 +11,8 @@ categories:
 primary: qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - qufu
 title: 鲁叔孙武叔，围郈、堕郈
 aliases:
   - 叔孙武叔

@@ -34,6 +34,8 @@ partOf:
       - work: 旧五代史
         part: 世宗本纪
         kind: classic
+causes:
+  - shizong-zheng-nantang
 sources:
   - work: 资治通鉴
     part: 后周纪·显德五年

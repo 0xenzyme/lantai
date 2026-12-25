@@ -51,6 +51,7 @@ experiences:
       - work: 新五代史
         part: 卷65·南汉世家·刘龑
         kind: classic
+    personalActivity: true
   - id: bai-teng-zhi-bai
     label: 白藤江兵败
     year: 938

@@ -20,6 +20,9 @@
     "bei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "wuwei"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -70,6 +73,10 @@
   "events": [
     {
       "id": "beiwei-mie-beiliang",
+      "activityDate": {
+        "year": 439,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -106,6 +113,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -129,6 +137,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

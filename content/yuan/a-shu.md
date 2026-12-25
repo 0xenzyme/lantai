@@ -17,6 +17,7 @@ deathAccuracy: exact
 activePlaces:
   - xiangyang
   - yangzhou
+  - dingjiazhou
 title: 襄阳之役的主将
 tags:
   - 元
@@ -42,6 +43,7 @@ experiences:
       - work: 元史
         part: 阿术传
         kind: classic
+    personalActivity: true
   - id: ashu-nanzheng
     label: 与伯颜总军伐宋
     year: 1274
@@ -51,6 +53,7 @@ experiences:
       - work: 元史
         part: 阿术传
         kind: classic
+    personalActivity: true
   - id: ashu-dingjiazhou
     label: 丁家洲破宋师
     year: 1275
@@ -60,6 +63,7 @@ experiences:
       - work: 元史
         part: 阿术传
         kind: classic
+    personalActivity: true
   - id: ashu-jiaoshan
     label: 焦山焚宋舟师
     year: 1275
@@ -69,6 +73,7 @@ experiences:
       - work: 元史
         part: 阿术传
         kind: classic
+    personalActivity: true
   - id: ashu-zuoxiang
     label: 拜中书左丞相
     year: 1275
@@ -78,6 +83,7 @@ experiences:
       - work: 元史
         part: 阿术传
         kind: classic
+    personalActivity: true
   - id: ashu-death
     label: 卒于哈剌霍州
     year: 1287

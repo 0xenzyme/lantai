@@ -14,6 +14,8 @@ birth: 1249
 birthAccuracy: exact
 death: 1318
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 雪楼先生，江南求士
 tags:
   - 元
@@ -41,6 +43,7 @@ experiences:
       - work: 元史
         part: 卷172·列传第五十九 程钜夫
         kind: classic
+    personalActivity: true
   - id: cheng-jian-sangge
     label: 上疏劾桑哥
     year: 1289
@@ -51,6 +54,7 @@ experiences:
       - work: 元史
         part: 卷172·列传第五十九 程钜夫
         kind: classic
+    personalActivity: true
   - id: cheng-gongju-zhaoshu
     label: 议行贡举草诏
     year: 1313
@@ -61,6 +65,7 @@ experiences:
       - work: 元史
         part: 卷172·列传第五十九 程钜夫
         kind: classic
+    personalActivity: true
   - id: cheng-xiu-chengzong-lu
     label: 修成宗实录
     year: 1308
@@ -71,6 +76,7 @@ experiences:
       - work: 元史
         part: 卷172·列传第五十九 程钜夫
         kind: classic
+    personalActivity: true
 ---
 
 程钜夫名文海，避武宗庙讳以字行，建昌南城人；叔父飞卿仕宋通判建昌，世祖时以城降，钜夫入为质子，授宣武将军、管军千户。召见论贾似道事甚悉，帝悦俾入翰林，谓其相貌应贵显、言论聪明有识，且命以国政事得失及朝臣邪正皆为之言，自应奉文字累迁集贤直学士兼秘书少监。至元十九年奏陈取会江南仕籍、通南北之选、立考功历、置贪赃籍、给江南官吏俸五事，多采行之，赐地京师安贞门以筑居室。

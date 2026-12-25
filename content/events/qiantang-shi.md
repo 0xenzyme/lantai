@@ -19,6 +19,8 @@ polity:
   - tang
   - riben
 result: 二百余年遣使、留学、学问僧络绎于唐日之间，唐制文物大入日本，日本由是建律令国家
+consequences:
+  - jianzhen-dongdu
 aliases:
   - 遣唐使
   - 日本遣唐使

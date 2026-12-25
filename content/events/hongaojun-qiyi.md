@@ -23,6 +23,8 @@ polity:
 people:
   - li-quan
 result: 山东义军蹂躏金之腹心，金腹背受敌而亡形日著
+causes:
+  - jin-xuanzong-nanqian
 sources:
   - work: 金史
     part: 宣宗本纪

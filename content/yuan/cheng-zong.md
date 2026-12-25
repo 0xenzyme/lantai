@@ -42,6 +42,7 @@ experiences:
       - work: 元史
         part: 卷十八·成宗本纪
         kind: classic
+    personalActivity: true
   - id: cheng-zong-yuanzhen
     label: 改元元贞
     year: 1295
@@ -51,6 +52,7 @@ experiences:
       - work: 元史
         part: 卷十八·成宗本纪
         kind: classic
+    personalActivity: true
   - id: cheng-zong-huangtaizi
     label: 立皇太子德寿
     year: 1305

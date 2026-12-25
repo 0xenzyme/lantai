@@ -22,6 +22,11 @@
     "bei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "changan",
+    "yecheng",
+    "qingzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -228,6 +233,13 @@
   "events": [
     {
       "id": "beizhou-mie-beiqi",
+      "activityDate": {
+        "year": 575,
+        "yearAccuracy": "exact",
+        "yearNote": "建德四年（575）首攻河阴，五年（576）克晋州、取晋阳，六年（577）正月入邺灭齐。",
+        "endYear": 577,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person",
         "commander"
@@ -235,12 +247,21 @@
     },
     {
       "id": "jiande-miefo",
+      "activityDate": {
+        "year": 574,
+        "yearAccuracy": "exact",
+        "yearNote": "建德三年（574）五月丙子初断佛、道二教，经像悉毁；灭齐后禁令推行至关东（577）。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "pingyang-zhizhan",
+      "activityDate": {
+        "year": 576,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person",
         "commander"
@@ -248,6 +269,10 @@
     },
     {
       "id": "zhouwudi-zhu-yuwenhu",
+      "activityDate": {
+        "year": 572,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -288,6 +313,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -309,7 +335,8 @@
           "part": "武帝纪上",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "pingyang-zhizhan",
@@ -323,7 +350,8 @@
           "part": "武帝纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "beizhou-mie-beiqi",
@@ -337,7 +365,17 @@
           "part": "武帝纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "青州",
+            "kind": "place",
+            "id": "qingzhou"
+          }
+        ]
+      }
     }
   ],
   "sources": [

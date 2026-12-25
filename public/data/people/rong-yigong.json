@@ -17,6 +17,9 @@
     "zhou"
   ],
   "gender": "male",
+  "activePlaces": [
+    "changan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -34,6 +37,18 @@
       "directed": true,
       "notes": [
         "厉王不纳芮良夫之谏，任荣夷公为卿士"
+      ],
+      "topicIds": [
+        "xizhou"
+      ]
+    },
+    {
+      "source": "rong-yigong",
+      "target": "rui-liangfu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "周厉王亲近荣夷公，芮良夫谏以利不可专，预言「荣公若用，周必败」，厉王不听。（《国语·周语上》《史记·周本纪》）"
       ],
       "topicIds": [
         "xizhou"
@@ -95,7 +110,15 @@
           "part": "卷01·周語上",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "芮良夫",
+            "personId": "rui-liangfu"
+          }
+        ]
+      }
     }
   ],
   "sources": [

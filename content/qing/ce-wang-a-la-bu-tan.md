@@ -34,6 +34,7 @@ experiences:
       - work: 清史稿
         part: 卷522·藩部五·青海额鲁特
         kind: classic
+    personalActivity: true
   - id: ce-wang-qin-tanggute-1717
     label: 遣兵赴唐古特袭西藏
     year: 1717
@@ -43,6 +44,7 @@ experiences:
       - work: 清史稿
         part: 卷522·藩部五·青海额鲁特
         kind: classic
+    personalActivity: true
   - id: ce-wang-lacanghan-beishu-1718
     label: 拉藏汗被戕重器迁伊犁
     year: 1718
@@ -61,6 +63,7 @@ experiences:
       - work: 清史稿
         part: 卷522·藩部五·青海额鲁特
         kind: classic
+    personalActivity: true
   - id: ce-wang-luobuzangdanjin-1723
     label: 阴约罗卜藏丹津叛
     year: 1723
@@ -70,6 +73,7 @@ experiences:
       - work: 清史稿
         part: 卷522·藩部五·青海额鲁特
         kind: classic
+    personalActivity: true
 ---
 
 策妄阿喇布坦是噶尔丹从子，清史稿称他早年驻牧西套，叔侄为仇，朝廷因而担心两人重新联合。准噶尔世系记他承自僧格一支、号浑台吉；其子噶尔丹策零后来继立，而达瓦齐则是篡夺其嗣位的族人。他掌握准噶尔部权力后，把兵力投向哈密与藏地。

@@ -30,6 +30,7 @@ causes:
   - lvmeng-xi-jingzhou
 consequences:
   - baidi-tuogu
+  - caopi-fawu
 sources:
   - work: 三国志
     part: 吴书·陆逊传

@@ -11,6 +11,9 @@ categories:
 primary: monarch
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - changan
+  - muye
 title: 克商后分封诸侯的周王
 sources:
   - work: 史記

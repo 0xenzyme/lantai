@@ -14,6 +14,9 @@
     "zheng"
   ],
   "gender": "female",
+  "activePlaces": [
+    "xinzheng"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -43,6 +46,18 @@
       "directed": false,
       "notes": [
         "武姜爱其子段，向庄公请求使段居京"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "wu-jiang",
+      "target": "ying-kaoshu",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "颍考叔以食肉遗母感动郑庄公，促成庄公与母武姜掘地隧而相见。（《左传·隐公元年》）"
       ],
       "topicIds": [
         "chunqiu"
@@ -121,7 +136,15 @@
           "part": "鄭世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "颍考叔",
+            "personId": "ying-kaoshu"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -149,6 +172,10 @@
     {
       "text": "共叔段",
       "personId": "shu-duan"
+    },
+    {
+      "text": "颍考叔",
+      "personId": "ying-kaoshu"
     }
   ]
 }

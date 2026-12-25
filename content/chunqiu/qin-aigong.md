@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -501
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷55魯定公九年經記「秦伯卒」，同年冬「葬秦哀公」，直接确定哀公卒于鲁定公九年（前501）；《史記·秦本紀》亦記哀公立三十六年卒。
+activePlaces:
+  - fengxiang
 title: 申包胥乞师后赋《无衣》救楚的秦君
 tags:
   - 秦师救楚
@@ -40,6 +42,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷54（定公四年傳）
         kind: classic
+    personalActivity: true
   - id: aigong-fu-wuyi
     label: 为申包胥赋《无衣》
     year: -506
@@ -49,6 +52,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷54（定公四年傳）
         kind: classic
+    personalActivity: true
   - id: qin-jiuchu
     label: 发秦师救楚
     event: qin-jiuchu
@@ -61,6 +65,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷55（定公五年傳）
         kind: classic
+    personalActivity: true
 ---
 
 秦哀公是秦景公之子。《史记·秦本纪》记景公在位四十年卒，哀公继立；哀公早年的秦晋关系在本纪中记载不多。晋国内六卿势力增强而相攻，秦、晋长期没有大规模交战。这个局面是两国政治背景，不足以推成哀公本人某项未见原典的改革或军事计划。他的生年没有直接锚点；在位三十六年的记载也不能反推出生年。

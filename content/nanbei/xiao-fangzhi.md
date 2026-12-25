@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「奉帝爲江陰王，薨于外邸，時年十六」raw/南朝/梁書/卷06.md:74
 death: 558
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 梁末帝，禅位于陈
 tags:
   - 南北朝
@@ -35,6 +37,7 @@ experiences:
         part: 卷006·敬帝纪
         kind: classic
     note: 江陵陷后僧辩、霸先奉迎，封为太宰、承制。
+    personalActivity: true
   - id: xiao-fangzhi-wei
     label: 绍泰即位
     year: 555
@@ -44,6 +47,7 @@ experiences:
         part: 卷006·敬帝纪
         kind: classic
     note: 绍泰元年冬十月即位，改元大赦。
+    personalActivity: true
   - id: xiao-fangzhi-shan
     label: 禅位陈公
     year: 557

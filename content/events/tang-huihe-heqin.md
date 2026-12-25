@@ -17,6 +17,8 @@ polity:
 people:
   - li-heng
 result: 回纥可汗受唐册命，尊宁国公主为可敦。
+causes:
+  - xiangjisi-zhizhan
 sources:
   - work: 旧唐书
     part: 卷195·回纥传

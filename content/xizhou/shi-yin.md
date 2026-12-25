@@ -10,6 +10,8 @@ categories:
   - qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - changan
 title: 《节南山》所称尹氏大师
 tags:
   - 太师

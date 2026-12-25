@@ -49,6 +49,7 @@ experiences:
       - work: 魏书
         part: 高祖纪上
         kind: classic
+    personalActivity: true
   - id: xiaowen-qiandu
     label: 孝文帝迁都洛阳
     yearAccuracy: unknown
@@ -58,6 +59,7 @@ experiences:
       - work: 魏书
         part: 高祖纪下
         kind: classic
+    personalActivity: true
   - id: longmen-shiku
     label: 龙门石窟开凿
     yearAccuracy: unknown
@@ -67,6 +69,7 @@ experiences:
       - work: 魏书
         part: 高祖纪下
         kind: classic
+    personalActivity: true
   - id: xiaowen-nanfa
     label: 孝文帝南伐
     yearAccuracy: unknown

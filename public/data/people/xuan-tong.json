@@ -86,12 +86,22 @@
   "events": [
     {
       "id": "qingdi-tuiwei",
+      "activityDate": {
+        "year": 1912,
+        "yearAccuracy": "approx",
+        "yearNote": "宣统三年十二月诏书遂逊位。十二月已入1912。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "zhang-xun-fubi",
+      "activityDate": {
+        "year": 1917,
+        "yearAccuracy": "exact",
+        "yearNote": "1917年7月1日张勋等拥溥仪复位，改民国六年为宣统九年，7月12日复辟失败。"
+      },
       "roles": [
         "person"
       ]
@@ -180,6 +190,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -202,7 +213,8 @@
           "part": "卷473·张勋传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

@@ -16,6 +16,9 @@
     "zheng"
   ],
   "gender": "male",
+  "activePlaces": [
+    "xinzheng"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -33,6 +36,18 @@
       "directed": true,
       "notes": [
         "颍考叔献阙地及泉之策，母子如初"
+      ],
+      "topicIds": [
+        "chunqiu"
+      ]
+    },
+    {
+      "source": "wu-jiang",
+      "target": "ying-kaoshu",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "颍考叔以食肉遗母感动郑庄公，促成庄公与母武姜掘地隧而相见。（《左传·隐公元年》）"
       ],
       "topicIds": [
         "chunqiu"
@@ -59,6 +74,10 @@
           {
             "text": "郑庄公",
             "personId": "ji-wusheng"
+          },
+          {
+            "text": "武姜",
+            "personId": "wu-jiang"
           }
         ]
       }
@@ -94,6 +113,10 @@
     {
       "text": "郑庄公",
       "personId": "ji-wusheng"
+    },
+    {
+      "text": "武姜",
+      "personId": "wu-jiang"
     }
   ]
 }

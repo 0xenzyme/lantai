@@ -191,6 +191,9 @@
         "lv-guang"
       ],
       "result": "吕光西征归据姑臧建后凉，河西安定，与前后秦分立",
+      "causes": [
+        "feishui-zhizhan"
+      ],
       "aliases": [
         "吕光据姑臧",
         "后凉建国"
@@ -272,7 +275,8 @@
       ],
       "result": "439 年灭北凉，北方归于统一，与刘宋形成南北对峙",
       "causes": [
-        "canhepo-zhizhan"
+        "canhepo-zhizhan",
+        "taiwudi-jiwei"
       ],
       "consequences": [
         "beiwei-ke-tongwan",
@@ -350,6 +354,12 @@
         "juqu-muqian"
       ],
       "result": "蒙逊卒，谥武宣王，庙号太祖；牧犍即河西王位，改元永和，遣使请命于魏。",
+      "causes": [
+        "beiliang-mie-xiliang"
+      ],
+      "consequences": [
+        "beiwei-mie-beiliang"
+      ],
       "aliases": [
         "蒙逊卒"
       ],
@@ -444,7 +454,8 @@
         }
       ],
       "causes": [
-        "beiwei-tongyi-beifang"
+        "beiwei-tongyi-beifang",
+        "juqu-mengxun-zu"
       ],
       "aliases": [
         "魏灭北凉"
@@ -516,6 +527,9 @@
         "ba-si-ba"
       ],
       "result": "萨迦班智达与阔端议定归附之约，吐蕃纳入蒙古治下，政教格局由此立基",
+      "consequences": [
+        "basiba-xinzi"
+      ],
       "dynasties": [
         "song",
         "mongol"
@@ -1052,6 +1066,9 @@
           "bei"
         ],
         "gender": "male",
+        "activePlaces": [
+          "wuwei"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -1064,7 +1081,8 @@
       ],
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "北魏灭北凉",
       "sampleYear": 439
@@ -1092,6 +1110,12 @@
           "bei"
         ],
         "gender": "male",
+        "activePlaces": [
+          "datong",
+          "tongwancheng",
+          "wuwei",
+          "changan"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -1106,7 +1130,8 @@
       ],
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "北魏灭北凉",
       "sampleYear": 439
@@ -1224,6 +1249,9 @@
         ],
         "gender": "male",
         "birthPlaceId": "wuwei",
+        "activePlaces": [
+          "wuwei"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -1236,6 +1264,7 @@
       ],
       "roles": [
         "experience",
+        "active",
         "origin"
       ],
       "sampleNote": "大业末起兵河右，建元安乐称河西大凉王",
@@ -1628,6 +1657,9 @@
           "yuan"
         ],
         "gender": "male",
+        "activePlaces": [
+          "beijing"
+        ],
         "lane": ""
       },
       "eraIds": [

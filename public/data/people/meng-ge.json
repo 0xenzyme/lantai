@@ -23,6 +23,10 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "mobei",
+    "diaoyucheng"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -134,6 +138,11 @@
     },
     {
       "id": "mengge-jiwei",
+      "activityDate": {
+        "year": 1251,
+        "yearAccuracy": "exact",
+        "yearNote": "元史作六月即位于斡难河，大会之地又作阔帖兀阿阑。续资作莽赉扣即位于库腾敖拉。年份没有异说。"
+      },
       "roles": [
         "person"
       ]
@@ -164,7 +173,8 @@
           "part": "宪宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "mengge-jiwei",
@@ -178,7 +188,8 @@
           "part": "宪宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "ming-xuliewu-xizheng",
@@ -192,7 +203,8 @@
           "part": "宪宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "zi-jiang-fa-song",
@@ -207,7 +219,8 @@
           "part": "宪宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "diaoyucheng-zhizhan",

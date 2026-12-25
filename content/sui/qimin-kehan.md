@@ -47,6 +47,7 @@ experiences:
       - work: 隋书
         part: 卷84·列传第四十九·北狄·突厥
         kind: classic
+    personalActivity: true
   - id: guichao-li-qimin
     label: 兵败归朝，拜意利珍豆启民可汗
     year: 599
@@ -57,6 +58,7 @@ experiences:
       - work: 隋书
         part: 卷84·列传第四十九·北狄·突厥
         kind: classic
+    personalActivity: true
   - id: rensou-beizheng
     label: 杨素率启民北征，悉得人畜以归
     year: 601
@@ -66,6 +68,7 @@ experiences:
       - work: 隋书
         part: 卷84·列传第四十九·北狄·突厥
         kind: classic
+    personalActivity: true
   - id: yulin-xingzhang
     label: 幸榆林来朝行宫，大帐之宴位在诸侯王上
     year: 607
@@ -76,6 +79,7 @@ experiences:
       - work: 隋书
         part: 卷84·列传第四十九·北狄·突厥
         kind: classic
+    personalActivity: true
 ---
 
 启民可汗名染干，起初号突利可汗，驻牧北方；其世系两书异说，《隋书》称沙钵略可汗之子，《资治通鉴》作处罗侯之子。染干居北方时遣使向隋求婚，《隋书》不系年，《通鉴》系于开皇十三年（593），许尚公主。开皇十七年（597），突利遣使来逆女，隋文帝有意离间北狄，特厚其礼，舍之太常教习六礼，妻以宗女安义公主，遣牛弘、苏威、斛律孝卿相继为使，突厥前后遣使入朝三百七十辈；染干以尚主之故，南徙度斤旧镇。都蓝可汗雍虞闾怒道「我，大可汗也，反不如染干！」于是绝朝贡，屡为边患。

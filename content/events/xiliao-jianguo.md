@@ -19,6 +19,10 @@ polity:
 people:
   - yelv-dashi
 result: 耶律大石称帝于中亚，辽祚西延九十余年
+causes:
+  - jin-liao-zhanzheng
+consequences:
+  - menggu-mie-xiliao
 sources:
   - work: 辽史
     part: 天祚皇帝纪四

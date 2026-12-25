@@ -187,3 +187,8 @@
 | [cheng-pu](sanguo/cheng-pu.md) | 程普 | 程普 | full |
 | [huang-gai](sanguo/huang-gai.md) | 黄盖 | 黄盖 | full |
 | [gan-ning](sanguo/gan-ning.md) | 甘宁 | 甘宁 | full |
+| [gu-shao](sanguo/gu-shao.md) | 顾邵 | 顾邵 | full |
+| [gu-tan](sanguo/gu-tan.md) | 顾谭 | 顾谭 | full |
+| [yu-fan](sanguo/yu-fan.md) | 虞翻 | 虞翻 | full |
+| [zhou-fang-ziyu](sanguo/zhou-fang-ziyu.md) | 周鲂 | 周鲂 | full |
+| [zhang-wen-huishu](sanguo/zhang-wen-huishu.md) | 张温 | 张温 | full |

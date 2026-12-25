@@ -709,6 +709,66 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "sun-quan",
+      "target": "gu-shao",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "孙权妻顾邵以兄孙策之女，年二十七起家拜豫章太守（《三国志》卷52·顾雍附顾邵传）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "sun-quan",
+      "target": "gu-tan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "顾谭代祖父顾雍平尚书事，后因疏争嫡庶及芍陂论功案为孙权徙交州（《三国志》卷52·顾雍附顾谭传）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "sun-quan",
+      "target": "yu-fan",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "孙权以虞翻为骑都尉，因翻数犯颜直谏先后徙丹杨泾县及交州（《三国志》卷57·虞翻传）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "sun-quan",
+      "target": "zhou-fang-ziyu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "孙权密授周鲂断发诱曹休之计，石亭大捷后加鲂裨将军、赐爵关内侯（《三国志》卷60·周鲂传）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "sun-quan",
+      "target": "zhang-wen-huishu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "孙权拜张温太子太傅、遣使蜀汉，后因暨艳案嫌其声名过盛斥还本郡（《三国志》卷57·张温传）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
     }
   ],
   "events": [
@@ -747,7 +807,8 @@
   "collections": [
     "chibi-zhizhan",
     "sanguo-kaiguo-huangdi",
-    "dongwu-mingjiang"
+    "dongwu-mingjiang",
+    "wujun-zhangshi"
   ],
   "aliases": [
     "孙权",
@@ -949,6 +1010,13 @@
       "work": "资治通鉴",
       "part": "卷75 魏纪七",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "wujun-zhangshi",
+      "kind": "related",
+      "role": "君臣：任用张温使蜀，后坐暨艳案斥温还郡"
     }
   ],
   "bioLinks": [

@@ -14,6 +14,7 @@ death: 1365
 deathAccuracy: exact
 activePlaces:
   - datong
+  - beijing
 title: 上都逆臣，犯阙被刺
 tags:
   - 元
@@ -35,6 +36,7 @@ experiences:
       - work: 元史
         part: 逆臣传
         kind: classic
+    personalActivity: true
   - id: fan-que-1364
     label: 犯阙据相位
     year: 1364
@@ -45,6 +47,7 @@ experiences:
       - work: 元史
         part: 逆臣传
         kind: classic
+    personalActivity: true
   - id: ci-si-yan-chun
     label: 延春阁被刺
     year: 1365

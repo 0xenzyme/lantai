@@ -15,6 +15,9 @@ birthAccuracy: approx
 birthNote: 《元史·木华黎传》未载生年，仅有癸未三月薨年五十四，生年据享年逆推。
 death: 1223
 deathAccuracy: exact
+activePlaces:
+  - yehuling
+  - beijing
 title: 太师国王，专征中原
 tags:
   - 元
@@ -34,6 +37,7 @@ experiences:
       - work: 元史
         part: 木华黎传
         kind: classic
+    personalActivity: true
   - id: mu-huali-yehuling
     label: 野狐岭破金军
     year: 1211
@@ -54,6 +58,7 @@ experiences:
       - work: 元史
         part: 木华黎传
         kind: classic
+    personalActivity: true
   - id: mu-huali-death
     label: 薨于闻喜
     year: 1223

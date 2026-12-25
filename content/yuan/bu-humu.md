@@ -14,6 +14,9 @@ birth: 1255
 birthAccuracy: exact
 death: 1300
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - shangdu-yuan
 title: 康里之儒臣
 tags:
   - 元
@@ -42,6 +45,7 @@ experiences:
       - work: 元史
         part: 列传十七
         kind: classic
+    personalActivity: true
   - id: da-de-bing-zu
     label: 大德四年卒
     year: 1300

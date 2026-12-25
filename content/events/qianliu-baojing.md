@@ -16,6 +16,8 @@ polity:
   - wuyue
 people:
   - qian-liu
+causes:
+  - wuyue-jianli
 sources:
   - work: 資治通鑑
     part: 卷267·后梁开平四年

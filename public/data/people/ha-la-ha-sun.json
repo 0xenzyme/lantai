@@ -19,6 +19,10 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "wuchang",
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -88,6 +92,42 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "ha-la-ha-sun",
+      "target": "li-meng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "成宗崩、阿难答谋位时，李孟劝仁宗急还大都，与丞相哈剌哈孙定内难迎武宗。（《元史·卷一百七十五·李孟传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "a-nan-da",
+      "target": "ha-la-ha-sun",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "阿难答与阿忽台谋拥成宗后称制，哈剌哈孙守中书拒之并密报武宗、白仁宗执之。（《元史·卷二十二·武宗纪》《卷一百三十六·阿沙不花传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "ha-la-ha-sun",
+      "target": "na-lin",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "大德六年纳麟以名臣子得丞相哈剌哈孙答剌罕荐入备宿卫。（《元史·卷一百四十二·纳麟传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -106,7 +146,8 @@
           "part": "哈剌哈孙传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "da-de-you-cheng",
@@ -121,7 +162,8 @@
           "part": "哈剌哈孙传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "ding-ce-ying-wu-zong",

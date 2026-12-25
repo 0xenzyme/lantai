@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -266
 deathAccuracy: exact
 deathNote: 《資治通鑑》卷005赧王四十九年前266年直記趙惠文王薨、子孝成王丹立；《史記·趙世家》記惠文王三十三年卒。
+activePlaces:
+  - handan
 title: 赵王，完璧归赵与阏与之战
 tags:
   - 赵国

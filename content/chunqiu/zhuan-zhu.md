@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -515
 deathAccuracy: exact
 deathNote: 左传·昭公二十七年（前515）公子光宴王僚，鱄设诸抽剑刺王，铍交于胸而死；史记·吴太伯世家「遂弒王僚」。
+activePlaces:
+  - suzhou
 title: 吴勇士，刺王僚
 sources:
   - work: 春秋左傳正義
@@ -40,6 +42,7 @@ experiences:
         part: 刺客列传
         kind: classic
     event: zhuanzhu-ciwangliao
+    personalActivity: true
 ---
 
 《史记》称专诸为吴堂邑人。伍子胥从楚逃至吴，知道专诸的本领。伍子胥向吴王僚陈说伐楚之利，公子光却指出伍员的父兄都死于楚，认为他主张伐楚是为报私仇；吴王僚因此停止出兵。伍子胥看出公子光另有内志，不再向他谈对外用兵，转而把专诸引见给公子光。专诸由此进入吴国王族的继承冲突，其本领也得到伍子胥的认可。

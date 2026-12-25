@@ -216,6 +216,66 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "aiyou-shilidala",
+      "target": "shun-di",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "爱猷识理达腊为元顺帝长子，母奇皇后，后嗣位为北元昭宗。（《元史·卷一百七·宗室世系表》《卷四十七·顺帝纪》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "da-na-shi-li",
+      "target": "shun-di",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "答纳失里为元顺帝第一任皇后，至顺四年立为后、元统二年授册宝。（《元史·卷一百一十四·后妃一》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "shun-di",
+      "target": "bo-sa-li",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "至正二十五年顺帝授伯撒里太师、中书右丞相、监修国史，二十七年封永平王。（《元史·卷四十六·顺帝纪》《卷一百四十·太平传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "shun-di",
+      "target": "a-lu-tu",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "至正四年顺帝拜阿鲁图右丞相、监修国史，总裁辽金宋三史，十一年复起太傅。（《元史·卷一百三十九·阿鲁图传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "shun-di",
+      "target": "nao-nao",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "巎巎任奎章阁学士、翰林学士承旨、知经筵事，侍顺帝讲诵四书六经，至正五年拜江浙平章。（《元史·卷一百四十三·巎巎传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [
@@ -227,6 +287,11 @@
     },
     {
       "id": "dadu-xianluo",
+      "activityDate": {
+        "year": 1368,
+        "yearAccuracy": "exact",
+        "yearNote": "闰七月丙寅夜半北奔，八月庚午明军入城。元史八月原作庚申，校记改午，与明史庚午一致。"
+      },
       "roles": [
         "commander"
       ]
@@ -333,7 +398,8 @@
           "part": "卷四十七·顺帝本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

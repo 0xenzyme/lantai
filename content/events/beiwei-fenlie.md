@@ -24,6 +24,7 @@ causes:
   - hanling-zhizhan
 consequences:
   - fubing-chuangzhi
+  - shayuan-zhizhan
 aliases:
   - 东西魏分裂
   - nb-dongxi

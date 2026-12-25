@@ -49,6 +49,7 @@ experiences:
       - work: 清史稿
         part: 卷9·世宗本纪
         kind: classic
+    personalActivity: true
   - id: gaitu-guiliu
     label: 命鄂尔泰改土归流
     yearAccuracy: unknown
@@ -58,6 +59,7 @@ experiences:
       - work: 清史稿
         part: 卷288·鄂尔泰传
         kind: classic
+    personalActivity: true
   - id: yong-zheng-ding-qinghai
     label: 平定罗卜藏丹津之乱
     year: 1724
@@ -77,6 +79,7 @@ experiences:
       - work: 清史稿
         part: 卷114·职官志
         kind: classic
+    personalActivity: true
   - id: yong-zheng-beng
     label: 崩后弘历嗣立
     year: 1735

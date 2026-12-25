@@ -43,6 +43,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公四年
         kind: classic
+    personalActivity: true
   - id: banishes-zhao-yingqi
     label: 与赵括放逐赵婴齐
     year: -586
@@ -52,6 +53,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公五年
         kind: classic
+    personalActivity: true
   - id: allies-with-zheng-at-chuiji
     label: 垂棘与郑君结盟
     year: -586
@@ -61,6 +63,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公五年
         kind: classic
+    personalActivity: true
   - id: executed-with-zhao-kuo
     label: 与赵括一同被晋国讨杀
     year: -583

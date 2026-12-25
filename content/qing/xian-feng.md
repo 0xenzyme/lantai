@@ -13,6 +13,9 @@ birth: 1831
 birthAccuracy: exact
 death: 1861
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - rehe
 title: 内忧外患
 tags:
   - 清
@@ -43,6 +46,7 @@ experiences:
       - work: 清史稿
         part: 卷20·文宗本纪
         kind: classic
+    personalActivity: true
   - id: yapian-zhanzheng-xianfeng
     label: 英法联军北塘入犯西狩热河
     yearAccuracy: unknown
@@ -52,6 +56,7 @@ experiences:
       - work: 清史稿
         part: 卷20·文宗本纪
         kind: classic
+    personalActivity: true
   - id: tianjin-heyue
     label: 咸丰八年命桂良等议约
     yearAccuracy: unknown
@@ -61,6 +66,7 @@ experiences:
       - work: 清史稿
         part: 卷20·文宗本纪
         kind: classic
+    personalActivity: true
   - id: xian-feng-yizhao-xinchou
     label: 行在立储而崩
     year: 1861

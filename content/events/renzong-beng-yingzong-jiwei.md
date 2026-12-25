@@ -20,6 +20,10 @@ people:
   - ren-zong
   - ying-zong
 result: 仁宗崩，皇太子硕德八剌即皇帝位，是为英宗。
+causes:
+  - wuzong-jiwei
+consequences:
+  - nanpo-zhibian
 aliases:
   - 英宗即位
 sources:

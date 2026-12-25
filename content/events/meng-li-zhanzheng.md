@@ -18,6 +18,10 @@ belligerents:
   - mongol
   - gaoli
 result: 高丽数降数叛，终为元驸马国，元置征东行省领其地
+causes:
+  - wokuotai-jiwei
+consequences:
+  - yuanri-zhanzheng
 sources:
   - work: 元史
     part: 太宗本纪

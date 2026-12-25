@@ -11,6 +11,8 @@ categories:
 primary: general
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - fengxiang
 title: 秦将，殽战被俘后获释
 sources:
   - work: 史記

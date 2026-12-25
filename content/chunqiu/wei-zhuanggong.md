@@ -37,6 +37,7 @@ experiences:
       - work: 史記三家註
         part: 卷014
         kind: classic
+    personalActivity: true
   - id: weizhuanggong-zhouyu
     label: 州吁将兵
     year: -740

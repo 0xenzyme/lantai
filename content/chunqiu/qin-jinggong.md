@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -537
 deathAccuracy: exact
 deathNote: 《史记·秦本纪》记景公在位四十年而卒，《十二诸侯年表》以前576年为元年，四十年为前537年并记卒。
+activePlaces:
+  - fengxiang
 title: 救郑败晋于栎，后秦师败于棫林
 sources:
   - work: 史記
@@ -40,6 +42,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: sends-aid-to-zheng
     label: 救郑，败晋于栎
     year: -562
@@ -52,6 +55,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: qin-loses-at-yulin
     label: 晋率诸侯伐秦，秦师败
     year: -559

@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -558
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷32鲁襄公十五年经直书“冬十一月癸亥晋侯周卒”，对应前558；《今本竹書紀年·晉紀》周灵王十四年亦记晋悼公卒。
+activePlaces:
+  - quwo
 title: 整顿晋政、任魏绛和戎的晋君
 tags:
   - 晋国

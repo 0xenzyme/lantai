@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -481
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷59鲁哀公十四年经书“齐人弑其君壬于舒州”，传指陈恒弑壬；哀公十四年对应前481。《史记·齐太公世家》亦记简公四年田常弑君。
+activePlaces:
+  - linzi
 title: 任阚止为政、为田常所弑的齐君
 aliases:
   - 齐简公
@@ -53,6 +55,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷59（哀公十四年經傳）
         kind: classic
+    personalActivity: true
   - id: jiangong-beishi
     label: 在舒州被弑
     year: -481

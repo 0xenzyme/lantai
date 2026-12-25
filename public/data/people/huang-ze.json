@@ -17,6 +17,9 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "jiujiang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -34,6 +37,18 @@
       "directed": true,
       "notes": [
         "赵汸是黄泽的高足，诸门人中尤得其《春秋》之学。（元史卷一百八十九·黄泽传）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "huang-ze",
+      "target": "wu-cheng",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "吴澄观黄泽经学著作，以为平生所见明经士莫能及。（《元史·卷一百八十九·黄泽传》）"
       ],
       "topicIds": [
         "yuan"
@@ -56,7 +71,8 @@
           "part": "儒学一·黄泽",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "sixijing-yiwen-qianyu",
@@ -71,7 +87,8 @@
           "part": "儒学一·黄泽",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -82,6 +99,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "吴澄",
+      "personId": "wu-cheng"
+    },
     {
       "text": "赵汸",
       "personId": "zhao-fang-chunqiu"

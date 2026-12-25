@@ -37,6 +37,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传二·孔广森
         kind: classic
+    personalActivity: true
   - id: kong-guangsen-zhuan-gongyang-tongyi
     label: 撰春秋公羊通义
     yearAccuracy: unknown

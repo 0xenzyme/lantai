@@ -26,6 +26,10 @@ commanders:
   - id: li-siyuan
     side: hou-tang
 result: 晋军乘雾攻破梁军夹寨，梁军大溃，符道昭被杀，潞州之围解；朱温叹「生子当如李亚子」。
+causes:
+  - liangjin-zhanzheng
+consequences:
+  - baixiang-zhizhan
 aliases:
   - 三垂冈之战
   - 潞州之战

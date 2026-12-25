@@ -11,6 +11,8 @@ categories:
 primary: qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - shangqiu
 title: 宋卿，乱宗室出奔陈
 sources:
   - work: 春秋左傳正義

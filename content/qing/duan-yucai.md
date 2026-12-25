@@ -48,6 +48,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传
         kind: classic
+    personalActivity: true
   - id: duan-yucai-sichuan-zhixian
     label: 官四川知县篝灯著六书音均表
     yearAccuracy: unknown
@@ -66,6 +67,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传
         kind: classic
+    personalActivity: true
   - id: duan-yucai-zu
     label: 嘉庆二十年卒
     year: 1815

@@ -40,6 +40,7 @@ experiences:
       - work: 史记
         part: 秦始皇本纪
         kind: classic
+    personalActivity: true
   - id: mie-liuguo
     label: 十年之间次第灭六国
     yearAccuracy: unknown
@@ -49,6 +50,7 @@ experiences:
       - work: 史记
         part: 秦始皇本纪
         kind: classic
+    personalActivity: true
   - id: cheng-huangdi
     label: 并天下议帝号，称始皇帝
     yearAccuracy: unknown
@@ -58,6 +60,7 @@ experiences:
       - work: 史记
         part: 秦始皇本纪
         kind: classic
+    personalActivity: true
   - id: fei-fenfeng
     label: 废分封，分天下为三十六郡
     yearAccuracy: unknown
@@ -67,6 +70,7 @@ experiences:
       - work: 史记
         part: 秦始皇本纪
         kind: classic
+    personalActivity: true
   - id: beiji-xiongnu
     label: 使蒙恬北击胡，略取河南地
     yearAccuracy: unknown
@@ -76,6 +80,7 @@ experiences:
       - work: 史记
         part: 秦始皇本纪
         kind: classic
+    personalActivity: true
 ---
 
 秦始皇帝名政，秦庄襄王之子。庄襄王为秦质子于赵，见吕不韦姬而取之，生政，以秦昭王四十八年正月生于邯郸，名为政，姓赵氏。年十三岁，庄襄王死，政代立为秦王。其时秦已并巴、蜀、汉中，置南郡，灭二周，置三川郡；吕不韦为相，号文信侯，李斯为舍人。王年少，初即位，委国事大臣。八年，王弟长安君成蟜击赵，反，死屯留。九年四月，王宿雍，己酉，冠，带剑。长信侯嫪毐矫王御玺及太后玺发卒作乱，欲攻蕲年宫，王令相国昌平君、昌文君发卒攻毐，战咸阳，尽得毐等，车裂以徇，灭其宗。十年，相国吕不韦坐嫪毐免，王迎太后于雍入咸阳，又止逐客令。

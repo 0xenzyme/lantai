@@ -16,6 +16,9 @@
     "huibu"
   ],
   "gender": "male",
+  "activePlaces": [
+    "kashgar"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -170,7 +173,16 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "喀什",
+            "kind": "place",
+            "id": "kashgar"
+          }
+        ]
+      }
     },
     {
       "id": "huo-ji-zhan-badakeshan-1759",
@@ -204,5 +216,14 @@
       "text": "兆惠",
       "personId": "zhao-hui"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "喀什",
+        "kind": "place",
+        "id": "kashgar"
+      }
+    ]
+  }
 }

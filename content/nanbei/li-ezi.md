@@ -34,6 +34,7 @@ experiences:
       - work: 周书
         part: 卷009·武帝李皇后
         kind: classic
+    personalActivity: true
   - id: li-ezi-daxiang
     label: 大象尊皇太后
     year: 579

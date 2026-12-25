@@ -59,6 +59,7 @@ experiences:
       - work: 春秋左傳正義
         part: 定公四年
         kind: classic
+    personalActivity: true
   - id: urges-fuchai-to-reject-yue-peace
     label: 夫椒战后劝夫差不许越成
     yearAccuracy: unknown
@@ -71,6 +72,7 @@ experiences:
       - work: 史記
         part: 伍子胥列傳
         kind: classic
+    personalActivity: true
   - id: dies-by-kings-command
     label: 劝先越后齐不从，被赐剑而死
     year: -484

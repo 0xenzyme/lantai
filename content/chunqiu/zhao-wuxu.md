@@ -40,6 +40,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: takes-dai
     label: 诱杀代王、平定代地
     year: -457
@@ -52,6 +53,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: defeats-zhi-at-jinyang
     label: 联韩魏反灭知氏
     year: -453
@@ -68,6 +70,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
 ---
 
 赵毋恤又称赵无恤，号赵襄子，是赵简子之子。《赵世家》说其母为翟婢，简子原立伯鲁为太子。毋恤从常山上俯瞰代地，回答说代地可以攻取；简子认可他的判断，才改立他为太子。晋出公十七年简子卒，毋恤继掌赵氏；《六国年表》以前457年列赵襄子元年。

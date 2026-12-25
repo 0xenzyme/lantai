@@ -26,7 +26,8 @@
   ],
   "gender": "male",
   "activePlaces": [
-    "luoyang"
+    "luoyang",
+    "changan"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -102,6 +103,14 @@
   "events": [
     {
       "id": "yingjian-dongdu",
+      "activityDate": {
+        "year": 605,
+        "yearAccuracy": "exact",
+        "yearNote": "大业元年（605）三月丁未诏营建东京，据《隋書》卷三 煬帝紀上。",
+        "endYear": 606,
+        "endYearAccuracy": "exact",
+        "endYearNote": "大业二年（606）正月辛酉东京成，据《隋書》卷三 煬帝紀上。"
+      },
       "roles": [
         "person"
       ]
@@ -131,7 +140,8 @@
           "part": "卷一·高祖纪上",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "pin-muzai-diyi",
@@ -150,7 +160,8 @@
           "part": "卷二·高祖纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "qian-nayan",
@@ -174,7 +185,8 @@
           "part": "卷四十三·列传第八·观德王雄传附弟达",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yingjian-dongdu",
@@ -199,6 +211,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

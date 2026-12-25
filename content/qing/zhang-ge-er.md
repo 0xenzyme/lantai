@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 1828
 deathAccuracy: exact
 deathNote: 《清史稿》卷529·属国四·浩罕道光八年条直载“八年，張格爾既伏誅”，据此系年1828。
+activePlaces:
+  - kashgar
 title: 新疆和卓后裔，南疆叛酋
 sources:
   - work: 清史稿
@@ -31,6 +33,7 @@ experiences:
       - work: 清史稿
         part: 卷529·属国四·浩罕
         kind: classic
+    personalActivity: true
   - id: zhang-ge-er-jie-haoan-1826
     label: 道光六年借浩罕入寇背约
     year: 1826
@@ -40,6 +43,7 @@ experiences:
       - work: 清史稿
         part: 卷529·属国四·浩罕
         kind: classic
+    personalActivity: true
   - id: zhang-ge-er-xian-xisicheng-1826
     label: 陷西四城庆祥死之
     year: 1826

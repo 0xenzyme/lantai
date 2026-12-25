@@ -53,6 +53,7 @@ experiences:
       - work: 辽史
         part: 卷1·太祖本纪
         kind: classic
+    personalActivity: true
   - id: youzhou-baowei
     label: 幽州保卫战
     yearAccuracy: unknown
@@ -62,6 +63,7 @@ experiences:
       - work: 新五代史
         part: 卷72·四夷附录第一
         kind: classic
+    personalActivity: true
   - id: qidan-mie-bohai
     label: 契丹灭渤海
     yearAccuracy: unknown
@@ -71,6 +73,7 @@ experiences:
       - work: 辽史
         part: 卷2·太祖本纪
         kind: classic
+    personalActivity: true
 ---
 
 耶律阿保机是契丹迭剌部耶律氏，唐咸通十三年出生。辽史记他早年率部征伐室韦、奚等邻近族群，天复元年被遥辇氏可汗任为本部夷离堇，掌管征讨。刘仁恭据幽州时，契丹与边地势力反复攻守；阿保机借幽州逃入契丹的汉人，仿唐州县筑城、安排耕作。契丹八部本有推举大人的惯例，新五代史记诸部要求他按时交出旗鼓；阿保机取得汉城治理权，后来以盐池宴会诱集各部首领，伏兵诛之，权力不再轮替。

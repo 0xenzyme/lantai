@@ -18,6 +18,10 @@ polity:
 people:
   - hai-shan
 result: 成宗崩，怀宁王海山即皇帝位于上都。
+causes:
+  - shizu-beng-chengzong-jiwei
+consequences:
+  - renzong-beng-yingzong-jiwei
 aliases:
   - 海山即位
 sources:

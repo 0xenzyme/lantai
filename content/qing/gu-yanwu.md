@@ -40,6 +40,29 @@ works:
       - work: 清史稿
         part: 卷146·艺文二
         kind: classic
+experiences:
+  - id: gu-yanwu-luwang-simu
+    label: 南明鲁王授兵部司务
+    year: 1645
+    yearAccuracy: exact
+    yearNote: 《清史稿》卷481《顾炎武传》记明南都亡后随杨永言起义，鲁王授兵部司务。
+    note: 南都陷落后奉嗣母王氏避兵常熟，从昆山令杨永言起义，鲁王授为兵部司务，事败脱身。
+    sources:
+      - work: 清史稿
+        part: 卷481·儒林传·顾炎武
+        kind: classic
+    personalActivity: true
+  - id: gu-yanwu-ci-hongru
+    label: 坚辞博学鸿儒科征召
+    year: 1678
+    yearAccuracy: exact
+    yearNote: 《清史稿》卷481《顾炎武传》记康熙十七年（1678）诏举博学鸿儒科及修《明史》，炎武以死自誓。
+    note: 康熙十七年清廷开博学鸿儒科并修《明史》，大臣争相荐举，炎武以死自誓，坚拒不赴。
+    sources:
+      - work: 清史稿
+        part: 卷481·儒林传·顾炎武
+        kind: classic
+    personalActivity: true
 ---
 
 顾炎武，字宁人，原名绛，昆山人，明末诸生。见明季多故，早年即讲求经世之学；南都陷落后奉养嗣母王氏避兵常熟，随昆山县令杨永言起义，鲁王授兵部司务，事败脱身。唐王以兵部职方郎征召时，他因母丧未赴，此后离家不返。顾炎武自负用世之略而不得施展，曾在山东垦田、山西北部和五台山以东畜牧，后经常往来关塞、四次谒明孝陵、六次谒思陵，最后定居陕西华阴。

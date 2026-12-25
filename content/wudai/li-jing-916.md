@@ -63,6 +63,7 @@ experiences:
       - work: 资治通鉴
         part: 卷285·后晋纪·开运二年
         kind: classic
+    personalActivity: true
   - id: jin-tan-zhou
     label: 乘马氏内争，遣边镐破潭州
     event: nantang-mie-chu
@@ -72,6 +73,7 @@ experiences:
       - work: 新五代史
         part: 卷62·南唐世家·李璟
         kind: classic
+    personalActivity: true
   - id: shi-huai-nan
     label: 失淮南，去帝号
     event: shizong-zheng-nantang
@@ -84,6 +86,7 @@ experiences:
       - work: 新五代史
         part: 卷62·南唐世家·李璟
         kind: classic
+    personalActivity: true
   - id: qian-nan-du
     label: 迁南都，留李从嘉监国
     year: 961

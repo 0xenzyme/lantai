@@ -22,7 +22,9 @@
   ],
   "gender": "male",
   "activePlaces": [
-    "luoyang"
+    "luoyang",
+    "quwo",
+    "chengpu"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -281,18 +283,35 @@
   "events": [
     {
       "id": "chengpu-zhizhan",
+      "activityDate": {
+        "year": -632,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·僖公二十八年》「夏，四月己巳，晉侯、齊師、宋師、秦師及楚人戰於城濮，楚師敗績」；《史記·晉世家》文公五年（前632）四月戊辰次城濮、己巳合戰。僖公二十八年＝前632。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "jiantu-zhimeng",
+      "activityDate": {
+        "year": -632,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·僖公二十八年》「五月癸丑，公會晉侯、齊侯、宋公、蔡侯、鄭伯、衛子、莒子，盟於踐土」（傳書癸亥，杜預注「經、傳必有誤」，取經系）。僖公二十八年＝前632。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "jin-wengong-qinwang",
+      "activityDate": {
+        "year": -636,
+        "yearAccuracy": "exact",
+        "yearNote": "即位：左传僖公二十四年（前636）壬寅入于晋师、丙午入于曲沃、丁未朝于武宫，史记晋世家文公元年同；勤王：僖公二十五年（前635）秦伯师于河上、晋辞秦师而下，入襄王于周、杀叔带。两事经传史记一致。",
+        "endYear": -635,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -305,6 +324,13 @@
     },
     {
       "id": "liji-zhiluan",
+      "activityDate": {
+        "year": -656,
+        "yearAccuracy": "disputed",
+        "yearNote": "系年两说：左传传文系僖公四年十二月戊申申生缢于新城（通算前656岁末），而春秋经书「五年，春，晉侯殺其世子申生」（前655）；史记晋世家系献公二十一年（前656）毒胙、二十二年（前655）伐蒲重耳奔翟。取传文与史记共持的前656——乱局以骊姬谮杀申生肇始，申生卒年即前656，故事件起点与之对齐。乱局终于前651（里克连弑奚齐、卓子，晋惠公夷吾入立）。",
+        "endYear": -651,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -330,6 +356,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -352,6 +379,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -378,6 +406,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -400,7 +429,17 @@
           "part": "晋世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "城濮",
+            "kind": "place",
+            "id": "chengpu"
+          }
+        ]
+      }
     }
   ],
   "sources": [

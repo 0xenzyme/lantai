@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -680
 deathAccuracy: exact
 deathNote: 《春秋左传正义》鲁庄公十四年（前680）传记郑厉公复位后责问原繁，原繁作答后自缢。
+activePlaces:
+  - xinzheng
 title: 郑臣，家世守宗庙
 sources:
   - work: 春秋左傳正義
@@ -27,6 +29,7 @@ experiences:
     sources:
       - work: 春秋左傳正義
         part: 莊公十四年
+    personalActivity: true
 ---
 
 原繁是郑国臣子。他在郑厉公复位后答称，郑桓公曾命自己的先人掌管宗祏；杜注解释，宗祏是宗庙内收藏神主的石室，并说原氏世代守宗庙。疏文还说明，有事祭祀时从石室取出神主，礼毕再藏回去，显示原繁家族所守是郑国祭礼中的具体职事。他以此说明，臣属的职责与郑国君位和祭祀秩序相连。

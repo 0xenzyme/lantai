@@ -119,15 +119,18 @@ route:
 comparisons:
   - topic: 和亲公主的真实出身
     kind: history-vs-folklore
-    history: 细君、解忧本为宗室罪侯之女封公主远嫁；王昭君原为掖庭良家子；唐之文成公主、金城公主皆宗室女册封，唐代和亲公主中仅宁国、咸安、太和等少数为皇帝亲女。
+    history: 细君、解忧本为宗室获罪诸王之女与孙女封公主远嫁；王昭君原为掖庭良家子；唐之文成公主、金城公主皆宗室女册封，唐代和亲公主中仅宁国、咸安、太和等少数为皇帝亲女。
     alternateLabel: 通俗叙述：和亲公主多为皇帝亲女
     alternate: 远赴塞外和亲的公主一般都是皇帝舍不得亲生的金枝玉叶，临时认宗室女顶替只是特例。
     sources:
       - work: 汉书
-        part: 卷九十六下《西域传下》、卷九十四《匈奴传》
+        part: 卷九十六下《西域传下》、卷九十四下《匈奴传下》
+        kind: classic
+      - work: 后汉书
+        part: 卷八十九《南匈奴列传》
         kind: classic
       - work: 旧唐书
-        part: 列传·吐蕃传
+        part: 卷一百九十六上《吐蕃上》、卷一百九十五《回纥传》
         kind: classic
 sources:
   - work: 汉书

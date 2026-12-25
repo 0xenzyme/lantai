@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -515
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷52魯昭公二十七年經直記「夏四月，吳弑其君僚」，該魯年為前515年；《史記三家註·十二諸侯年表》前515年也記公子光使專諸殺僚。世家稱王僚十三年，年表從前526年王僚元年數至前515年為十二年，兩書在位年次異而卒年有直接錨點。
+activePlaces:
+  - suzhou
 title: 餘眛之子，雞父勝楚後遭弑
 tags:
   - 雞父之戰
@@ -43,6 +45,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷50（昭公二十三年傳）
         kind: classic
+    personalActivity: true
   - id: wuliao-nu-fa-chu
     label: 因吳楚邊爭而決意伐楚
     yearAccuracy: unknown
@@ -63,6 +66,7 @@ experiences:
       - work: 史記
         part: 吳太伯世家
         kind: classic
+    personalActivity: true
   - id: zhuanzhu-ciwangliao
     label: 赴光宴設警，仍遭專諸刺殺
     yearAccuracy: unknown

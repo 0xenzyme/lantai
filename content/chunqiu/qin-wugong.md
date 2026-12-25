@@ -34,6 +34,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: executes-sanfu
     label: 诛三父等人
     year: -695
@@ -43,6 +44,7 @@ experiences:
       - work: 史記
         part: 秦本紀
         kind: classic
+    personalActivity: true
   - id: establishes-counties
     label: 初置邽冀县
     year: -688
@@ -52,6 +54,7 @@ experiences:
       - work: 史記
         part: 秦本紀
         kind: classic
+    personalActivity: true
   - id: dies-and-degong-succeeds
     label: 武公去世，弟德公继位
     year: -678

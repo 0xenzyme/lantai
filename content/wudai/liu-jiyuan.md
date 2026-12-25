@@ -35,6 +35,7 @@ experiences:
       - work: 新五代史
         part: 卷70·东汉世家第十·刘继元
         kind: classic
+    personalActivity: true
   - id: taiyuan-wei-cheng
     label: 守太原抗宋太祖
     year: 969
@@ -45,6 +46,7 @@ experiences:
       - work: 宋史
         part: 卷482·世家五·刘继元
         kind: classic
+    personalActivity: true
   - id: taiyuan-xiang-song
     label: 太原降宋
     year: 979
@@ -55,6 +57,7 @@ experiences:
       - work: 宋史
         part: 卷482·世家五·刘继元
         kind: classic
+    personalActivity: true
   - id: chunhua-er-nian
     label: 归宋后病卒
     year: 991

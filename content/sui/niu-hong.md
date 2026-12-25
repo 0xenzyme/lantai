@@ -16,6 +16,8 @@ birthNote: 大业六年卒，年六十六，上推生年。
 death: 610
 deathAccuracy: exact
 deathNote: 本传书大业六年十一月卒于江都郡，时年六十六。
+activePlaces:
+  - changan
 title: 奇章公，历秘书监、礼部尚书、吏部尚书，开献书修五礼，成一代典章
 tags:
   - 隋
@@ -80,6 +82,7 @@ experiences:
       - work: 隋书
         part: 卷一·高祖纪上
         kind: classic
+    personalActivity: true
   - id: xiu-wuli
     label: 拜礼部尚书，奉敕修撰五礼百卷
     year: 583
@@ -89,6 +92,7 @@ experiences:
       - work: 隋书
         part: 卷四十九·列传第十四·牛弘
         kind: classic
+    personalActivity: true
   - id: zhengding-xinyue
     label: 诏改定雅乐，与诸儒正定新乐
     year: 589
@@ -98,6 +102,7 @@ experiences:
       - work: 隋书
         part: 卷四十九·列传第十四·牛弘
         kind: classic
+    personalActivity: true
   - id: bai-libu-shangshu
     label: 拜吏部尚书，选举先德行而后文才
     year: 599
@@ -110,6 +115,7 @@ experiences:
       - work: 隋书
         part: 卷二·高祖纪下
         kind: classic
+    personalActivity: true
   - id: ding-xianhou-sangyi
     label: 定献后丧仪，除期练之礼
     year: 602

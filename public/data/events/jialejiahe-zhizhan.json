@@ -40,6 +40,12 @@
       ]
     }
   ],
+  "causes": [
+    "tie-mu-zhen-xi-zheng"
+  ],
+  "consequences": [
+    "badu-xi-zheng"
+  ],
   "dynasties": [
     "song",
     "xixia",
@@ -63,6 +69,11 @@
       {
         "text": "速不台",
         "personId": "su-butai"
+      },
+      {
+        "text": "拔都西征",
+        "kind": "event",
+        "id": "badu-xi-zheng"
       }
     ]
   },
@@ -92,6 +103,11 @@
         "yuan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "sanfengshan",
+        "kaifeng",
+        "caizhou"
+      ],
       "lane": ""
     }
   ],

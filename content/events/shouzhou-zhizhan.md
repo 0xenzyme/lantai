@@ -35,6 +35,8 @@ partOf:
       - work: 资治通鉴
         part: 卷293
         kind: classic
+causes:
+  - shizong-zheng-nantang
 aliases:
   - 寿州之围
 sources:

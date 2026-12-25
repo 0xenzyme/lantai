@@ -12,6 +12,9 @@ primary: royal-kin
 birthAccuracy: unknown
 death: 532
 deathAccuracy: exact
+activePlaces:
+  - luoyang
+  - nanjing
 title: 北魏汝南王，性不伦，奔梁
 sources:
   - work: 魏书
@@ -40,6 +43,7 @@ experiences:
         part: 卷022·孝文五王列传
         kind: classic
     note: 闻尔朱荣肆毒河阴，南奔萧衍，梁立为魏主。
+    personalActivity: true
   - id: yuan-yue-zuoxiang
     label: 出帝任大司马
     year: 532

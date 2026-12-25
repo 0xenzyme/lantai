@@ -36,6 +36,18 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "li-siqi-1369",
+      "target": "xu-da",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "洪武二年徐达克奉元、常遇春下凤翔，李思齐退守临洮后降明。（《明史·卷一百二十五·徐达传》）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [],
@@ -59,7 +71,15 @@
           "part": "卷124",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "徐达",
+            "personId": "xu-da"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -80,6 +100,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "徐达",
+      "personId": "xu-da"
+    },
     {
       "text": "冯胜",
       "personId": "feng-sheng"

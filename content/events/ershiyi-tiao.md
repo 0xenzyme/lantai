@@ -17,6 +17,9 @@ polity:
 people:
   - yuan-shikai
 result: 袁世凯政府签认民四条约，国权大损
+consequences:
+  - huguo-zhanzheng
+  - wusi-yundong
 aliases:
   - 民四条约
   - 民四国耻

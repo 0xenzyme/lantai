@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -795
 deathAccuracy: exact
 deathNote: 《齐太公世家》记成公九年卒；《今本竹书纪年》系于宣王三十三年，《十二诸侯年表》列前795年为成公九年，故卒于前795年。
+activePlaces:
+  - linzi
 title: 齐成公，文公之子
 tags:
   - 齐

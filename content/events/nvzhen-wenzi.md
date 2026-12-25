@@ -17,6 +17,8 @@ people:
   - wanyan-xiyin
   - wanyan-aguda
 result: 女真大字奉诏颁行，官府设学传授
+causes:
+  - da-jin-jianguo
 sources:
   - work: 金史
     part: 卷七十三·希尹传

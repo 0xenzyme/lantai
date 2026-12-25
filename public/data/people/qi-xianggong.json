@@ -21,6 +21,9 @@
     "qi"
   ],
   "gender": "male",
+  "activePlaces": [
+    "linzi"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -119,6 +122,11 @@
   "events": [
     {
       "id": "qi-mie-ji",
+      "activityDate": {
+        "year": -690,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋》：莊公元年「齊師遷紀郱、鄑、郚」（前693）、三年「紀季以酅入於齊」（前691）、四年「紀侯大去其國」（前690），《左傳》「違齊難也」；《史記·齊太公世家》襄公八年「伐紀，紀遷去其邑」互证。取亡国完成之年＝前690。"
+      },
       "roles": [
         "commander"
       ]
@@ -172,7 +180,8 @@
           "part": "齊太公世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "xianggong-ju-huan-shou",

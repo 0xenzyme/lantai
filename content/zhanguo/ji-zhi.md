@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -279
 deathAccuracy: exact
 deathNote: 《史记·燕召公世家》记昭王三十三年卒、子惠王立；《六国年表》燕栏三十三年对应前279年。
+activePlaces:
+  - beijing
 title: 燕昭王，招贤治燕、任乐毅伐齐
 tags:
   - 燕国
@@ -51,6 +53,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: seek-talent-with-guowei
     label: 尊郭隗为师，延揽游士
     yearAccuracy: unknown
@@ -74,6 +77,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: reward-yueyi-at-ji
     label: 济上劳军，封乐毅为昌国君
     year: -284
@@ -83,6 +87,7 @@ experiences:
       - work: 資治通鑑
         part: 卷004
         kind: classic
+    personalActivity: true
   - id: death-and-succession
     label: 去世，燕惠王继位
     year: -279

@@ -46,6 +46,7 @@ experiences:
         part: 萧宝夤传
         kind: classic
     note: 孝昌初为西道行台、大都督西征，与万俟丑奴等相持。
+    personalActivity: true
   - id: xiao-baoyin-rebel
     label: 据长安反魏
     year: 529

@@ -24,6 +24,8 @@ people:
 result: 吴玠、吴璘大败兀术，兀术中流矢，仅以身免。金军这一次没有进入汉中。
 causes:
   - fuping-zhizhan
+consequences:
+  - xianrenguan-zhizhan
 sources:
   - work: 宋史
     part: 卷26

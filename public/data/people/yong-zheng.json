@@ -287,17 +287,39 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "xiao-sheng",
+      "target": "yong-zheng",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "钮祜禄氏十三岁入世宗胤禛潜邸，生高宗弘历，雍正间封熹妃、熹贵妃。（《清史稿·卷二百一十四·后妃传》）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
     {
       "id": "gaitu-guiliu",
+      "activityDate": {
+        "year": 1726,
+        "yearAccuracy": "exact",
+        "yearNote": "雍正四年以鄂尔泰巡抚云南，推行改土归流。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "junjichu-sheli",
+      "activityDate": {
+        "year": 1732,
+        "yearAccuracy": "exact",
+        "yearNote": "雍正十年六月，军机大臣之设始于此。"
+      },
       "roles": [
         "person"
       ]
@@ -310,6 +332,13 @@
     },
     {
       "id": "tanding-ruimu",
+      "activityDate": {
+        "year": 1724,
+        "yearAccuracy": "exact",
+        "yearNote": "雍正元年定摊丁入亩之法，明年通行直省；又以耗羡归公、设养廉银，皆在元二年间。见《清史稿·食货志》《清世宗实录》。",
+        "endYear": 1735,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -389,7 +418,8 @@
           "part": "卷9·世宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "gaitu-guiliu",
@@ -404,6 +434,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -457,6 +488,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

@@ -32,6 +32,7 @@ experiences:
       - work: 元史
         part: 世祖本纪
         kind: classic
+    personalActivity: true
   - id: ximutu-zhan
     label: 昔木土之战
     year: 1261
@@ -42,6 +43,7 @@ experiences:
       - work: 元史
         part: 世祖本纪
         kind: classic
+    personalActivity: true
   - id: laigui-shizu
     label: 力屈来归
     year: 1264

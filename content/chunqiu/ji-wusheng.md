@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -701
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷06鲁桓公十一年经明记「夏，五月，癸未，鄭伯寤生卒」；《史記三家註·十二諸侯年表》桓公十一年为前701年，《今本竹書紀年·晉紀》周桓王十九年亦记郑庄公卒。
+activePlaces:
+  - xinzheng
 title: 郑庄公，克段于鄢并败周王师
 tags:
   - 郑国
@@ -55,6 +57,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷01（隱公元年經傳）
         kind: classic
+    personalActivity: true
   - id: zhouzheng-jiaozhi
     label: 与周平王交质
     event: zhouzheng-jiaozhi
@@ -64,6 +67,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷02（隱公三年傳）
         kind: classic
+    personalActivity: true
   - id: huangquan-jianmu
     label: 穿地及泉与武姜重会
     yearAccuracy: unknown
@@ -87,6 +91,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷05（桓公五年傳）
         kind: classic
+    personalActivity: true
   - id: zhuang-gong-zu
     label: 郑庄公卒
     year: -701

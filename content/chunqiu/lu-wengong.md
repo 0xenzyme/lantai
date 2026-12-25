@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -609
 deathAccuracy: exact
 deathNote: 《史记·鲁周公世家》记文公十八年二月卒；文公元年前626年，十八年为前609年。
+activePlaces:
+  - qufu
 title: 鲁君，在位十八年
 sources:
   - work: 史記
@@ -34,6 +36,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
   - id: luwen-jin
     label: 朝见晋襄公
     year: -624
@@ -43,6 +46,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
   - id: luwen-di
     label: 卜使叔孙得臣追狄
     year: -616
@@ -52,6 +56,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷19
         kind: classic
+    personalActivity: true
 ---
 
 鲁文公名兴，是鲁僖公之子。《史记》记僖公三十三年去世，子兴继立。这一年是前627年；《春秋》以次年前626年为文公元年。因此，继位与元年不能当作同一日或同一年。文公在鲁国国君世系中接续僖公，而他在位时期的个人行动，应从《春秋》经传所记的出行、会盟与命令中辨认。

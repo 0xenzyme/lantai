@@ -18,6 +18,9 @@
     "wu-guo"
   ],
   "gender": "male",
+  "activePlaces": [
+    "suzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -142,24 +145,44 @@
   "events": [
     {
       "id": "ailing-zhizhan",
+      "activityDate": {
+        "year": -484,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·哀公十一年》「甲戌，齊國書帥師及吳戰于艾陵，齊師敗績，獲齊國書」。哀公十一年＝前484（周敬王三十六年、吴夫差十二年、齐简公元年）。"
+      },
       "roles": [
         "commander"
       ]
     },
     {
       "id": "fujiao-zhizhan",
+      "activityDate": {
+        "year": -494,
+        "yearAccuracy": "exact",
+        "yearNote": "《左傳·哀公元年》「吳王夫差敗越於夫椒，報槜李也，遂入越」；《史記·越王句踐世家》句踐三年（前494）「敗之夫椒…保棲於會稽」。哀公元年＝前494。"
+      },
       "roles": [
         "commander"
       ]
     },
     {
       "id": "huangchi-zhihui",
+      "activityDate": {
+        "year": -482,
+        "yearAccuracy": "exact",
+        "yearNote": "左传哀公十三年（前482）「秋，七月，辛丑，盟，吳晉爭先」；史记两世家皆系定公三十年/夫差十四年，年份一致。惟争先结果三说：左传「乃先晉人」、吴太伯世家「乃長晉定公」、晋世家「卒長吳」（国语吴语作吴公先歃）。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "lize-zhizhan",
+      "activityDate": {
+        "year": -478,
+        "yearAccuracy": "exact",
+        "yearNote": "《左傳·哀公十七年》「三月，越子伐吳。吳子禦之笠澤，夾水而陳…越子以三軍潛涉，當吳中軍而鼓之，吳師大亂，遂敗之」。哀公十七年＝前478。"
+      },
       "roles": [
         "commander"
       ]
@@ -195,6 +218,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -220,7 +244,8 @@
           "part": "卷58（哀公十一年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "huangchi-zhihui",
@@ -235,6 +260,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -256,7 +282,8 @@
           "part": "卷60（哀公十七年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yue-mie-wu",

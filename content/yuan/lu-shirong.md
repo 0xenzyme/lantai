@@ -12,6 +12,8 @@ primary: minister
 birthAccuracy: unknown
 death: 1285
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 言利之臣
 tags:
   - 元
@@ -30,6 +32,7 @@ experiences:
       - work: 元史
         part: 卷205·卢世荣
         kind: classic
+    personalActivity: true
   - id: lu-shirong-zhu-sha
     label: 伏诛
     year: 1285

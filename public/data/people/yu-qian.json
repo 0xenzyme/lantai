@@ -199,6 +199,11 @@
   "events": [
     {
       "id": "beijing-baowei",
+      "activityDate": {
+        "year": 1449,
+        "yearAccuracy": "exact",
+        "yearNote": "正统十四年十月戊午至壬戌。与土木之变同年。"
+      },
       "roles": [
         "commander"
       ]
@@ -211,6 +216,11 @@
     },
     {
       "id": "tumu-zhibian",
+      "activityDate": {
+        "year": 1449,
+        "yearAccuracy": "exact",
+        "yearNote": "正统十四年八月壬戌。次土木之日两卷异：卷十作「辛酉次土木被围，壬戌师溃」，卷三百四作「壬戌始次土木」；师溃同在壬戌，事件年 1449 不受影响。"
+      },
       "roles": [
         "person"
       ]
@@ -245,6 +255,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -267,6 +278,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

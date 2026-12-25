@@ -30,4 +30,5 @@ experiences:
       - work: 崔东壁遗书
         part: 三代考信录陈序、崔东壁先生行略
         kind: classic
+    personalActivity: true
 ---

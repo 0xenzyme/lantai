@@ -15,6 +15,8 @@ birthPlaceId: kaifeng
 death: 923
 deathAccuracy: exact
 deathNote: 龙德三年十月戊寅，唐军将至汴州，命控鹤都将皇甫麟杀己。
+activePlaces:
+  - kaifeng
 title: 后梁末帝，失魏博与汴州
 tags:
   - 五代
@@ -43,6 +45,7 @@ experiences:
       - work: 新五代史
         part: 卷3·梁本纪下·乾化二至三年
         kind: classic
+    personalActivity: true
   - id: loses-weibo
     label: 分镇后失魏博
     year: 915
@@ -56,6 +59,7 @@ experiences:
       - work: 新五代史
         part: 卷3·梁本纪下·贞明元、二年
         kind: classic
+    personalActivity: true
   - id: appoints-wang-yanzhang
     label: 任王彦章为招讨使
     year: 923
@@ -69,6 +73,7 @@ experiences:
       - work: 旧五代史
         part: 卷10·梁书·末帝纪下·龙德三年五至九月
         kind: classic
+    personalActivity: true
   - id: end-of-liang
     label: 死于汴州
     event: houdang-mie-houliang

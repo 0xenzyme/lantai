@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -677
 deathAccuracy: exact
 deathNote: 《今本竹书纪年·晋纪》釐王五年记「王陟」；元年庚子与《春秋左传正义》鲁庄公十三年北杏之会相合，按鲁纪年换算为前677年。
+activePlaces:
+  - luoyang
 title: 周王，在位五年
 aliases:
   - 周釐王
@@ -42,6 +44,7 @@ experiences:
       - work: 今本竹書紀年
         part: 晉紀
         kind: classic
+    personalActivity: true
   - id: quwo-daiyi
     label: 命曲沃武公为晋侯
     yearAccuracy: unknown
@@ -51,6 +54,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷08（莊公十三、十六、十八年經傳）
         kind: classic
+    personalActivity: true
   - id: wangzhi
     label: 釐王去世
     year: -677

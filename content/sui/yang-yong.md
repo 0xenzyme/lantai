@@ -13,6 +13,10 @@ birthAccuracy: unknown
 death: 604
 deathAccuracy: exact
 deathNote: 仁寿四年七月丁未文帝崩于仁寿宫大宝殿，乙卯发丧后矫诏赐勇死，追封房陵王；隋书卷45本传系于高祖暴崩秘不发丧、伪为敕书赐庶人死之后，资治通鉴卷180系于仁寿四年七月乙卯，遣杨约入长安缢杀之。生年本传不载，birthAccuracy 从原稿作 unknown。
+activePlaces:
+  - changan
+  - xianyang
+  - renshou-gong
 title: 隋文帝长子，开皇初立为皇太子，因谗被废，仁寿末遇害
 tags:
   - 隋
@@ -64,6 +68,7 @@ experiences:
       - work: 资治通鉴
         part: 卷175
         kind: classic
+    personalActivity: true
   - id: fei-wei-shuren
     label: 废为庶人
     year: 600
@@ -77,6 +82,7 @@ experiences:
       - work: 隋书
         part: 卷2·帝纪第二 高祖纪下
         kind: classic
+    personalActivity: true
   - id: ci-si-fanglingwang
     label: 遇害追封房陵王
     year: 604

@@ -10,6 +10,8 @@ categories:
   - qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - changan
 title: 召公奭之后，历经厉王与宣王的卿士
 tags:
   - 共和

@@ -50,6 +50,7 @@ experiences:
       - work: 清史稿
         part: 卷24·德宗本纪
         kind: classic
+    personalActivity: true
   - id: maguan-heyue
     label: 马关订约割台赔款
     yearAccuracy: unknown
@@ -59,6 +60,7 @@ experiences:
       - work: 清史稿
         part: 卷24·德宗本纪
         kind: classic
+    personalActivity: true
   - id: wuxu-bianfa
     label: 诏定国是行新政
     yearAccuracy: unknown
@@ -68,6 +70,7 @@ experiences:
       - work: 清史稿
         part: 卷23·德宗本纪
         kind: classic
+    personalActivity: true
   - id: yihetuan-qiyi
     label: 庚子随太后西幸
     yearAccuracy: unknown
@@ -77,6 +80,7 @@ experiences:
       - work: 清史稿
         part: 卷214·后妃传
         kind: classic
+    personalActivity: true
   - id: xinchou-heyue
     label: 辛丑和约与行在还京
     yearAccuracy: unknown
@@ -89,6 +93,7 @@ experiences:
       - work: 清史稿
         part: 卷214·后妃传
         kind: classic
+    personalActivity: true
 ---
 
 载湉为文宗嗣子、穆宗从弟，生父醇贤亲王奕譞，生母叶赫那拉氏为孝钦皇太后的妹妹。同治十三年穆宗崩而无嗣，慈安、慈禧召惇亲王奕誴、恭亲王奕訢、醇亲王奕譞等王公及御前、军机、内务府、弘德殿和南书房诸臣定议，传懿旨立载湉继文宗为子，并约定他若有子再承穆宗。光绪元年载湉在太和殿即位；王大臣请后，两宫垂帘听政，太后训敕称懿旨、皇帝称谕旨。

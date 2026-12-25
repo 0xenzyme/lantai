@@ -163,12 +163,22 @@
     },
     {
       "id": "qidan-jianguo",
+      "activityDate": {
+        "year": 916,
+        "yearAccuracy": "exact",
+        "yearNote": "辽史太祖本纪系神册元年正月丙戌建国号契丹；通鉴系贞明二年，同是916。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "qidan-mie-bohai",
+      "activityDate": {
+        "year": 926,
+        "yearAccuracy": "exact",
+        "yearNote": "辽史太祖本纪系天显元年正月围忽汗城，二月渤海降，七月阿保机道卒；公历并在926。"
+      },
       "roles": [
         "commander"
       ]
@@ -181,6 +191,11 @@
     },
     {
       "id": "youzhou-baowei",
+      "activityDate": {
+        "year": 917,
+        "yearAccuracy": "exact",
+        "yearNote": "资治通鉴卷269系契丹进围幽州于贞明三年三月新州之败后（917）；卷270载围幽州且二百日、甲午自易州北行、辛丑嗣源等入幽州（叙事置于九月前），解围在同年八月至九月。全役在 917 年之内。"
+      },
       "roles": [
         "commander"
       ]
@@ -233,7 +248,8 @@
           "part": "卷1·太祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "youzhou-baowei",
@@ -247,7 +263,8 @@
           "part": "卷72·四夷附录第一",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "qidan-mie-bohai",
@@ -261,7 +278,8 @@
           "part": "卷2·太祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

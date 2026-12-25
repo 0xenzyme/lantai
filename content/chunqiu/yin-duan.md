@@ -11,6 +11,8 @@ categories:
 primary: qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - xinzheng
 title: 郑卿，七穆印氏的伯石
 sources:
   - work: 春秋左傳正義

@@ -19,6 +19,11 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "mobei",
+    "shangdu-yuan",
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -136,6 +141,18 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "da-la-ma-ba-la",
+      "target": "hai-shan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "顺宗答剌麻八剌为武宗海山之父。（《元史·卷一百一十五·顺宗传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [
@@ -164,7 +181,8 @@
           "part": "武宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "hai-shan-shangdu-jiwei",
@@ -179,6 +197,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -201,7 +220,8 @@
           "part": "武宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -212,6 +232,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "答剌麻八剌",
+      "personId": "da-la-ma-ba-la"
+    },
     {
       "text": "哈剌哈孙",
       "personId": "ha-la-ha-sun"

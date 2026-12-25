@@ -14,6 +14,11 @@ birthAccuracy: approx
 birthNote: 本传记卒时年五十，上推生年约一二三六年。
 death: 1285
 deathAccuracy: exact
+activePlaces:
+  - xiangyang
+  - wuchang
+  - guangzhou
+  - yashan
 title: 崖山追讨之将
 tags:
   - 元
@@ -35,6 +40,7 @@ experiences:
       - work: 元史
         part: 李恒传
         kind: classic
+    personalActivity: true
   - id: li-heng-yangluo
     label: 阳罗堡射杀夏松
     year: 1274
@@ -45,6 +51,7 @@ experiences:
       - work: 元史
         part: 李恒传
         kind: classic
+    personalActivity: true
   - id: li-heng-yashan
     label: 崖山合战
     year: 1279

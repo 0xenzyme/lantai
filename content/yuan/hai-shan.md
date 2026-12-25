@@ -13,6 +13,10 @@ birth: 1281
 birthAccuracy: exact
 death: 1311
 deathAccuracy: exact
+activePlaces:
+  - mobei
+  - shangdu-yuan
+  - beijing
 title: 历钞法、行科举
 tags:
   - 元
@@ -33,6 +37,7 @@ experiences:
       - work: 元史
         part: 武宗本纪
         kind: classic
+    personalActivity: true
   - id: hai-shan-shangdu-jiwei
     label: 上都即位
     year: 1307
@@ -42,6 +47,7 @@ experiences:
       - work: 元史
         part: 武宗本纪
         kind: classic
+    personalActivity: true
   - id: hai-shan-shangshusheng
     label: 立尚书省理财
     year: 1307
@@ -51,6 +57,7 @@ experiences:
       - work: 元史
         part: 武宗本纪
         kind: classic
+    personalActivity: true
 ---
 
 海山为武宗仁惠宣孝皇帝，顺宗答剌麻八剌长子，母兴圣皇太后弘吉剌氏。《武宗本纪》记至元十八年七月十九日生。成宗大德三年，宁远王阔阔出总兵北边怠于备御，成宗命帝即军中代之；四年八月与海都军战于阔别列之地败之，十二月军至按台山，乃蛮带部落降。五年八月与海都战于迭怯里古，又于合剌合塔力战大败之，亲出阵却敌，尽获辎重。八年十月封怀宁王，赐金印，食瑞州六万五千户；十年七月逾按台山追叛王斡罗思，俘海都子察八儿家属，降王秃曲灭复叛亦败之，北边悉平。

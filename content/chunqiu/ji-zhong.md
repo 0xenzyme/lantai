@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -682
 deathAccuracy: exact
 deathNote: 《史记·郑世家》记郑子十二年「鄭祭仲死」，合鲁庄公十二年前682年。
+activePlaces:
+  - xinzheng
 title: 郑卿，历辅郑庄公诸子
 sources:
   - work: 春秋左傳正義
@@ -37,6 +39,7 @@ experiences:
       - work: 春秋左傳正義
         part: 桓公十一年
         kind: classic
+    personalActivity: true
   - id: jizhong-songzhi
     label: 宋执祭仲立突
     year: -701
@@ -58,6 +61,7 @@ experiences:
       - work: 史记
         part: 郑世家
         kind: classic
+    personalActivity: true
   - id: jizhong-liying
     label: 迎郑子婴
     year: -694
@@ -67,6 +71,7 @@ experiences:
       - work: 春秋左傳正義
         part: 桓公十八年
         kind: classic
+    personalActivity: true
   - id: jizhong-zushi
     label: 祭仲去世
     year: -682

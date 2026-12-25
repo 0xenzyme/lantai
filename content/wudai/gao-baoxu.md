@@ -14,6 +14,8 @@ birthNote: 《新五代史》卷69、《十国春秋》卷101均记建隆三年�
 death: 962
 deathAccuracy: disputed
 deathNote: 《新五代史》卷69与《十国春秋》卷101记建隆三年（962）十一月卒；《旧五代史》卷133作次年春，且对其世系亦有异载。
+activePlaces:
+  - jiangling
 title: 南平第四主，嗣立二年而卒
 tags:
   - 十国
@@ -41,6 +43,7 @@ experiences:
       - work: 十国春秋
         part: 卷101·荆南二·高保勖世家
         kind: classic
+    personalActivity: true
   - id: inherits-jingnan
     label: 接掌荆南军府
     year: 960
@@ -63,6 +66,7 @@ experiences:
       - work: 十国春秋
         part: 卷101·荆南二·高保勖世家
         kind: classic
+    personalActivity: true
 ---
 
 高保勖字省躬，是荆南高氏第四位掌政者。《新五代史》和《十国春秋》都记他是高从诲的第十子。《十国春秋》还说他与兄长高保融同母。又记父亲高从诲格外疼爱他，即使在盛怒时，见到幼年的高保勖也会转怒为喜，荆州人因此称他为“万事休”。后晋天福初年即领汉州刺史。高保融掌荆南后，让他主持内外军务。《十国春秋》记后周广顺元年，他任荆南节度副使；显德初又出任行军司马，兼领宁江军节度使。他在正式接掌荆南之前，已经在军府任事多年。

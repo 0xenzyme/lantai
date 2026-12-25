@@ -30,6 +30,7 @@ experiences:
         part: 卷016·太武五王·临淮王彧
         kind: classic
     note: 尔朱荣入洛杀王公，彧抚膺奔梁，母老恳请得返。
+    personalActivity: true
   - id: yuan-yu-linhuai-situ
     label: 庄帝司徒
     year: 529

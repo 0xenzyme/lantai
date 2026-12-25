@@ -70,6 +70,7 @@ experiences:
       - work: 十国春秋
         part: 卷40·韦庄
         kind: classic
+    personalActivity: true
   - id: ru-shu
     label: 奉使后留蜀
     year: 897
@@ -80,6 +81,7 @@ experiences:
       - work: 十国春秋
         part: 卷40·韦庄
         kind: classic
+    personalActivity: true
   - id: qian-jin
     label: 劝王建称帝
     year: 907
@@ -89,6 +91,7 @@ experiences:
       - work: 十国春秋
         part: 卷40·韦庄
         kind: classic
+    personalActivity: true
   - id: wucheng-san
     label: 武成三年卒
     year: 910

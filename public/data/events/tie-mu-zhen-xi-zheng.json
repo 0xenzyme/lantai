@@ -35,7 +35,11 @@
   ],
   "result": "花剌子模亡，蒙古兵锋抵于里海、黑海之北，中亚易主",
   "causes": [
-    "damengguguo-jianguo"
+    "damengguguo-jianguo",
+    "menggu-mie-xiliao"
+  ],
+  "consequences": [
+    "jialejiahe-zhizhan"
   ],
   "dynasties": [
     "song",
@@ -128,6 +132,12 @@
             ]
           }
         ],
+        "causes": [
+          "tie-mu-zhen-xi-zheng"
+        ],
+        "consequences": [
+          "badu-xi-zheng"
+        ],
         "dynasties": [
           "song",
           "xixia",
@@ -151,6 +161,11 @@
             {
               "text": "速不台",
               "personId": "su-butai"
+            },
+            {
+              "text": "拔都西征",
+              "kind": "event",
+              "id": "badu-xi-zheng"
             }
           ]
         }
@@ -189,7 +204,8 @@
         "datong",
         "beijing",
         "hexi",
-        "lingwu"
+        "lingwu",
+        "yehuling"
       ],
       "lane": ""
     },
@@ -216,6 +232,10 @@
         "yuan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "sanfengshan",
+        "fengxiang"
+      ],
       "lane": ""
     },
     {
@@ -240,6 +260,11 @@
         "yuan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "sanfengshan",
+        "kaifeng",
+        "caizhou"
+      ],
       "lane": ""
     }
   ],

@@ -23,6 +23,7 @@ people:
 result: 宋岁输银十万两、绢二十万匹，宋帝称辽太后为叔母。辽许和并解严，澶州城下的战事停止。
 consequences:
   - qingli-zengbi
+  - fengshan-taishan
 aliases:
   - 澶渊之盟约
   - 景德和议

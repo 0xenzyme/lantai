@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -577
 deathAccuracy: exact
 deathNote: 《史记·秦本纪》记桓公在位二十七年卒，《十二诸侯年表》以前603年为元年、前577年为二十七年。
+activePlaces:
+  - fengxiang
 title: 与晋结令狐之盟，后秦师败于麻隧
 sources:
   - work: 史記
@@ -43,6 +45,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: fu-shi
     label: 秦师伐晋，辅氏受挫
     year: -594
@@ -52,6 +55,7 @@ experiences:
       - work: 春秋左傳正義
         part: 宣公十五年
         kind: classic
+    personalActivity: true
   - id: linghu-and-masui
     label: 秦师败于麻隧
     year: -578

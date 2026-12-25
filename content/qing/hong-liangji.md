@@ -38,6 +38,7 @@ experiences:
       - work: 清史稿
         part: 卷356·列传·洪亮吉
         kind: classic
+    personalActivity: true
   - id: hong-liangji-dakao
     label: 大考翰詹力陈内外弊政
     year: 1798
@@ -47,6 +48,7 @@ experiences:
       - work: 清史稿
         part: 卷356·列传·洪亮吉
         kind: classic
+    personalActivity: true
   - id: hong-liangji-shangshu
     label: 上书言事、遣戍伊犁
     year: 1799
@@ -65,6 +67,7 @@ experiences:
       - work: 清史稿
         part: 卷356·列传·洪亮吉
         kind: classic
+    personalActivity: true
   - id: hong-liangji-zu
     label: 卒于家
     year: 1809

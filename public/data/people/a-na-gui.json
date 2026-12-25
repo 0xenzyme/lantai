@@ -21,6 +21,11 @@
     "bei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "mobei",
+    "woye-zhen",
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -83,6 +88,13 @@
   "events": [
     {
       "id": "liuzhen-zhiluan",
+      "activityDate": {
+        "year": 524,
+        "yearAccuracy": "exact",
+        "yearNote": "《魏书·肃宗纪》系破六韩拔陵起事于正光五年（524）三月；此前正光四年（523）怀荒镇已有杀镇将之事，故通史或作 523。",
+        "endYear": 525,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -113,7 +125,8 @@
           "part": "卷004",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "liuzhen-zhiluan",
@@ -127,7 +140,8 @@
           "part": "突厥传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "tujue-po-rouran",
@@ -168,5 +182,14 @@
       "text": "宇文泰",
       "personId": "yuwen-tai"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "漠北",
+        "kind": "place",
+        "id": "mobei"
+      }
+    ]
+  }
 }

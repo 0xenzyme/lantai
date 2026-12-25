@@ -14,6 +14,8 @@ birthNote: 《史記三家註·秦本紀》索隱稱孝文王五十三而立；�
 death: -250
 deathAccuracy: exact
 deathNote: 《資治通鑑》卷006孝文王元年（前250）記十月己亥即位、三日辛丑薨；《秦本紀》同記三日卒。
+activePlaces:
+  - xianyang
 title: 秦王，除丧即位，三日而卒
 tags:
   - 秦国
@@ -58,6 +60,7 @@ experiences:
       - work: 資治通鑑
         part: 卷005
         kind: classic
+    personalActivity: true
   - id: qin-xiaowen-accession
     label: 继昭襄王并立子楚
     year: -251
@@ -70,6 +73,7 @@ experiences:
       - work: 資治通鑑
         part: 卷006
         kind: classic
+    personalActivity: true
   - id: qin-xiaowen-reforms
     label: 元年赦罪修功臣
     year: -250
@@ -82,6 +86,7 @@ experiences:
       - work: 資治通鑑
         part: 卷006
         kind: classic
+    personalActivity: true
   - id: qin-xiaowen-death
     label: 正式即位三日而卒
     year: -250

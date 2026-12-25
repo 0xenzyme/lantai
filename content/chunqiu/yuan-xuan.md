@@ -34,6 +34,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公二十有八年
         kind: classic
+    personalActivity: true
   - id: sues-duke-cheng
     label: 奔晋与卫成公争讼，胜诉后返卫立瑕
     year: -632
@@ -43,6 +44,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公二十有八年
         kind: classic
+    personalActivity: true
   - id: killed-by-zhou-and-ye
     label: 卫成公获释后，周歂、冶廑杀元咺
     year: -630

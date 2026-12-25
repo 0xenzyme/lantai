@@ -28,6 +28,7 @@ experiences:
       - work: 清史稿
         part: 卷482·儒林传三·雷学淇附崔述
         kind: classic
+    personalActivity: true
   - id: cui-shu-zhuan-kaoxinlu
     label: 专撰考信录
     yearAccuracy: unknown

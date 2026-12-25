@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -682
 deathAccuracy: disputed
 deathNote: 春秋左傳正義·卷08系鲁庄公十二年，专题经传链换算为前682年；史记·卷038《宋微子世家》记宋闵公十年乘丘之役、十一年弑君及奔陈，后续年序较左传少一年，故保留左传换算值并标异说。
+activePlaces:
+  - shangqiu
 title: 宋卿，弑宋闵公
 sources:
   - work: 春秋左傳正義
@@ -37,6 +39,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷08
         kind: classic
+    personalActivity: true
   - id: ngwan-bencheng
     label: 败奔陈国
     year: -682
@@ -47,6 +50,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷08
         kind: classic
+    personalActivity: true
   - id: ngwan-haixing
     label: 被归宋醢之
     year: -682

@@ -18,6 +18,8 @@ people:
 result: 孟知祥并东川后即皇帝位于成都，国号蜀，两川复别为一国，史称后蜀；同年卒、子孟昶继位，后蜀偏安至 965 年亡于宋
 causes:
   - houtang-mie-qianshu
+consequences:
+  - mie-houshu
 aliases:
   - 孟知祥称帝
   - 后蜀建国

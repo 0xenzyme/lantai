@@ -32,6 +32,7 @@ experiences:
       - work: 宋书
         part: 卷059·张畅传
         kind: classic
+    personalActivity: true
   - id: zhang-chang-nanjun
     label: 南郡拒义宣
     year: 454

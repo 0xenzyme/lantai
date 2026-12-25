@@ -100,6 +100,12 @@
           ]
         }
       ],
+      "causes": [
+        "qidan-fa-houjin"
+      ],
+      "consequences": [
+        "hutuo-zhizhan"
+      ],
       "aliases": [
         "白团卫村之战",
         "白团卫之战"
@@ -174,6 +180,10 @@
           "wudai"
         ],
         "gender": "male",
+        "activePlaces": [
+          "yangcheng-baituan",
+          "yecheng"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -185,7 +195,8 @@
       ],
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "阳城之战",
       "sampleYear": 945
@@ -216,6 +227,11 @@
           "wudai"
         ],
         "gender": "male",
+        "activePlaces": [
+          "yangcheng-baituan",
+          "luzhou",
+          "luoyang"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -228,7 +244,8 @@
         "符彦卿"
       ],
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "与诸将击退阳城围军",
       "sampleYear": 945

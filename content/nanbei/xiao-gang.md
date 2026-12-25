@@ -14,6 +14,8 @@ birth: 503
 birthAccuracy: exact
 death: 551
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 梁简文帝，侯景以土囊弑之
 tags:
   - 南北朝
@@ -46,6 +48,7 @@ experiences:
       - work: 梁书
         part: 简文帝纪
         kind: classic
+    personalActivity: true
   - id: xiao-gang-tunang
     label: 土囊之祸
     year: 551

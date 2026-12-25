@@ -20,6 +20,10 @@ people:
   - sima-zhong
   - sima-chi
 result: 帝崩，太弟炽即位，是为怀帝。
+causes:
+  - baxia-zhiluan
+consequences:
+  - yongjia-zhiluan
 aliases:
   - 惠帝食饼中毒
 sources:

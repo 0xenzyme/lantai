@@ -53,6 +53,7 @@ experiences:
       - work: 史記
         part: 孫子吳起列傳
         kind: classic
+    personalActivity: true
   - id: sunbin-maling
     label: 谋救韩、减灶设伏马陵
     event: maling-zhizhan
@@ -65,6 +66,7 @@ experiences:
       - work: 資治通鑑
         part: 卷002
         kind: classic
+    personalActivity: true
 ---
 
 孙膑是孙武后世，《史记·孙子吴起列传》说他生于阿、鄄之间。孙膑曾与庞涓一起学习兵法；庞涓先在魏任惠王将军，自认才能不及孙膑，暗使人把他召到魏国，又因嫉妒用法刑断其双足并黥面，意在使他不能被魏廷重用。传文未记两人的师承姓名，也没有孙膑生年和遭刑之年的绝对锚。孙膑后来借齐国使者之行离开魏国，不应把他从一开始就写成齐军将领。

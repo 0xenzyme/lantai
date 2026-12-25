@@ -84,7 +84,8 @@
         "datong",
         "beijing",
         "hexi",
-        "lingwu"
+        "lingwu",
+        "yehuling"
       ],
       "lane": ""
     }
@@ -140,7 +141,8 @@
         "datong",
         "beijing",
         "hexi",
-        "lingwu"
+        "lingwu",
+        "yehuling"
       ],
       "lane": ""
     },
@@ -166,6 +168,11 @@
         "yuan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "mobei",
+        "sanfengshan",
+        "caizhou"
+      ],
       "lane": ""
     },
     {
@@ -216,6 +223,10 @@
         "yuan"
       ],
       "gender": "male",
+      "activePlaces": [
+        "mobei",
+        "diaoyucheng"
+      ],
       "lane": ""
     },
     {
@@ -306,7 +317,8 @@
       "result": "铁木真称成吉思皇帝，蒙古汗权建立",
       "consequences": [
         "tie-mu-zhen-xi-zheng",
-        "mengxia-zhanzheng"
+        "mengxia-zhanzheng",
+        "wokuotai-jiwei"
       ],
       "aliases": [
         "太祖元年",
@@ -402,7 +414,11 @@
       ],
       "result": "花剌子模亡，蒙古兵锋抵于里海、黑海之北，中亚易主",
       "causes": [
-        "damengguguo-jianguo"
+        "damengguguo-jianguo",
+        "menggu-mie-xiliao"
+      ],
+      "consequences": [
+        "jialejiahe-zhizhan"
       ],
       "dynasties": [
         "song",
@@ -633,6 +649,9 @@
       ],
       "result": "蒙哥死于钓鱼山，东路围鄂州的蒙古军北还，宋蒙战争中断。",
       "parent": "mengsong-zhanzheng",
+      "causes": [
+        "mengge-jiwei"
+      ],
       "consequences": [
         "menggu-hanwei-zhi-zheng"
       ],
@@ -986,6 +1005,9 @@
             "han"
           ],
           "gender": "male",
+          "activePlaces": [
+            "tiaozhi"
+          ],
           "lane": ""
         }
       ]
@@ -1230,7 +1252,8 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "changan"
+            "changan",
+            "renshou-gong"
           ],
           "lane": ""
         },
@@ -1411,7 +1434,11 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "hangzhou"
+            "hangzhou",
+            "xiangyang",
+            "dingjiazhou",
+            "shangdu-yuan",
+            "beijing"
           ],
           "lane": ""
         },
@@ -1442,7 +1469,13 @@
           "gender": "male",
           "activePlaces": [
             "xiangyang",
-            "yashan"
+            "yashan",
+            "jinan",
+            "weizhou",
+            "dingjiazhou",
+            "nanjing",
+            "yangzhou",
+            "beijing"
           ],
           "lane": ""
         },
@@ -1471,7 +1504,13 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "xiangyang"
+            "xiangyang",
+            "jinan",
+            "qingzhou",
+            "kaifeng",
+            "caizhou",
+            "diaoyucheng",
+            "beijing"
           ],
           "lane": ""
         }

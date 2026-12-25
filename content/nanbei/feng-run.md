@@ -36,6 +36,7 @@ experiences:
       - work: 魏书
         part: 皇后传·孝文幽皇后
         kind: classic
+    personalActivity: true
   - id: feng-run-si
     label: 遗诏赐死
     year: 499

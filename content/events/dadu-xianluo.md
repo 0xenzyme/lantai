@@ -37,6 +37,8 @@ causes:
   - hongwu-chengdi
 consequences:
   - weisuo-huangce
+  - zhongqing-guiming
+  - buyuerhai-zhizhan
 aliases:
   - 元顺帝北走
   - 明军入大都

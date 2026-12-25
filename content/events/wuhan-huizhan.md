@@ -32,6 +32,10 @@ partOf:
       - work: 中国抗日战争史
         part: 武汉会战相关章节
         kind: modern
+causes:
+  - taierzhuang-zhanyi
+consequences:
+  - baituan-dazhan
 aliases:
   - 武汉保卫战
 sources:

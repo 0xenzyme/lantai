@@ -22,6 +22,10 @@
     "bei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "datong",
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -103,7 +107,8 @@
           "part": "李崇传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "li-chong-xiaochang",
@@ -126,5 +131,14 @@
       "part": "李崇传",
       "kind": "classic"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "平城",
+        "kind": "place",
+        "id": "datong"
+      }
+    ]
+  }
 }

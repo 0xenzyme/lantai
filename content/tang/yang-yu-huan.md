@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 两唐书未直载生年，据马嵬卒时年三十八逆推。
 death: 756
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 玄宗贵妃，马嵬赐死
 tags:
   - 唐
@@ -52,6 +54,7 @@ experiences:
       - work: 旧唐书
         part: 卷9·本纪第九
         kind: classic
+    personalActivity: true
   - id: yang-guozhong-xiang
     label: 从祖兄国忠拜右相
     year: 752

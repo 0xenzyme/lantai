@@ -17,6 +17,8 @@ deathAccuracy: exact
 activePlaces:
   - yangzhou
   - luoyang
+  - changan
+  - renshou-gong
 title: 隋炀帝，开运河、征高句丽，死于江都
 tags:
   - 隋
@@ -72,6 +74,7 @@ experiences:
       - work: 隋书
         part: 卷3·帝纪第三 炀帝纪上
         kind: classic
+    personalActivity: true
   - id: sui-zheng-gaogouli
     label: 三征高句丽
     yearAccuracy: unknown
@@ -90,6 +93,7 @@ experiences:
       - work: 隋书
         part: 卷4·帝纪第四 炀帝纪下
         kind: classic
+    personalActivity: true
   - id: jiangdu-zhibian
     label: 江都之变遇弑
     yearAccuracy: unknown

@@ -43,6 +43,7 @@ experiences:
       - work: 新五代史
         part: 卷64·后蜀世家
         kind: classic
+    personalActivity: true
   - id: meng-zhixiang-rebel
     label: 举兵反唐
     year: 930
@@ -50,6 +51,7 @@ experiences:
     place: 成都
     note: 与董璋结盟，举兵抗后唐。
     sources: *a1
+    personalActivity: true
   - id: meng-zhixiang-dongchuan
     label: 兼并东川
     year: 932
@@ -57,12 +59,14 @@ experiences:
     place: 东川
     note: 在鸡距桥击败董璋，兼领东、西两川。
     sources: *a1
+    personalActivity: true
   - id: houshu-jianli
     label: 后蜀建立
     yearAccuracy: unknown
     event: houshu-jianli
     note: 孟知祥在成都即帝位，国号蜀。
     sources: *a1
+    personalActivity: true
 ---
 
 孟知祥是邢州龙冈人。其字《新五代史》作保胤，《旧五代史》作保裔。父孟道留事晋王李克用；孟知祥长成后，娶李克用弟弟的女儿，任左教练使。李存勖任晋王时，他掌中门使，担心前任多获罪，便推荐郭崇韬接替，转任马步军都虞候。李存勖称帝后，命他留守太原。后唐伐前蜀，郭崇韬向庄宗举荐孟知祥镇守西川。孟知祥于同光四年抵达成都，随即面对康延孝反叛及庄宗遇变，借平乱收纳军队，在西川扩充诸军，逐渐握有独立的军事力量。

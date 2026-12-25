@@ -29,6 +29,7 @@ experiences:
       - work: 清史稿
         part: 卷404·僧格林沁传
         kind: classic
+    personalActivity: true
   - id: zlx-xugang-1862
     label: 西窜杞县许冈被击破
     year: 1862
@@ -38,6 +39,7 @@ experiences:
       - work: 清史稿
         part: 卷404·僧格林沁传
         kind: classic
+    personalActivity: true
   - id: zlx-jiagou-death-1863
     label: 雉河集老巢覆灭伏诛
     year: 1863

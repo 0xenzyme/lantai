@@ -52,6 +52,7 @@ experiences:
       - work: 辽史
         part: 卷9·景宗本纪下
         kind: classic
+    personalActivity: true
   - id: jiao-shan-beng
     label: 焦山去世，萧后摄政
     year: 982

@@ -68,6 +68,7 @@ experiences:
       - work: 十国春秋
         part: 卷100·武信王世家
         kind: classic
+    personalActivity: true
   - id: advises-conghui
     label: 辅佐高从诲
     yearAccuracy: unknown
@@ -85,6 +86,7 @@ experiences:
       - work: 新五代史
         part: 卷69·南平世家
         kind: classic
+    personalActivity: true
   - id: governs-huangzhou
     label: 任黄州刺史
     year: 963

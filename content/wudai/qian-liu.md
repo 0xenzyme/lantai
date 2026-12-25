@@ -45,6 +45,7 @@ experiences:
       - work: 新五代史
         part: 卷67·吴越世家·钱镠
         kind: classic
+    personalActivity: true
   - id: ci-hang-zhou
     label: 受任杭州刺史
     year: 887
@@ -55,6 +56,7 @@ experiences:
       - work: 新五代史
         part: 卷67·吴越世家·钱镠
         kind: classic
+    personalActivity: true
   - id: feng-wu-yue
     label: 受后梁册封为吴越王
     event: wuyue-jianli
@@ -67,6 +69,7 @@ experiences:
       - work: 新五代史
         part: 卷67·吴越世家·钱镠
         kind: classic
+    personalActivity: true
   - id: yuan-guan-si
     label: 钱元瓘继承吴越
     year: 932

@@ -31,6 +31,7 @@ experiences:
       - work: 周书
         part: 卷009·皇后
         kind: classic
+    personalActivity: true
   - id: chinu-hou-beng
     label: 崩于建德三年
     year: 574

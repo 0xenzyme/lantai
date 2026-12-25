@@ -21,6 +21,9 @@
     "zheng"
   ],
   "gender": "male",
+  "activePlaces": [
+    "xinzheng"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -139,18 +142,33 @@
   "events": [
     {
       "id": "keduan-yuyan",
+      "activityDate": {
+        "year": -722,
+        "yearAccuracy": "exact",
+        "yearNote": "春秋经隐公元年「夏，五月，鄭伯克段于鄢」（隐公元年＝前722）；史记郑世家系段袭郑于庄公二十二年（庄公元年＝前761起算与鲁纪年并行不悖，袭郑即隐公元年）。经传一致。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "xuge-zhizhan",
+      "activityDate": {
+        "year": -707,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·桓公五年》「秋，蔡人、衛人、陳人從王伐鄭」（杜注：王師敗不書，不以告）；《左傳》战于繻葛、祝聃射王中肩；《史記·周本紀》桓王十三年、《鄭世家》莊公三十七年互证。桓公五年＝前707。"
+      },
       "roles": [
         "commander"
       ]
     },
     {
       "id": "zhouzheng-jiaozhi",
+      "activityDate": {
+        "year": -720,
+        "yearAccuracy": "exact",
+        "yearNote": "左传隐公三年（前720）：交质在平王末年，同年传文「王崩」（平王卒于隐公三年）；取前720。为繻葛之战（前707）之前奏。"
+      },
       "roles": [
         "person"
       ]
@@ -179,6 +197,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -200,7 +219,8 @@
           "part": "卷02（隱公三年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "huangquan-jianmu",
@@ -250,6 +270,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -686
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷07魯莊公八年經直記冬十一月癸未「齊無知弑其君諸兒」，莊公八年為前686。《史記·齊太公世家》亦記襄公十二年冬遇弑，但叙作十二月；月次有異，不影响卒年。
+activePlaces:
+  - linzi
 title: 齐君，因杀鲁桓公与失信于臣而遭无知弑杀
 tags:
   - 杀鲁桓公
@@ -51,6 +53,7 @@ experiences:
       - work: 史記
         part: 齊太公世家
         kind: classic
+    personalActivity: true
   - id: xianggong-ju-huan-shou
     label: 拒绝替换连称、管至父戍守
     yearAccuracy: unknown

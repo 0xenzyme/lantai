@@ -42,6 +42,7 @@ experiences:
       - work: 隋书
         part: 文四子传·秦孝王俊
         kind: classic
+    personalActivity: true
   - id: bai-henan-xingtai-ling
     label: 拜河南道行台尚书令
     year: 582
@@ -52,6 +53,7 @@ experiences:
       - work: 隋书
         part: 文四子传·秦孝王俊
         kind: classic
+    personalActivity: true
   - id: fa-chen-xing-jun-yuanshuai
     label: 伐陈为山南道行军元帅
     year: 588
@@ -66,6 +68,7 @@ experiences:
       - work: 隋书
         part: 高祖纪
         kind: classic
+    personalActivity: true
   - id: zuo-shi-mian-guan
     label: 坐奢纵免官，以王就第
     year: 597
@@ -79,6 +82,7 @@ experiences:
       - work: 隋书
         part: 高祖纪
         kind: classic
+    personalActivity: true
   - id: hong-yu-qin-di
     label: 薨于秦邸
     year: 600

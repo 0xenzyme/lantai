@@ -41,6 +41,7 @@ experiences:
         part: 卷031·于栗磾传
         kind: classic
     note: 与崔光迎肃宗，收杀王显。
+    personalActivity: true
   - id: yu-zhong-si
     label: 神龟元年薨
     year: 518

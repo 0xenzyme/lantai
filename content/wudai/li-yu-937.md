@@ -84,6 +84,7 @@ experiences:
       - work: 宋史
         part: 卷478·南唐李氏世家·李煜
         kind: classic
+    personalActivity: true
   - id: guisong-qushi
     label: 归宋后去世
     year: 978

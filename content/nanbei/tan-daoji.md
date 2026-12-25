@@ -32,6 +32,7 @@ experiences:
       - work: 宋书
         part: 文帝纪
         kind: classic
+    personalActivity: true
   - id: yuanjia-beifa
     label: 元嘉北伐
     yearAccuracy: unknown
@@ -41,6 +42,7 @@ experiences:
       - work: 宋书
         part: 檀道济传
         kind: classic
+    personalActivity: true
   - id: tandaoji-zhisi
     label: 檀道济之死
     yearAccuracy: unknown

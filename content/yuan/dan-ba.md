@@ -32,6 +32,7 @@ experiences:
       - work: 元史
         part: 释老传
         kind: classic
+    personalActivity: true
   - id: zhe-chao-zhou
     label: 谪潮州
     year: 1290
@@ -42,6 +43,7 @@ experiences:
       - work: 元史
         part: 释老传
         kind: classic
+    personalActivity: true
   - id: zhui-hao-di-shi
     label: 皇庆追号帝师
     year: 1312

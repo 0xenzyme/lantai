@@ -19,6 +19,10 @@ people:
   - li-si
   - zhao-gao
 result: 李斯具五刑，腰斩咸阳市，夷三族。
+causes:
+  - shiqiu-jiabeng
+consequences:
+  - wangyigong-zhibian
 aliases:
   - 李斯腰斩
 sources:

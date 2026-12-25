@@ -21,7 +21,9 @@
   ],
   "gender": "male",
   "activePlaces": [
-    "beijing"
+    "beijing",
+    "shenyang",
+    "songshan-jinzhou"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -219,18 +221,36 @@
   "events": [
     {
       "id": "daqing-jianguo",
+      "activityDate": {
+        "year": 1636,
+        "yearAccuracy": "exact",
+        "yearNote": "崇德元年夏四月乙酉。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "lifanyuan-sheli",
+      "activityDate": {
+        "year": 1636,
+        "yearAccuracy": "exact",
+        "endYear": 1638,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "songjin-zhizhan",
+      "activityDate": {
+        "year": 1641,
+        "yearAccuracy": "exact",
+        "yearNote": "崇祯十四年七月驻松山，八月夜溃。崇德七年二月松山城陷。",
+        "endYear": 1642,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "commander"
       ]
@@ -292,6 +312,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -314,7 +335,8 @@
           "part": "卷115·职官志",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "songjin-zhizhan",
@@ -329,6 +351,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

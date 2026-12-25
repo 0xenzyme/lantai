@@ -56,6 +56,30 @@
       "topicIds": [
         "wudai"
       ]
+    },
+    {
+      "source": "zheng-longdan",
+      "target": "zheng-maisi",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "郑买嗣建大长和，传子郑仁旻、孙郑隆亶。（《南诏野史》《滇考》）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
+    },
+    {
+      "source": "zheng-longdan",
+      "target": "zhao-shanzheng",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "赵善政曾仕大长和郑氏为清平官，天成三年杨干贞杀郑隆亶后推立善政。（《南诏野史》《滇考》）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
     }
   ],
   "events": [],
@@ -130,6 +154,10 @@
           {
             "text": "杨干贞",
             "personId": "yang-ganzhen"
+          },
+          {
+            "text": "赵善政",
+            "personId": "zhao-shanzheng"
           }
         ]
       }
@@ -158,8 +186,16 @@
       "personId": "zheng-renmin"
     },
     {
+      "text": "郑买嗣",
+      "personId": "zheng-maisi"
+    },
+    {
       "text": "杨干贞",
       "personId": "yang-ganzhen"
+    },
+    {
+      "text": "赵善政",
+      "personId": "zhao-shanzheng"
     }
   ]
 }

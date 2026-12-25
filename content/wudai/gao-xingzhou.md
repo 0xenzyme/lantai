@@ -37,6 +37,7 @@ experiences:
       - work: 资治通鉴
         part: 卷272·后唐纪一·同光元年
         kind: classic
+    personalActivity: true
   - id: holds-jinan-camp
     label: 与符彦卿退守晋安寨
     year: 936
@@ -50,6 +51,7 @@ experiences:
       - work: 资治通鉴
         part: 卷280·后晋纪一·天福元年
         kind: classic
+    personalActivity: true
   - id: leads-xiangzhou-campaign
     label: 奉命讨伐襄州安从进
     yearAccuracy: unknown

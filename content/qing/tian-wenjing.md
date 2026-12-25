@@ -27,6 +27,7 @@ experiences:
       - work: 清史稿
         part: 卷294·田文镜传
         kind: classic
+    personalActivity: true
   - id: tian-wenjing-shanxi-zaizhen-1723
     label: 奏报山西荒歉擢署布政使
     year: 1723
@@ -36,6 +37,7 @@ experiences:
       - work: 清史稿
         part: 卷294·田文镜传
         kind: classic
+    personalActivity: true
   - id: tian-wenjing-henan-xunfu-1724
     label: 调河南旋署巡抚
     year: 1724
@@ -45,6 +47,7 @@ experiences:
       - work: 清史稿
         part: 卷294·田文镜传
         kind: classic
+    personalActivity: true
   - id: tian-wenjing-hetan-zongdu-1727
     label: 授河南总督加兵部尚书
     year: 1727
@@ -54,6 +57,7 @@ experiences:
       - work: 清史稿
         part: 卷294·田文镜传
         kind: classic
+    personalActivity: true
   - id: tian-wenjing-yusong-zongdu-1728
     label: 授河南山东总督加太子太保
     year: 1728
@@ -63,6 +67,7 @@ experiences:
       - work: 清史稿
         part: 卷294·田文镜传
         kind: classic
+    personalActivity: true
   - id: tian-wenjing-zu-1732
     label: 匿灾严诘后乞休卒谥端肃
     year: 1732

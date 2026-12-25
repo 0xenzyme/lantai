@@ -103,6 +103,7 @@ experiences:
       - work: 汉书
         part: 卷056·董仲舒传
         kind: classic
+    personalActivity: true
   - id: jiangdu-xiang
     label: 为江都相，以春秋灾异推阴阳
     yearAccuracy: unknown

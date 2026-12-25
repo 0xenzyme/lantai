@@ -12,6 +12,8 @@ birth: -522
 birthAccuracy: approx
 birthNote: 《史记·仲尼弟子列传》记商瞿小孔子二十九岁。《孔子世家》及《十二诸侯年表》系孔子生于鲁襄公二十二年（前551），推商瞿约前522；索隐引《公羊传》作鲁襄公二十一年（前552），则约前523。均为年龄差推算，并非出生实录。
 deathAccuracy: unknown
+activePlaces:
+  - qufu
 title: 孔门受《易》弟子，传楚人馯臂
 aliases:
   - 子木

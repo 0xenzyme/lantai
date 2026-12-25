@@ -99,6 +99,9 @@ relations:
   - source: du-huang-shang
     target: wei-zhi-yi
     type: kin
+  - source: du-huang-shang
+    target: wei-zhi-yi
+    type: rival
 events:
   - jin-mie-wu-zhizhan
 dynasties:

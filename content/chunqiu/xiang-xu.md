@@ -12,6 +12,8 @@ categories:
 primary: qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - shangqiu
 title: 宋左师，倡弭兵之会
 sources:
   - work: 春秋左傳正義

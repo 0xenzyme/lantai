@@ -47,6 +47,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: serves-under-xian-mie
     label: 迎击秦军时辅佐先蔑
     year: -620
@@ -59,6 +60,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: dies-in-the-jin-court-purge
     label: 作乱后在晋被杀
     year: -618

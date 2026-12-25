@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -550
 deathAccuracy: exact
 deathNote: 《春秋左传正义》襄公二十三年经记「己卯，仲孙速卒」，注称孟庄子；对应前550年。原前553年为在世活动年而非卒年。
+activePlaces:
+  - qufu
 title: 孟庄子，鲁国孟氏之卿
 sources:
   - work: 春秋左傳正義
@@ -34,6 +36,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十六年
         kind: classic
+    personalActivity: true
   - id: mengsunsu-mengju
     label: 与莒国会盟于向
     year: -553
@@ -43,6 +46,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十年
         kind: classic
+    personalActivity: true
   - id: mengsunsu-fazhu
     label: 率鲁军伐邾
     year: -553
@@ -52,6 +56,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十年
         kind: classic
+    personalActivity: true
 ---
 
 仲孙速是孟献子仲孙蔑之子，鲁国孟氏之卿，谥庄，故称孟庄子。襄公十六年，他出现在孟氏封邑郕受围的危急局面中。注疏称郕是鲁国孟氏的邑，又说齐侯因郕“贰晋”而围鲁。仲孙速出而邀击，齐侯称他好勇，认为避开更能成就其名，仲孙速遂封塞鲁国险道海陉而返。传文记下了他的应对与齐侯的判断，却未写双方交战，因此不能把这次出击说成战场胜负。传文以邀击、塞陉和还师为叙事终点，重点在守险应对，而非记载正面交战。

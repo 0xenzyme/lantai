@@ -35,6 +35,8 @@ partOf:
       - work: 金史
         part: 卷七十七
         kind: classic
+causes:
+  - jinjun-dujiang
 aliases:
   - 黄天荡之役
 sources:

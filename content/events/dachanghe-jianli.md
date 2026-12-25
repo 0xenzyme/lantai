@@ -16,6 +16,8 @@ polity:
 people:
   - zheng-maisi
 result: 郑买嗣篡南诏，改国号大长和，蒙氏之族尽灭
+consequences:
+  - dali-jianli
 aliases:
   - 郑买嗣篡南诏
 sources:

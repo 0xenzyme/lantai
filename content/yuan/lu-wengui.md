@@ -36,6 +36,7 @@ experiences:
       - work: 元史
         part: 卷190·陆文圭
         kind: classic
+    personalActivity: true
   - id: lu-wengui-bi-zheng
     label: 再中乡举
     yearAccuracy: unknown

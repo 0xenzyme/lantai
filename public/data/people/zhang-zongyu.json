@@ -16,6 +16,9 @@
     "minbian"
   ],
   "gender": "male",
+  "activePlaces": [
+    "yancheng"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -102,7 +105,8 @@
           "part": "卷21·穆宗本纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "zzy-henanchuan-1864",
@@ -117,11 +121,17 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
             "text": "李鸿章",
             "personId": "li-hongzhang"
+          },
+          {
+            "text": "郾城",
+            "kind": "place",
+            "id": "yancheng"
           }
         ]
       }
@@ -139,6 +149,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -166,6 +177,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

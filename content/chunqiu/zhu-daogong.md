@@ -58,6 +58,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公元年
         kind: classic
+    personalActivity: true
   - id: joins-chongqiu-alliance
     label: 与鲁及诸侯同盟于重丘
     year: -548
@@ -70,6 +71,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公元年
         kind: classic
+    personalActivity: true
   - id: visits-lu-after-song-conference
     label: 继宋会之后到鲁国朝见
     year: -545
@@ -82,6 +84,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十有八年
         kind: classic
+    personalActivity: true
 ---
 
 邾悼公名华，《左传正义》疏称华在鲁襄公十八年即位。邾、鲁在他任内既有边境冲突，也数度同盟；传中特意把邾先前伐鲁与后来被扣押相连，说明两国往来的盟誓并未消除现实争端。

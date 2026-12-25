@@ -47,6 +47,15 @@ relations:
   - source: liu-qi-1098
     target: zhang-jun-1086
     type: rival
+  - source: han-shizhong
+    target: liu-guangshi
+    type: rival
+  - source: liu-guangshi
+    target: liu-qi-1098
+    type: peer
+  - source: liu-guangshi
+    target: yue-fei
+    type: peer
 events:
   - huangtiandang-zhizhan
   - yancheng-zhizhan

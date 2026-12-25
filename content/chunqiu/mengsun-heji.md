@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -481
 deathAccuracy: exact
 deathNote: 《春秋左传正义》哀公十四年经记「八月，辛丑，仲孙何忌卒」；传文称孟懿子卒，对应前481年。
+activePlaces:
+  - qufu
 title: 鲁国孟氏之卿，曾问孝于孔子
 sources:
   - work: 春秋左傳正義
@@ -56,6 +58,7 @@ experiences:
       - work: 春秋左傳正義
         part: 定公十二年
         kind: classic
+    personalActivity: true
   - id: mengsunheji-fazhu
     label: 会同鲁卿伐邾
     year: -493
@@ -65,6 +68,7 @@ experiences:
       - work: 春秋左傳正義
         part: 哀公二年
         kind: classic
+    personalActivity: true
 ---
 
 仲孙何忌是鲁国孟僖子之子，谥懿，世称孟懿子。昭公七年，孟僖子把自己未能相礼视为过失，便讲习礼制，并愿意向能守礼的人学习。临终时，他说礼是立身的根本，认为孔丘是圣人之后，嘱咐何忌与南宫敬叔事孔子、学礼，以安定其位。何忌早年的个人仕履，现存传文没有进一步展开。

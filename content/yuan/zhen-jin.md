@@ -30,6 +30,7 @@ experiences:
       - work: 元史
         part: 裕宗传
         kind: classic
+    personalActivity: true
   - id: zhen-jin-shanchuan
     label: 禅位之议与薨逝
     year: 1285

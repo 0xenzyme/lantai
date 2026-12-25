@@ -12,6 +12,8 @@ primary: royal-kin
 birthAccuracy: unknown
 death: 1280
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 世祖子，安西王兼秦王
 sources:
   - work: 元史
@@ -28,6 +30,7 @@ experiences:
         part: 卷108·诸王表
         kind: classic
     yearNote: 取本纪、列传纪年推得公历岁次，非精确月日。
+    personalActivity: true
   - id: mang-ge-la-qin
     label: 益封秦王
     year: 1273
@@ -38,6 +41,7 @@ experiences:
         part: 卷108·诸王表
         kind: classic
     yearNote: 取本纪、列传纪年推得公历岁次，非精确月日。
+    personalActivity: true
 ---
 
 忙哥剌为世祖第三子。至元九年冬十月丙戌，封安西王，赐京兆为分地，驻兵六盘山，出镇长安，统河西、土番、四川诸处，置王相府。十年又诏安西王益封秦王，别赐金印；府在长安者曰安西，在六盘者曰开成，皆听为宫邸。岁赐段绢各一千匹，至元十八年分拨吉州路户钞以充王帑。

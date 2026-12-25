@@ -14,6 +14,9 @@ birthAccuracy: unknown
 death: 425
 deathAccuracy: exact
 deathNote: 「始光二年，屈孑死，昌僭立」（魏书·铁弗刘虎传），勃勃即屈孑，太宗所改名。
+activePlaces:
+  - tongwancheng
+  - changan
 title: 夏王，筑统万城而僭号，其死即北魏西进之机
 tags:
   - 南北朝
@@ -37,6 +40,7 @@ experiences:
       - work: 魏书
         part: 铁弗刘虎传
         kind: classic
+    personalActivity: true
   - id: helian-bobo-tongwan
     label: 营建统万城
     year: 413
@@ -47,6 +51,7 @@ experiences:
       - work: 魏书
         part: 铁弗刘虎传
         kind: classic
+    personalActivity: true
   - id: helian-bobo-changan
     label: 破义真据长安
     year: 417
@@ -56,6 +61,7 @@ experiences:
       - work: 魏书
         part: 铁弗刘虎传
         kind: classic
+    personalActivity: true
   - id: helian-bobo-siguang
     label: 始光二年崩
     year: 425

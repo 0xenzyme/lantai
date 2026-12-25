@@ -49,6 +49,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传·阎若璩
         kind: classic
+    personalActivity: true
   - id: yan-ruoqu-bo-xue-hongru-baba
     label: 应博学鸿儒科报罢
     year: 1679
@@ -58,6 +59,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传·阎若璩
         kind: classic
+    personalActivity: true
   - id: yan-ruoqu-xiu-yitongzhi
     label: 与修一统志撰四书释地
     yearAccuracy: unknown

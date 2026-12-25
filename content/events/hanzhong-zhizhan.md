@@ -34,6 +34,9 @@ commanders:
   - id: zhang-he
     side: wei
 result: 刘备据有汉中，进位汉中王，曹刘以秦岭为界对峙
+causes:
+  - tongguan-zhizhan
+  - yizhou-zhizhan
 sources:
   - work: 三国志
     part: 蜀书·先主传

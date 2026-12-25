@@ -37,6 +37,7 @@ experiences:
       - work: 清史稿
         part: 卷507·畴人二·汪莱
         kind: classic
+    personalActivity: true
   - id: wang-lai-yougong-ru-du-xiuzhi
     label: 优贡入都考取教习入馆纂修
     year: 1807
@@ -46,6 +47,7 @@ experiences:
       - work: 清史稿
         part: 卷507·畴人二·汪莱
         kind: classic
+    personalActivity: true
   - id: wang-lai-shucheng-yixu
     label: 志书成议叙选石埭训导
     year: 1809
@@ -55,6 +57,7 @@ experiences:
       - work: 清史稿
         part: 卷507·畴人二·汪莱
         kind: classic
+    personalActivity: true
   - id: wang-lai-gongjian-chuangshu
     label: 攻坚创术著衡斋算学
     yearAccuracy: unknown

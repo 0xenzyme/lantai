@@ -11,6 +11,9 @@ categories:
 primary: monarch
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - changan
+  - luoyang
 title: 武王之子，由周公摄政至亲政
 aliases:
   - 周成王

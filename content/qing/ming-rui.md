@@ -33,6 +33,7 @@ experiences:
       - work: 清史稿
         part: 卷327·明瑞传
         kind: classic
+    personalActivity: true
   - id: ming-rui-zheng-huojizhan-1759
     label: 从征霍集占图形紫光阁
     year: 1759
@@ -42,6 +43,7 @@ experiences:
       - work: 清史稿
         part: 卷327·明瑞传
         kind: classic
+    personalActivity: true
   - id: ming-rui-yili-jiangjun-1762
     label: 出任伊犁将军
     year: 1762
@@ -51,6 +53,7 @@ experiences:
       - work: 清史稿
         part: 卷327·明瑞传
         kind: classic
+    personalActivity: true
   - id: ming-rui-wushi-zhiluan-1765
     label: 讨平乌什回乱
     year: 1765
@@ -60,6 +63,7 @@ experiences:
       - work: 清史稿
         part: 卷327·明瑞传
         kind: classic
+    personalActivity: true
   - id: ming-rui-manjie-1767
     label: 蛮结破栅封诚嘉毅勇公
     year: 1767
@@ -69,6 +73,7 @@ experiences:
       - work: 清史稿
         part: 卷327·明瑞传
         kind: classic
+    personalActivity: true
   - id: ming-rui-xiaomengyu-1768
     label: 小猛育殿后殉国
     year: 1768

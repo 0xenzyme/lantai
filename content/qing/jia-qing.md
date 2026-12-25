@@ -36,6 +36,7 @@ experiences:
       - work: 清史稿
         part: 卷16·仁宗本纪
         kind: classic
+    personalActivity: true
   - id: chuanchu-qiyi
     label: 平川楚教匪
     yearAccuracy: unknown
@@ -45,6 +46,7 @@ experiences:
       - work: 清史稿
         part: 卷16·仁宗本纪
         kind: classic
+    personalActivity: true
   - id: jia-qing-zhu-heshen
     label: 亲政诛和珅
     year: 1799
@@ -72,6 +74,7 @@ experiences:
       - work: 清史稿
         part: 卷16·仁宗本纪
         kind: classic
+    personalActivity: true
 ---
 
 颙琰为高宗第十五子，母魏佳氏。清史稿本纪记其生于乾隆二十五年十月初六，五十四年封嘉亲王，六十年九月被策立为皇太子。嘉庆元年正月，高宗举行内禅、授玺，颙琰即位，尊父为太上皇帝；皇帝虽已即位，朝政仍在高宗训政之下。两次权力交接相隔四年，嘉庆初年的决策环境不能与亲政后混为一谈。

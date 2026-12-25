@@ -19,6 +19,9 @@
     "qi"
   ],
   "gender": "male",
+  "activePlaces": [
+    "linzi"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -94,6 +97,11 @@
   "events": [
     {
       "id": "tianshi-daiqi",
+      "activityDate": {
+        "year": -386,
+        "yearAccuracy": "exact",
+        "yearNote": "周安王十六年（前386）初命齐大夫田和为诸侯（《资治通鉴》卷一）。此前前391田和迁齐康公于海上、前388会魏文侯于浊泽求为诸侯为前奏。"
+      },
       "roles": [
         "person"
       ]
@@ -121,7 +129,8 @@
           "part": "卷001",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "tianhe-zhuoze",
@@ -141,6 +150,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -167,7 +177,8 @@
           "part": "卷001",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "tianshi-daiqi",
@@ -186,7 +197,8 @@
           "part": "卷001",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "tianhe-death",

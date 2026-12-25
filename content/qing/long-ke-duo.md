@@ -32,6 +32,7 @@ experiences:
       - work: 清史稿
         part: 卷295·列传八十二·隆科多
         kind: classic
+    personalActivity: true
   - id: longkeduo-bujun-tongling
     label: 康熙五十年授步军统领
     year: 1711
@@ -41,6 +42,7 @@ experiences:
       - work: 清史稿
         part: 卷295·列传八十二·隆科多
         kind: classic
+    personalActivity: true
   - id: longkeduo-lifanyuan-shangshu
     label: 康熙五十九年擢理藩院尚书
     year: 1720
@@ -53,6 +55,7 @@ experiences:
       - work: 清史稿
         part: 卷181·表二十一·尚书年表一
         kind: classic
+    personalActivity: true
   - id: longkeduo-shou-guming
     label: 圣祖大渐受顾命、总理事务袭一等公
     year: 1722
@@ -65,6 +68,7 @@ experiences:
       - work: 清史稿
         part: 卷167·表七·世爵世职表一
         kind: classic
+    personalActivity: true
   - id: longkeduo-niulun-hui
     label: 家仆案罢尚书、勘议俄罗斯边界
     year: 1726
@@ -74,6 +78,7 @@ experiences:
       - work: 清史稿
         part: 卷295·列传八十二·隆科多
         kind: classic
+    personalActivity: true
   - id: longkeduo-yupu-an-jinbi
     label: 玉牒案会鞫、永远禁锢
     year: 1727

@@ -49,6 +49,7 @@ experiences:
       - work: 旧唐书
         part: 僖宗本纪、黄巢传
         kind: classic
+    personalActivity: true
   - id: shangyuanyi-tuwei
     label: 汴州上源驿遭朱温夜袭，突围结世仇
     year: 884
@@ -59,6 +60,7 @@ experiences:
       - work: 资治通鉴
         part: 卷二百五十五
         kind: classic
+    personalActivity: true
   - id: qinwang-jinwang
     label: 勤王讨伐王行瑜李茂贞，进册晋王
     year: 895

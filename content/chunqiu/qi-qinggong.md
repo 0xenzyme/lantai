@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -582
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷26魯成公九年經直記「秋，七月，丙子，齊侯無野卒」，成公九年為前582；同經又記冬葬齊頃公。《史記·齊太公世家》記頃公十七年卒。
+activePlaces:
+  - linzi
 title: 鞌战败后薄赋恤民的齐君
 tags:
   - 鞌之战
@@ -35,6 +37,7 @@ experiences:
       - work: 史記
         part: 齊太公世家
         kind: classic
+    personalActivity: true
   - id: qinggong-chao-jin
     label: 朝晋而请尊景公为王
     yearAccuracy: unknown

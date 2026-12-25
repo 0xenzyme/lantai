@@ -214,6 +214,11 @@
     },
     {
       "id": "qidan-gaihao-liao",
+      "activityDate": {
+        "year": 947,
+        "yearAccuracy": "exact",
+        "yearNote": "辽史卷4：大同元年（947）正月丁亥朔备法驾入汴御崇元殿受百官贺；二月丁巳朔\"建国号大辽，大赦，改元大同\"，升镇州为中京；旧五代史卷99同（\"二月丁巳朔……制改晋国为大辽国，大赦天下，号会同十年\"）；通鉴卷286系正月入汴、二月受朝。四月丙子北返卒于杀胡林（通鉴卷286；辽史卷4作崩于栾城）。新五代史卷72将\"更其国号大辽\"系于会同元年（938），与辽史、旧五代史、通鉴的 947 年说并存，此处取 947。"
+      },
       "roles": [
         "person"
       ]
@@ -226,6 +231,13 @@
     },
     {
       "id": "qidan-mie-houjin",
+      "activityDate": {
+        "year": 946,
+        "yearAccuracy": "exact",
+        "yearNote": "通鉴系开运三年（946）契丹大举南伐，杜重威全军降；明年正月入汴，废晋主。跨946、947两年。",
+        "endYear": 947,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "commander"
       ]
@@ -245,6 +257,13 @@
     },
     {
       "id": "yanyun-shiliuzhou-gerang",
+      "activityDate": {
+        "year": 936,
+        "yearAccuracy": "exact",
+        "yearNote": "事分两步：936 年七月石敬瑭求援时许割卢龙一道及雁门关以北诸州（通鉴卷280），同年十一月建国册约即列幽、蓟、瀛、莫、涿、檀、顺、新、妫、儒、武、云、应、寰、朔、蔚十六州并岁输帛三十万匹（通鉴卷280；新五代史卷8书十六州\"入于契丹\"）；938 年（辽会同元年）十一月晋遣赵莹奉表以十六州并图籍来献，辽升幽州为南京，正式交割（辽史卷4）。起年取许割之 936 年，止于交割完成的 938 年。",
+        "endYear": 938,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -291,6 +310,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -313,6 +333,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -334,7 +355,8 @@
           "part": "卷4·太宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

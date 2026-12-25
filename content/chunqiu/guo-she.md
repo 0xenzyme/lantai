@@ -11,6 +11,8 @@ categories:
 primary: consort-kin
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - quwo
 title: 晋惠公舅，韩原之战车右
 sources:
   - work: 春秋左傳正義

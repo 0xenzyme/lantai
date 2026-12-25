@@ -45,6 +45,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传
         kind: classic
+    personalActivity: true
   - id: wang-niansun-hegong
     label: 河堤漫口罢、特旨留督办河工
     year: 1801
@@ -54,6 +55,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传
         kind: classic
+    personalActivity: true
   - id: wang-niansun-guangya
     label: 撰广雅疏证十年而成
     yearAccuracy: unknown

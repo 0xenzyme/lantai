@@ -33,6 +33,7 @@ experiences:
         part: 卷022·孝文五王列传·京兆王愉
         kind: classic
     note: 顺皇后召妾毁辱，帝杖后出州，怿势劣二弟而生愧恨。
+    personalActivity: true
   - id: yuan-yu-xindu
     label: 信都僭号
     year: 508
@@ -42,6 +43,7 @@ experiences:
         part: 卷022·孝文五王列传·京兆王愉
         kind: classic
     note: 八月杀长史羊灵引，南坛称帝，号建平元年，李平讨平。
+    personalActivity: true
 ---
 
 京兆王愉，字宣德，孝文帝子。太和二十一年封，镇徐州而委政长史；世宗爱之，诸弟晨昏出入宫掖，屡与共射华林。愉纳李姓妾，顺皇后毁辱逼为尼，帝杖五十而出冀州。愉好诗文，引宋世景、祖莹等为宾，所得多散贫士，又崇信佛教，用度至不接，与广平王怀竞慕奢丽。

@@ -20,7 +20,8 @@
   ],
   "gender": "male",
   "activePlaces": [
-    "suzhou"
+    "suzhou",
+    "shaoxing"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -122,12 +123,22 @@
   "events": [
     {
       "id": "fujiao-zhizhan",
+      "activityDate": {
+        "year": -494,
+        "yearAccuracy": "exact",
+        "yearNote": "《左傳·哀公元年》「吳王夫差敗越於夫椒，報槜李也，遂入越」；《史記·越王句踐世家》句踐三年（前494）「敗之夫椒…保棲於會稽」。哀公元年＝前494。"
+      },
       "roles": [
         "commander"
       ]
     },
     {
       "id": "lize-zhizhan",
+      "activityDate": {
+        "year": -478,
+        "yearAccuracy": "exact",
+        "yearNote": "《左傳·哀公十七年》「三月，越子伐吳。吳子禦之笠澤，夾水而陳…越子以三軍潛涉，當吳中軍而鼓之，吳師大亂，遂敗之」。哀公十七年＝前478。"
+      },
       "roles": [
         "commander"
       ]
@@ -140,18 +151,33 @@
     },
     {
       "id": "yue-mie-wu",
+      "activityDate": {
+        "year": -473,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·哀公二十二年》「冬，十一月，丁卯，越滅吳」；《左傳》請使吳王居甬東、乃縊；《史記·吳太伯世家》夫差二十三年十一月丁卯越敗吳、遂自剄死——经传两系一致，争议小。围城战起于约前475（越世家「留圍之三年」）。"
+      },
       "roles": [
         "commander"
       ]
     },
     {
       "id": "yue-xi-wu-482",
+      "activityDate": {
+        "year": -482,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·哀公十三年》经「於越入吳」；《左傳》六月丙子越子伐吴…丁亥入吳；《國語·吳語》韋昭注「黃池會在魯哀十三年」；《史記·吳太伯世家》夫差十四年（前482）六月丙子/乙酉/丙戌/丁亥同载。哀公十三年＝前482。"
+      },
       "roles": [
         "commander"
       ]
     },
     {
       "id": "zuili-zhizhan",
+      "activityDate": {
+        "year": -496,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·定公十四年》「五月，於越敗吳于槜李。吳子光卒」；《左傳》靈姑浮以戈擊闔廬，闔廬傷將指，還卒於陘；《史記·吳太伯世家》闔廬十九年（前496）「迎撃之槜李…吳王病傷而死」。定公十四年＝前496。"
+      },
       "roles": [
         "commander"
       ]
@@ -177,7 +203,8 @@
           "part": "卷56（定公十四年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "fujiao-zhizhan",
@@ -192,6 +219,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -217,7 +245,8 @@
           "part": "卷59（哀公十三年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "lize-zhizhan",
@@ -231,7 +260,8 @@
           "part": "卷60（哀公十七、二十二年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yue-mie-wu",
@@ -245,7 +275,8 @@
           "part": "卷60（哀公十七、二十二年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

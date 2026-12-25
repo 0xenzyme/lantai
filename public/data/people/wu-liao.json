@@ -21,6 +21,9 @@
     "wu-guo"
   ],
   "gender": "male",
+  "activePlaces": [
+    "suzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -83,6 +86,11 @@
   "events": [
     {
       "id": "jifu-zhizhan",
+      "activityDate": {
+        "year": -519,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·昭公二十三年》「戊辰，吳敗頓、胡、沈、蔡、陳、許之師于雞父」（戊辰晦，七月二十九日）。昭公二十三年＝前519。"
+      },
       "roles": [
         "commander"
       ]
@@ -111,7 +119,8 @@
           "part": "卷50（昭公二十三年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "wuliao-nu-fa-chu",
@@ -144,6 +153,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -662
 deathAccuracy: exact
 deathNote: 《春秋左傳正義·莊公三十有二年》经书公子牙卒，传记其饮鸩后至逵泉而死。《十二诸侯年表》列于前662年。
+activePlaces:
+  - qufu
 title: 鲁公子，议嗣举庆父，饮鸩而死
 aliases:
   - 公子牙
@@ -44,6 +46,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
   - id: forced-to-drink-poison
     label: 被迫饮鸩，至逵泉卒
     year: -662

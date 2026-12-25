@@ -106,6 +106,7 @@ experiences:
       - work: 隋书
         part: 卷七十五·列传第四十·儒林·刘焯
         kind: classic
+    personalActivity: true
   - id: liu-zhuo-zu
     label: 大业六年卒，刘炫请谥不许
     year: 610

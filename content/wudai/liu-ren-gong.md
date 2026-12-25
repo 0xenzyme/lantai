@@ -36,6 +36,7 @@ experiences:
       - work: 旧五代史
         part: 卷135·刘守光传
         kind: classic
+    personalActivity: true
   - id: breaks-with-jin
     label: 拒援晋军并击败李克用
     year: 897
@@ -45,6 +46,7 @@ experiences:
       - work: 旧五代史
         part: 卷135·刘守光传
         kind: classic
+    personalActivity: true
   - id: imprisoned-by-son
     label: 被刘守光囚禁
     year: 907
@@ -54,6 +56,7 @@ experiences:
       - work: 旧五代史
         part: 卷135·刘守光传
         kind: classic
+    personalActivity: true
   - id: houdang-mie-yan
     label: 晋灭燕
     yearAccuracy: unknown
@@ -63,6 +66,7 @@ experiences:
       - work: 旧五代史
         part: 卷135·刘守光传
         kind: classic
+    personalActivity: true
   - id: executed-at-yanmen
     label: 被处死于雁门
     year: 914

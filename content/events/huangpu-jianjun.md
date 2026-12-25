@@ -14,6 +14,10 @@ placeNow: 今广东广州黄埔区
 polity:
   - minguo
 result: 军官学校成立，国民革命军有了自己的军官来源
+causes:
+  - guogong-hezuo
+consequences:
+  - beifa-zhanzheng
 aliases:
   - 黄埔军校
   - 陆军军官学校

@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -697
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷06鲁桓公十五年经记三月乙未天王崩，注明桓王；《今本竹書紀年·晉紀》桓王二十三年亦记三月乙未王陟。鲁桓公十五年为前697年。
+activePlaces:
+  - luoyang
 title: 周天子，繻葛之战亲率王师
 tags:
   - 繻葛之战
@@ -60,6 +62,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷05（桓公五年傳）
         kind: classic
+    personalActivity: true
   - id: huanwang-beng
     label: 桓王崩
     year: -697

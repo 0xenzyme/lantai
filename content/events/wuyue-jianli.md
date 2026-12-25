@@ -15,6 +15,11 @@ polity:
 people:
   - qian-liu
 result: 钱镠进封吴越王，都杭州；两浙之别为一国，史称吴越。
+causes:
+  - zhu-wen-dai-tang
+consequences:
+  - qianliu-baojing
+  - wuyue-natu
 sources:
   - work: 资治通鉴
     part: 后梁纪·开平元年

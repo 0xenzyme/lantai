@@ -28,6 +28,7 @@ experiences:
       - work: 元史
         part: 卷114·后妃一
         kind: classic
+    personalActivity: true
   - id: su-ge-ba-la-death
     label: 泰定四年崩
     year: 1327

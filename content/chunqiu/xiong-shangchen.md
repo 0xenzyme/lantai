@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -614
 deathAccuracy: exact
 deathNote: 《十二諸侯年表》前625列楚穆王元年，前613列楚莊王元年；《史記·楚世家》记穆王十二年卒，故末年为前614。
+activePlaces:
+  - jiangling
 title: 楚穆王，弑成王自立
 aliases:
   - 楚穆王
@@ -37,6 +39,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷17
         kind: classic
+    personalActivity: true
   - id: xiongshangchen-first-year
     label: 楚穆王元年
     year: -625
@@ -46,6 +49,7 @@ experiences:
       - work: 史記三家註
         part: 卷014
         kind: classic
+    personalActivity: true
   - id: xiongshangchen-appoint-pan
     label: 任潘崇为太师
     year: -625
@@ -56,6 +60,7 @@ experiences:
       - work: 史記
         part: 卷040
         kind: classic
+    personalActivity: true
   - id: xiongshangchen-died
     label: 穆王十二年卒
     year: -614

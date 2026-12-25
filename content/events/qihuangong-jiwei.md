@@ -25,6 +25,7 @@ causes:
 consequences:
   - guanzhong-gaige
   - zhaoling-zhimeng
+  - changshao-zhizhan
 aliases:
   - 小白入齐
   - 鲍叔牙荐管仲

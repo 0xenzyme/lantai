@@ -10,6 +10,8 @@ categories:
   - general
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - xianyang
 title: 秦内史，攻韩俘韩王安
 sources:
   - work: 史記

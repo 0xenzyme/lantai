@@ -23,6 +23,7 @@ causes:
   - jingkang-zhibian
 consequences:
   - jinjun-dujiang
+  - linan-dingdu
 aliases:
   - 赵构即位
   - 建炎即位

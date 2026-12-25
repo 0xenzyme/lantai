@@ -85,6 +85,11 @@
   "events": [
     {
       "id": "mayin-jian-chu",
+      "activityDate": {
+        "year": 907,
+        "yearAccuracy": "exact",
+        "yearNote": "取 907 年四月辛未后梁封马殷楚王（通鉴卷266；新五代史卷66\"梁太祖即位……封楚王\"），与吴越同年封王；927 年六月丙申后唐封楚国王，仪制始备（通鉴卷275）。"
+      },
       "roles": [
         "person"
       ]
@@ -124,7 +129,8 @@
           "part": "卷266·后梁纪一·开平元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "feng-chu-guo-wang",
@@ -140,6 +146,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

@@ -23,6 +23,8 @@ commanders:
   - id: yang-ye
     side: song
 result: 宋军击退入关辽军，擒获都指挥使李重诲
+causes:
+  - gaolianghe-zhizhan
 sources:
   - work: 宋史
     part: 卷4·太宗本纪一

@@ -14,6 +14,7 @@ death: 1357
 deathAccuracy: exact
 activePlaces:
   - xiangyang
+  - kaifeng
 title: 世袭万户，克襄阳
 tags:
   - 元
@@ -35,6 +36,7 @@ experiences:
       - work: 元史
         part: 答失八都鲁传
         kind: classic
+    personalActivity: true
   - id: tai-kang-da-jie
     label: 太康大捷
     year: 1356
@@ -45,6 +47,7 @@ experiences:
       - work: 元史
         part: 答失八都鲁传
         kind: classic
+    personalActivity: true
   - id: you-fen-zu-si
     label: 忧愤而卒
     year: 1357

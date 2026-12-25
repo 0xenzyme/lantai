@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -563
 deathAccuracy: exact
 deathNote: 《左传》鲁襄公十年（前563）冬十月戊辰直记尉止等攻郑执政，杀子驷、子国、子耳。
+activePlaces:
+  - xinzheng
 title: 郑司马，子产之父
 sources:
   - work: 春秋左傳正義
@@ -46,6 +48,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公五年
         kind: classic
+    personalActivity: true
   - id: invades-cai-with-zier
     label: 与子耳侵蔡、获蔡司马
     year: -565
@@ -55,6 +58,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公八年
         kind: classic
+    personalActivity: true
 ---
 
 子国为郑穆公之子，是子产之父。成公五年，郑悼公赴楚申辩，楚人因争讼拘执皇戍与子国；左传注明确子国是穆公之子。这段经历写的是郑国君臣因与楚国的争讼一同受拘，不能据此把子国列为楚臣。郑悼公获释归国后，使公子偃向晋请和。

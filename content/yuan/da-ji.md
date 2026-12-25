@@ -12,6 +12,8 @@ primary: consort
 birthAccuracy: unknown
 death: 1322
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 太后答己
 tags:
   - 元
@@ -30,6 +32,7 @@ experiences:
       - work: 元史
         part: 列传
         kind: classic
+    personalActivity: true
   - id: tai-huang-tai-hou
     label: 武宗尊皇太后
     year: 1307
@@ -40,6 +43,7 @@ experiences:
       - work: 元史
         part: 列传
         kind: classic
+    personalActivity: true
   - id: zhi-zhi-beng
     label: 至治三年崩
     year: 1322

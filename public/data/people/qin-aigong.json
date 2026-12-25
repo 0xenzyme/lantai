@@ -20,6 +20,9 @@
     "qin"
   ],
   "gender": "male",
+  "activePlaces": [
+    "fengxiang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -58,6 +61,11 @@
   "events": [
     {
       "id": "qin-jiuchu",
+      "activityDate": {
+        "year": -505,
+        "yearAccuracy": "exact",
+        "yearNote": "《左傳·定公五年》「申包胥以秦師至。秦子蒲、子虎帥車五百乘以救楚」；《史記·楚世家》昭王十一年（前505）六月「敗呉於稷」。定公五年＝前505。"
+      },
       "roles": [
         "person"
       ]
@@ -77,7 +85,8 @@
           "part": "卷54（定公四年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "aigong-fu-wuyi",
@@ -91,7 +100,8 @@
           "part": "卷54（定公四年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "qin-jiuchu",
@@ -110,7 +120,8 @@
           "part": "卷55（定公五年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

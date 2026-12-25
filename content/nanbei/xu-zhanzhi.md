@@ -30,6 +30,7 @@ experiences:
         part: 卷071·徐湛之传
         kind: classic
     note: 永初三年诏封外孙湛之为枝江县侯。
+    personalActivity: true
   - id: xu-zhanzhi-yuanjia-22
     label: 范晔之狱
     year: 445
@@ -39,6 +40,7 @@ experiences:
         part: 卷071·徐湛之传
         kind: classic
     note: 范晔谋逆，湛之先与同后发其事，诣廷尉归罪获慰遣。
+    personalActivity: true
   - id: xu-zhanzhi-yuanjian-mo
     label: 元凶弑夜遇害
     year: 453

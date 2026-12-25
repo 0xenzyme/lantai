@@ -35,6 +35,11 @@ result: 荆湖、后蜀、南汉、南唐和北汉先后并入宋，十国的割
 causes:
   - chenqiao-bingbian
   - shizong-zheng-nantang
+consequences:
+  - ping-jinghu
+  - mie-houshu
+  - mie-nanhan
+  - mie-nantang
 aliases:
   - 宋灭诸国
   - 宋平列国

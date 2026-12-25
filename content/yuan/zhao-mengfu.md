@@ -17,6 +17,7 @@ death: 1322
 deathAccuracy: exact
 activePlaces:
   - jinan
+  - beijing
 title: 书画巨匠，松雪道人
 tags:
   - 元
@@ -74,6 +75,7 @@ experiences:
       - work: 元史
         part: 赵孟頫传
         kind: classic
+    personalActivity: true
   - id: zhao-mengfu-hanlin
     label: 拜翰林学士承旨
     year: 1316
@@ -84,6 +86,7 @@ experiences:
       - work: 元史
         part: 赵孟頫传
         kind: classic
+    personalActivity: true
   - id: zhao-mengfu-sangge
     label: 议蠲理算钱粮
     year: 1290
@@ -94,6 +97,7 @@ experiences:
       - work: 元史
         part: 赵孟頫传
         kind: classic
+    personalActivity: true
 ---
 
 赵孟頫字子昂，宋太祖子秦王德芳之后；五世祖秀安僖王子偁，四世祖崇宪靖王伯圭，赐第湖州，故为湖州人。父与訔仕宋至大官，孟頫幼聪慧，读书过目辄成诵，为文操笔立就；年十四用父荫补官，试中吏部铨法调真州司户参军，宋亡家居益自力于学。

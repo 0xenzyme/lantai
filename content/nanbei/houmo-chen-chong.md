@@ -28,6 +28,7 @@ experiences:
       - work: 周书
         part: 卷016·侯莫陈崇传
         kind: classic
+    personalActivity: true
   - id: houmo-chen-chong-yingtai
     label: 迎太祖统军
     year: 534
@@ -46,6 +47,7 @@ experiences:
       - work: 周书
         part: 卷016·侯莫陈崇传
         kind: classic
+    personalActivity: true
   - id: houmo-chen-chong-baoding
     label: 保定私语
     year: 563

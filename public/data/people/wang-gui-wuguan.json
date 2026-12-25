@@ -42,6 +42,18 @@
       "topicIds": [
         "nanbei"
       ]
+    },
+    {
+      "source": "wang-gui-wuguan",
+      "target": "yuwen-yun",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "北周武帝时王轨屡陈太子宇文赟失德并请易储，宣帝即位后遣使杀王轨于徐州。（《周书·王轨传》）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
     }
   ],
   "events": [],
@@ -80,7 +92,8 @@
           "part": "王轨传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "wang-gui-death",

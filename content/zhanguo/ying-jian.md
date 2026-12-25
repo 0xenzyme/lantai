@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -400
 deathAccuracy: exact
 deathNote: 《資治通鑑》卷001安王二年（前400）直記秦簡公薨、子惠公立；《史記·秦本紀》作簡公十六年卒，集解引徐廣曰「表云十五年也」，索隱引《紀年》作「簡公九年卒，次敬公立，十二年卒，乃立惠公」，在位年數諸說不一；卒年取通鑑直記，與年表前400行秦簡公十五年之系年相合，不隨在位年數強推。
+activePlaces:
+  - fengxiang
 title: 秦简公，令吏带剑、筑重泉
 tags:
   - 秦国
@@ -48,6 +50,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: qin-jian-tax
     label: 秦初租禾
     yearAccuracy: unknown

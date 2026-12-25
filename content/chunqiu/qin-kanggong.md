@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -609
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷20文公十八年經直記「秦伯罃卒」，魯文公十八年為前609年；《史記·秦本紀》記康公立十二年卒，《十二諸侯年表》前620年為康公元年，十二年恰為前609年。
+activePlaces:
+  - fengxiang
 title: 穆公太子，令狐、河曲與晉爭衡
 tags:
   - 令狐之戰
@@ -49,6 +51,7 @@ experiences:
       - work: 史記
         part: 秦本紀
         kind: classic
+    personalActivity: true
   - id: qinkang-shi-xiqishu
     label: 遣西乞術聘魯
     year: -615
@@ -58,6 +61,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷19（文公十二年至十三年經傳）
         kind: classic
+    personalActivity: true
   - id: hequ-zhizhan
     label: 伐晉取羈馬，戰於河曲
     yearAccuracy: unknown
@@ -70,6 +74,7 @@ experiences:
       - work: 史記
         part: 秦本紀
         kind: classic
+    personalActivity: true
   - id: qinkang-shihui-shi
     label: 遣士會赴魏並誓保其家屬
     year: -614
@@ -79,6 +84,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷19（文公十二年至十三年經傳）
         kind: classic
+    personalActivity: true
 ---
 
 秦康公名罃，是秦穆公的太子。《史記·秦本紀》記穆公去世後，太子繼位；《十二諸侯年表》將康公元年列在前620年。舊稿只據穆公卒年與十二年在位推算康公卒年，尚缺對康公本人的獨立紀年；《春秋》魯文公十八年經直書秦伯罃卒，為前609年的本人卒年補上錨點。他的生年則無可核記載，不能由太子身份或繼位年推定。康公接掌秦國時，秦晉之間已有崤戰後的衝突，晉襄公亦已去世。

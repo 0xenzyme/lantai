@@ -18,6 +18,8 @@ belligerents:
 people:
   - li-jing-916
 result: 边镐取长沙，马希崇降，马楚亡；湖南旋为武平诸将所据。
+causes:
+  - libian-dai-wu
 sources:
   - work: 资治通鉴
     part: 后周纪·广顺元年

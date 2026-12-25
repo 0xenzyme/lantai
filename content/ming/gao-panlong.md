@@ -38,6 +38,40 @@ works:
       - work: 明史
         part: 卷98·艺文三
         kind: classic
+experiences:
+  - id: wanli-jinshi
+    label: 举万历十七年进士，授行人
+    year: 1589
+    yearAccuracy: exact
+    place: 北京
+    note: 《明史》卷243载高攀龙举万历十七年进士，授行人；后上疏驳张世则《大学初义》并陈朝臣遭斥之弊。
+    sources:
+      - work: 明史
+        part: 卷243·高攀龙传
+        kind: classic
+    personalActivity: true
+  - id: tianqi-tanhe
+    label: 天启二年疏劾郑养性及方从哲
+    year: 1622
+    yearAccuracy: exact
+    place: 北京
+    note: 天启二年四月疏劾戚畹郑养性，并引《春秋》首恶归责旧辅方从哲，旋改太常少卿。
+    sources:
+      - work: 明史
+        part: 卷243·高攀龙传
+        kind: classic
+    personalActivity: true
+  - id: zuoduyushi-cuichengxiu
+    label: 拜左都御史，揭发崔呈秀秽状
+    year: 1624
+    yearAccuracy: exact
+    place: 北京
+    note: 天启四年八月拜左都御史，御史崔呈秀按淮、扬还，攀龙发其秽状，与赵南星议戍之。
+    sources:
+      - work: 明史
+        part: 卷243·高攀龙传
+        kind: classic
+    personalActivity: true
 ---
 
 高攀龙字存之，无锡人。少年读书即立志研究程朱之学，万历十七年中进士，授行人。四川佥事张世则进《大学初义》，批评程朱章句并请求颁行天下，攀龙上疏驳斥其说，书未能颁行。此后他又就朝臣遭排斥之事上疏，指出君主左右借圣意逐人的风险，直接批评大学士王锡爵等。

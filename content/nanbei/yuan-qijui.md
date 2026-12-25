@@ -30,6 +30,7 @@ experiences:
         part: 卷041·后妃
         kind: classic
     note: 适太祖，初拜宜都王妃，生刘劭与东阳献公主英娥。
+    personalActivity: true
   - id: yuan-qijui-si
     label: 元嘉十七年崩
     year: 440

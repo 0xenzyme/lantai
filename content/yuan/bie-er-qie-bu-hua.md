@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 1350
 deathAccuracy: exact
 deathNote: 至正十年正月卒。依据《元史·卷140·别儿怯不花传》
+activePlaces:
+  - hangzhou
+  - beijing
 title: 燕只吉氏宰相，赈杭火
 tags:
   - 元
@@ -34,6 +37,7 @@ experiences:
       - work: 元史
         part: 别儿怯不花传
         kind: classic
+    personalActivity: true
   - id: hang-zhou-huo
     label: 江浙左丞相赈杭火
     year: 1342
@@ -44,6 +48,7 @@ experiences:
       - work: 元史
         part: 别儿怯不花传
         kind: classic
+    personalActivity: true
   - id: you-cheng-xiang-si
     label: 右丞相卒赠冀王
     year: 1350

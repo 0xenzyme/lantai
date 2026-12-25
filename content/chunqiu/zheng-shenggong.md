@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -463
 deathAccuracy: disputed
 deathNote: 《史记三家注·六国年表》前463年直书“郑声公卒”，前462年列郑哀公元年，故以此年展示；《史记·郑世家》记声公三十七年卒，按《十二诸侯年表》前500年元年推算则为前464年，两种系年相差一年。
+activePlaces:
+  - xinzheng
 title: 郑声公，郑救范、中行氏后战败于铁
 sources:
   - work: 史記
@@ -46,6 +48,7 @@ experiences:
       - work: 春秋左傳正義
         part: 哀公二年
         kind: classic
+    personalActivity: true
 ---
 
 郑声公名胜，是郑献公之子。《郑世家》记献公卒后声公继位，当时晋六卿势盛、侵夺郑地，郑国因而转弱。《十二诸侯年表》将前500年列为声公元年；《郑世家》记其在位三十七年，而《六国年表》直接系其卒年，两种年序相差一年。

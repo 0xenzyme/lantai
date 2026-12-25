@@ -44,6 +44,18 @@
       "topicIds": [
         "han"
       ]
+    },
+    {
+      "source": "ban-jieyu",
+      "target": "zhao-fei-yan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "鸿嘉三年赵飞燕指控许皇后与班婕妤诅咒后宫，婕妤自辩脱罪后自请移居长信宫。（《汉书·卷九十七下·外戚传下》）"
+      ],
+      "topicIds": [
+        "han"
+      ]
     }
   ],
   "events": [],
@@ -92,7 +104,15 @@
           "part": "卷097下·外戚传下",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "赵飞燕",
+            "personId": "zhao-fei-yan"
+          }
+        ]
+      }
     },
     {
       "id": "gongyang-taihou",
@@ -118,6 +138,12 @@
       "work": "汉书",
       "part": "卷100上·叙传上",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "赵飞燕",
+      "personId": "zhao-fei-yan"
     }
   ]
 }

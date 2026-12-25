@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -502
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷55鲁定公八年记「樂祁歸，卒於大行」，系前502年，不将前504年见执误作卒年。
+activePlaces:
+  - shangqiu
 title: 宋司马，使晋遭执
 sources:
   - work: 春秋左傳正義
@@ -39,6 +41,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷55
         kind: classic
+    personalActivity: true
   - id: leqi-dahang
     label: 从晋返宋途中去世
     year: -502

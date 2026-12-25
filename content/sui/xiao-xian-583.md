@@ -51,6 +51,7 @@ experiences:
       - work: 资治通鉴
         part: 卷一百八十四·隋纪八
         kind: classic
+    personalActivity: true
   - id: chengdi-jiangling
     label: 称帝建梁，迁都江陵
     year: 618

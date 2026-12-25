@@ -35,6 +35,7 @@ experiences:
       - work: 周书
         part: 卷009·皇后
         kind: classic
+    personalActivity: true
   - id: dugu-hou-beng
     label: 明帝二年崩
     year: 558

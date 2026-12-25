@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 元嘉三年伏诛，年五十三，上推生年。
 death: 426
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 刘宋顾命大臣，元嘉三年伏诛
 tags:
   - 南北朝
@@ -53,6 +55,7 @@ experiences:
       - work: 宋书
         part: 傅亮传
         kind: classic
+    personalActivity: true
   - id: fu-liang-zhuxia
     label: 元嘉三年伏诛
     year: 426

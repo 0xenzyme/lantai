@@ -17,6 +17,10 @@ people:
   - chen-youliang
   - xu-shouhui
 result: 陈友谅杀其主徐寿辉于太平路，遂称皇帝，国号大汉，改元大义，已而回驻江州。
+causes:
+  - hongjin-qiyi
+consequences:
+  - panyanghu-zhizhan
 aliases:
   - 陈汉建立
   - 陈友谅建汉

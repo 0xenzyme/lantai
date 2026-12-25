@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -574
 deathAccuracy: exact
 deathNote: 《春秋左传正义》卷28·鲁成公十七年传明记“六月戊辰，士燮卒”；鲁成公十七年为前574年。生年不详。
+activePlaces:
+  - quwo
 title: 鄢陵战前主张退军的晋范文子
 sources:
   - work: 春秋左傳正義
@@ -37,6 +39,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷27
         kind: classic
+    personalActivity: true
   - id: shixie-yanling
     label: 鄢陵战前劝退军
     year: -575
@@ -46,6 +49,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷28
         kind: classic
+    personalActivity: true
   - id: shixie-death
     label: 忧晋厉公骄侈而卒
     year: -574

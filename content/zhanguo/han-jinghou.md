@@ -46,6 +46,7 @@ experiences:
       - work: 資治通鑑
         part: 卷001
         kind: classic
+    personalActivity: true
   - id: hanjing-death
     label: 九年卒
     yearAccuracy: unknown

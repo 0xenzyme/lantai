@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 913
 deathAccuracy: exact
 deathNote: 《资治通鉴》卷268系死于后梁乾化三年、改元后为凤历元年（913）二月；弑父事在上一年。
+activePlaces:
+  - luoyang
 title: 弑父自立，凤历改元而败
 tags:
   - 五代
@@ -33,6 +35,7 @@ experiences:
       - work: 资治通鉴
         part: 卷268·后梁纪三·乾化二年六月
         kind: classic
+    personalActivity: true
   - id: sets-fengli-era
     label: 郊祀后改元凤历
     year: 913
@@ -43,6 +46,7 @@ experiences:
       - work: 资治通鉴
         part: 卷268·后梁纪三·乾化三年
         kind: classic
+    personalActivity: true
   - id: falls-to-youzhen
     label: 袁象先率军入宫，兵败身死
     year: 913

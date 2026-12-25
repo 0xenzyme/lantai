@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -605
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷21宣公四年记子越将蒍贾拘于尞阳杀之，对应前605年。
+activePlaces:
+  - jiangling
 title: 楚工正、司马；孙叔敖之父
 sources:
   - work: 春秋左傳正義
@@ -34,6 +36,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷20
         kind: classic
+    personalActivity: true
   - id: weijia-death
     label: 遭子越杀害
     year: -605

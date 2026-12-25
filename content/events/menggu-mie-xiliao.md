@@ -20,6 +20,10 @@ belligerents:
 people:
   - tie-mu-zhen
 result: 屈出律被擒杀，西辽境土尽归蒙古，大蒙古国与花剌子模接壤
+causes:
+  - xiliao-jianguo
+consequences:
+  - tie-mu-zhen-xi-zheng
 sources:
   - work: 元史
     part: 太祖本纪

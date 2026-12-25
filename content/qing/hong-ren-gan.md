@@ -35,6 +35,7 @@ experiences:
       - work: 清史稿
         part: 卷475·洪秀全传
         kind: classic
+    personalActivity: true
   - id: hrg-guache-river
     label: 与玉成再筑垒挂车河败退
     year: 1861
@@ -44,6 +45,7 @@ experiences:
       - work: 清史稿
         part: 卷475·洪秀全传
         kind: classic
+    personalActivity: true
   - id: hrg-captured
     label: 广昌白水岭被擒伏诛
     year: 1864

@@ -28,6 +28,10 @@ people:
   - liu-yu
   - murong-chao
 result: 南燕灭亡，青齐入晋
+causes:
+  - huanxuan-cuanwei
+consequences:
+  - liuyu-mie-houqin
 tags:
   - war
   - 北伐

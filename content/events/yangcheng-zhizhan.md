@@ -38,6 +38,10 @@ partOf:
       - work: 辽史
         part: 卷4
         kind: classic
+causes:
+  - qidan-fa-houjin
+consequences:
+  - hutuo-zhizhan
 aliases:
   - 白团卫村之战
   - 白团卫之战

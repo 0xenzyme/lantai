@@ -18,6 +18,8 @@ deathNote: 《资治通鉴》卷273明载同光二年（924）五月卒于幽州
 activePlaces:
   - taiyuan
   - beijing
+  - baixiang
+  - weizhou
 title: 后唐名将，配享庄宗庙
 sources:
   - work: 资治通鉴
@@ -40,6 +42,7 @@ experiences:
       - work: 旧五代史
         part: 卷56·唐书三十二·符存审传·柏乡至下博
         kind: classic
+    personalActivity: true
   - id: holds-old-yuancheng
     label: 在故元城击败刘鄩
     year: 916
@@ -53,6 +56,7 @@ experiences:
       - work: 资治通鉴
         part: 卷269·后梁纪四·贞明二年
         kind: classic
+    personalActivity: true
   - id: fortifies-desheng
     label: 在德胜口筑南北城
     year: 919
@@ -66,6 +70,7 @@ experiences:
       - work: 资治通鉴
         part: 卷270·后梁纪五·贞明五年
         kind: classic
+    personalActivity: true
   - id: is-sent-to-youzhou
     label: 任卢龙节度使
     year: 923
@@ -76,6 +81,7 @@ experiences:
       - work: 资治通鉴
         part: 卷272·后唐纪一·同光元年
         kind: classic
+    personalActivity: true
 ---
 
 符存审字德详，陈州宛丘人，初名符存。唐末河南多乱，他曾聚集乡里豪强保护本州，后来投奔李罕之，随他到河阳，因与蔡州军作战立功。李罕之部下离散后，符存归于河东节度使李克用。李克用让他统领义儿军，赐姓李、名存审。这段赐姓名经历解释了两部五代史为何常称他为“李存审”；后世以本姓符氏立传时，仍须辨明两名指同一将领。此后他以先锋攻破居庸关，又随李嗣昭攻下汾州、收降潞州的丁会。在李克用麾下，他从河阳的小校升到统领步军的将领。

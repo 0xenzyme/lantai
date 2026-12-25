@@ -25,6 +25,8 @@ causes:
 consequences:
   - xingsheng-zhidu
   - dayuan-jianguo
+  - sidai-hanguo
+  - litan-zhiluan
 tags:
   - civil-war
   - succession

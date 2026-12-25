@@ -28,6 +28,7 @@ experiences:
         part: 卷003·孝闵帝纪
         kind: classic
     note: 魏恭帝三年十二月庚子禅位于觉，次年正月辛丑即天王位。
+    personalActivity: true
   - id: yuwen-jue-zhaogui
     label: 赵贵谋反诛
     year: 557

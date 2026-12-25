@@ -16,6 +16,10 @@ polity:
 people:
   - yuwen-yong
 result: 北方僧尼还俗、寺产没官，为周武帝富国强兵以灭齐张本
+causes:
+  - zhouwudi-zhu-yuwenhu
+consequences:
+  - beizhou-mie-beiqi
 aliases:
   - 周武帝灭佛
   - 建德断佛

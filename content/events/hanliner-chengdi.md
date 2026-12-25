@@ -17,6 +17,8 @@ people:
   - han-liner
   - liu-futong
 result: 刘福通等迎韩林儿至，立为皇帝，号小明王，建都亳州，国号宋，改元龙凤。
+causes:
+  - hongjin-qiyi
 aliases:
   - 小明王称帝
   - 龙凤政权

@@ -23,6 +23,12 @@
     "tie-mu-zhen"
   ],
   "result": "屈出律被擒杀，西辽境土尽归蒙古，大蒙古国与花剌子模接壤",
+  "causes": [
+    "xiliao-jianguo"
+  ],
+  "consequences": [
+    "tie-mu-zhen-xi-zheng"
+  ],
   "dynasties": [
     "song",
     "xixia",
@@ -53,6 +59,11 @@
       {
         "text": "成吉思汗",
         "personId": "tie-mu-zhen"
+      },
+      {
+        "text": "成吉思汗西征",
+        "kind": "event",
+        "id": "tie-mu-zhen-xi-zheng"
       }
     ],
     "result": [
@@ -98,7 +109,8 @@
         "datong",
         "beijing",
         "hexi",
-        "lingwu"
+        "lingwu",
+        "yehuling"
       ],
       "lane": ""
     }

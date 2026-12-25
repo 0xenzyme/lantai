@@ -10,7 +10,11 @@ categories:
   - rebel
 primary: rebel
 birthAccuracy: unknown
+birthPlaceId: woye-zhen
 deathAccuracy: unknown
+activePlaces:
+  - woye-zhen
+  - gaoping
 title: 六镇起义首领，乱魏之先声
 sources:
   - work: 魏书

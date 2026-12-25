@@ -15,6 +15,10 @@ birthNote: 《宋史》卷251记开宝八年（975）卒，年七十八，按虚
 death: 975
 deathAccuracy: exact
 deathNote: 《宋史·符彦卿传》记开宝八年卒，年七十八。
+activePlaces:
+  - yangcheng-baituan
+  - luzhou
+  - luoyang
 title: 历事五朝之宿将，周世宗后父
 tags:
   - 五代
@@ -40,6 +44,7 @@ experiences:
       - work: 宋史
         part: 卷251·符彦卿传·家世与早年
         kind: classic
+    personalActivity: true
   - id: wins-yangcheng
     label: 与诸将击退阳城围军
     year: 945
@@ -50,6 +55,7 @@ experiences:
       - work: 宋史
         part: 卷251·符彦卿传·阳城
         kind: classic
+    personalActivity: true
   - id: campaign-in-taiyuan
     label: 奉命由磁州赴潞州并从征太原
     year: 954
@@ -62,6 +68,7 @@ experiences:
       - work: 宋史
         part: 卷251·符彦卿传·围太原
         kind: classic
+    personalActivity: true
   - id: retires-at-luoyang
     label: 赴凤翔途中留洛阳就医
     year: 969
@@ -72,6 +79,7 @@ experiences:
       - work: 宋史
         part: 卷251·符彦卿传·入宋与卒
         kind: classic
+    personalActivity: true
 ---
 
 符彦卿字冠侯，陈州宛丘人，是符存审第四子，军中称他符第四。符存审曾在后唐任宣武军节度使、蕃汉马步军都总管。符彦卿十三岁已能骑射，在太原侍奉后来的后唐庄宗李存勖，长成后任亲从指挥使。庄宗入汴以后，他迁散员指挥使。洛阳发生郭从谦兵变时，庄宗左右多已离去。《宋史》记符彦卿仍在近旁抵抗，直到箭射到庄宗乘舆才离开。明宗时，他参与讨伐定州王都，曾在嘉山击败来援的契丹军。

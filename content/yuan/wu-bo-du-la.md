@@ -31,6 +31,7 @@ experiences:
       - work: 元史
         part: 文宗一
         kind: classic
+    personalActivity: true
   - id: wu-bo-beifu
     label: 天历政变被缚
     year: 1328
@@ -40,6 +41,7 @@ experiences:
       - work: 元史
         part: 文宗一
         kind: classic
+    personalActivity: true
   - id: wu-bo-qishi
     label: 与铁木哥弃市
     year: 1328

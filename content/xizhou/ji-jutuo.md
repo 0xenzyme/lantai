@@ -12,6 +12,9 @@ birthAccuracy: unknown
 death: -744
 deathAccuracy: approx
 deathNote: 《史记·郑世家》记武公二十七年卒；《十二诸侯年表》将其二十七年列于前744年，属跨表换算值，原典未直载公元前年。
+activePlaces:
+  - xinzheng
+  - luoyang
 title: 郑武公，郑桓公之子
 tags:
   - 郑
@@ -73,6 +76,7 @@ experiences:
       - work: 史記三家註
         part: 卷014·十二諸侯年表
         kind: classic
+    personalActivity: true
 ---
 
 周幽王与郑桓公同遭犬戎杀害后，郑人立桓公之子掘突为君，是为郑武公。《史记·郑世家》把他的继位接在这场王室变故之后。《十二诸侯年表》以平王元年、前770年为郑武公元年；表中的“滑突”与本传的“掘突”是异写。

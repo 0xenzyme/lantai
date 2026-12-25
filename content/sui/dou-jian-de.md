@@ -12,6 +12,9 @@ birth: 573
 birthAccuracy: exact
 death: 621
 deathAccuracy: exact
+activePlaces:
+  - xingyang
+  - changan
 title: 夏王，河北义军之主，斩于长安
 tags:
   - 隋末
@@ -68,6 +71,7 @@ experiences:
       - work: 资治通鉴
         part: 卷一百八十四至一百八十九
         kind: classic
+    personalActivity: true
   - id: hulao-zhizhan
     label: 提兵十万绝涧援洛，虎牢溃败受擒死难
     yearAccuracy: unknown

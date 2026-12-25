@@ -37,6 +37,7 @@ experiences:
       - work: 史記三家註
         part: 卷014
         kind: classic
+    personalActivity: true
   - id: weimugong-died
     label: 九月去世
     year: -589

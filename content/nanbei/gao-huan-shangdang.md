@@ -15,6 +15,8 @@ birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「歲餘
 death: 558
 deathAccuracy: approx
 deathNote: 卒年承上下文推定。据「歲餘，與浚同見殺，時年二十六」raw/北朝/北齊書/卷10.md:41
+activePlaces:
+  - yecheng
 title: 上党王，铁笼见杀
 sources:
   - work: 北齐书
@@ -31,6 +33,7 @@ experiences:
       - work: 北齐书
         part: 卷010·高祖十一王·上党刚肃王
         kind: classic
+    personalActivity: true
   - id: gao-huan-shangdang-dongguan
     label: 破东关
     year: 552
@@ -41,6 +44,7 @@ experiences:
       - work: 北齐书
         part: 卷010·高祖十一王·上党刚肃王
         kind: classic
+    personalActivity: true
   - id: gao-huan-shangdang-zisi
     label: 紫陌桥遁杀
     year: 554

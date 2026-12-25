@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: 926
 deathAccuracy: exact
 deathNote: 《十国春秋》卷91明记天成元年十二月辛卯，王延禀入福州执延翰并斩于紫宸门外。
+activePlaces:
+  - fuzhou
 title: 继王审知主闽，称王数月即遭兵变
 tags:
   - 十国
@@ -43,6 +45,7 @@ experiences:
       - work: 十国春秋
         part: 卷91·嗣王世家
         kind: classic
+    personalActivity: true
   - id: proclaims-min-kingship
     label: 建国称闽王
     year: 926
@@ -52,6 +55,7 @@ experiences:
       - work: 十国春秋
         part: 卷91·嗣王世家
         kind: classic
+    personalActivity: true
   - id: killed-by-brothers
     label: 延禀、延钧兵变中被杀
     year: 926

@@ -21,6 +21,9 @@ commanders:
   - id: su-butai
     side: mongol
 result: 钦察、罗斯诸部尽服，波兰、匈牙利蹂躏，钦察汗国建于伏尔加
+causes:
+  - jialejiahe-zhizhan
+  - wokuotai-jiwei
 sources:
   - work: 元史
     part: 太宗本纪

@@ -122,12 +122,22 @@
   "events": [
     {
       "id": "chengpu-zhizhan",
+      "activityDate": {
+        "year": -632,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·僖公二十八年》「夏，四月己巳，晉侯、齊師、宋師、秦師及楚人戰於城濮，楚師敗績」；《史記·晉世家》文公五年（前632）四月戊辰次城濮、己巳合戰。僖公二十八年＝前632。"
+      },
       "roles": [
         "commander"
       ]
     },
     {
       "id": "ji-zhizhan",
+      "activityDate": {
+        "year": -627,
+        "yearAccuracy": "exact",
+        "yearNote": "《左傳·僖公三十三年》「狄伐晉，及箕。八月，戊子，晉侯敗狄於箕。郤缺獲白狄子」，先軫免胄入狄師死焉。僖公三十三年＝前627。"
+      },
       "roles": [
         "commander"
       ]
@@ -140,6 +150,11 @@
     },
     {
       "id": "xiao-zhizhan",
+      "activityDate": {
+        "year": -627,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·僖公三十三年》「夏，四月，辛巳，晉人及姜戎敗秦師於殽」；《史記·秦本紀》繆公三十三年（前627）春秦兵遂東、《晉世家》襄公元年四月敗秦師于殽。僖公三十三年＝前627。"
+      },
       "roles": [
         "commander"
       ]
@@ -190,7 +205,8 @@
           "part": "晉語四",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "xiao-zhizhan",
@@ -210,6 +226,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -231,7 +248,8 @@
           "part": "卷16（僖公三十三年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

@@ -54,6 +54,13 @@
   "events": [
     {
       "id": "zhaodun-zhuanzheng",
+      "activityDate": {
+        "year": -621,
+        "yearAccuracy": "exact",
+        "yearNote": "赵盾执政：左传文公六年（前621）蒐于夷、改蒐于董，「宣子於是乎始為國政」；灵公被弑：宣公二年（前607）乙丑赵穿攻灵公于桃园，大史书曰赵盾弑其君。经传与史记晋世家一致。",
+        "endYear": -607,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -73,7 +80,8 @@
           "part": "僖公三十二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "qing-cai",
@@ -87,7 +95,8 @@
           "part": "僖公三十三年",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "dong-sou",
@@ -102,6 +111,7 @@
         }
       ],
       "event": "zhaodun-zhuanzheng",
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

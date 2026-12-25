@@ -26,6 +26,8 @@ people:
 result: 唐军败于吐蕃，吐谷浑失守，唐在青海至西域方向遭遇战略退却
 causes:
   - wen-cheng-gongzhu-ru-zang
+consequences:
+  - jincheng-gongzhu-ruzang
 sources:
   - work: 旧唐书
     part: 高宗本纪

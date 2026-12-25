@@ -20,6 +20,7 @@ people:
 result: 皇家石窟重心自云冈移于伊阙，与云冈并为北朝石窟双璧
 causes:
   - xiaowen-qiandu
+  - yungang-shiku
 aliases:
   - 龙门石窟
 sources:

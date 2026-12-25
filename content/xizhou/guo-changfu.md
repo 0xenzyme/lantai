@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 厉王三年约前851年是奉命伐淮夷的活动年锚点，原典未载其卒年；不能把活动年填作卒年。
+activePlaces:
+  - changan
 title: 厉王时虢公，奉命伐淮夷不克
 tags:
   - 虢

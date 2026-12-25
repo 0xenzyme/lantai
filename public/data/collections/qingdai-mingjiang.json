@@ -118,11 +118,6 @@
       {
         "text": "年羹尧",
         "personId": "nian-gengyao"
-      },
-      {
-        "text": "大小金川之役",
-        "kind": "event",
-        "id": "daxiaojinchuan-zhizhi"
       }
     ]
   },
@@ -156,7 +151,7 @@
       "id": "yue-zhong-qi",
       "order": 3,
       "featured": true,
-      "role": "年羹尧麾下骁将，后独当一面平定川滇边事与大小金川之役"
+      "role": "年羹尧麾下骁将，后独当一面平定川滇边事与大金川之役"
     },
     {
       "id": "fu-heng",
@@ -166,7 +161,7 @@
     {
       "id": "a-gui",
       "order": 5,
-      "role": "久经边疆战事，平定大小和卓等役，善用军略且谨慎持重"
+      "role": "参赞回部军务并驻屯伊犁，后任定西将军平定大小金川，居首功并官至武英殿大学士"
     },
     {
       "id": "fu-kang-an",
@@ -297,7 +292,7 @@
       "kind": "classic"
     }
   ],
-  "body": "清代前中期的统一战争塑造了辽阔疆域。康熙二十二年，施琅在澎湖海战击败刘国轩，兵锋所向促成郑氏归降与台湾纳入版图。雍正年间年羹尧与岳钟琪平定青海，乾隆朝傅恒、阿桂、福康安等人又先后投入大小金川及西北、西南边疆战事，以持久用兵与后勤调度巩固边防。\n\n进入晚清，军事重心转向镇压大规模内乱与抵御外侮。曾国藩以湘军骨干攻灭太平天国，左宗棠由陕甘转战新疆，力主塞防并重；冯子材则在法国侵略军北犯时镇守镇南关，于谅山、镇南关一线取得大捷。",
+  "body": "清代前中期的统一战争塑造了辽阔疆域。康熙二十二年，施琅在澎湖海战击败刘国轩，兵锋所向促成郑氏归降与台湾纳入版图。雍正年间年羹尧与岳钟琪平定青海，乾隆初傅恒、岳钟琪平定大金川，其后阿桂、福康安等人又先后投入两金川及西北、西南边疆战事，以持久用兵与后勤调度巩固边防。\n\n进入晚清，军事重心转向镇压大规模内乱与抵御外侮。曾国藩统湘军攻灭太平天国，左宗棠由陕甘转战新疆，力主塞防并重；冯子材则在法国侵略军北犯时镇守镇南关，于谅山、镇南关一线取得大捷。",
   "contractVersion": 1,
   "people": [
     {
@@ -363,6 +358,10 @@
         "qing"
       ],
       "gender": "male",
+      "activePlaces": [
+        "beijing",
+        "chengdu"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -393,6 +392,10 @@
       ],
       "gender": "male",
       "birthPlaceId": "chengdu",
+      "activePlaces": [
+        "lhasa",
+        "chengdu"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -418,6 +421,11 @@
             "text": "成都",
             "kind": "place",
             "id": "chengdu"
+          },
+          {
+            "text": "拉萨",
+            "kind": "place",
+            "id": "lhasa"
           }
         ]
       },
@@ -584,6 +592,10 @@
           "personId": "peng-yu-lin"
         },
         {
+          "text": "塔齐布",
+          "personId": "ta-qibu"
+        },
+        {
           "text": "曾国荃",
           "personId": "zeng-guoquan"
         },
@@ -631,7 +643,13 @@
       ],
       "gender": "male",
       "activePlaces": [
-        "jiuquan"
+        "jiuquan",
+        "changsha",
+        "poyanghu",
+        "hangzhou",
+        "fuzhou",
+        "nanjing",
+        "beijing"
       ],
       "lane": "",
       "bioLinks": [

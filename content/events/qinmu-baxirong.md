@@ -22,6 +22,8 @@ commanders:
 people:
   - bai-lixi
 result: 秦益国十二、开地千里，遂霸西戎，周天子使召公过贺以金鼓
+causes:
+  - xiao-zhizhan
 sources:
   - work: 史記
     part: 卷005·秦本紀

@@ -14,6 +14,8 @@ birthNote: 陈书·世祖纪、南史·陈本纪、资治通鉴卷169 均不载�
 death: 566
 deathAccuracy: exact
 deathNote: 天康元年四月癸酉崩于有觉殿。陈书本纪只书崩日，不载享年；资治通鉴卷169 以天康元年为丙戌，即 566。
+activePlaces:
+  - nanjing
 title: 陈文帝，天康元年崩
 tags:
   - 南北朝
@@ -52,6 +54,7 @@ experiences:
       - work: 陈书
         part: 世祖纪
         kind: classic
+    personalActivity: true
   - id: chen-qian-zhou-di
     label: 平定周迪留异
     year: 562
@@ -62,6 +65,7 @@ experiences:
       - work: 陈书
         part: 世祖纪
         kind: classic
+    personalActivity: true
   - id: chen-qian-tiankang
     label: 天康元年崩
     year: 566

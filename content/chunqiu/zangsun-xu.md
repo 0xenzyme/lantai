@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -587
 deathAccuracy: exact
 deathNote: 《春秋左传正义》鲁成公四年（前587）经书“夏，四月，甲寅，臧孙许卒”。
+activePlaces:
+  - qufu
 title: 鲁司寇臧宣叔，鞍战鲁军将领
 sources:
   - work: 春秋左傳正義
@@ -41,6 +43,7 @@ experiences:
       - work: 春秋左傳正義
         part: 宣公十八年
         kind: classic
+    personalActivity: true
   - id: allies-with-jin-at-chiji
     label: 与晋侯盟于赤棘
     year: -590
@@ -50,6 +53,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公元年
         kind: classic
+    personalActivity: true
   - id: commands-lu-force-at-an
     label: 乞晋师并参加鞍之战
     year: -589
@@ -59,6 +63,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公二年
         kind: classic
+    personalActivity: true
 ---
 
 臧孙许又称臧宣叔，杜注说他是臧文仲之子、臧武仲之父，名许，时任鲁国司寇，注家说明司寇主行刑。鲁宣公去世后，季文子追究东门氏当年参与立君的旧事，认为东门氏使鲁国杀适立庶、失去大援。臧宣叔反问：“当其时不能治也，后之人何罪？”他指出，当初不处置，后来又责罚后人并不公；随即请由自己执行驱逐。传文接着记东门氏被逐。

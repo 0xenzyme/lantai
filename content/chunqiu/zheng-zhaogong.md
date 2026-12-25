@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -695
 deathAccuracy: exact
 deathNote: 春秋经传系于鲁桓公十七年（前695）：高渠弥弑昭公而立公子亹；史记·郑世家同载其事。
+activePlaces:
+  - xinzheng
 title: 郑昭公，见弒于渠弥
 sources:
   - work: 春秋左傳正義
@@ -31,6 +33,7 @@ experiences:
       - work: 史记
         part: 郑世家
         kind: classic
+    personalActivity: true
   - id: chu-ben
     label: 受宋国干预出奔
     year: -701
@@ -40,6 +43,7 @@ experiences:
       - work: 史记
         part: 郑世家
         kind: classic
+    personalActivity: true
   - id: fu-wei
     label: 祭仲迎昭公复位
     year: -697
@@ -49,6 +53,7 @@ experiences:
       - work: 史记
         part: 郑世家
         kind: classic
+    personalActivity: true
   - id: yu-shi
     label: 出猎遇弑
     year: -695

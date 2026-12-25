@@ -40,6 +40,7 @@ experiences:
       - work: 清史稿
         part: 卷301·傅恒传
         kind: classic
+    personalActivity: true
   - id: fu-heng-zhengmian-jinglue
     label: 明瑞败后受命征缅
     year: 1768
@@ -49,6 +50,7 @@ experiences:
       - work: 清史稿
         part: 卷301·傅恒传
         kind: classic
+    personalActivity: true
   - id: fu-heng-laoguantun
     label: 老官屯受瘴罢兵
     year: 1769

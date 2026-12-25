@@ -15,6 +15,8 @@ birthNote: 生年不见《元史》，1320 为推定约数。
 death: 1328
 deathAccuracy: disputed
 deathNote: 上都兵败后不知所终。1328 是天顺兵败之年，不是确凿卒年。
+activePlaces:
+  - shangdu-yuan
 title: 两都之战中的幼主
 tags:
   - 元
@@ -41,6 +43,7 @@ experiences:
       - work: 元史
         part: 泰定帝本纪
         kind: classic
+    personalActivity: true
   - id: asujiba-gai-yuan-tianshun
     label: 上都即位天顺
     year: 1328
@@ -50,6 +53,7 @@ experiences:
       - work: 元史
         part: 天顺帝本纪
         kind: classic
+    personalActivity: true
   - id: asujiba-shangdu-bingbai
     label: 两都夺统兵败
     year: 1328
@@ -59,6 +63,7 @@ experiences:
       - work: 元史
         part: 明宗本纪
         kind: classic
+    personalActivity: true
 ---
 
 阿速吉八为泰定帝也孙铁木儿长子。《元史·宗室世系表》列泰定四子，长曰皇太子阿里吉八，次为晋王八的麻亦儿间卜及小薛、允丹藏卜诸太子；册立太子之本纪又作阿（速）〔剌〕吉八，后人因九月改元而号天顺，遂与今传阿速吉八、元天顺帝诸称相系。泰定三年三月丙午，帝御大明殿，册八八罕氏为皇后，皇子阿（速）〔剌〕吉八为皇太子，位在诸弟之前，储贰之号由此奠定。

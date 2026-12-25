@@ -36,6 +36,7 @@ experiences:
         part: 临贺王正德传
         kind: classic
     note: 逃奔北魏，又自归，封爵暂削而复。
+    personalActivity: true
   - id: xiao-zhengde-jing
     label: 济侯景攻台城
     year: 548
@@ -45,6 +46,7 @@ experiences:
         part: 临贺王正德传
         kind: classic
     note: 密结景，以空舫济江，引军共进。
+    personalActivity: true
   - id: xiao-zhengde-si
     label: 景矫诏杀之
     year: 549

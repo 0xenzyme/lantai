@@ -65,6 +65,7 @@ experiences:
       - work: 新五代史
         part: 卷5·唐本纪·庄宗
         kind: classic
+    personalActivity: true
   - id: ping-shu
     label: 遣李继岌、郭崇韬伐蜀
     event: houtang-mie-qianshu
@@ -74,6 +75,7 @@ experiences:
       - work: 新五代史
         part: 卷5·唐本纪·庄宗
         kind: classic
+    personalActivity: true
   - id: xing-jiao-men
     label: 兴教门兵变中箭身亡
     event: xingjiaomen-zhibian

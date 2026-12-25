@@ -52,6 +52,7 @@ experiences:
       - work: 史記
         part: 衛康叔世家
         kind: classic
+    personalActivity: true
   - id: wei-sijun-death
     label: 在位四十二年卒，子怀君继立
     year: -287

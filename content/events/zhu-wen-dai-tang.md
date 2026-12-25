@@ -22,6 +22,8 @@ causes:
 consequences:
   - liangjin-zhanzheng
   - qidan-jianguo
+  - qianshu-jianli
+  - wuyue-jianli
 aliases:
   - 唐亡
   - 后梁代唐

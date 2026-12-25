@@ -30,6 +30,10 @@ people:
   - li-shimin
   - xu-shi-ji
 result: 太宗亲征不克安市城而还，高句丽存续而国势大损
+causes:
+  - dongtujue-zhanzheng
+consequences:
+  - tang-mie-gaogouli
 sources:
   - work: 旧唐书
     part: 太宗本纪下

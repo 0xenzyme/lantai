@@ -40,6 +40,7 @@ experiences:
       - work: 隋书
         part: 元寿传
         kind: classic
+    personalActivity: true
   - id: hecha-xiaomoke
     label: 尚书左丞任上奏劾萧摩诃
     year: 590
@@ -74,6 +75,7 @@ experiences:
       - work: 隋书
         part: 炀帝纪
         kind: classic
+    personalActivity: true
   - id: zheng-liaodong
     label: 兼左翊卫将军征辽，病卒涿郡
     year: 611

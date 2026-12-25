@@ -20,6 +20,8 @@ commanders:
   - id: lu-zhuanggong
     side: lu
 result: 鲁军待齐三鼓而击，大败齐师，以弱胜强
+causes:
+  - qihuangong-jiwei
 sources:
   - work: 春秋左傳正義
     part: 卷07

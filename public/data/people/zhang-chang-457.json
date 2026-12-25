@@ -69,7 +69,9 @@
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "wujun-zhangshi"
+  ],
   "experiences": [
     {
       "id": "zhang-chang-pengcheng",
@@ -83,7 +85,8 @@
           "part": "卷059·张畅传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "zhang-chang-nanjun",
@@ -119,6 +122,12 @@
       "work": "宋书",
       "part": "卷059·张畅传",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "wujun-zhangshi",
+      "kind": "member"
     }
   ]
 }

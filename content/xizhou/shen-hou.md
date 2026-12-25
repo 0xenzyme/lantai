@@ -10,6 +10,8 @@ categories:
   - consort
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - changan
 title: 申后之父，平王外祖
 tags:
   - 申国

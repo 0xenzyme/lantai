@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -538
 deathAccuracy: exact
 deathNote: 《春秋左傳正義·昭公四年經》记「冬，十有二月，乙卯，叔孫豹卒」。同年传文记竖牛隔绝进食，癸丑至乙卯三日未食而卒。
+activePlaces:
+  - qufu
 title: 鲁叔孙穆子，论三不朽
 aliases:
   - 叔孙穆子
@@ -43,6 +45,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十有六年
         kind: classic
+    personalActivity: true
   - id: discusses-three-immortalities
     label: 赴晋论立德、立功、立言
     year: -549
@@ -52,6 +55,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十有四年
         kind: classic
+    personalActivity: true
   - id: receives-royal-chariot
     label: 聘周受赐大路
     year: -549
@@ -61,6 +65,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十有四年
         kind: classic
+    personalActivity: true
   - id: attends-song-meeting
     label: 赴宋参加弭兵会
     year: -546
@@ -70,6 +75,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十有七年
         kind: classic
+    personalActivity: true
 ---
 
 叔孙豹又称穆叔、叔孙穆子，是叔孙侨如的弟弟。他在成公十六年（前575年）侨如图逐季、孟两家时出奔齐国。鲁国逐出侨如后，从齐召还叔孙豹，立他为叔孙氏主。他在齐娶国氏，生下孟丙、仲壬。婼也是豹的儿子，《左传》称他为庶子。

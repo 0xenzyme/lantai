@@ -11,6 +11,8 @@ categories:
 primary: astronomy
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - qufu
 title: 鲁大夫，曾为鲁君望气
 sources:
   - work: 春秋左傳正義

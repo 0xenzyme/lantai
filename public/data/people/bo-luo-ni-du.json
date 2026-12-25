@@ -16,6 +16,9 @@
     "huibu"
   ],
   "gender": "male",
+  "activePlaces": [
+    "kashgar"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -97,6 +100,11 @@
           {
             "text": "霍集占",
             "personId": "huo-ji-zhan"
+          },
+          {
+            "text": "喀什",
+            "kind": "place",
+            "id": "kashgar"
           }
         ]
       }
@@ -157,6 +165,11 @@
           {
             "text": "兆惠",
             "personId": "zhao-hui"
+          },
+          {
+            "text": "喀什",
+            "kind": "place",
+            "id": "kashgar"
           }
         ]
       }
@@ -212,8 +225,7 @@
       {
         "text": "喀什",
         "kind": "place",
-        "id": "kashgar",
-        "occurrence": 1
+        "id": "kashgar"
       }
     ]
   }

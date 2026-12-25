@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -712
 deathAccuracy: exact
 deathNote: 《左传》鲁隐公十一年（前712）记颍考叔攻许先登，公孙阏从下射之；杜注明确「顛隊而死」。
+activePlaces:
+  - xinzheng
 title: 郑颍谷封人
 sources:
   - work: 春秋左傳正義

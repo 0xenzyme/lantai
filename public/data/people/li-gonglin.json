@@ -45,6 +45,18 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "li-gonglin",
+      "target": "su-shi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "李公麟博雅善白描，与苏轼、黄庭坚辈交游，名士交誉之。（《宋史·卷四百四十四·李公麟传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [],
@@ -154,6 +166,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "苏轼",
+      "personId": "su-shi"
+    },
     {
       "text": "黄庭坚",
       "personId": "huang-tingjian"

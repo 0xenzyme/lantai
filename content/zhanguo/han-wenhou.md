@@ -37,6 +37,7 @@ experiences:
       - work: 資治通鑑
         part: 卷001
         kind: classic
+    personalActivity: true
   - id: hanwen-sangqiu
     label: 伐齐至桑丘
     year: -380
@@ -49,6 +50,7 @@ experiences:
       - work: 資治通鑑
         part: 卷001
         kind: classic
+    personalActivity: true
   - id: hanwen-lingqiu
     label: 伐齐至灵丘
     year: -378
@@ -61,6 +63,7 @@ experiences:
       - work: 資治通鑑
         part: 卷001
         kind: classic
+    personalActivity: true
   - id: hanwen-death
     label: 文侯卒
     year: -377

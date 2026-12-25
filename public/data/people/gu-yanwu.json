@@ -70,6 +70,18 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "gu-yanwu",
+      "target": "li-yong",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "李颙闭关土室谢绝交游，唯顾炎武到访时热情接待。（《清史稿·卷四百八十·李颙传》）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [],
@@ -101,6 +113,40 @@
           "kind": "classic"
         }
       ]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "gu-yanwu-luwang-simu",
+      "label": "南明鲁王授兵部司务",
+      "year": 1645,
+      "yearAccuracy": "exact",
+      "yearNote": "《清史稿》卷481《顾炎武传》记明南都亡后随杨永言起义，鲁王授兵部司务。",
+      "note": "南都陷落后奉嗣母王氏避兵常熟，从昆山令杨永言起义，鲁王授为兵部司务，事败脱身。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传·顾炎武",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    },
+    {
+      "id": "gu-yanwu-ci-hongru",
+      "label": "坚辞博学鸿儒科征召",
+      "year": 1678,
+      "yearAccuracy": "exact",
+      "yearNote": "《清史稿》卷481《顾炎武传》记康熙十七年（1678）诏举博学鸿儒科及修《明史》，炎武以死自誓。",
+      "note": "康熙十七年清廷开博学鸿儒科并修《明史》，大臣争相荐举，炎武以死自誓，坚拒不赴。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷481·儒林传·顾炎武",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

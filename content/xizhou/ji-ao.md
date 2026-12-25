@@ -12,6 +12,9 @@ birthAccuracy: unknown
 death: -816
 deathAccuracy: disputed
 deathNote: 《今本竹书纪年》于宣王十二年记鲁武公薨，以宣王元年前827年换算为前816年；《史记·鲁周公世家》记武公九年春朝周、夏归而卒，按《十二诸侯年表》武公元年前825年换算为前817年。这里保留前816年作展示值，并标明两说；《史记·周本纪》另将来朝系于宣王十二年，不载其卒年。
+activePlaces:
+  - qufu
+  - changan
 title: 朝周见宣王，少子戏被立为鲁太子
 tags:
   - 鲁
@@ -73,6 +76,7 @@ experiences:
       - work: 今本竹書紀年
         part: 周紀
         kind: classic
+    personalActivity: true
 ---
 
 鲁武公名敖，是鲁献公之子、鲁真公濞之弟。真公去世后，敖继位为武公；《十二诸侯年表》将其元年列于前825年。现存本传没有详述他在鲁国的日常政事。

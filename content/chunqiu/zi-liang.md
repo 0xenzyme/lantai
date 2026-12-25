@@ -11,6 +11,8 @@ categories:
 primary: royal-kin
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - xinzheng
 title: 郑穆公子去疾，让位襄公后出质楚国
 sources:
   - work: 春秋左傳正義

@@ -45,11 +45,28 @@
       "topicIds": [
         "nanbei"
       ]
+    },
+    {
+      "source": "li-daoyuan",
+      "target": "xiao-baoyin",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "孝昌中关右萧宝夤有异志，时人讽遣郦道元为关右大使，道元遂为宝夤所害于阴盘驿亭。（《魏书·郦道元传》）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
     }
   ],
   "events": [
     {
       "id": "shuijingzhu",
+      "activityDate": {
+        "year": 527,
+        "yearAccuracy": "approx",
+        "yearNote": "成书无确切纪年；郦道元 527 年遇害于阴盘驿，取卒年为下限。"
+      },
       "roles": [
         "person"
       ]
@@ -104,7 +121,8 @@
           "part": "郦道元传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "li-daoyuan-shuijing",
@@ -118,7 +136,8 @@
           "part": "郦道元传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "li-daoyuan-yinpan",
@@ -133,7 +152,15 @@
           "part": "郦道元传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "萧宝夤",
+            "personId": "xiao-baoyin"
+          }
+        ]
+      }
     },
     {
       "id": "li-daoyuan-anxing-dongjing",
@@ -162,6 +189,10 @@
     {
       "text": "贾思勰",
       "personId": "jia-si-xie"
+    },
+    {
+      "text": "萧宝夤",
+      "personId": "xiao-baoyin"
     }
   ]
 }

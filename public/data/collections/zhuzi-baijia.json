@@ -366,6 +366,16 @@
       "source": "lao-zi",
       "target": "kong-zi",
       "type": "mentor"
+    },
+    {
+      "source": "shen-dao",
+      "target": "zou-yan",
+      "type": "peer"
+    },
+    {
+      "source": "meng-zi",
+      "target": "zou-yan",
+      "type": "peer"
     }
   ],
   "events": [
@@ -695,6 +705,10 @@
         {
           "text": "魏惠王",
           "personId": "wei-huiwang"
+        },
+        {
+          "text": "邹衍",
+          "personId": "zou-yan"
         }
       ]
     },
@@ -1408,6 +1422,30 @@
       "topicIds": [
         "zhanguo"
       ]
+    },
+    {
+      "source": "shen-dao",
+      "target": "zou-yan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "齐宣王喜文学游说之士，驺衍、慎到、淳于髡等七十六人同为稷下先生，赐列第为上大夫，不治而议论。（《史记·卷四十六·田敬仲完世家》《卷七十四·孟子荀卿列传》）"
+      ],
+      "topicIds": [
+        "zhanguo"
+      ]
+    },
+    {
+      "source": "meng-zi",
+      "target": "zou-yan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "魏惠王三十五年卑礼厚币招贤者，邹衍、淳于髡、孟轲皆至梁。（《史记·卷四十四·魏世家》）"
+      ],
+      "topicIds": [
+        "zhanguo"
+      ]
     }
   ],
   "eventRecords": [
@@ -1437,6 +1475,9 @@
       "result": "诗书百家之语非秦记皆烧，敢挟书者罪至族",
       "causes": [
         "junxian-zhi"
+      ],
+      "consequences": [
+        "keng-ru"
       ],
       "aliases": [
         "焚诗书"
@@ -1751,6 +1792,9 @@
       "causes": [
         "guiling-zhizhan"
       ],
+      "consequences": [
+        "diaoyin-zhizhan"
+      ],
       "aliases": [
         "齐魏马陵之战"
       ],
@@ -1839,7 +1883,8 @@
       ],
       "consequences": [
         "qin-qian-du-xianyang",
-        "yanying-zhizhan"
+        "yanying-zhizhan",
+        "diaoyin-zhizhan"
       ],
       "aliases": [
         "商鞅两次变法",

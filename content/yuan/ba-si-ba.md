@@ -14,6 +14,8 @@ birth: 1235
 birthAccuracy: exact
 death: 1280
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 帝师，创蒙古新字
 tags:
   - 元
@@ -34,6 +36,7 @@ experiences:
       - work: 元史
         part: 释老传
         kind: classic
+    personalActivity: true
   - id: menggu-xinzi
     label: 制蒙古新字颁行
     year: 1269
@@ -44,6 +47,7 @@ experiences:
       - work: 元史
         part: 释老传
         kind: classic
+    personalActivity: true
   - id: si-beng-1280
     label: 帝师薨赐号
     year: 1280

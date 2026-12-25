@@ -17,6 +17,8 @@ people:
   - duan-siping
   - yang-zhao-yining
 result: 段思平联三十七部灭大义宁，建国号大理；云南自为一系，不复预中原之局。
+causes:
+  - dachanghe-jianli
 aliases:
   - wudai-937-dali
   - 段思平建大理

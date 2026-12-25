@@ -59,6 +59,7 @@ experiences:
       - work: 新五代史
         part: 卷10·汉本纪第十
         kind: classic
+    personalActivity: true
   - id: liu-chengyou-kill-ministers
     label: 诛杀辅臣
     year: 950

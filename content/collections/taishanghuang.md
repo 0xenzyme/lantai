@@ -117,6 +117,18 @@ relations:
   - source: zhao-gou
     target: zhao-ji
     type: kin
+  - source: li-yuan
+    target: li-shimin
+    type: ruler-subject
+  - source: li-dan
+    target: li-long-ji
+    type: ruler-subject
+  - source: li-long-ji
+    target: li-heng
+    type: ruler-subject
+  - source: zhao-gou
+    target: zhao-shen
+    type: ruler-subject
 events:
   - xuanwu-zhibian
   - anshi-zhiluan

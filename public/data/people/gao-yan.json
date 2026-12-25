@@ -20,6 +20,10 @@
     "bei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "yecheng",
+    "taiyuan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -110,7 +114,8 @@
           "part": "孝昭纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "gao-yan-huangjian",
@@ -125,7 +130,17 @@
           "part": "孝昭纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "晋阳",
+            "kind": "place",
+            "id": "taiyuan"
+          }
+        ]
+      }
     },
     {
       "id": "gao-yan-beiwei",
@@ -139,7 +154,8 @@
           "part": "孝昭纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "gao-yan-si",
@@ -170,6 +186,11 @@
   ],
   "proseLinks": {
     "bio": [
+      {
+        "text": "晋阳",
+        "kind": "place",
+        "id": "taiyuan"
+      },
       {
         "text": "济南",
         "kind": "place",

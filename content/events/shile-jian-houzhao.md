@@ -19,6 +19,8 @@ people:
   - shi-le
   - liu-yao
 result: 羯人石勒另立政权与前赵相抗，328 年擒刘曜、翌年前赵亡，河北关中尽入后赵
+causes:
+  - liu-yuan-jian-han
 tags:
   - state-founding
   - 十六国

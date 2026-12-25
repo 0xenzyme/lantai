@@ -35,6 +35,7 @@ experiences:
       - work: 元史
         part: 列传第十六
         kind: classic
+    personalActivity: true
   - id: wu-zong-ding-da
     label: 武宗即位平章
     year: 1307

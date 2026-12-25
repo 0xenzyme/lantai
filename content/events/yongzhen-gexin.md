@@ -24,6 +24,7 @@ causes:
   - jingyuan-zhibian
 consequences:
   - ganlu-zhibian
+  - liupi-zhiluan
 aliases:
   - 永贞改革
   - 二王八司马

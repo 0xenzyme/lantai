@@ -15,6 +15,9 @@ birthNote: 《清史稿》本传记享年51岁，据卒年与虚岁逆推。
 death: 1894
 deathAccuracy: approx
 deathNote: 《清史稿》卷454记光绪二十年应召未行而病，未几卒，年五十一。
+activePlaces:
+  - turpan
+  - kashgar
 title: 收复新疆的首任巡抚
 sources:
   - work: 清史稿
@@ -39,6 +42,7 @@ experiences:
       - work: 清史稿
         part: 卷454·刘锦棠传
         kind: classic
+    personalActivity: true
   - id: liu-jintang-du-long-gong-xining
     label: 度陇攻西宁、提湘军八十营解围
     year: 1872
@@ -48,6 +52,7 @@ experiences:
       - work: 清史稿
         part: 卷454·刘锦棠传
         kind: classic
+    personalActivity: true
   - id: liu-jintang-fu-wulumuqi
     label: 佯掘井袭黄田、复乌鲁木齐迪化
     year: 1876
@@ -57,6 +62,7 @@ experiences:
       - work: 清史稿
         part: 卷454·刘锦棠传
         kind: classic
+    personalActivity: true
   - id: liu-jintang-ding-nanjiang
     label: 逾岭攻达坂、平定南疆东西四城
     year: 1877
@@ -75,6 +81,7 @@ experiences:
       - work: 清史稿
         part: 卷454·刘锦棠传
         kind: classic
+    personalActivity: true
 ---
 
 刘锦棠，字毅斋，湖南湘乡人，是刘松山的从子。他随松山讨捻，累积战功至同知直隶州；入陕后复同州、朝邑并解省城之围，升巡守道。同治七年左宗棠西征，刘锦棠从军攻克怀远、镇边，又回军收复绥德，获赐法福凌阿巴图鲁称号。进军甘肃后，他攻金积堡、破灵州；同治九年松山战死，朝廷加刘锦棠三品卿衔，命他接统老湘军。新败后，部分将领自恃宿将、骄慢不服，他以礼节约束部将，随后力战破敌，使军势恢复。

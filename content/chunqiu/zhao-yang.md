@@ -43,6 +43,7 @@ experiences:
       - work: 春秋左傳正義
         part: 定公十三年
         kind: classic
+    personalActivity: true
   - id: returns-from-jinyang
     label: 赵鞅复归晋都
     year: -497
@@ -52,6 +53,7 @@ experiences:
       - work: 春秋左傳正義
         part: 定公十三年
         kind: classic
+    personalActivity: true
   - id: attends-huangchi-meeting
     label: 随晋定公参加黄池之会
     year: -482
@@ -64,6 +66,7 @@ experiences:
       - work: 史記
         part: 晉世家
         kind: classic
+    personalActivity: true
   - id: sends-wuxu-against-zheng
     label: 病中遣毋恤攻郑
     year: -464
@@ -77,6 +80,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
 ---
 
 赵鞅是赵景叔之子，号赵简子。《左传》记他在晋国参与对卫、鲁等国事务；《赵世家》把晋卿赵氏的后续权势与他联系起来。该书还记简子取得邯郸、柏人，范氏和中行氏余邑归晋后，赵氏以晋卿名义而专执晋权，封邑规模已与诸侯相当。赵鞅的实际生年未见可用记载。

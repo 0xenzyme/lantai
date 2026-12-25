@@ -18,6 +18,10 @@
     "qing"
   ],
   "gender": "male",
+  "activePlaces": [
+    "turpan",
+    "kashgar"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -63,6 +67,30 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "a-gu-bai",
+      "target": "liu-jintang",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "光绪二、三年刘锦棠率湘军西征攻复乌鲁木齐、达坂城、吐鲁番，阿古柏势穷饮药死。（《清史稿·卷四百五十四·刘锦棠传》）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "liu-jintang",
+      "target": "tan-zhonglin",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "光绪八年陕甘总督谭钟麟与刘锦棠会奏新疆南北两路增兵改制。（《清史稿·卷一百三十》《谭钟麟传》）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
@@ -101,7 +129,8 @@
           "part": "卷454·刘锦棠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "liu-jintang-du-long-gong-xining",
@@ -115,7 +144,8 @@
           "part": "卷454·刘锦棠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "liu-jintang-fu-wulumuqi",
@@ -129,7 +159,16 @@
           "part": "卷454·刘锦棠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "阿古柏",
+            "personId": "a-gu-bai"
+          }
+        ]
+      }
     },
     {
       "id": "liu-jintang-ding-nanjiang",
@@ -146,6 +185,10 @@
       ],
       "proseLinks": {
         "note": [
+          {
+            "text": "阿古柏",
+            "personId": "a-gu-bai"
+          },
           {
             "text": "董福祥",
             "personId": "dong-fu-xiang"
@@ -170,7 +213,8 @@
           "part": "卷454·刘锦棠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -188,6 +232,10 @@
     {
       "text": "左宗棠",
       "personId": "zuo-zongtang"
+    },
+    {
+      "text": "阿古柏",
+      "personId": "a-gu-bai"
     }
   ],
   "proseLinks": {
@@ -196,6 +244,11 @@
         "text": "吐鲁番",
         "kind": "place",
         "id": "turpan"
+      },
+      {
+        "text": "喀什",
+        "kind": "place",
+        "id": "kashgar"
       },
       {
         "text": "郡县制度",

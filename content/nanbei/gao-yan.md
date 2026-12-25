@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 561
 deathAccuracy: exact
 deathNote: 武成纪在皇建初之后书「二年，孝昭崩」。废帝纪亦云济南王皇建二年九月殂，薨三旬而孝昭崩。
+activePlaces:
+  - yecheng
+  - taiyuan
 title: 北齐孝昭帝，皇建二年崩
 tags:
   - 南北朝
@@ -37,6 +40,7 @@ experiences:
       - work: 北齐书
         part: 孝昭纪
         kind: classic
+    personalActivity: true
   - id: gao-yan-huangjian
     label: 皇建即位
     year: 560
@@ -47,6 +51,7 @@ experiences:
       - work: 北齐书
         part: 孝昭纪
         kind: classic
+    personalActivity: true
   - id: gao-yan-beiwei
     label: 北讨库莫奚
     year: 560
@@ -56,6 +61,7 @@ experiences:
       - work: 北齐书
         part: 孝昭纪
         kind: classic
+    personalActivity: true
   - id: gao-yan-si
     label: 皇建二年崩
     year: 561

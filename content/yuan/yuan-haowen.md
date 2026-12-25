@@ -15,9 +15,12 @@ primary: literature
 birth: 1190
 birthAccuracy: approx
 birthNote: 本传不载生年；1190 按享年六十八与卒年展示锚点逆推，沿用原轴纪年。
+birthPlaceId: taiyuan
 death: 1257
 deathAccuracy: approx
 deathNote: 本传唯云年六十八卒，未书岁次；1257 沿用原轴展示锚点。
+activePlaces:
+  - kaifeng
 title: 遗山先生，以诗存史
 tags:
   - 元
@@ -86,6 +89,7 @@ experiences:
       - work: 金史
         part: 卷126·列传第六十四·元好问
         kind: classic
+    personalActivity: true
   - id: haowen-tianxing
     label: 天兴领尚书省事
     yearAccuracy: unknown

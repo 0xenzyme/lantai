@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -677
 deathAccuracy: disputed
 deathNote: 《史記三家註·十二諸侯年表》楚文王熊赀元年系前689，前676栏已列其子堵敖元年，配《楚世家》文王十三年卒可得前677；但《左传》鲁庄公十九年传直记楚文王六月庚申卒，对应前675。两条本人纪年链相差二年，原前677保留为年表说，标 disputed，不依后世楚王卒年逆推。
+activePlaces:
+  - jiangling
 title: 北进江汉、莘败蔡师的楚文王
 tags:
   - 莘之战
@@ -52,6 +54,7 @@ experiences:
       - work: 史記
         part: 楚世家
         kind: classic
+    personalActivity: true
   - id: shen-zhizhan
     label: 莘败蔡师，俘蔡哀侯
     event: shen-zhizhan
@@ -64,6 +67,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷07（莊公十年傳）
         kind: classic
+    personalActivity: true
   - id: wenwang-fa-huang
     label: 津败后伐黄并败黄师
     yearAccuracy: unknown

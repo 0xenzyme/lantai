@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -489
 deathAccuracy: exact
 deathNote: 《春秋左傳正義·哀公六年》记齊陳乞弑其君荼，传载陽生使朱毛迁荼而杀之；《十二诸侯年表》列于前489年。
+activePlaces:
+  - linzi
 title: 齐景公幼子，即位后为阳生所废杀
 tags:
   - 景公少子

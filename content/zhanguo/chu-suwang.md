@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -370
 deathAccuracy: exact
 deathNote: 《通鑑》烈王六年前370年直記肅王卒；《楚世家》為肅王十一年，故元年=前380、四年=前377、十年=前371、十一年=前370。
+activePlaces:
+  - jiangling
 title: 楚肃王，继悼王之后
 tags:
   - 楚国
@@ -40,6 +42,7 @@ experiences:
       - work: 資治通鑑
         part: 卷001
         kind: classic
+    personalActivity: true
   - id: chusuwang-shu
     label: 蜀取兹方
     year: -377

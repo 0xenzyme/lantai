@@ -30,6 +30,7 @@ experiences:
       - work: 元史
         part: 后妃一
         kind: classic
+    personalActivity: true
   - id: ning-zong-beng
     label: 宁宗崩后宫位
     year: 1332

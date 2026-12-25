@@ -28,6 +28,7 @@ experiences:
       - work: 清史稿
         part: 卷269·明珠传
         kind: classic
+    personalActivity: true
   - id: mingzhu-bingbu-shangshu
     label: 康熙十一年迁兵部尚书
     year: 1672
@@ -37,6 +38,7 @@ experiences:
       - work: 清史稿
         part: 卷269·明珠传
         kind: classic
+    personalActivity: true
   - id: mingzhu-yi-cheerfan
     label: 议撤三藩、主先发
     year: 1673
@@ -46,6 +48,7 @@ experiences:
       - work: 清史稿
         part: 卷269·明珠传
         kind: classic
+    personalActivity: true
   - id: mingzhu-wuyingdian-daxueshi
     label: 康熙十六年授武英殿大学士
     year: 1677
@@ -55,6 +58,7 @@ experiences:
       - work: 清史稿
         part: 卷269·明珠传
         kind: classic
+    personalActivity: true
   - id: mingzhu-guoxiu-shu-jie
     label: 郭琇疏劾、罢大学士
     year: 1688
@@ -67,6 +71,7 @@ experiences:
       - work: 清史稿
         part: 卷7·本纪七·圣祖本纪二
         kind: classic
+    personalActivity: true
   - id: mingzhu-shicha-geerdan
     label: 奉命与索额图视察噶尔丹
     year: 1695

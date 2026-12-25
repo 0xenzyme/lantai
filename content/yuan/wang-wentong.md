@@ -11,8 +11,11 @@ categories:
   - rebel
 primary: chancellor
 birthAccuracy: unknown
+birthPlaceId: qingzhou
 death: 1262
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 中书平章，中统典章主谋
 tags:
   - 元
@@ -30,6 +33,7 @@ experiences:
       - work: 元史
         part: 王文统传
         kind: classic
+    personalActivity: true
   - id: wentong-jiaochao
     label: 行中统交钞
     year: 1260
@@ -39,6 +43,7 @@ experiences:
       - work: 元史
         part: 王文统传
         kind: classic
+    personalActivity: true
   - id: litan-zhiluan
     label: 李璮之狱伏诛
     yearAccuracy: unknown

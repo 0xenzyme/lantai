@@ -40,6 +40,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷32
         kind: classic
+    personalActivity: true
   - id: weishanggong-killed
     label: 遭宁喜弑杀
     year: -547

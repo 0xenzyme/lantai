@@ -32,6 +32,7 @@ experiences:
       - work: 清史稿
         part: 卷413·曾国荃传
         kind: classic
+    personalActivity: true
   - id: zeng-guoquan-xianfeng-8-nian-ke-jian
     label: 克吉水万安吉安
     year: 1858
@@ -41,6 +42,7 @@ experiences:
       - work: 清史稿
         part: 卷413·曾国荃传
         kind: classic
+    personalActivity: true
   - id: zeng-guoquan-xianfeng-11-nian-ke-anqing
     label: 围克安庆、赐伟勇巴图鲁
     year: 1861
@@ -50,6 +52,7 @@ experiences:
       - work: 清史稿
         part: 卷413·曾国荃传
         kind: classic
+    personalActivity: true
   - id: zeng-guoquan-yu-huatai-ku-zhan
     label: 雨花台苦战四十余日破李秀成李世贤
     year: 1862
@@ -77,6 +80,7 @@ experiences:
       - work: 清史稿
         part: 卷413·曾国荃传
         kind: classic
+    personalActivity: true
 ---
 
 曾国荃字沅甫，湖南湘乡人，是曾国藩之弟，少年时随兄在京师受学。咸丰六年石达开进犯江西、曾国藩军势不利时，他与黄冕请湖南巡抚骆秉章募勇三千，并合周凤山一军共六千援赣；当年十一月克安福，破敌于大汾河、千金坡，进攻吉安并下旁县。后来江西巡抚起用他统吉安诸军，破石达开于三曲滩，克吉水、万安、吉安；九年再赴江西援剿景德镇，败援军于浮梁，江西肃清。

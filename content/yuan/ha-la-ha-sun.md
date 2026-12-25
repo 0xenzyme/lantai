@@ -13,6 +13,9 @@ birth: 1257
 birthAccuracy: exact
 death: 1308
 deathAccuracy: exact
+activePlaces:
+  - wuchang
+  - beijing
 title: 定策迎武宗
 tags:
   - 元
@@ -31,6 +34,7 @@ experiences:
       - work: 元史
         part: 哈剌哈孙传
         kind: classic
+    personalActivity: true
   - id: da-de-you-cheng
     label: 大德右丞相
     year: 1303
@@ -41,6 +45,7 @@ experiences:
       - work: 元史
         part: 哈剌哈孙传
         kind: classic
+    personalActivity: true
   - id: ding-ce-ying-wu-zong
     label: 定策迎立武宗
     year: 1307

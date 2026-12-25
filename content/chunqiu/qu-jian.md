@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -545
 deathAccuracy: exact
 deathNote: 《春秋左傳正義·襄公二十有八年》传直书楚屈建卒，《十二诸侯年表》鲁襄公二十八年为前545年。
+activePlaces:
+  - jiangling
 title: 楚令尹，参与晋楚弭兵
 aliases:
   - 子木
@@ -42,6 +44,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十有五年
         kind: classic
+    personalActivity: true
   - id: counsel-to-return-wuju
     label: 听取声子意见，向楚王举荐召回伍举
     year: -546
@@ -52,6 +55,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十有六年
         kind: classic
+    personalActivity: true
   - id: mibing-covenant-in-song
     label: 参与弭兵之会，倡晋楚属国互访
     year: -546
@@ -61,6 +65,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十有七年
         kind: classic
+    personalActivity: true
   - id: receives-covenant-mourning
     label: 屈建卒，赵武按同盟礼举哀
     year: -545

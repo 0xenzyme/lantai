@@ -12,6 +12,9 @@ categories:
 birthAccuracy: unknown
 death: 954
 deathAccuracy: exact
+activePlaces:
+  - kaifeng
+  - gaoping
 title: 高平败退后被诛的后周马军统帅
 tags:
   - 五代
@@ -39,6 +42,7 @@ experiences:
       - work: 旧五代史
         part: 卷113·周书·太祖纪四
         kind: classic
+    personalActivity: true
   - id: gaoping-zhizhan
     label: 高平之战
     event: gaoping-zhizhan
@@ -48,6 +52,7 @@ experiences:
       - work: 旧五代史
         part: 卷114·周书·世宗纪一
         kind: classic
+    personalActivity: true
   - id: fu-zhu
     label: 战后伏诛
     year: 954

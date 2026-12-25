@@ -64,6 +64,7 @@ experiences:
       - work: 隋书
         part: 卷25·刑法志
         kind: classic
+    personalActivity: true
   - id: yuanbaichangshi-pingchen
     label: 平陈之役元帅长史
     year: 589

@@ -15,6 +15,8 @@ deathAccuracy: approx
 deathNote: 世宗即位后权镇原州，顷之卒于原州，时年五十四。只能系到明帝即位之年（557）之后，非精确卒年，亦不以五十四上推生年。据「世宗即位…尋以本官權鎮原州。頃之…卒於原州。時年五十四」raw/北朝/周書/卷27.md:53
 activePlaces:
   - shayuan
+  - tongwancheng
+  - changan
 title: 周初骁将，夏州斩逆，河桥护主
 sources:
   - work: 周书

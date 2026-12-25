@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -574
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷28成公十七年经记晋杀郤锜、郤犨、郤至，对应前574年；传又记长鱼矫以戈杀苦成叔。
+activePlaces:
+  - quwo
 title: 晋卿，新军将，苦成叔
 sources:
   - work: 春秋左傳正義
@@ -32,6 +34,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷27
         kind: classic
+    personalActivity: true
   - id: xichou-hexi-alliance
     label: 河西盟秦伯
     year: -579
@@ -41,6 +44,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷27
         kind: classic
+    personalActivity: true
   - id: xichou-seek-army
     label: 向卫齐乞师
     year: -575
@@ -50,6 +54,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷28
         kind: classic
+    personalActivity: true
   - id: xichou-killed
     label: 三郤被杀
     year: -574

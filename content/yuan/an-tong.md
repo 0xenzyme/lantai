@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 本传不载生年，依拜相时年十八之文推得，约一二四五年。
 death: 1293
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 木华黎之裔，少年拜相
 tags:
   - 元
@@ -31,6 +33,7 @@ experiences:
       - work: 元史
         part: 安童传
         kind: classic
+    personalActivity: true
   - id: antong-chuzhen-beiping
     label: 从北平王出镇
     year: 1275
@@ -40,6 +43,7 @@ experiences:
       - work: 元史
         part: 安童传
         kind: classic
+    personalActivity: true
   - id: antong-fu-bai-xiang
     label: 复拜右丞相
     year: 1284
@@ -49,6 +53,7 @@ experiences:
       - work: 元史
         part: 安童传
         kind: classic
+    personalActivity: true
   - id: antong-saishi
     label: 薨于乐安里第
     year: 1293

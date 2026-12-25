@@ -46,6 +46,7 @@ experiences:
       - work: 十国春秋
         part: 卷19·元宗诸子传
         kind: classic
+    personalActivity: true
   - id: southern-tang-falls
     label: 江南亡后改任宋朝武官
     year: 975
@@ -55,6 +56,7 @@ experiences:
       - work: 宋史
         part: 卷478·南唐李氏世家
         kind: classic
+    personalActivity: true
   - id: appointed-tongxu
     label: 出任通许监军
     year: 984
@@ -65,6 +67,7 @@ experiences:
       - work: 宋史
         part: 卷478·南唐李氏世家
         kind: classic
+    personalActivity: true
 ---
 
 李从善字子师，是南唐元宗李璟之子、后主李煜之弟。《十国春秋》称他为元宗第七子、李煜的同母弟，并记他器度沉稳、喜好武略；《宋史》则记从善之母为凌氏。两书对其母系记载不合，不能把“同母弟”当作无争议的定论。他初封纪国公，后封鄧王；曾出使后周，恰逢宋太祖受禅，宋廷仍以礼送他回国。南唐臣钟谟曾主张立他为继承人，元宗没有采纳。元宗迁南都时，命他统率扈从诸军。

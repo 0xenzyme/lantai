@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -545
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》襄公二十八年经记楚子昭卒，杜注明昭即楚康王。《十二诸侯年表》同系康王卒于前545年；杜注校日有误，不影响年份。
+activePlaces:
+  - jiangling
 title: 楚共王之子，曾两度任命薳子冯
 tags:
   - 宠四公子
@@ -55,6 +57,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: replaces-zinan-with-wei-zifeng
     label: 杀令尹子南，改任薳子冯
     year: -551
@@ -64,6 +67,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十有二年
         kind: classic
+    personalActivity: true
   - id: withdraws-from-shujiu
     label: 听取薳子冯建议，从荒浦撤军
     year: -549
@@ -73,6 +77,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十有四年
         kind: classic
+    personalActivity: true
 ---
 
 熊招是楚共王之子。《史记》记共王三十一年去世，招继位；《十二诸侯年表》以次年为康王元年。左传于襄公二十八年记“楚子昭卒”，杜注将昭释为康王；经文称昭，史记以招为名，姓名写法的差别应保留。熊招以先王之子继承王位后，史料少写早年与个人经历，传记所见主要是他对令尹人选的安排、一次用兵和晚年的继嗣。

@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -854
 deathAccuracy: disputed
 deathNote: 今本《竹书纪年》记夷王元年庚子、八年「王陟」，下一位厉王元年戊申。以《十二诸侯年表》共和元年（前841）对应今本厉王十三年摄政，逆推厉王元年为前853，夷王八年为前854，元年为前861；《史记三家注》引《帝王世纪》作十六年崩。前854仅为竹书一系的约定轴位。
+activePlaces:
+  - changan
 title: 懿王太子，厉王之父
 tags:
   - 西周

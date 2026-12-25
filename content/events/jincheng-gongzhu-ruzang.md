@@ -19,6 +19,10 @@ people:
   - li-xian
   - chi-dai-zhudan
 result: 金城公主入嫁吐蕃赞普，吐蕃为她另筑居城。
+causes:
+  - dafeichuan-zhizhan
+consequences:
+  - changqing-huimeng
 sources:
   - work: 旧唐书
     part: 卷7·中宗本纪

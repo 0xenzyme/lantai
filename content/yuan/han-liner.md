@@ -32,6 +32,7 @@ experiences:
       - work: 明史
         part: 卷122·韩林儿传
         kind: classic
+    personalActivity: true
   - id: hongjin-qiyi
     label: 红巾起义
     yearAccuracy: unknown

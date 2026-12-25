@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -550
 deathAccuracy: exact
 deathNote: 《春秋左传正义》襄公二十三年记晋人杀栾盈于曲沃，系于前550年；仅卒年有此确证。
+activePlaces:
+  - quwo
 title: 晋卿，栾氏之乱的主角
 sources:
   - work: 春秋左傳正義
@@ -37,6 +39,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十九年
         kind: classic
+    personalActivity: true
   - id: luanying-benchu
     label: 受逐出奔楚国
     year: -552
@@ -46,6 +49,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十一年
         kind: classic
+    personalActivity: true
   - id: luanying-rujin
     label: 从曲沃入晋
     year: -550
@@ -55,6 +59,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十三年
         kind: classic
+    personalActivity: true
   - id: luanying-quwo
     label: 曲沃败亡
     year: -550

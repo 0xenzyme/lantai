@@ -37,6 +37,30 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "lu-wenchao",
+      "target": "zang-yong",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "臧庸与弟臧礼堂俱从钱塘卢文弨问学。（《清史稿·卷四百八十一·臧庸传》）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "dai-zhen",
+      "target": "lu-wenchao",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "卢文弨潜心汉学，与戴震、段玉裁友善。（《清史稿·卷四百八十一·卢文弨传》）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [],
@@ -46,6 +70,12 @@
       "work": "清史稿",
       "part": "卷481·儒林传二·卢文弨",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "戴震",
+      "personId": "dai-zhen"
     }
   ]
 }

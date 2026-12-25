@@ -18,6 +18,7 @@ deathAccuracy: exact
 activePlaces:
   - beijing
   - xuzhou
+  - dali
 title: 顺帝朝丞相，修三史
 tags:
   - 元

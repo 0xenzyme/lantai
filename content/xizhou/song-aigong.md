@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -800
 deathAccuracy: approx
 deathNote: 《史记》载哀公元年卒；《十二诸侯年表》在公元前800年记宋惠公薨，次年记戴公元年。据前后纪年推为公元前800年前后，非原典直书的绝对卒年。
+activePlaces:
+  - shangqiu
 title: 宋哀公
 tags:
   - 宋

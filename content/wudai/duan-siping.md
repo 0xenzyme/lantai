@@ -17,6 +17,8 @@ birthNote: 《南诏野史》胡蔚本记天福二年（937）即位，年四十
 death: 944
 deathAccuracy: disputed
 deathNote: 《南诏野史》系后晋开运元年（944），《滇考》系开运二年（945），两书记卒年相差一年；《滇载记》记子思英承位，未记卒年。
+activePlaces:
+  - dali
 title: 大理太祖，三十七部所推
 tags:
   - 云南
@@ -43,6 +45,7 @@ experiences:
       - work: 南诏野史
         part: 大理国·太祖·避祸
         kind: classic
+    personalActivity: true
   - id: founds-dali
     label: 击败杨氏，建立大理
     event: dali-jianli
@@ -58,6 +61,7 @@ experiences:
       - work: 元史
         part: 卷61·地理志四·大理路
         kind: classic
+    personalActivity: true
   - id: appoints-founders
     label: 封赏建国功臣
     year: 938
@@ -68,6 +72,7 @@ experiences:
       - work: 南诏野史
         part: 大理国·太祖·施政及卒
         kind: classic
+    personalActivity: true
 ---
 
 段思平在后晋天福二年建立大理国。《南诏野史》把他的家世追溯到南诏大将段俭魏，称段俭魏因抗击唐军有功，获赐名忠国，任清平官。《滇载记》也记段氏先人曾在南诏任职。胡蔚本记段思平最初任幕览，即小府副将，后来以战功升为通海节度使。书中关于他出生时的异象和早年得到预言的故事，属于地方史籍所录的传说。

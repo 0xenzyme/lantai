@@ -15,6 +15,10 @@ birthNote: 天统三年薨，年八十，上推生年。
 death: 567
 deathAccuracy: exact
 deathNote: 「天統三年薨，年八十。世祖舉哀西堂」（北齐书·斛律金传）。
+activePlaces:
+  - yubi
+  - taiyuan
+  - yecheng
 title: 北齐太师，敕勒歌之传唱者，父子俱为国之干城
 tags:
   - 南北朝
@@ -38,6 +42,7 @@ experiences:
       - work: 北齐书
         part: 斛律金传
         kind: classic
+    personalActivity: true
   - id: hulv-jin-yubi
     label: 玉壁后作敕勒歌
     year: 546
@@ -49,6 +54,7 @@ experiences:
       - work: 北齐书
         part: 高祖纪
         kind: classic
+    personalActivity: true
   - id: hulv-jin-si
     label: 天统三年薨
     year: 567

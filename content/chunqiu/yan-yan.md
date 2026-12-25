@@ -16,6 +16,7 @@ birthNote: 《史記·仲尼弟子列傳》記言偃少孔子四十五歲，依�
 deathAccuracy: unknown
 activePlaces:
   - qufu
+  - suzhou
 title: 孔门文学弟子，曾任鲁国武城宰
 aliases:
   - 子游

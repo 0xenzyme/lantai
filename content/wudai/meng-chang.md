@@ -55,12 +55,14 @@ experiences:
     event: houzhou-gong-houshu
     note: 后周攻取秦、凤等州，孟昶加强剑门守备。
     sources: *a1
+    personalActivity: true
   - id: mie-houshu
     label: 宋灭后蜀
     yearAccuracy: unknown
     event: mie-houshu
     note: 宋军分路攻蜀，孟昶遣使请降。
     sources: *a1
+    personalActivity: true
   - id: meng-chang-peach-couplet
     label: 自题桃符
     yearAccuracy: unknown

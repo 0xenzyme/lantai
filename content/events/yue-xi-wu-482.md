@@ -36,6 +36,10 @@ partOf:
       - work: 國語
         part: 卷19·吳語
         kind: classic
+causes:
+  - huangchi-zhihui
+consequences:
+  - lize-zhizhan
 aliases:
   - 越入吴（哀公十三年）
 sources:

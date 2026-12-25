@@ -21,6 +21,9 @@
     "qin"
   ],
   "gender": "male",
+  "activePlaces": [
+    "fengxiang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -83,12 +86,22 @@
   "events": [
     {
       "id": "hequ-zhizhan",
+      "activityDate": {
+        "year": -615,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·文公十二年》「冬，十有二月，戊午，晉人、秦人戰於河曲」（杜注「河曲在河東蒲阪縣南」）；《史記·晉世家》靈公六年、《秦本紀》康公六年（前615）互證。文公十二年＝前615。"
+      },
       "roles": [
         "commander"
       ]
     },
     {
       "id": "linghu-zhizhan",
+      "activityDate": {
+        "year": -620,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·文公七年》「戊子，晉人及秦人戰於令狐」；《左傳》秦康公送公子雍、趙盾背約夜襲，「戊子，敗秦師於令狐，至於刳首」；《史記·晉世家》靈公元年（前620）。文公七年＝前620。"
+      },
       "roles": [
         "commander"
       ]
@@ -116,7 +129,8 @@
           "part": "秦本紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "qinkang-shi-xiqishu",
@@ -131,6 +145,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -157,7 +172,8 @@
           "part": "秦本紀",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "qinkang-shihui-shi",
@@ -171,7 +187,8 @@
           "part": "卷19（文公十二年至十三年經傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

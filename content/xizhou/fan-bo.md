@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 三篇毛序所系王世未记凡伯卒事；现存材料未载其死亡年月。
+activePlaces:
+  - changan
 title: 毛诗序所称刺诗作者
 tags:
   - 诗序

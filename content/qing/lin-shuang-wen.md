@@ -44,6 +44,7 @@ experiences:
       - work: 清史稿
         part: 卷329·柴大纪传
         kind: classic
+    personalActivity: true
   - id: lsw-captured-1788
     label: 被获伏诛
     year: 1788

@@ -16,6 +16,7 @@ polity:
 result: 拒签和约，曹汝霖、陆宗舆等免职
 causes:
   - xinwenhua-yundong
+  - ershiyi-tiao
 consequences:
   - gongchandang-chengli
 aliases:

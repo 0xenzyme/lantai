@@ -32,6 +32,7 @@ experiences:
       - work: 清史稿
         part: 卷287·列传七十四·佟国维
         kind: classic
+    personalActivity: true
   - id: tongguowei-fa-wuyingxiong
     label: 三桂反后揭发吴应熊京师谋乱
     year: 1674
@@ -45,6 +46,7 @@ experiences:
       - work: 清史稿
         part: 卷166·表六·公主表
         kind: classic
+    personalActivity: true
   - id: tongguowei-lingshiwei-neidachen
     label: 康熙二十一年授领侍卫内大臣、议政大臣
     year: 1682
@@ -54,6 +56,7 @@ experiences:
       - work: 清史稿
         part: 卷287·列传七十四·佟国维
         kind: classic
+    personalActivity: true
   - id: tongguowei-wulanbutong
     label: 乌阑布通率左翼进战、兄国纲战没
     year: 1690
@@ -81,6 +84,7 @@ experiences:
       - work: 清史稿
         part: 卷287·列传七十四·佟国维
         kind: classic
+    personalActivity: true
 ---
 
 佟国维为满洲镶黄旗人，佟图赖次子，孝康章皇后幼弟、孝懿仁皇后之父。《清史稿》卷287本传在父名处作“佟國賴”；这里并列记录文字异文，不据此推断为不同人。顺治年间授一等侍卫，康熙九年任内大臣；吴三桂起兵后，他揭发吴应熊在京谋乱、以红帽为号，奉命率三十名侍卫捕治，十余人被械送刑部处死。康熙二十一年，他任领侍卫内大臣、议政大臣，二十八年受封一等公。

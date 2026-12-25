@@ -12,6 +12,8 @@ categories:
 primary: strategist
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - fengxiang
 title: 秦大夫，谏袭郑并预警殽险
 tags:
   - 春秋

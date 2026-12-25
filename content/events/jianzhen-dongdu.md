@@ -16,6 +16,8 @@ polity:
 people:
   - jian-zhen
 result: 鉴真第六次东渡抵日本，日本佛教律宗自此始
+causes:
+  - qiantang-shi
 sources:
   - work: 唐大和上东征传
     part: 全书

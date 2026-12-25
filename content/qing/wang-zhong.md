@@ -30,6 +30,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传
         kind: classic
+    personalActivity: true
   - id: wang-zhong-bagong
     label: 乾隆四十二年拔贡生
     year: 1777
@@ -39,6 +40,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传
         kind: classic
+    personalActivity: true
   - id: wang-zhong-zhugui
     label: 朱珪主江南试欲以汪中为选首
     year: 1786
@@ -48,6 +50,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传
         kind: classic
+    personalActivity: true
   - id: wang-zhong-zu
     label: 乾隆五十九年卒
     year: 1794

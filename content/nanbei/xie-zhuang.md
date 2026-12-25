@@ -34,6 +34,7 @@ experiences:
         part: 卷085·谢庄
         kind: classic
     note: 元嘉二十七年魏尚书李孝伯来使，讯问庄与王微之名。
+    personalActivity: true
   - id: xie-zhuang-yuanjia-29
     label: 赤鹦鹉赋
     year: 452

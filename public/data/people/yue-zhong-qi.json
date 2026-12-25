@@ -16,6 +16,10 @@
   ],
   "gender": "male",
   "birthPlaceId": "chengdu",
+  "activePlaces": [
+    "lhasa",
+    "chengdu"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -121,6 +125,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -142,7 +147,17 @@
           "part": "卷296·岳钟琪传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "拉萨",
+            "kind": "place",
+            "id": "lhasa"
+          }
+        ]
+      }
     },
     {
       "id": "yue-zhong-qi-qinghai-1724",
@@ -157,6 +172,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -196,7 +212,8 @@
           "part": "卷296·岳钟琪传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yue-zhong-qi-jinchuan-1748",
@@ -211,6 +228,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -257,6 +275,11 @@
         "text": "成都",
         "kind": "place",
         "id": "chengdu"
+      },
+      {
+        "text": "拉萨",
+        "kind": "place",
+        "id": "lhasa"
       }
     ]
   }

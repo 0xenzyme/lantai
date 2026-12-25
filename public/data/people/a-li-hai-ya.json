@@ -22,7 +22,11 @@
   ],
   "gender": "male",
   "activePlaces": [
-    "xiangyang"
+    "xiangyang",
+    "wuchang",
+    "jiangling",
+    "changsha",
+    "guilin"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -86,6 +90,18 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "a-laowading",
+      "target": "a-li-hai-ya",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元十一年阿老瓦丁从阿里海牙军破潭州、静江诸郡，悉赖其造炮之力。（《元史·卷二百三·阿老瓦丁传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -106,7 +122,8 @@
           "part": "阿里海牙传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "a-li-hai-ya-shou-e",
@@ -121,7 +138,8 @@
           "part": "阿里海牙传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "a-li-hai-ya-tanzhou",
@@ -136,7 +154,8 @@
           "part": "阿里海牙传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "a-li-hai-ya-jingjiang",
@@ -152,6 +171,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

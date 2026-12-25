@@ -17,6 +17,10 @@ polity:
 people:
   - wanyan-liang
 result: 海陵王迁都燕京、改号中都，金之政治重心由会宁移入华北
+causes:
+  - wanyan-liang-cuanwei
+consequences:
+  - caishi-zhizhan
 sources:
   - work: 金史
     part: 海陵本纪

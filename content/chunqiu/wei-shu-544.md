@@ -15,6 +15,7 @@ deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷54定公元年记魏舒在城成周役后返程卒于宁，对应前509年；旧稿前544仅为此前活动年。
 activePlaces:
   - luoyang
+  - quwo
 title: 晋国正卿，魏献子
 sources:
   - work: 春秋左傳正義
@@ -45,6 +46,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷41
         kind: classic
+    personalActivity: true
   - id: weishu-lead-jin
     label: 接掌晋政
     year: -514
@@ -54,6 +56,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷52
         kind: classic
+    personalActivity: true
   - id: weishu-chengzhou
     label: 城成周期间去世
     year: -509

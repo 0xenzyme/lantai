@@ -29,6 +29,7 @@ experiences:
       - work: 南齐书
         part: 卷049·张冲传
         kind: classic
+    personalActivity: true
   - id: zhang-chong-yingzhou
     label: 都督郢州
     year: 500
@@ -38,6 +39,7 @@ experiences:
       - work: 南齐书
         part: 卷049·张冲传
         kind: classic
+    personalActivity: true
   - id: zhang-chong-si
     label: 围城病卒
     year: 501

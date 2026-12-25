@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -286
 deathAccuracy: disputed
 deathNote: 《資治通鑑》赧王二十九年（前286）記宋康王奔魏、死於溫；《史記·宋微子世家》說王偃立四十七年、齊魏楚伐宋殺之，與《通鑑》所系年及死地不合。前286取《通鑑》系年，不把兩書寫成同一場景。
+activePlaces:
+  - shangqiu
 title: 宋王偃，扩张宋国后亡于齐攻
 tags:
   - 宋国
@@ -40,6 +42,7 @@ experiences:
       - work: 資治通鑑
         part: 卷002
         kind: classic
+    personalActivity: true
   - id: song-yan-king
     label: 自立为王并对外扩张
     yearAccuracy: unknown

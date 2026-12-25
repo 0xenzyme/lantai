@@ -38,6 +38,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: youwang-yuhai
     label: 釐侯三十九年，周幽王遇害
     year: -771

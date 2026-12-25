@@ -11,6 +11,8 @@ categories:
   - general
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - xianyang
 title: 秦武王左丞相，攻取宜阳
 tags:
   - 秦国

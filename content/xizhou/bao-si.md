@@ -11,6 +11,8 @@ categories:
 primary: consort
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - changan
 title: 周幽王后，伯服之母
 tags:
   - 褒姒

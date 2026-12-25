@@ -755,6 +755,30 @@
       "topicIds": [
         "tang"
       ]
+    },
+    {
+      "source": "li-yuan",
+      "target": "li-shimin",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "武德元年封秦王、拜尚书令，统军平定中原，九年立为皇太子并内禅。（《旧唐书·卷一·高祖纪》《卷二·太宗纪》）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
+      "source": "li-shimin",
+      "target": "liu-zhenghui",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "李世民与刘文静谋太原起兵时，令刘政会写密状告王威、高君雅，后随平长安。（《旧唐书·卷五十八·刘政会传》）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
     }
   ],
   "events": [
@@ -766,6 +790,10 @@
     },
     {
       "id": "hulao-zhizhan",
+      "activityDate": {
+        "year": 621,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person",
         "commander"
@@ -773,6 +801,10 @@
     },
     {
       "id": "jinyang-qibing",
+      "activityDate": {
+        "year": 617,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person",
         "commander"
@@ -780,6 +812,10 @@
     },
     {
       "id": "tang-jian-guo",
+      "activityDate": {
+        "year": 618,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -792,6 +828,12 @@
     },
     {
       "id": "tang-taizong-zheng-gaogouli",
+      "activityDate": {
+        "year": 645,
+        "yearAccuracy": "exact",
+        "endYear": 647,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person",
         "commander"
@@ -799,18 +841,32 @@
     },
     {
       "id": "wen-cheng-gongzhu-ru-zang",
+      "activityDate": {
+        "year": 641,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "xuanwu-zhibian",
+      "activityDate": {
+        "year": 626,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "zhenguan-zhizhi",
+      "activityDate": {
+        "year": 627,
+        "yearAccuracy": "exact",
+        "endYear": 649,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -897,6 +953,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -924,6 +981,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -951,6 +1009,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -982,6 +1041,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -1007,7 +1067,8 @@
           "part": "太宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "wen-cheng-gongzhu-ru-zang",
@@ -1022,6 +1083,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -1052,7 +1114,8 @@
           "part": "卷一百九十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

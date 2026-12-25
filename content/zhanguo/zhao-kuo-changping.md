@@ -52,6 +52,7 @@ experiences:
       - work: 史記
         part: 廉頗藺相如列傳
         kind: classic
+    personalActivity: true
   - id: zhaokuo-death
     label: 粮道断绝后率锐卒突围，被射杀
     year: -260

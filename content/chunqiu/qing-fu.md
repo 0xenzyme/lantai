@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -660
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》闵公二年传载庆父归鲁后至密自缢；《十二诸侯年表》将其死列在前660年。旧记录取僖公元年（前659年），这一年《左传》所记是莒人再来求赂。
+activePlaces:
+  - qufu
 title: 鲁公子，使人杀子般和闵公
 aliases:
   - 共仲
@@ -48,6 +50,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
   - id: orders-mingong-killing
     label: 使卜齮弑鲁闵公
     year: -660
@@ -60,6 +63,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
   - id: returned-from-ju
     label: 莒送返庆父，至密自缢
     year: -660

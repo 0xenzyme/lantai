@@ -44,6 +44,7 @@ experiences:
       - work: 资治通鉴
         part: 卷一百八十三·隋纪七
         kind: classic
+    personalActivity: true
   - id: dahaisi-zhan-xutuoda
     label: 荥阳大海寺设伏，大破隋军斩张须陀
     year: 616
@@ -69,6 +70,7 @@ experiences:
       - work: 资治通鉴
         part: 卷一百八十三·隋纪七
         kind: classic
+    personalActivity: true
   - id: mi-sha-rang
     label: 李密置酒诱杀翟让，徐世勣几死
     year: 617

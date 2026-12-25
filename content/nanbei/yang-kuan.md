@@ -29,6 +29,7 @@ experiences:
       - work: 周书
         part: 杨宽传
         kind: classic
+    personalActivity: true
   - id: yang-kuan-guanzhong
     label: 从孝武入关
     year: 534
@@ -38,6 +39,7 @@ experiences:
       - work: 周书
         part: 杨宽传
         kind: classic
+    personalActivity: true
   - id: yang-kuan-liangzhou
     label: 保定元年薨于梁州
     year: 561

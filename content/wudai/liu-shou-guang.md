@@ -35,6 +35,7 @@ experiences:
       - work: 新五代史
         part: 卷39·杂传第二十七·刘守光
         kind: classic
+    personalActivity: true
   - id: zi-cheng-di
     label: 自称燕帝
     year: 911
@@ -48,6 +49,7 @@ experiences:
       - work: 旧五代史
         part: 卷135·世袭列传·刘守光
         kind: classic
+    personalActivity: true
   - id: houdang-mie-yan
     label: 晋灭燕
     event: houdang-mie-yan
@@ -57,6 +59,7 @@ experiences:
       - work: 新五代史
         part: 卷39·杂传第二十七·刘守光
         kind: classic
+    personalActivity: true
 ---
 
 刘守光是幽州节度使刘仁恭之子，生年不详。他的早年并非旧稿所说“先事晋以求归”：奔晋求援、借晋兵取得幽州的是其父刘仁恭。刘守光与父亲的关系后来因刘仁恭爱妾罗氏而破裂，他被责打逐出。后梁军攻幽州时，刘仁恭在大安山，刘守光率兵击退梁军，旋即自称卢龙节度使，又派部将攻山，囚禁父亲。幽州军权由此转到他手里，但父子之争也削弱了原有的统治秩序。

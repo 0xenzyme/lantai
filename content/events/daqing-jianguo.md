@@ -19,6 +19,7 @@ result: 定国号大清，改元崇德
 consequences:
   - songjin-zhizhan
   - shanhaiguan-zhizhan
+  - lifanyuan-sheli
 aliases:
   - 崇德改元
 sources:

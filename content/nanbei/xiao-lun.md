@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 551
 deathAccuracy: exact
 deathNote: 「忠等執綸，綸不爲屈，遂害之」（梁书·邵陵王纶传），承大宝二年汝南之围纪传系年。
+activePlaces:
+  - nanjing
+  - caizhou
 title: 邵陵王，梁武帝子，勤王未竟，死于魏军之手
 tags:
   - 南北朝
@@ -35,6 +38,7 @@ experiences:
         part: 邵陵王纶传
         kind: classic
     note: 太清三年与侯景战，先胜后溃。
+    personalActivity: true
   - id: xiao-lun-yingji
     label: 书信谏兄
     year: 550
@@ -45,6 +49,7 @@ experiences:
         part: 邵陵王纶传
         kind: classic
     note: 闻湘东围河东王誉，作长书劝止骨肉相屠。
+    personalActivity: true
   - id: xiao-lun-runan
     label: 汝南不屈
     year: 551

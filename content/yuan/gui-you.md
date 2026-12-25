@@ -30,6 +30,7 @@ experiences:
       - work: 元史
         part: 定宗纪
         kind: classic
+    personalActivity: true
   - id: gui-you-yelv-zhengxi
     label: 命野里知吉带征西
     year: 1247
@@ -39,6 +40,7 @@ experiences:
       - work: 元史
         part: 定宗纪
         kind: classic
+    personalActivity: true
   - id: gui-you-beng
     label: 定宗崩
     year: 1248

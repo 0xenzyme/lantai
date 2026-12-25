@@ -11,6 +11,8 @@ categories:
   - general
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - kaifeng
 title: 魏、韩军记载中的将领，伊阙被俘
 tags:
   - 伊阙

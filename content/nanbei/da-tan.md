@@ -46,6 +46,7 @@ experiences:
       - work: 魏书
         part: 卷103·蠕蠕传
         kind: classic
+    personalActivity: true
   - id: da-tan-wuti
     label: 子吴提立
     year: 431

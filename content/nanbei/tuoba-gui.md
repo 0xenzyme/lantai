@@ -16,6 +16,9 @@ death: 409
 deathAccuracy: exact
 activePlaces:
   - datong
+  - shengle
+  - canhepo
+  - yecheng
 title: 北魏道武帝，复代建魏，定都平城
 tags:
   - 北朝
@@ -52,6 +55,7 @@ experiences:
       - work: 魏书
         part: 太祖纪
         kind: classic
+    personalActivity: true
   - id: canhepo-zhizhan
     label: 参合陂之战
     yearAccuracy: unknown
@@ -61,6 +65,7 @@ experiences:
       - work: 魏书
         part: 太祖纪
         kind: classic
+    personalActivity: true
   - id: tianxing-dingdu
     label: 定都平城称皇帝
     year: 398

@@ -15,6 +15,8 @@ birthNote: 《十国春秋》卷080记居东府约二十年卒、年四十四；
 death: 971
 deathAccuracy: approx
 deathNote: 《十国春秋》卷080引《家王故事》记开宝年间病卒，又说居东府二十年；卷081系其迁东府于 951 年，据此约系卒于 971 年。原记录 947 为继位之年。
+activePlaces:
+  - hangzhou
 title: 吴越忠逊王，为将所废
 sources:
   - work: 资治通鉴
@@ -37,6 +39,7 @@ experiences:
       - work: 十国春秋
         part: 卷080·吴越四·忠逊王世家
         kind: classic
+    personalActivity: true
   - id: succeeds-qian-hongzuo
     label: 钱弘佐去世后继掌吴越
     year: 947
@@ -72,6 +75,7 @@ experiences:
       - work: 十国春秋
         part: 卷081·吴越五·忠懿王世家上·广顺元年
         kind: classic
+    personalActivity: true
 ---
 
 钱弘倧字隆道，是吴越王钱元瓘第七子，和早逝的世子钱弘僔同母。钱弘倧先任内牙指挥使，开运元年（944）出任东府安抚使，后来升为丞相。其兄钱弘佐于开运四年（947）去世，遗命让他领镇东节度使。钱弘倧在天册堂继位，后来由后汉授镇海、镇东节度使并封吴越王。他又召在台州的弟弟钱弘俶参与相府事务。

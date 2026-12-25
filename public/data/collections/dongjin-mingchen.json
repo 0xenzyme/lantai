@@ -168,6 +168,10 @@
     ],
     "member:yu-liang": [
       {
+        "text": "温峤",
+        "personId": "wen-qiao"
+      },
+      {
         "text": "陶侃",
         "personId": "tao-kan"
       }
@@ -181,6 +185,11 @@
         "text": "王敦之乱",
         "kind": "event",
         "id": "wangdun-zhiluan"
+      },
+      {
+        "text": "苏峻之乱",
+        "kind": "event",
+        "id": "sujun-zhiluan"
       }
     ]
   },
@@ -208,13 +217,13 @@
       "id": "xie-an",
       "order": 2,
       "featured": true,
-      "role": "淝水战前任用谢玄等将领，后出镇稳定朝局"
+      "role": "执掌朝政，淝水战前举荐谢玄等将领，战后避嫌出镇广陵新城"
     },
     {
       "id": "huan-wen",
       "order": 3,
       "featured": true,
-      "role": "三次北伐并灭成汉，晚年加九锡逼近帝位"
+      "role": "三次北伐并灭成汉，晚年专权废立，临终求加九锡未成而卒"
     },
     {
       "id": "zu-ti",
@@ -238,13 +247,13 @@
       "id": "yu-liang",
       "order": 7,
       "featured": false,
-      "role": "外戚辅政，与陶侃等维系苏峻乱后朝局"
+      "role": "外戚辅政，召苏峻激变后奔合温峤、陶侃平叛，继陶侃出镇武昌"
     },
     {
       "id": "wen-qiao",
       "order": 8,
       "featured": false,
-      "role": "劝进司马睿，并与陶侃结盟平定王敦之乱"
+      "role": "奉表劝进司马睿，密奏破王敦之乱，后与陶侃结盟平定苏峻之乱"
     }
   ],
   "relations": [
@@ -326,7 +335,7 @@
   "sources": [
     {
       "work": "晋书",
-      "part": "卷六十五《王导传》、卷七十四《桓温传》、卷七十九《谢安传附谢玄传》",
+      "part": "卷六十五《王导传》、卷九十八《桓温传》、卷七十九《谢安传附谢玄传》",
       "kind": "classic"
     },
     {
@@ -1067,7 +1076,8 @@
       "consequences": [
         "xiexuan-beifa",
         "murongchui-jian-houyan",
-        "beiwei-jianli"
+        "beiwei-jianli",
+        "houliang-jianli"
       ],
       "aliases": [
         "肥水之战"
@@ -1170,6 +1180,9 @@
         "sima-yan-cheng"
       ],
       "result": "苏峻战死，咸和四年二月余党败灭，成帝反正；台城宫阙焚毁，陶侃、郗鉴、温峤论功分镇，庾亮外镇芜湖",
+      "causes": [
+        "wangdun-zhiluan"
+      ],
       "aliases": [
         "苏峻祖约之乱",
         "苏峻之叛"
@@ -1269,6 +1282,12 @@
         "sima-rui"
       ],
       "result": "王敦两度犯阙，明帝太宁二年讨平，敦党悉平；皇权与门阀方镇以武力再平衡",
+      "causes": [
+        "simarui-dengji"
+      ],
+      "consequences": [
+        "sujun-zhiluan"
+      ],
       "aliases": [
         "王敦之叛",
         "王敦叛乱"

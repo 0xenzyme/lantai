@@ -26,6 +26,10 @@ commanders:
 people:
   - huang-xie
 result: 赵将庞煖率四国攻秦至蕞，不利而还，合纵自此无成局
+causes:
+  - xinlingjun-hezong
+consequences:
+  - qin-mie-liuguo
 sources:
   - work: 资治通鉴
     part: 卷六

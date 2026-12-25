@@ -20,6 +20,8 @@ people:
 result: 唐蕃两度会盟，约各守现境、不相征讨侵扰，唐蕃大规模争战由此停息
 causes:
   - wen-cheng-gongzhu-ru-zang
+  - jincheng-gongzhu-ruzang
+  - qingshui-zhimeng
 aliases:
   - 唐蕃长庆会盟
   - 长庆盟

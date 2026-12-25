@@ -25,7 +25,9 @@
   "gender": "male",
   "activePlaces": [
     "yangzhou",
-    "luoyang"
+    "luoyang",
+    "changan",
+    "renshou-gong"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -697,6 +699,11 @@
   "events": [
     {
       "id": "dayunhe-kaozhuo",
+      "activityDate": {
+        "year": 605,
+        "yearAccuracy": "exact",
+        "yearNote": "大业元年（605）营东都并开通济渠，四年（608）开永济渠，六年（610）开江南河。年份取首役通济渠之年。"
+      },
       "roles": [
         "person"
       ]
@@ -763,6 +770,10 @@
     },
     {
       "id": "yanmen-zhiwei",
+      "activityDate": {
+        "year": 615,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "commander"
       ]
@@ -839,6 +850,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -899,6 +911,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

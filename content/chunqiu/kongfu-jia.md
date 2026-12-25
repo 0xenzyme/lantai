@@ -12,6 +12,8 @@ primary: qingshi
 birthAccuracy: unknown
 death: -710
 deathAccuracy: exact
+activePlaces:
+  - shangqiu
 title: 宋司马，孔子六世祖
 sources:
   - work: 春秋左傳正義

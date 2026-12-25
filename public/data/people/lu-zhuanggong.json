@@ -22,6 +22,9 @@
     "lu"
   ],
   "gender": "male",
+  "activePlaces": [
+    "qufu"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -132,12 +135,22 @@
   "events": [
     {
       "id": "changshao-zhizhan",
+      "activityDate": {
+        "year": -684,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·莊公十年》「十年，春，王正月，公敗齊師於長勺」；《左傳》齊師伐我、曹劌請見、戰于長勺，一鼓作氣而齊師敗績。魯莊公十年＝前684。"
+      },
       "roles": [
         "commander"
       ]
     },
     {
       "id": "ke-zhihui",
+      "activityDate": {
+        "year": -681,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·庄公十三年》「公会齐侯盟于柯」；《史记》齐太公世家桓公五年，即公元前681年。"
+      },
       "roles": [
         "person"
       ]
@@ -165,7 +178,8 @@
           "part": "魯周公世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "changshao-zhizhan",
@@ -179,7 +193,8 @@
           "part": "卷07（莊公九年至十年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "ke-zhihui",
@@ -193,7 +208,8 @@
           "part": "魯周公世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "luzhuang-guan-she",
@@ -212,7 +228,8 @@
           "part": "魯周公世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "luzhuang-dingban",
@@ -232,6 +249,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

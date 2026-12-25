@@ -40,6 +40,7 @@ experiences:
       - work: 新五代史
         part: 卷6·唐本纪·明宗
         kind: classic
+    personalActivity: true
   - id: wei-zhou-bing-bian
     label: 魏州军变后入汴、即位
     year: 926
@@ -63,6 +64,7 @@ experiences:
       - work: 新五代史
         part: 卷6·唐本纪·明宗
         kind: classic
+    personalActivity: true
   - id: guo-zi-jian
     label: 命国子监校定九经
     year: 932
@@ -73,6 +75,7 @@ experiences:
       - work: 资治通鉴
         part: 卷277·后唐纪·长兴三年
         kind: classic
+    personalActivity: true
 ---
 
 李嗣源生于应州金城，父亲霓是雁门部将。他本名邈佶烈，凭骑射事李克用，后被收为养子，得名嗣源。河东兵援兖、郓时，原主将李存信败走，李嗣源独率所部殿后，李克用给他的五百骑号横冲都。后来在青山对梁军作战，他和李嗣昭相互支援，虽身中数箭，仍助晋军解围。及李存勖掌晋，又用他参与柏乡之战，战胜后授代州刺史。从李克用到李存勖，李嗣源长期以能领兵冲阵见用，开始独当一面。

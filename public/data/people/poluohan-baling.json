@@ -14,6 +14,11 @@
     "bei"
   ],
   "gender": "male",
+  "birthPlaceId": "woye-zhen",
+  "activePlaces": [
+    "woye-zhen",
+    "gaoping"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -79,7 +84,16 @@
           "part": "卷009·肃宗纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "高平",
+            "kind": "place",
+            "id": "gaoping"
+          }
+        ]
+      }
     },
     {
       "id": "poluohan-ana",
@@ -116,6 +130,11 @@
         "text": "沃野镇",
         "kind": "place",
         "id": "woye-zhen"
+      },
+      {
+        "text": "高平",
+        "kind": "place",
+        "id": "gaoping"
       },
       {
         "text": "六镇之乱",

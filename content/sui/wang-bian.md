@@ -92,6 +92,7 @@ experiences:
       - work: 隋书
         part: 卷二十九·志第二十四·地理上
         kind: classic
+    personalActivity: true
   - id: liao-dong-zhi-yi
     label: 辽东之役以功加通议大夫，寻迁武贲郎将
     year: 612
@@ -109,6 +110,7 @@ experiences:
       - work: 隋书
         part: 卷七十六·列传第四十一·文学·虞绰
         kind: classic
+    personalActivity: true
   - id: yu-ta-wen-fang-lue
     label: 帝引升御榻问方略，破魏刀儿、败高士达
     year: 615
@@ -123,6 +125,7 @@ experiences:
       - work: 资治通鉴
         part: 卷一百八十二·隋纪六
         kind: classic
+    personalActivity: true
   - id: luo-bei-zhi-bai
     label: 与王世充讨李密，洛北之败溺死洛水
     year: 618

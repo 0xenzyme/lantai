@@ -24,6 +24,8 @@ people:
   - wen-qiao
   - sima-yan-cheng
 result: 苏峻战死，咸和四年二月余党败灭，成帝反正；台城宫阙焚毁，陶侃、郗鉴、温峤论功分镇，庾亮外镇芜湖
+causes:
+  - wangdun-zhiluan
 tags:
   - revolt
   - gate-clan

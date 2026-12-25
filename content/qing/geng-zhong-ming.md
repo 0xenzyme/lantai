@@ -14,6 +14,9 @@ birthAccuracy: unknown
 death: 1649
 deathAccuracy: exact
 deathNote: 清史稿·卷234·耿仲明传：顺治六年改封靖南王，与尚可喜分道征广东；师既行，刑部论其部下梅勒章京陈绍宗等隐匿逃人，吏议夺爵，上命宽之，仲明未闻命，十一月次吉安，自经死（惧罪自裁）。卷4·世祖本纪：顺治六年十一月壬午，耿仲明军次吉安，畏罪自杀。明降将，天聪七年率众来归。祖孙关系：孙耿精忠（已在册）。
+activePlaces:
+  - dengzhou
+  - shenyang
 title: 清初三藩之一
 aliases:
   - 怀顺王
@@ -44,6 +47,7 @@ experiences:
       - work: 清史稿
         part: 卷234·列传二十一·耿仲明
         kind: classic
+    personalActivity: true
   - id: gengzhongming-niren-an
     label: 匿逃人案罚银、部将谋杀案
     year: 1642
@@ -53,6 +57,7 @@ experiences:
       - work: 清史稿
         part: 卷234·列传二十一·耿仲明
         kind: classic
+    personalActivity: true
   - id: gengzhongming-ruguan-xizheng
     label: 从多尔衮入关、从多铎西讨定江南
     year: 1644
@@ -62,6 +67,7 @@ experiences:
       - work: 清史稿
         part: 卷234·列传二十一·耿仲明
         kind: classic
+    personalActivity: true
   - id: gengzhongming-nanzheng-huguang
     label: 从孔有德南征湖广
     year: 1646
@@ -71,6 +77,7 @@ experiences:
       - work: 清史稿
         part: 卷234·列传二十一·耿仲明
         kind: classic
+    personalActivity: true
   - id: gengzhongming-feng-jingnanwang-zijing
     label: 改封靖南王征广东、逃人案自经
     year: 1649

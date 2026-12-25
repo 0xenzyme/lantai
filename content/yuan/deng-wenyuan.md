@@ -17,6 +17,7 @@ death: 1328
 deathAccuracy: exact
 activePlaces:
   - hangzhou
+  - beijing
 title: 绵州廉臣，治狱明决
 tags:
   - 元
@@ -43,6 +44,7 @@ experiences:
       - work: 元史
         part: 邓文原传
         kind: classic
+    personalActivity: true
   - id: ba-cha-yun
     label: 请罢榷茶司
     year: 1322
@@ -53,6 +55,7 @@ experiences:
       - work: 元史
         part: 邓文原传
         kind: classic
+    personalActivity: true
   - id: jing-yan-guan
     label: 泰定经筵官
     year: 1324
@@ -63,6 +66,7 @@ experiences:
       - work: 元史
         part: 邓文原传
         kind: classic
+    personalActivity: true
 ---
 
 字善之，一字匪石，绵州人，父漳徙钱塘。年十五通春秋，宋季流寓试浙西转运司魁四川士。至元二十七年辟杭州路儒学正，大德中历崇德教授、应奉翰林文字、修撰，预修成宗实录，授江浙儒学提举。皇庆元年召国子司业，首建白更学校之政，论不合移病去；科举行，校文江浙，大书朱熹贡举私议揭于门。

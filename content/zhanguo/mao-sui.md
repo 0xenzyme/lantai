@@ -11,6 +11,8 @@ categories:
 primary: diplomat
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - handan
 title: 平原君门客，自荐赴楚促合从
 sources:
   - work: 史記

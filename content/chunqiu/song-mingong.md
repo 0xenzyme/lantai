@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -682
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷08莊公十二年經記八月甲午宋萬弑宋公捷，該年為前682年。《史記·宋微子世家》作湣公十一年；《十二諸侯年表》以前691年為元年，至前682年僅十年，兩者差一年。
+activePlaces:
+  - shangqiu
 title: 宋公，见弑于宋万
 sources:
   - work: 史記

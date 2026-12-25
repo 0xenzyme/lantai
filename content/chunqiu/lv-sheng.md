@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -636
 deathAccuracy: exact
 deathNote: 《春秋左传正义》僖公二十四年记瑕甥与郤芮谋焚晋宫，事败后秦伯诱杀二人；瑕甥即瑕吕飴甥、吕甥。前636年为该年系年，原约前658年只是早期活动记录。
+activePlaces:
+  - quwo
 title: 晋惠公旧臣，作爰田、州兵
 sources:
   - work: 春秋左傳正義
@@ -37,6 +39,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公十五年
         kind: classic
+    personalActivity: true
   - id: lvsheng-zhoubing
     label: 倡作州兵
     year: -645
@@ -46,6 +49,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公十五年
         kind: classic
+    personalActivity: true
   - id: lvsheng-wangcheng
     label: 与秦伯盟王城
     year: -645
@@ -55,6 +59,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公十五年
         kind: classic
+    personalActivity: true
   - id: lvsheng-gonghuo
     label: 谋焚晋宫而死
     year: -636

@@ -17,6 +17,8 @@ people:
   - guo-congqian
   - li-siyuan
 result: 庄宗死于兴教门，李嗣源入洛继位；后唐自盛而衰之转。
+causes:
+  - houdang-mie-houliang
 aliases:
   - wudai-926
 sources:

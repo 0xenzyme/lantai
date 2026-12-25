@@ -122,6 +122,15 @@ relations:
   - source: chai-shao
     target: li-yuan
     type: kin
+  - source: li-bao-dunhuang
+    target: li-yanshi
+    type: kin
+  - source: li-yuan
+    target: chai-shao
+    type: ruler-subject
+  - source: li-feng-ji
+    target: li-kui
+    type: kin
 events:
   - sanchang-juntian
 dynasties:

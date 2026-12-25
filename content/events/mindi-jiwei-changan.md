@@ -18,6 +18,10 @@ polity:
 people:
   - sima-ye
 result: 秦王业即皇帝位，是为愍帝，改元建兴；以麴允等辅政，承制选置。
+causes:
+  - yongjia-zhiluan
+consequences:
+  - xijin-miwang
 aliases:
   - 孝愍帝即位
 sources:

@@ -18,6 +18,7 @@ death: 1898
 deathAccuracy: exact
 activePlaces:
   - beijing
+  - tianjin
 title: 总理衙门
 tags:
   - 清

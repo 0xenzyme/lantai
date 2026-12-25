@@ -142,6 +142,18 @@
       "topicIds": [
         "wudai"
       ]
+    },
+    {
+      "source": "liu-zhiyuan",
+      "target": "shi-jingtang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "二人俱事后唐明宗为偏将，德胜之战石敬瑭马甲断，刘知远以所乘马授之并殿后还。（《新五代史·卷十·汉本纪高祖》）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
     }
   ],
   "events": [
@@ -159,6 +171,11 @@
     },
     {
       "id": "liu-zhiyuan-jian-han",
+      "activityDate": {
+        "year": 947,
+        "yearAccuracy": "exact",
+        "yearNote": "通鉴系天福十二年二月知远即皇帝位于太原，六月入汴，改元乾祐；公历并在947。"
+      },
       "roles": [
         "person"
       ]
@@ -218,7 +235,8 @@
           "part": "卷99·汉书·高祖纪上",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "ru-bian-gai-hao",

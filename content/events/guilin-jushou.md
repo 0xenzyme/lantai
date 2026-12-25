@@ -21,6 +21,10 @@ belligerents:
 people:
   - zhu-youlang
 result: 清军东撤，南明守住桂林
+causes:
+  - shanhaiguan-zhizhan
+consequences:
+  - yongli-zhongjie
 sources:
   - work: 明史
     part: 卷280·瞿式耜传

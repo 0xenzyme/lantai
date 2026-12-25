@@ -12,6 +12,8 @@ birthAccuracy: unknown
 birthNote: 《韩奕》未载显父生年，也未给其饯行系年。
 deathAccuracy: unknown
 deathNote: 《韩奕》未载显父卒年；《今本竹书纪年》宣王四年只记韩侯来朝，不能据以推定显父卒年。
+activePlaces:
+  - changan
 title: 《韩奕》饯韩侯
 aliases:
   - 显父

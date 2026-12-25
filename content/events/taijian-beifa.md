@@ -23,6 +23,10 @@ belligerents:
 people:
   - chen-xu
 result: 先复淮南，后吕梁兵败吴明彻被俘，淮南得而复失
+causes:
+  - chen-ba-xian-dai-liang
+consequences:
+  - sui-mie-chen
 aliases:
   - 吴明彻北伐
   - 太建五年北伐

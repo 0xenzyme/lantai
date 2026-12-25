@@ -27,6 +27,7 @@ experiences:
       - work: 清史稿
         part: 卷372·裕谦传
         kind: classic
+    personalActivity: true
   - id: yu-qian-daoguang-19-nian-buzhengshi
     label: 迁江苏布政使署巡抚实授
     year: 1839
@@ -36,6 +37,7 @@ experiences:
       - work: 清史稿
         part: 卷372·裕谦传
         kind: classic
+    personalActivity: true
   - id: yu-qian-daishu-liangjiang-choufang
     label: 鸦片战争间代署两江总督筹防、疏劾琦善五罪
     year: 1840
@@ -45,6 +47,7 @@ experiences:
       - work: 清史稿
         part: 卷372·裕谦传
         kind: classic
+    personalActivity: true
   - id: yu-qian-qincha-dushi-zhejiang
     label: 代伊里布为钦差大臣督浙师、实授两江总督
     year: 1841
@@ -54,6 +57,7 @@ experiences:
       - work: 清史稿
         part: 卷372·裕谦传
         kind: classic
+    personalActivity: true
   - id: yu-qian-zhenhai-xunguo
     label: 镇海督战殉国
     year: 1841

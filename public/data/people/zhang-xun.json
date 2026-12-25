@@ -88,12 +88,22 @@
   "events": [
     {
       "id": "anshi-zhiluan",
+      "activityDate": {
+        "year": 755,
+        "yearAccuracy": "exact",
+        "endYear": 763,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "suiyang-baowei-zhan",
+      "activityDate": {
+        "year": 757,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person",
         "commander"
@@ -124,6 +134,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -151,6 +162,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

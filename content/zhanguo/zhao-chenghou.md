@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -350
 deathAccuracy: exact
 deathNote: 《史記·趙世家》载成侯二十五年卒；《資治通鑑》系赵成侯薨于周显王十九年（前350），故定前350。
+activePlaces:
+  - handan
 title: 赵成侯，邯郸失守及归还时在位
 tags:
   - 赵国

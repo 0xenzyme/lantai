@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -611
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷20鲁文公十六年传记宋昭公遇杀，紧接记「蕩意諸死之」；经传链对应前611年，生年不载。
+activePlaces:
+  - shangqiu
 title: 宋司城，死于昭公之难
 sources:
   - work: 春秋左傳正義

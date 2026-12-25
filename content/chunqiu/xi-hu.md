@@ -49,6 +49,7 @@ experiences:
       - work: 國語
         part: 晉語四
         kind: classic
+    personalActivity: true
   - id: dies-before-chengpu
     label: 去世，先轸接掌中军
     year: -632

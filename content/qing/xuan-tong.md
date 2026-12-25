@@ -68,6 +68,7 @@ experiences:
       - work: 清史稿
         part: 卷25·宣统皇帝本纪
         kind: classic
+    personalActivity: true
   - id: zhang-xun-fubi
     label: 丁巳复辟临朝听政十二日
     yearAccuracy: unknown
@@ -77,6 +78,7 @@ experiences:
       - work: 清史稿
         part: 卷473·张勋传
         kind: classic
+    personalActivity: true
 ---
 
 溥仪为载沣之子、奕譞之孙，生母是载沣嫡福晋苏完瓜尔佳氏；光绪三十二年（1906）生于醇邸，本纪称他对德宗为本生弟子。光绪三十四年德宗病笃，慈禧命溥仪入宫教养；德宗崩后，他奉懿旨入承大统，嗣穆宗、兼承德宗之祧，时年三岁。载沣奉命监国，军国机务与中外章奏由摄政王处置，大事并请太后懿旨。次日慈禧崩逝；其后懿旨定军国政事由载沣裁定，皇帝以下一体遵行。溥仪随后在太和殿即位，朝廷定次年为宣统元年。

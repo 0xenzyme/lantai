@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -716
 deathAccuracy: exact
 deathNote: 《史记·晋世家》载晋哀侯二年曲沃庄伯卒，子称继位；《十二诸侯年表》系于前716年。
+activePlaces:
+  - quwo
 title: 弑晋孝侯，复攻晋未克
 sources:
   - work: 史記
@@ -34,6 +36,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: attacked-jin-after-ehou
     label: 再伐晋，被周军击退
     year: -718
@@ -46,6 +49,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: died-and-son-succeeded
     label: 卒，子称继位
     year: -716

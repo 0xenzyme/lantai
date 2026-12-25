@@ -40,6 +40,7 @@ experiences:
       - work: 宋书
         part: 孝武帝纪
         kind: classic
+    personalActivity: true
   - id: liu-jun-jianyuan
     label: 即帝位建元孝建
     year: 454

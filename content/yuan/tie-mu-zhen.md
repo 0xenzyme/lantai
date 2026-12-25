@@ -23,6 +23,7 @@ activePlaces:
   - beijing
   - hexi
   - lingwu
+  - yehuling
 title: 成吉思汗，蒙古帝国的缔造者
 tags:
   - 元
@@ -72,6 +73,7 @@ experiences:
       - work: 元史
         part: 太祖本纪
         kind: classic
+    personalActivity: true
   - id: zijiang-nafajin
     label: 自将南伐金
     yearAccuracy: unknown
@@ -84,6 +86,7 @@ experiences:
       - work: 金史
         part: 卷13 本纪第十三 卫绍王
         kind: classic
+    personalActivity: true
   - id: zhongdu-heyi
     label: 谕金主议和，中都陷落
     yearAccuracy: unknown
@@ -105,6 +108,7 @@ experiences:
       - work: 元史
         part: 太祖本纪
         kind: classic
+    personalActivity: true
   - id: zijiang-faxia
     label: 自将伐夏，崩于萨里川
     yearAccuracy: unknown

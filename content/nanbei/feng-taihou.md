@@ -63,6 +63,7 @@ experiences:
       - work: 魏书
         part: 高祖纪上
         kind: classic
+    personalActivity: true
   - id: yonggu-ling-beng
     label: 崩于太和殿
     year: 490

@@ -79,11 +79,28 @@
       "topicIds": [
         "wudai"
       ]
+    },
+    {
+      "source": "liu-bin",
+      "target": "liu-yan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "刘玢为南汉高祖刘龑之子，高祖崩后继位。（《新五代史·卷六十五·南汉世家》）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
     }
   ],
   "events": [
     {
       "id": "liuyan-chengdi",
+      "activityDate": {
+        "year": 917,
+        "yearAccuracy": "exact",
+        "yearNote": "通鉴卷270系贞明三年（917）八月癸巳：刘岩即皇帝位于番禺，国号大越、改元乾亨；新五代史卷65同（\"贞明三年，龑即皇帝位，国号大越，改元曰乾亨\"）。918 年十一月祀南郊改国号曰汉（通鉴卷270）。年份取称帝之 917 年。"
+      },
       "roles": [
         "person"
       ]
@@ -121,7 +138,8 @@
           "part": "卷65·南汉世家·刘龑",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "bai-teng-zhi-bai",

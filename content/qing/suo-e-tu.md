@@ -28,6 +28,7 @@ experiences:
       - work: 清史稿
         part: 卷269·索额图传
         kind: classic
+    personalActivity: true
   - id: suoetu-nibuchu-shijie
     label: 尼布楚定界
     yearAccuracy: unknown
@@ -37,6 +38,7 @@ experiences:
       - work: 清史稿
         part: 卷269·索额图传
         kind: classic
+    personalActivity: true
   - id: suoetu-wulanbutong
     label: 会师巴林、乌阑布通之役
     year: 1690
@@ -49,6 +51,7 @@ experiences:
       - work: 清史稿
         part: 卷7·本纪七·圣祖本纪二
         kind: classic
+    personalActivity: true
   - id: suoetu-shicha-geerdan
     label: 奉命与明珠视察噶尔丹
     year: 1695
@@ -58,6 +61,7 @@ experiences:
       - work: 清史稿
         part: 卷7·本纪七·圣祖本纪二
         kind: classic
+    personalActivity: true
   - id: suoetu-qinzheng-xingqian
     label: 从圣祖亲征噶尔丹、督火器营
     year: 1696

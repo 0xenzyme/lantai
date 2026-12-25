@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -609
 deathAccuracy: exact
 deathNote: 《春秋左傳正義·文公十八年》经书五月齐人弑其君商人；《十二诸侯年表》将此事系于前609年。
+activePlaces:
+  - linzi
 title: 弑侄舍自立，后遭邴歜、阎职弑杀
 tags:
   - 桓公之子
@@ -43,6 +45,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: murdered-by-attendants
     label: 被邴歜、阎职弑杀
     year: -609

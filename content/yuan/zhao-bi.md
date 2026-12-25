@@ -13,6 +13,9 @@ birth: 1220
 birthAccuracy: exact
 death: 1276
 deathAccuracy: exact
+activePlaces:
+  - wuchang
+  - beijing
 title: 译臣而通两国之言
 tags:
   - 元
@@ -31,6 +34,7 @@ experiences:
       - work: 元史
         part: 赵璧传
         kind: classic
+    personalActivity: true
   - id: zhao-bi-huwei
     label: 虎尾洲夺夏贵舟师
     year: 1274
@@ -41,6 +45,7 @@ experiences:
       - work: 元史
         part: 赵璧传
         kind: classic
+    personalActivity: true
 ---
 
 赵璧字宝臣，云中怀仁人。世祖为亲王闻其名召见，呼秀才而不名，赐三僮给薪水，命后亲制衣赐之，视试服不称辄为损益，宠遇无与为比；命驰驿四方聘名士王鹗等，又令蒙古生十人从璧受儒书，敕璧习国语译《大学衍义》，时从马上听璧陈说，辞旨明贯，世祖嘉之。

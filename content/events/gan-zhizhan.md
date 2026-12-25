@@ -17,6 +17,8 @@ belligerents:
   - xia
   - youhu
 result: 启胜，有扈氏被征服；王位世袭制以武力确立，禅让制终结。
+causes:
+  - xia-jian-guo
 aliases:
   - 启伐有扈
   - 甘之野之战

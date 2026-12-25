@@ -52,6 +52,15 @@ relations:
   - source: shi-jingtang
     target: guo-wei
     type: ruler-subject
+  - source: li-cunxu
+    target: zhu-wen
+    type: rival
+  - source: liu-zhiyuan
+    target: shi-jingtang
+    type: peer
+  - source: li-cunxu
+    target: guo-wei
+    type: ruler-subject
 events:
   - zhu-wen-dai-tang
   - houdang-mie-houliang

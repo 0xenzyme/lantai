@@ -17,6 +17,8 @@ polity:
 people:
   - wanyan-liang
 result: 海陵王完颜亮自立，金之皇权转入太祖庶孙一支
+consequences:
+  - jin-qian-du-zhongdu
 tags:
   - coup
   - succession

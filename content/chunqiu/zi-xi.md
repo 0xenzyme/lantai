@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -479
 deathAccuracy: exact
 deathNote: 左传·哀公十六年（前479）白公胜作乱，「殺子西、子期於朝」，子西以袂掩面而死。
+activePlaces:
+  - jiangling
 title: 楚令尹，白公之乱死
 sources:
   - work: 春秋左傳正義

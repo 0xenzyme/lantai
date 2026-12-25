@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -642
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷13鲁僖公十八年传“三月，齐人杀无亏”，此年对应前642；《史记·齐太公世家》作“无诡”，为名的异文。
+activePlaces:
+  - linzi
 title: 齐桓公之子，易牙所立的短暂齐君
 aliases:
   - 公子无亏

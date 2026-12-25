@@ -13,6 +13,9 @@ primary: rebel
 birthAccuracy: unknown
 death: 1863
 deathAccuracy: exact
+activePlaces:
+  - shouchun
+  - yingzhou
 title: 淮北捻首，反复叛降
 sources:
   - work: 清史稿
@@ -28,6 +31,7 @@ experiences:
       - work: 清史稿
         part: 卷21·穆宗本纪一
         kind: classic
+    personalActivity: true
   - id: mpl-capture-yucheng-1862
     label: 诱擒陈玉成献胜保
     year: 1862
@@ -61,6 +65,7 @@ experiences:
       - work: 清史稿
         part: 卷21·穆宗本纪一
         kind: classic
+    personalActivity: true
   - id: mpl-death-1863
     label: 僧格林沁督军讨诛
     year: 1863

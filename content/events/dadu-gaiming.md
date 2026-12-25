@@ -16,6 +16,10 @@ polity:
 people:
   - hu-bi-lie
 result: 燕京一线的都城定名大都
+causes:
+  - dayuan-jianguo
+consequences:
+  - yuan-haiyun-caoliang
 aliases:
   - 大都定名
 sources:

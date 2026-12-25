@@ -10,6 +10,8 @@ categories:
   - scholar-official
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - qufu
 title: 孔门弟子，鲁军左师车右
 aliases:
   - 樊迟

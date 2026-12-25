@@ -15,6 +15,10 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "mobei",
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -48,6 +52,18 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "tu-tu-ha",
+      "target": "ya-hu-du",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元二十一年牙忽都与秃秃哈同讨海都，直冲敌阵败海都军。（《元史·卷一百一十七·牙忽都传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -65,7 +81,8 @@
           "part": "卷128·土土哈传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "tu-tu-ha-naiyan",
@@ -79,7 +96,8 @@
           "part": "卷128·土土哈传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

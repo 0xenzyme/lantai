@@ -53,6 +53,7 @@ experiences:
       - work: 史记
         part: 卷032·齊太公世家
         kind: classic
+    personalActivity: true
   - id: guanzhong-gaige
     label: 整饬齐国军政与鱼盐之利
     yearAccuracy: unknown
@@ -65,6 +66,7 @@ experiences:
       - work: 國語
         part: 卷06·齊語
         kind: classic
+    personalActivity: true
   - id: ke-zhihui
     label: 柯盟力劝桓公守约
     yearAccuracy: unknown
@@ -74,6 +76,7 @@ experiences:
       - work: 史记
         part: 卷032·齊太公世家
         kind: classic
+    personalActivity: true
   - id: zhaoling-zhimeng
     label: 伐楚时以周命与包茅之贡诘楚
     yearAccuracy: unknown
@@ -83,6 +86,7 @@ experiences:
       - work: 史记
         part: 卷032·齊太公世家
         kind: classic
+    personalActivity: true
   - id: kuiqiu-zhihui
     label: 葵丘会盟劝桓公拜受周赐
     yearAccuracy: unknown
@@ -92,6 +96,7 @@ experiences:
       - work: 史记
         part: 卷032·齊太公世家
         kind: classic
+    personalActivity: true
 ---
 
 管仲，名夷吾，颍上人。少时与鲍叔牙交游，家贫，合伙经商时常多取财利，鲍叔牙仍以他为贤。齐襄公政乱，管仲与召忽辅佐公子纠奔鲁，鲍叔牙辅佐公子小白奔莒。齐国争立新君，管仲截小白归国之路，射中他的衣带钩；小白佯死，抢先入齐，是为齐桓公。鲁军在乾时战败，公子纠被杀，召忽自尽，管仲请囚。桓公原欲杀他，鲍叔牙以成就霸业非用管夷吾不可相劝。鲍叔牙在堂阜为他解开桎梏，桓公厚礼相待，使他任政。

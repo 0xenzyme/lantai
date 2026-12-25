@@ -35,6 +35,7 @@ experiences:
       - work: 通志堂集
         part: 卷十九·徐乾学撰墓志铭
         kind: classic
+    personalActivity: true
   - id: nalan-tongzhitang-jingjie
     label: 乡试出徐乾学门、裒刻通志堂经解
     yearAccuracy: unknown

@@ -17,6 +17,8 @@ death: 1367
 deathAccuracy: exact
 activePlaces:
   - suzhou
+  - yangzhou
+  - hangzhou
 title: 江浙割据
 tags:
   - 元
@@ -27,20 +29,26 @@ sources:
 experiences:
   - id: zhang-shicheng-gaoyou
     label: 据高邮称王
-    yearAccuracy: unknown
+    yearAccuracy: exact
     note: 陷泰州及兴化，遂陷高邮据之，僭国号大周，自称诚王，建元天祐。
     sources:
       - work: 元史
         part: 顺帝本纪
         kind: classic
+    year: 1353
+    yearNote: 《元史》卷43《顺帝纪》系于至正十三年（1353）五月乙未。
+    personalActivity: true
   - id: zhang-shicheng-jiangzhe
     label: 割据江浙
-    yearAccuracy: unknown
+    yearAccuracy: exact
     note: 陷平江、湖州、松江、常州、杭州，改平江为隆平府，据吴中富庶之地。
     sources:
       - work: 元史
         part: 顺帝本纪
         kind: classic
+    year: 1356
+    yearNote: 《元史》卷44《顺帝纪》系其陷平江路于至正十六年（1356）二月。
+    personalActivity: true
 ---
 
 张士诚，见顺帝本纪。至正十三年五月，泰州白驹场亭民张士诚与其弟士德、士信为乱，陷泰州及兴化县，遂陷高邮，据之，僭国号大周，自称诚王，建元天祐，六月高邮张士诚寇扬州，参政达识帖睦迩讨之败绩，军皆溃；继陷盱眙、泗州，官军复溃。朝廷数遣使招抚，翰林待制乌马儿等赍宣命至高邮，终未能早定。

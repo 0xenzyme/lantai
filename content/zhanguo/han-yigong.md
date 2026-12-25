@@ -49,6 +49,7 @@ experiences:
       - work: 資治通鑑
         part: 卷001
         kind: classic
+    personalActivity: true
   - id: hanyi-ma
     label: 马陵败于魏
     yearAccuracy: unknown

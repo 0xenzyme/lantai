@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -651
 deathAccuracy: exact
 deathNote: 左传·僖公九年传记十一月里克杀公子卓于朝（前651）；僖公十年经依赴告追书「晉里克弑其君卓及其大夫荀息」。
+activePlaces:
+  - quwo
 title: 晋卓子，荀息死之
 sources:
   - work: 春秋左傳正義

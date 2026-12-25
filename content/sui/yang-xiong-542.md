@@ -55,6 +55,7 @@ experiences:
       - work: 资治通鉴
         part: 卷一百七十一
         kind: classic
+    personalActivity: true
   - id: shouchan-fengguangping
     label: 文帝始禅，进封广平王参预朝政
     year: 581
@@ -80,6 +81,7 @@ experiences:
       - work: 隋书
         part: 卷四十三·列传第八·观德王雄
         kind: classic
+    personalActivity: true
   - id: jiaohe-zongguan
     label: 总管浇河道，从征吐谷浑改封观王
     year: 609
@@ -94,6 +96,7 @@ experiences:
       - work: 隋书
         part: 卷二十四·食货志
         kind: classic
+    personalActivity: true
   - id: liaodong-luhe-bingmo
     label: 检校左翊卫大将军，辽东之役薨于泸河
     year: 612

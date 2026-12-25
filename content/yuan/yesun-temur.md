@@ -43,6 +43,7 @@ experiences:
       - work: 元史
         part: 泰定帝本纪
         kind: classic
+    personalActivity: true
   - id: yesun-zhixuan-xuanfu
     label: 分道宣抚
     year: 1326
@@ -52,6 +53,7 @@ experiences:
       - work: 元史
         part: 泰定帝本纪
         kind: classic
+    personalActivity: true
   - id: yesun-beng
     label: 泰定帝崩
     year: 1328

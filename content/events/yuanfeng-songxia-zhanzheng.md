@@ -23,6 +23,10 @@ people:
   - zhao-xu
   - shen-kuo
 result: 五路攻灵州无功，次年永乐城陷，宋停止深入进攻。
+causes:
+  - xining-bianfa
+consequences:
+  - yongle-zhizhan
 aliases:
   - 五路伐夏
   - 灵州永乐之役

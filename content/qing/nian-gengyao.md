@@ -14,6 +14,9 @@ birth: 1679
 birthAccuracy: exact
 death: 1726
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - chengdu
 title: 抚远大将军
 tags:
   - 清
@@ -21,6 +24,62 @@ sources:
   - work: 清史稿
     part: 年羹尧传
     kind: classic
+experiences:
+  - id: nian-gengyao-jinshi
+    label: 中康熙三十九年进士
+    year: 1700
+    yearAccuracy: exact
+    yearNote: 《清史稿》卷295《年羹尧传》记康熙三十九年（1700）进士，改庶吉士、授检讨。
+    note: 康熙三十九年成进士，改庶吉士，历任检讨与内阁学士。
+    sources:
+      - work: 清史稿
+        part: 卷295·年羹尧传
+        kind: classic
+    personalActivity: true
+  - id: nian-gengyao-sichuan-xunfu
+    label: 出任四川巡抚
+    year: 1709
+    yearAccuracy: exact
+    yearNote: 《清史稿》卷295《年羹尧传》记康熙四十八年（1709）出任四川巡抚。
+    note: 康熙四十八年授四川巡抚，随后参与平定宁番卫、越巂卫番部事变。
+    sources:
+      - work: 清史稿
+        part: 卷295·年羹尧传
+        kind: classic
+    personalActivity: true
+  - id: nian-gengyao-sichuan-zongdu
+    label: 授四川总督筹备藏边
+    year: 1718
+    yearAccuracy: exact
+    yearNote: 《清史稿》卷295《年羹尧传》记康熙五十七年（1718）特授四川总督兼管巡抚。
+    note: 增设打箭炉至里塘驿站并筹边兵，康熙帝特授四川总督兼管巡抚。
+    sources:
+      - work: 清史稿
+        part: 卷295·年羹尧传
+        kind: classic
+    personalActivity: true
+  - id: nian-gengyao-dingxi-jiangjun
+    label: 受定西将军印会师入藏
+    year: 1720
+    yearAccuracy: exact
+    yearNote: 《清史稿》卷295《年羹尧传》记康熙五十九年（1720）受定西将军印自拉里会师，议巴塘、里塘归四川。
+    note: 康熙五十九年受定西将军印自拉里会师策应入藏，并奏准将巴塘、里塘划归四川作为运粮要道。
+    sources:
+      - work: 清史稿
+        part: 卷295·年羹尧传
+        kind: classic
+    personalActivity: true
+  - id: nian-gengyao-qinghai
+    label: 授抚远大将军平定青海
+    year: 1723
+    yearAccuracy: exact
+    yearNote: 《清史稿》卷295《年羹尧传》记雍正元年（1723）青海战事起，授抚远大将军印，率数十人坐镇西宁城楼反败为胜。
+    note: 雍正元年青海罗卜藏丹津起事，年羹尧授抚远大将军印，坐镇西宁并指挥岳钟琪军平定青海，封一等公。
+    sources:
+      - work: 清史稿
+        part: 卷295·年羹尧传
+        kind: classic
+    personalActivity: true
 ---
 
 年羹尧，字亮工，汉军镶黄旗人，康熙三十九年进士，改庶吉士、授检讨，后任内阁学士。康熙四十八年出任四川巡抚；四十九年罗都等生番掠宁番卫，他奉命与岳升龙提督合办剿抚，赴平番卫时罗都已被擒。川陕总督音泰弹劾其无功，朝廷未夺其职。五十六年越巂卫属番起事，他派游击张玉平定。

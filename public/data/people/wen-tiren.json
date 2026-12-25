@@ -139,6 +139,30 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "he-ruchong",
+      "target": "wen-tiren",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "崇祯六年温体仁将为首辅时，周延儒谋请何如宠复出相抗，如宠畏体仁六疏辞谢。（《明史·卷二百五十一·何如宠传》）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "wen-tiren",
+      "target": "wu-zongda",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "崇祯三年六月吴宗达与温体仁同日入阁预机务。（《明史·卷一百一十·宰辅年表二》《卷二百五十一·成基命传》）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [],
@@ -174,7 +198,15 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "吴宗达",
+            "personId": "wu-zongda"
+          }
+        ]
+      }
     },
     {
       "id": "chongzhen-10-retirement",

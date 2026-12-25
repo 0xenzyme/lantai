@@ -63,6 +63,7 @@ experiences:
       - work: 新五代史
         part: 卷63·前蜀世家·王衍朝政
         kind: classic
+    personalActivity: true
   - id: surrenders-to-later-tang
     label: 在成都外出降
     year: 925
@@ -79,6 +80,7 @@ experiences:
       - work: 资治通鉴
         part: 卷274·后唐纪·同光三年·前蜀出降
         kind: classic
+    personalActivity: true
   - id: killed-at-qinchuan
     label: 在秦川驿遇害
     year: 926

@@ -19,6 +19,8 @@ people:
 result: 诗书百家之语非秦记皆烧，敢挟书者罪至族
 causes:
   - junxian-zhi
+consequences:
+  - keng-ru
 aliases:
   - 焚诗书
 sources:

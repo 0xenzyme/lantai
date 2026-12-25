@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -619
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷18《文公八年经》记八月戊申天王崩，传明指襄王；鲁文公八年为前619年。《今本竹書紀年·晉紀》记襄王三十三年王陟；《史记·周本纪》作三十二年，王年有异说。
+activePlaces:
+  - luoyang
 title: 周王；曾出居郑地，晋文公纳王复位
 tags:
   - 葵丘赐胙
@@ -48,6 +50,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷12
         kind: classic
+    personalActivity: true
   - id: jin-wengong-qinwang
     label: 晋文公纳王
     yearAccuracy: unknown
@@ -57,6 +60,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷15
         kind: classic
+    personalActivity: true
   - id: jiantu-zhimeng
     label: 践土朝王
     yearAccuracy: unknown
@@ -66,6 +70,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷15
         kind: classic
+    personalActivity: true
 ---
 
 襄王名郑，是周惠王之子。《史记·周本纪》说其生母早逝，惠王后生王子带，子带受宠，襄王因而畏惧。惠王去世后，郑继位。即位不久，王子带与戎、狄图谋攻王，事败后奔齐。后来王召子带归京，兄弟之间的争端并未结束。襄王也须借诸侯之力处理王畿内外的纷争：戎人入王城时，秦、晋曾出兵救周；齐桓公主持葵丘之会时，襄王使宰孔赐他文、武祭肉，特许不在堂下拜，桓公仍依礼下拜受赐。

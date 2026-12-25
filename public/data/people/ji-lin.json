@@ -19,6 +19,9 @@
     "zhou"
   ],
   "gender": "male",
+  "activePlaces": [
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -79,6 +82,11 @@
   "events": [
     {
       "id": "xuge-zhizhan",
+      "activityDate": {
+        "year": -707,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·桓公五年》「秋，蔡人、衛人、陳人從王伐鄭」（杜注：王師敗不書，不以告）；《左傳》战于繻葛、祝聃射王中肩；《史記·周本紀》桓王十三年、《鄭世家》莊公三十七年互证。桓公五年＝前707。"
+      },
       "roles": [
         "commander"
       ]
@@ -140,7 +148,8 @@
           "part": "卷05（桓公五年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "huanwang-beng",

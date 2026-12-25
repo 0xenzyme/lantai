@@ -11,6 +11,8 @@ categories:
 primary: agronomy
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - xianyang
 title: 入秦修渠的韩国水工
 tags:
   - 战国

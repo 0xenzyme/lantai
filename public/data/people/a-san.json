@@ -40,6 +40,18 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "a-san",
+      "target": "tie-mu-dieer",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "延祐七年二月左丞相阿散与铁木迭儿同奏请拘四川平章赵世延入京，后受赐田宅。（《元史·卷二十七·英宗纪一》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -59,7 +71,15 @@
           "kind": "classic"
         }
       ],
-      "personalActivity": true
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "铁木迭儿",
+            "personId": "tie-mu-dieer"
+          }
+        ]
+      }
     },
     {
       "id": "ba-lingbei",
@@ -98,6 +118,12 @@
       "work": "元史",
       "part": "卷027·英宗本纪一",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "铁木迭儿",
+      "personId": "tie-mu-dieer"
     }
   ]
 }

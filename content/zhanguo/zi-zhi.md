@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -314
 deathAccuracy: approx
 deathNote: 《资治通鉴》前314年记「齐人取子之，醢之」；《史记·燕召公世家》只书「子之亡」，不著死法与卒日。前314年取其失势殁年之约位。
+activePlaces:
+  - beijing
 title: 燕相，受燕王哙让国而行王事
 tags:
   - 燕国
@@ -55,6 +57,7 @@ experiences:
       - work: 資治通鑑
         part: 卷003
         kind: classic
+    personalActivity: true
   - id: fall-in-yan-conflict
     label: 太子起兵后，政权为齐攻破
     year: -314

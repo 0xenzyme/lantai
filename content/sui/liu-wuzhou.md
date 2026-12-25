@@ -16,6 +16,7 @@ deathAccuracy: approx
 deathNote: 卒年两说并存：《资治通鉴》卷188系于武德三年（620），四月雀鼠谷之战后书「久之，武周谋亡归马邑，事泄，突厥杀之」，同年冬梁师都尚书陆季览对处罗可汗又称「今定杨可汗既亡」；《旧唐书》卷55称「自初起至死，凡六载」、《新唐书》卷86称「起兵六年而灭」，起兵于义宁元年（617），推算当在 622 年前后。death 从通鉴说保留原稿 620，因两说并存仍作约略。
 activePlaces:
   - taiyuan
+  - mayi
 title: 定杨可汗，据太原
 tags:
   - 隋末
@@ -56,6 +57,7 @@ experiences:
       - work: 资治通鉴
         part: 卷183·隋纪七
         kind: classic
+    personalActivity: true
   - id: li-dingyang-khan-jianyuan-tianxing
     label: 突厥立为定杨可汗，僭号建元天兴
     year: 617
@@ -70,6 +72,7 @@ experiences:
       - work: 资治通鉴
         part: 卷183·隋纪七
         kind: classic
+    personalActivity: true
   - id: wei-songjingang-nanqin-bingzhou
     label: 委宋金刚兵权，南侵并州
     year: 619
@@ -87,6 +90,7 @@ experiences:
       - work: 资治通鉴
         part: 卷187·唐纪三
         kind: classic
+    personalActivity: true
   - id: ju-taiyuan-xia-jinzhou
     label: 攻据太原，遣金刚下晋州
     year: 619
@@ -101,6 +105,7 @@ experiences:
       - work: 资治通鉴
         part: 卷187·唐纪三
         kind: classic
+    personalActivity: true
   - id: queshugu-bai-bentujue
     label: 雀鼠谷败绩，弃并州奔突厥
     year: 620

@@ -27,8 +27,12 @@ people:
 result: 周师三驾淮上，寿州降、紫金山丧师，南唐去帝号称国主，尽献江北十四州。
 causes:
   - xiande-gaige
+  - houzhou-gong-houshu
 consequences:
   - beisong-tongyi
+  - shouzhou-zhizhan
+  - zijinshan-zhizhan
+  - shizong-beifa
 aliases:
   - wudai-958
   - 周世宗征淮南

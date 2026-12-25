@@ -16,6 +16,9 @@
     "song-guo"
   ],
   "gender": "male",
+  "activePlaces": [
+    "shangqiu"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -54,6 +57,11 @@
   "events": [
     {
       "id": "dongmen-zhiyi",
+      "activityDate": {
+        "year": -719,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·隱公四年》夏书「宋公、陳侯、蔡人、衛人伐鄭」、秋书「翬帥師會宋公、陳侯、蔡人、衛人伐鄭」，九月「衛人殺州吁于濮」；《史記·鄭世家》莊公二十五年（前719）「衞州吁弒其君桓公自立，與宋伐鄭」。隱公四年＝前719。"
+      },
       "roles": [
         "commander"
       ]
@@ -73,7 +81,8 @@
           "part": "宋微子世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "song-shanggong-dongmen",
@@ -88,6 +97,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

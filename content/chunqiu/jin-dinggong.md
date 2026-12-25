@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -475
 deathAccuracy: exact
 deathNote: 《史记·晋世家》记定公三十七年卒、子出公凿立；《史记三家注·六国年表》前475年栏直记「晋定公卒」，前474年栏列出公元年，故前475年为直接系年，不再仅按在位年数推算。
+activePlaces:
+  - quwo
 title: 晋君，黄池与吴王争长
 tags:
   - 范中行之乱
@@ -52,6 +54,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: jinyang-juece
     label: 围晋阳后击范氏、中行氏
     event: jinyang-zhizhan
@@ -61,6 +64,7 @@ experiences:
       - work: 史記
         part: 晉世家
         kind: classic
+    personalActivity: true
   - id: huangchi-huiwu
     label: 与夫差会黄池、争盟次
     event: huangchi-zhihui
@@ -79,6 +83,7 @@ experiences:
       - work: 國語
         part: 卷19·吳語
         kind: classic
+    personalActivity: true
   - id: dinggong-zu
     label: 定公卒，出公继立
     year: -475

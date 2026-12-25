@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 529
 deathAccuracy: exact
 deathNote: 卒年承上下文推定。据「顥自轘轅出至臨潁，為臨潁縣卒所斬」raw/南北朝/北史/卷019.md:176
+activePlaces:
+  - nanjing
+  - luoyang
 title: 北海王，借梁兵入洛称帝
 sources:
   - work: 北史
@@ -39,6 +42,7 @@ experiences:
         part: 卷019·献文六王
         kind: classic
     note: 梁国城南登坛，号孝基元年。
+    personalActivity: true
   - id: yuan-hao-luoyang
     label: 入洛据都邑
     year: 529
@@ -48,6 +52,7 @@ experiences:
         part: 卷019·献文六王
         kind: classic
     note: 改号建武，旋败走轘辕。
+    personalActivity: true
   - id: yuan-hao-zhan
     label: 临颍为县卒所斩
     year: 529

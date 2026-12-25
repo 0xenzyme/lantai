@@ -12,9 +12,12 @@ primary: drama
 birth: 1250
 birthAccuracy: approx
 birthNote: 生年不见载籍，1250 为通行推定约数。
+birthPlaceId: beijing
 death: 1330
 deathAccuracy: approx
 deathNote: 卒年不见载籍，1330 为通行推定约数。
+activePlaces:
+  - beijing
 title: 西厢记作者
 tags:
   - 元

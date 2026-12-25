@@ -15,6 +15,8 @@ birthNote: 永泰元年崩，年四十七，上推生年。
 death: 498
 deathAccuracy: exact
 deathNote: 「己酉，帝崩〔于〕正福殿，年四十七」（南齐书·明帝纪），系永泰元年七月。
+activePlaces:
+  - nanjing
 title: 齐明帝，以支庶纂历，尽诛高武子孙
 tags:
   - 南北朝
@@ -36,6 +38,7 @@ experiences:
       - work: 南齐书
         part: 明帝纪
         kind: classic
+    personalActivity: true
   - id: xiao-luan-jianwu
     label: 建武即位
     year: 494
@@ -45,6 +48,7 @@ experiences:
       - work: 南齐书
         part: 明帝纪
         kind: classic
+    personalActivity: true
   - id: xiao-luan-yongtai
     label: 永泰大诛诸王
     year: 498
@@ -54,6 +58,7 @@ experiences:
       - work: 南齐书
         part: 明帝纪
         kind: classic
+    personalActivity: true
 ---
 
 萧鸾字景栖，始安贞王道生子，小讳玄度。少孤，太祖抚育恩过诸子。宋泰豫为安吉令，有严能之名；昇明迁淮南、宣城二郡太守，太祖践阼封西昌侯，历郢豫刺史、尚书右仆射。世祖时独乘下帷、仪从如素士，永明十一年受遗诏为侍中尚书令。

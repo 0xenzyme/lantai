@@ -20,6 +20,9 @@
     "zhou"
   ],
   "gender": "male",
+  "activePlaces": [
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -82,18 +85,35 @@
   "events": [
     {
       "id": "jiantu-zhimeng",
+      "activityDate": {
+        "year": -632,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·僖公二十八年》「五月癸丑，公會晉侯、齊侯、宋公、蔡侯、鄭伯、衛子、莒子，盟於踐土」（傳書癸亥，杜預注「經、傳必有誤」，取經系）。僖公二十八年＝前632。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "jin-wengong-qinwang",
+      "activityDate": {
+        "year": -636,
+        "yearAccuracy": "exact",
+        "yearNote": "即位：左传僖公二十四年（前636）壬寅入于晋师、丙午入于曲沃、丁未朝于武宫，史记晋世家文公元年同；勤王：僖公二十五年（前635）秦伯师于河上、晋辞秦师而下，入襄王于周、杀叔带。两事经传史记一致。",
+        "endYear": -635,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "kuiqiu-zhihui",
+      "activityDate": {
+        "year": -651,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·僖公九年》「夏，公會宰周公、齊侯……於葵丘」「九月，戊辰，諸侯盟於葵丘」；《史記·齊太公世家》桓公三十五年（前651）。僖公九年＝前651。"
+      },
       "roles": [
         "person"
       ]
@@ -117,6 +137,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -139,6 +160,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -160,7 +182,8 @@
           "part": "卷15",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

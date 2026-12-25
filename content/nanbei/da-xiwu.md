@@ -15,6 +15,10 @@ birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「五年
 death: 570
 deathAccuracy: approx
 deathNote: 史料只书「五年十月」，未系年号，卒年取 570 作 approx。据「五年十月，薨，年六十七」raw/北朝/周書/卷19.md:35
+activePlaces:
+  - shayuan
+  - hanzhong
+  - changan
 title: 北周柱国，谦让自处
 tags:
   - 南北朝
@@ -40,6 +44,7 @@ experiences:
       - work: 周书
         part: 卷019·达奚武传
         kind: classic
+    personalActivity: true
   - id: da-xiwu-nanzheng
     label: 经略南郑
     year: 553
@@ -50,6 +55,7 @@ experiences:
       - work: 周书
         part: 卷019·达奚武传
         kind: classic
+    personalActivity: true
   - id: da-xiwu-tianhe
     label: 天和五年卒
     year: 570

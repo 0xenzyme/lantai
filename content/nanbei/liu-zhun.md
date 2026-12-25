@@ -37,6 +37,7 @@ experiences:
       - work: 宋书
         part: 顺帝纪
         kind: classic
+    personalActivity: true
   - id: liu-zhun-shanqi
     label: 禅位南齐
     year: 479
@@ -47,6 +48,7 @@ experiences:
       - work: 宋书
         part: 顺帝纪
         kind: classic
+    personalActivity: true
   - id: liu-zhun-danyang
     label: 丹阳宫殂
     year: 479

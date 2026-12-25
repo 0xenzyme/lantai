@@ -30,6 +30,7 @@ experiences:
       - work: 元史
         part: 后妃一
         kind: classic
+    personalActivity: true
   - id: ning-hui-si
     label: 立宁徽寺掌后宫
     year: 1329
@@ -40,6 +41,7 @@ experiences:
       - work: 元史
         part: 后妃一
         kind: classic
+    personalActivity: true
   - id: si-yue-beng
     label: 至顺元年四月崩
     year: 1330

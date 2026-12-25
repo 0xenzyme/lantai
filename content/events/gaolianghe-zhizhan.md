@@ -23,6 +23,8 @@ people:
 result: 宋师败绩，次日班师。辽方记休哥、斜轸横击，宋主仅以身免。燕云未入宋。
 causes:
   - mie-beihan
+consequences:
+  - yang-ye-yanmenguan-po-liao
 aliases:
   - 高梁河之败
   - 幽州之战

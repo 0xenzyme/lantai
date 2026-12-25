@@ -31,6 +31,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公三十二年
         kind: classic
+    personalActivity: true
   - id: qing-cai
     label: 侵蔡与楚师对峙
     year: -627
@@ -40,6 +41,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公三十三年
         kind: classic
+    personalActivity: true
   - id: dong-sou
     label: 董地易中军
     yearAccuracy: unknown
@@ -49,6 +51,7 @@ experiences:
         part: 文公六年
         kind: classic
     event: zhaodun-zhuanzheng
+    personalActivity: true
 ---
 
 阳处父是晋国大夫，活动见于晋文公、晋襄公时期。僖公三十二年，楚国斗章请与晋讲和，晋命阳处父回复，晋楚由此开始通使。次年秦军败于殽，晋襄公依文嬴之请放还三帅；阳处父奉命追至河边，未能使孟明返回，便解下车马相赠。此事显示他已承担晋国对外使命。

@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 935
 deathAccuracy: exact
 deathNote: 《十国春秋》卷091系遇弑于永和元年（935）十月，《资治通鉴》卷279亦载清泰二年（935）。原字段 933 是他称帝之年。
+activePlaces:
+  - fuzhou
 title: 闽惠宗，称帝于闽
 sources:
   - work: 资治通鉴
@@ -45,6 +47,7 @@ experiences:
       - work: 十国春秋
         part: 卷091·闽二·惠宗本纪·长兴二年
         kind: classic
+    personalActivity: true
   - id: proclaims-great-min
     label: 在福州称帝，改元龙启
     year: 933
@@ -58,6 +61,7 @@ experiences:
       - work: 资治通鉴
         part: 卷278·后唐纪七·长兴四年
         kind: classic
+    personalActivity: true
 ---
 
 王延钧是王审知次子，掌闽后改名王鏻，《资治通鉴》写作王璘。王审知死后，长子王延翰先掌福州。王审知养子王延禀从建州攻入福州，杀王延翰。王延钧并非亲手杀兄；他与王延禀合谋起兵，进城后由王延禀推为威武留后。天成二年（927），后唐明宗正式授王延钧节度使，封琅琊王，次年进封闽王。按《十国春秋》，朝廷册封后他仍向后唐进贡。

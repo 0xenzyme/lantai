@@ -29,6 +29,8 @@ commanders:
 result: 晋败楚师于鄢陵，共王伤目、子反自杀，楚师夜遁
 causes:
   - bi-zhizhan
+consequences:
+  - jin-daogong-fuba
 sources:
   - work: 春秋左傳正義
     part: 卷28（成公十六年經傳）

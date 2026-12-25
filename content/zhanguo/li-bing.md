@@ -45,6 +45,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: libing-river
     label: 凿离碓、穿成都二江
     yearAccuracy: unknown

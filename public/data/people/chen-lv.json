@@ -41,6 +41,18 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "chen-lv",
+      "target": "yu-ji",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "陈旅至京以文章见虞集，虞集称「将来文章之事有人可托」，荐为国子助教，后千里邀集主江浙乡试。（《元史·卷一百九十·陈旅传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -59,7 +71,8 @@
           "part": "儒学二",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "jiang-zhe-ti-ju",
@@ -74,7 +87,8 @@
           "part": "儒学二",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "guo-zi-jian-cheng",
@@ -111,6 +125,12 @@
       "work": "元史",
       "part": "卷190·陈旅",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "虞集",
+      "personId": "yu-ji"
     }
   ],
   "proseLinks": {

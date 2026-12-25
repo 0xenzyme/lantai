@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -517
 deathAccuracy: exact
 deathNote: 《春秋左傳正義·昭公二十五年經》记「冬十月戊辰，叔孫婼卒」，昭公二十五年为前517年。
+activePlaces:
+  - qufu
 title: 鲁叔孙昭子，出聘宋国
 aliases:
   - 叔孙昭子
@@ -42,6 +44,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公十年
         kind: classic
+    personalActivity: true
   - id: visits-song
     label: 出聘宋国，论礼
     year: -517
@@ -51,6 +54,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公二十五年
         kind: classic
+    personalActivity: true
 ---
 
 叔孙婼又称叔孙昭子，是叔孙豹的庶子。昭公四年叔孙豹去世后，竖牛拥立昭子并辅佐。季悼子去世后，昭子以再命为卿；季平子伐莒得胜后，婼又受三命。传文把这两次升命放在鲁国卿族政局的变化中，交代了他由家内继承人进入卿列的过程。

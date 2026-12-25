@@ -272,6 +272,11 @@
       "source": "du-huang-shang",
       "target": "wei-zhi-yi",
       "type": "kin"
+    },
+    {
+      "source": "du-huang-shang",
+      "target": "wei-zhi-yi",
+      "type": "rival"
     }
   ],
   "events": [
@@ -865,6 +870,18 @@
       ]
     },
     {
+      "source": "du-huang-shang",
+      "target": "wei-zhi-yi",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "永贞元年王叔文专政，韦执谊嘱岳父杜黄裳勿议禁中事，黄裳正色拒之拂衣而出。（《资治通鉴·卷二百三十六》）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
+    },
+    {
       "source": "du-mu",
       "target": "du-yu",
       "type": "kin",
@@ -926,7 +943,8 @@
       ],
       "result": "六路并进，王濬水军先入石头受降，孙皓出降，吴亡；三国鼎立终结，汉末以来近百年的分裂重归统一",
       "consequences": [
-        "taikang-zhizhi"
+        "taikang-zhizhi",
+        "zhantian-ketian"
       ],
       "aliases": [
         "西晋灭吴",

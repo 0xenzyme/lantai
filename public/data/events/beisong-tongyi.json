@@ -40,6 +40,12 @@
     "chenqiao-bingbian",
     "shizong-zheng-nantang"
   ],
+  "consequences": [
+    "ping-jinghu",
+    "mie-houshu",
+    "mie-nanhan",
+    "mie-nantang"
+  ],
   "aliases": [
     "宋灭诸国",
     "宋平列国"
@@ -71,6 +77,15 @@
       "kind": "classic"
     }
   ],
+  "proseLinks": {
+    "desc": [
+      {
+        "text": "平荆湖",
+        "kind": "event",
+        "id": "ping-jinghu"
+      }
+    ]
+  },
   "contractVersion": 1,
   "children": [
     "ping-jinghu",
@@ -131,6 +146,10 @@
               }
             ]
           }
+        ],
+        "causes": [
+          "jingnan-jianli",
+          "beisong-tongyi"
         ],
         "aliases": [
           "荆湖之役",
@@ -214,6 +233,10 @@
               }
             ]
           }
+        ],
+        "causes": [
+          "beisong-tongyi",
+          "houshu-jianli"
         ],
         "aliases": [
           "宋平后蜀",
@@ -317,6 +340,10 @@
               }
             ]
           }
+        ],
+        "causes": [
+          "liuyan-chengdi",
+          "beisong-tongyi"
         ],
         "aliases": [
           "宋平南汉",
@@ -430,6 +457,13 @@
               }
             ]
           }
+        ],
+        "causes": [
+          "beisong-tongyi",
+          "libian-dai-wu"
+        ],
+        "consequences": [
+          "wuyue-natu"
         ],
         "aliases": [
           "宋平江南",

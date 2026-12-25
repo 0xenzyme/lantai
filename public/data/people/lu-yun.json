@@ -99,6 +99,18 @@
       ]
     },
     {
+      "source": "gu-rong",
+      "target": "lu-yun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "吴平后顾荣与陆云、陆机同入洛阳，时人号为「三俊」。（《晋书》卷六十八·顾荣传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
       "source": "lu-kang",
       "target": "lu-yun",
       "type": "kin",
@@ -111,7 +123,8 @@
   ],
   "events": [],
   "collections": [
-    "wujun-lushi"
+    "wujun-lushi",
+    "yixing-zhoushi"
   ],
   "aliases": [
     "陆云",
@@ -281,6 +294,11 @@
     {
       "collectionId": "wujun-lushi",
       "kind": "member"
+    },
+    {
+      "collectionId": "yixing-zhoushi",
+      "kind": "related",
+      "role": "师友：勉励周处「朝闻夕改」的吴郡名士"
     }
   ],
   "bioLinks": [

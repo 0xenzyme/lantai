@@ -265,7 +265,8 @@
         "chuzhuang-wending"
       ],
       "consequences": [
-        "yanling-zhizhan"
+        "yanling-zhizhan",
+        "chuzhuang-weisong"
       ],
       "dynasties": [
         "spring-autumn"
@@ -328,6 +329,9 @@
         "jin-daogong",
         "xun-yan",
         "zhao-wu"
+      ],
+      "causes": [
+        "yanling-zhizhan"
       ],
       "consequences": [
         "xiangxu-mibing"
@@ -472,6 +476,9 @@
         "tuoba-tao"
       ],
       "result": "三次北伐皆败，宋军力大耗，南北均势向北倾斜",
+      "causes": [
+        "yuanjia-zhizhi"
+      ],
       "consequences": [
         "guabu-zhiyi"
       ],
@@ -629,6 +636,9 @@
           "zheng"
         ],
         "gender": "male",
+        "activePlaces": [
+          "xinzheng"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -732,7 +742,9 @@
         ],
         "gender": "male",
         "activePlaces": [
-          "luoyang"
+          "luoyang",
+          "quwo",
+          "chengpu"
         ],
         "lane": ""
       },
@@ -772,6 +784,9 @@
           "zhou"
         ],
         "gender": "male",
+        "activePlaces": [
+          "luoyang"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -885,6 +900,9 @@
           "jin-guo"
         ],
         "gender": "male",
+        "activePlaces": [
+          "quwo"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -919,6 +937,9 @@
           "jin-guo"
         ],
         "gender": "male",
+        "activePlaces": [
+          "quwo"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -952,6 +973,9 @@
           "jin-guo"
         ],
         "gender": "male",
+        "activePlaces": [
+          "quwo"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -2443,6 +2467,9 @@
           "bei"
         ],
         "gender": "male",
+        "activePlaces": [
+          "datong"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -2612,6 +2639,12 @@
           "bei"
         ],
         "gender": "male",
+        "activePlaces": [
+          "datong",
+          "tongwancheng",
+          "wuwei",
+          "changan"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -2741,6 +2774,10 @@
           "sui"
         ],
         "gender": "male",
+        "activePlaces": [
+          "jinan",
+          "xingyang"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -2751,7 +2788,8 @@
         "张须陀"
       ],
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "荥阳大海寺中伏，力战而死",
       "sampleYear": 616
@@ -2780,6 +2818,10 @@
           "sui"
         ],
         "gender": "male",
+        "activePlaces": [
+          "xingyang",
+          "changan"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -2793,7 +2835,8 @@
       ],
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "提兵十万绝涧援洛，虎牢溃败受擒死难",
       "sampleYear": 621

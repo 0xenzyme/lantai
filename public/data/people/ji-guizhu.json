@@ -19,6 +19,9 @@
     "jin-guo"
   ],
   "gender": "male",
+  "activePlaces": [
+    "quwo"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -129,6 +132,11 @@
   "events": [
     {
       "id": "jin-mie-guoyu",
+      "activityDate": {
+        "year": -655,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·僖公五年》冬「晉人執虞公」；《左傳》「冬，十二月，丙子朔，晉滅虢……師還，館於虞，遂襲虞，滅之」；《史記·晉世家》獻公二十二年、《秦本紀》繆公五年（前655）互證。前一年（僖公二年，前658）晉已假道滅虢下陽。"
+      },
       "roles": [
         "person"
       ]
@@ -178,6 +186,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -205,6 +214,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -232,6 +242,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -312,8 +323,7 @@
       {
         "text": "曲沃",
         "kind": "place",
-        "id": "quwo",
-        "occurrence": 1
+        "id": "quwo"
       },
       {
         "text": "骊姬之乱",

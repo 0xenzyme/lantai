@@ -22,6 +22,10 @@
     "nan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "nanjing",
+    "yecheng"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -149,7 +153,7 @@
     {
       "id": "xu-ling-shiwei",
       "label": "使魏怼魏收",
-      "yearAccuracy": "unknown",
+      "yearAccuracy": "exact",
       "note": "太清二年使魏，魏收嘲今日之热，陵答曰王肃始制礼仪，使卿知寒暑。",
       "sources": [
         {
@@ -157,14 +161,17 @@
           "part": "徐陵传",
           "kind": "classic"
         }
-      ]
+      ],
+      "year": 548,
+      "yearNote": "《陈书》卷26《徐陵传》记太清二年（548）使魏。",
+      "personalActivity": true
     },
     {
       "id": "xu-ling-beifa",
       "label": "举吴明彻北伐",
-      "year": 583,
-      "yearAccuracy": "approx",
-      "yearNote": "太建朝议北伐，陵独举明彻为元帅。",
+      "year": 573,
+      "yearAccuracy": "exact",
+      "yearNote": "《陈书》卷5《宣帝纪》记太建五年（573）三月分命吴明彻北伐；本传记徐陵极举明彻。",
       "note": "高宗问元帅，众推淳于量，陵称明彻熟淮南风俗，遂克淮南数州。",
       "sources": [
         {
@@ -172,7 +179,8 @@
           "part": "徐陵传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "xu-ling-death",

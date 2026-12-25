@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -429
 deathAccuracy: exact
 deathNote: 《史記三家註·六國年表》前429年列躁公十四年，前428年列懷公元年；《秦本紀》作躁公十四年卒、弟懷公立，兩書相接，卒年前429可定。
+activePlaces:
+  - fengxiang
 title: 秦躁公，南郑反与义渠入渭南
 tags:
   - 秦国
@@ -46,6 +48,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: qin-zao-nanzheng
     label: 南郑反叛
     year: -441

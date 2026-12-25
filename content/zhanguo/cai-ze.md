@@ -11,6 +11,8 @@ categories:
   - strategist
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - xianyang
 title: 燕客入秦，继范雎为相
 tags:
   - 秦国

@@ -41,6 +41,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: pinggong-ershisan-nian-zu
     label: 在位二十三年而卒
     year: -755

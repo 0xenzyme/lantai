@@ -67,6 +67,30 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "sima-jiong",
+      "target": "gu-rong",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "齐王冏以顾荣为大司马主簿，荣沉机饮酒避祸。（《晋书》卷六十八·顾荣传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-jiong",
+      "target": "zhang-han-jiying",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "齐王冏辟张翰为大司马东曹掾，翰见秋风起思莼鲈辞归。（《晋书》卷九十二·张翰传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -77,7 +101,9 @@
       ]
     }
   ],
-  "collections": [],
+  "collections": [
+    "wujun-zhangshi"
+  ],
   "aliases": [
     "司马冏",
     "齐王冏",
@@ -93,6 +119,13 @@
       "work": "晋书",
       "part": "惠帝纪",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "wujun-zhangshi",
+      "kind": "related",
+      "role": "辟召：八王之乱中辟顾荣、张翰入大司马幕，张翰见几先去"
     }
   ],
   "bioLinks": [

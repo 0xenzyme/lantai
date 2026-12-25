@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -501
 deathAccuracy: exact
 deathNote: 鲁定公九年（前501）《春秋左傳正義》卷55明记郑驷歂杀邓析；生年不载。
+activePlaces:
+  - xinzheng
 title: 郑大夫，竹刑制作者
 sources:
   - work: 春秋左傳正義

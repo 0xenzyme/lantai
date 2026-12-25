@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「孝建三年，卒，時年七十三」raw/南朝/宋書/卷73.md:108
 death: 456
 deathAccuracy: exact
+activePlaces:
+  - nanjing
 title: 刘宋文宗，与谢灵运并称
 sources:
   - work: 宋书
@@ -32,6 +34,7 @@ experiences:
         part: 卷073·颜延之
         kind: classic
     note: 永初徵周续之，上使问三义，延之每折以简要。
+    personalActivity: true
   - id: yan-yanzhi-yongjia-3
     label: 五君咏自况
     year: 426
@@ -41,6 +44,7 @@ experiences:
         part: 卷073·颜延之
         kind: classic
     note: 出为永嘉太守，作五君咏述竹林贤，湛及义康大怒。
+    personalActivity: true
   - id: yan-yanzhi-xiaojian-3
     label: 孝建三年卒
     year: 456

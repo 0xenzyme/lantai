@@ -71,6 +71,7 @@ experiences:
       - work: 元史
         part: 世祖本纪
         kind: classic
+    personalActivity: true
   - id: jiwei-kai-ping
     label: 即位开平，建元中统
     yearAccuracy: unknown
@@ -80,6 +81,7 @@ experiences:
       - work: 元史
         part: 世祖本纪
         kind: classic
+    personalActivity: true
   - id: jian-guo-dayuan
     label: 建国号大元
     yearAccuracy: unknown
@@ -89,6 +91,7 @@ experiences:
       - work: 元史
         part: 世祖本纪
         kind: classic
+    personalActivity: true
   - id: ping-song
     label: 宋主㬎出降，平宋封瀛国公
     year: 1276
@@ -109,6 +112,7 @@ experiences:
       - work: 元史
         part: 世祖本纪
         kind: classic
+    personalActivity: true
 ---
 
 元世祖忽必烈是睿宗拖雷的第四子，母亲庄圣太后怯烈氏，生于乙亥岁（1215）八月。甲辰岁（1244）他在潜邸已有志于天下，延藩府旧臣和四方文学之士问以治道。辛亥岁（1251）宪宗即位，把漠南汉地的军国庶事都交给他。壬子岁（1252）他奉命领兵征云南，次年过大渡河，行山谷二千余里，到金沙江乘革囊渡江，十二月兵薄大理城。入城后他命姚枢等搜访图籍，安葬祭奠三位使者；留兀良合台戍守，与段氏同安辑大理，然后班师。丙辰岁（1256）他命僧子聪在桓州东、滦水北修开平府。

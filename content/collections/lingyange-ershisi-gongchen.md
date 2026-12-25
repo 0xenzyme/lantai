@@ -282,6 +282,9 @@ relations:
   - source: hou-jun-ji
     target: zhang-liang-tang
     type: rival
+  - source: li-shimin
+    target: liu-zhenghui
+    type: ruler-subject
 events:
   - jinyang-qibing
   - xuanwu-zhibian

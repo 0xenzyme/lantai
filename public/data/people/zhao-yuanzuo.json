@@ -40,6 +40,18 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "song-qi",
+      "target": "zhao-yuanzuo",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "赵元佐纵火焚宫被废安置均州，宰相宋琪率百官三次上表请求留居京师。（《宋史·赵元佐传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [],
@@ -49,6 +61,12 @@
       "work": "宋史",
       "part": "赵元佐传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "宋琪",
+      "personId": "song-qi"
     }
   ]
 }

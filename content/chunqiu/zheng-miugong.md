@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -606
 deathAccuracy: exact
 deathNote: 《春秋》鲁宣公三年（前606）冬十月书郑伯兰卒，并记葬郑穆公。《史记·郑世家》作郑缪公。
+activePlaces:
+  - xinzheng
 title: 郑缪公，秦袭郑未至
 sources:
   - work: 春秋左傳正義
@@ -49,6 +51,7 @@ experiences:
       - work: 史記
         part: 鄭世家
         kind: classic
+    personalActivity: true
   - id: succeeds-duke-wen
     label: 郑文公卒，兰继位
     year: -628
@@ -61,6 +64,7 @@ experiences:
       - work: 史記
         part: 鄭世家
         kind: classic
+    personalActivity: true
   - id: zheng-prepares-for-qin-surprise
     label: 在位初年，郑国获报而防备秦师
     year: -627
@@ -82,6 +86,7 @@ experiences:
       - work: 春秋左傳正義
         part: 宣公元年
         kind: classic
+    personalActivity: true
 ---
 
 郑缪公名兰，是郑文公与燕姞所生，《左传》写作郑穆公。《郑世家》以文公梦兰解释其名：燕姞梦见天使赐兰，告诉文公后受宠并生子，故名兰。这是史书保存的出生传说，不能用来确定他的生年。

@@ -29,6 +29,10 @@ partOf:
       - work: 元史
         part: 太祖本纪
         kind: classic
+causes:
+  - tie-mu-zhen-xi-zheng
+consequences:
+  - badu-xi-zheng
 sources:
   - work: 元史
     part: 太祖本纪

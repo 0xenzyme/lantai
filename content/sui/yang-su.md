@@ -77,6 +77,7 @@ experiences:
       - work: 隋书
         part: 卷25·志第二十 刑法志
         kind: classic
+    personalActivity: true
   - id: sui-mie-chen
     label: 统水师灭陈
     yearAccuracy: unknown
@@ -86,6 +87,7 @@ experiences:
       - work: 隋书
         part: 卷48·列传第十三 杨素
         kind: classic
+    personalActivity: true
   - id: lingzhou-po-datou
     label: 灵州道大破达头
     year: 598
@@ -115,6 +117,7 @@ experiences:
       - work: 隋书
         part: 卷3·帝纪第三 炀帝纪上
         kind: classic
+    personalActivity: true
 ---
 
 杨素字处道，弘农华阴人。祖杨暄，魏辅国将军、谏议大夫；父杨敷，周汾州刺史，没于齐。素少落拓，有大志，不拘小节，唯从叔祖魏尚书仆射杨宽深异之，每谓子孙曰「处道当逸群绝伦，非常之器」。后与安定牛弘同志好学，研精不倦，善属文，工草隶。周大冢宰宇文护引为中外记室。武帝亲总万机，素为陷齐未蒙朝命的父亲上表申理，帝怒命斩之，素大言「臣事无道天子，死其分也」，帝壮其言，追赠杨敷大将军，拜素车骑大将军、仪同三司。草诏下笔立成，词义兼美，素应声答「臣但恐富贵来逼臣，臣无心图富贵」。平齐之役，请率父麾下先驱，从齐王宪战河阴，以功封清河县子，齐平加上开府，改封成安县公。

@@ -43,6 +43,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: wengong-qu-cainv
     label: 文公元年取蔡女、两子出生
     year: -754
@@ -55,6 +56,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: wengong-shinian-zu
     label: 在位十年而卒
     year: -745

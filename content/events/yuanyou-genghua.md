@@ -22,6 +22,7 @@ people:
 result: 宣仁垂帘，旧党主政，青苗等新法被罢，熙丰班底退出政府。
 causes:
   - xining-bianfa
+  - qingmiao-muyifa
 consequences:
   - shaosheng-shaoshu
 aliases:

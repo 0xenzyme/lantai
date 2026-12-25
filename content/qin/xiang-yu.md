@@ -61,6 +61,7 @@ experiences:
       - work: 史记
         part: 卷007·项羽本纪
         kind: classic
+    personalActivity: true
   - id: julu-zhizhan
     label: 斩宋义夺军，破釜沉舟大破秦军
     yearAccuracy: unknown
@@ -70,6 +71,7 @@ experiences:
       - work: 史记
         part: 卷007·项羽本纪
         kind: classic
+    personalActivity: true
   - id: hongmen-yan
     label: 鸿门纵刘邦，失天下机
     yearAccuracy: unknown
@@ -79,6 +81,7 @@ experiences:
       - work: 史记
         part: 卷007·项羽本纪
         kind: classic
+    personalActivity: true
   - id: fenfeng-shuba
     label: 屠咸阳分封十八王，自立西楚霸王
     year: -206
@@ -89,6 +92,7 @@ experiences:
       - work: 史记
         part: 卷007·项羽本纪
         kind: classic
+    personalActivity: true
   - id: gaixia-zhizhan
     label: 垓下四面楚歌，乌江自刎
     yearAccuracy: unknown

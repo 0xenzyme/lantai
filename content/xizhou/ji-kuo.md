@@ -11,6 +11,9 @@ categories:
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 卒年不详。《史记·鲁周公世家》记括随武公于武公九年朝周；《十二诸侯年表》以武公元年为前825年，九年约前817年。《今本竹书纪年》则将武公来朝置宣王八年、约前820年，未具括名。前817年仅作括的约略活动锚点，非卒年。
+activePlaces:
+  - qufu
+  - changan
 title: 鲁武公长子，未得立
 tags:
   - 鲁

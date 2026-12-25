@@ -59,6 +59,7 @@ experiences:
       - work: 辽史
         part: 卷77·耶律屋质传
         kind: classic
+    personalActivity: true
   - id: jinyang-jiewei
     label: 援太原，加于越
     year: 969
@@ -72,6 +73,7 @@ experiences:
       - work: 辽史
         part: 卷8·景宗本纪上
         kind: classic
+    personalActivity: true
 ---
 
 耶律屋质字敌辇，出自孟父房。会同年间任惕隐。太宗死后，大臣们拥立永康王，是为世宗。太后意属皇子李胡，遣李胡领兵迎击，兵败后，李胡扣住世宗一方臣僚的家属，扬言再败便先杀这些人。两军在潢河横渡隔岸相持，屋质随太后在军中。世宗想离间二人，故意写信相试，太后却把信给屋质看。屋质当面提出，李胡与永康王都是太祖子孙，拥立永康王并不会使帝位落入外姓；太后若信得过他，他愿意亲自过河送信。

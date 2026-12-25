@@ -33,6 +33,7 @@ experiences:
         kind: classic
     year: 1287
     yearAccuracy: exact
+    personalActivity: true
   - id: shengfu-beifu
     label: 兵败被擒
     note: 玉昔帖木儿三战三捷，获乃颜以献。
@@ -42,6 +43,7 @@ experiences:
         kind: classic
     year: 1287
     yearAccuracy: exact
+    personalActivity: true
 ---
 
 乃颜是成吉思汗幼弟铁木哥斡赤斤之后，属东道诸王系统，兵力在诸王中最为强盛。《元史·宗室世系》记铁木哥斡赤斤为皇太弟国王斡嗔那颜，其后裔分封关东，与元朝本土统治之间既有血统亲情，又常因军政节制生隙。至元二十四年夏四月，本纪载诸王乃颜反，世祖闻之急自上都亲征，并下令其部众不得乘马持弓，以防连日集结。

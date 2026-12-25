@@ -34,6 +34,7 @@ experiences:
       - work: 清史稿
         part: 卷1·本纪一·太祖本纪
         kind: classic
+    personalActivity: true
   - id: shu-erhaqi-gongyu-ming
     label: 奉命赴明廷进贡
     year: 1597
@@ -43,6 +44,7 @@ experiences:
       - work: 清史稿
         part: 卷1·本纪一·太祖本纪
         kind: classic
+    personalActivity: true
   - id: shu-erhaqi-feiyoucheng-xihu
     label: 徙蜚悠城户、乌拉遮击之役
     year: 1607
@@ -55,6 +57,7 @@ experiences:
       - work: 清史稿
         part: 卷215·诸王一·显祖诸子·舒尔哈齐传
         kind: classic
+    personalActivity: true
   - id: shu-erhaqi-zhuifeng-zhuang
     label: 顺治十年追封亲王谥庄
     year: 1653

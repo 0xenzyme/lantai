@@ -36,6 +36,7 @@ experiences:
         part: 卷030·徐摛
         kind: classic
     note: 晋安王入为皇太子，摛为家令，春坊尽学其文体。
+    personalActivity: true
   - id: xu-chi-taiqing-3
     label: 侯景见摛折威
     year: 549
@@ -45,6 +46,7 @@ experiences:
         part: 卷030·徐摛
         kind: classic
     note: 太清三年贼众上殿，摛独侍立，谓景当以礼见。
+    personalActivity: true
   - id: xu-chi-zu-bi
     label: 幽闭后卒
     year: 551

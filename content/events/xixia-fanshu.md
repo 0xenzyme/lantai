@@ -17,6 +17,8 @@ people:
   - li-yuanhao
   - yeli-renrong
 result: 蕃书成十二卷，用于记事、教学与译书
+consequences:
+  - yuanhao-chengdi
 sources:
   - work: 续资治通鉴
     part: 卷四十

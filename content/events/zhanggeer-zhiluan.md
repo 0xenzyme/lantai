@@ -28,6 +28,8 @@ people:
   - yang-yu-chun
   - dao-guang
 result: 张格尔就擒，回疆四城复，清重定西陲兵备
+causes:
+  - huibu-zhanzheng
 aliases:
   - 张格尔叛乱
 sources:

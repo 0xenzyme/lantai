@@ -48,6 +48,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十六年
         kind: classic
+    personalActivity: true
   - id: mengsunmie-hulao
     label: 建议筑虎牢
     year: -571
@@ -57,6 +58,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二年
         kind: classic
+    personalActivity: true
   - id: mengsunmie-shulao
     label: 为鲁襄公书劳于庙
     year: -560
@@ -66,6 +68,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十三年
         kind: classic
+    personalActivity: true
 ---
 
 仲孙蔑是鲁国孟氏之卿，谥献，通称孟献子。《左传正义》注称他是孟孙谷之子。文公十五年，传文记他爱惜家臣，并就可能遭谗言之事与季文子商议；家臣后来分别守卫鲁邑而死。孟献子由此已在鲁国卿族政治与家臣网络中占有位置。他的出生年份不见明确记载，不能从后来的事迹反推。

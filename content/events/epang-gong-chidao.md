@@ -18,6 +18,8 @@ polity:
 people:
   - ying-zheng
 result: 除道九原抵云阳，堑山堙谷直通之；营作朝宫渭南上林苑，先作前殿阿房。
+causes:
+  - qin-yitong
 aliases:
   - 阿房宫
   - 修驰道

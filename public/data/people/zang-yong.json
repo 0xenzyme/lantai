@@ -37,6 +37,30 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "lu-wenchao",
+      "target": "zang-yong",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "臧庸与弟臧礼堂俱从钱塘卢文弨问学。（《清史稿·卷四百八十一·臧庸传》）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
+    },
+    {
+      "source": "chen-shouqi",
+      "target": "zang-yong",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "臧庸整理《孟子年谱》辨正齐宣、湣王之讹，闽县陈寿祺叹为绝识。（《清史稿·卷四百八十一·臧庸传》）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [],
@@ -49,6 +73,14 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "卢文弨",
+      "personId": "lu-wenchao"
+    },
+    {
+      "text": "陈寿祺",
+      "personId": "chen-shouqi"
+    },
     {
       "text": "刘台拱",
       "personId": "liu-taigong"

@@ -23,7 +23,13 @@
   ],
   "gender": "male",
   "activePlaces": [
-    "jiuquan"
+    "jiuquan",
+    "changsha",
+    "poyanghu",
+    "hangzhou",
+    "fuzhou",
+    "nanjing",
+    "beijing"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -130,6 +136,18 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "wang-debang",
+      "target": "zuo-zongtang",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "咸丰十年王德榜转归左宗棠节度，同治间援浙闽、平河州均在左军。（《清史稿·卷四百五十九·王德榜传》）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
@@ -174,6 +192,125 @@
           "kind": "classic"
         }
       ]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "zuo-zongtang-juren",
+      "label": "中道光十二年乡试举人",
+      "year": 1832,
+      "yearAccuracy": "exact",
+      "yearNote": "《清史稿》卷412《左宗棠传》记道光十二年（1832）中举，后专研舆地兵法。",
+      "note": "道光十二年中举，三次会试不第后潜心研习舆地、兵法与农政。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷412·左宗棠传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    },
+    {
+      "id": "zuo-zongtang-chujun-1860",
+      "label": "募楚军破乐平鄱阳",
+      "year": 1860,
+      "yearAccuracy": "exact",
+      "yearNote": "《清史稿》卷412《左宗棠传》记咸丰十年（1860）率楚军东行，克德兴、婺源并在乐平、鄱阳大败太平军。",
+      "note": "咸丰十年自募楚军东行，先克德兴、婺源，再回师解祁门饷道，在乐平、鄱阳大败敌军。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷412·左宗棠传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    },
+    {
+      "id": "zuo-zongtang-zhejiang-xunfu",
+      "label": "授浙江巡抚援浙",
+      "year": 1861,
+      "yearAccuracy": "exact",
+      "yearNote": "《清史稿》卷412《左宗棠传》记咸丰十一年（1861）授太常寺卿襄办江南军务，继任浙江巡抚。",
+      "note": "率楚军八千东援浙江，定先保徽、饶、广信而后图杭湖之策。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷412·左宗棠传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    },
+    {
+      "id": "zuo-zongtang-fu-zhejiang",
+      "label": "平定浙江封一等恪靖伯",
+      "year": 1864,
+      "yearAccuracy": "exact",
+      "yearNote": "《清史稿》卷412《左宗棠传》记同治三年（1864）克杭州、余杭并围定湖州，封一等恪靖伯。",
+      "note": "先克富阳，继下杭州与湖州，于同治三年七月尽定浙江，论功封一等恪靖伯。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷412·左宗棠传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true
+    },
+    {
+      "id": "zuo-zongtang-mawei",
+      "label": "创马尾船厂并移督陕甘",
+      "year": 1866,
+      "yearAccuracy": "exact",
+      "yearNote": "《清史稿》卷412《左宗棠传》记同治五年（1866）创办马尾船厂，旋移督陕甘。",
+      "note": "同治五年在福州创办马尾船厂，随即奉命移督陕甘筹划西北平乱与屯垦。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷412·左宗棠传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zuo-zongtang-saifang",
+      "label": "力主塞防出塞督新疆军务",
+      "year": 1875,
+      "yearAccuracy": "exact",
+      "yearNote": "《清史稿》卷412《左宗棠传》记光绪元年（1875）海防塞防之议起，宗棠力主收回新疆，授钦差大臣督军出塞。",
+      "note": "光绪元年反驳弃地妥协之议，得文祥支持后授钦差大臣督军出塞，指挥刘锦棠等次第收复南北疆。",
+      "sources": [
+        {
+          "work": "清史稿",
+          "part": "卷412·左宗棠传",
+          "kind": "classic"
+        }
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "文祥",
+            "personId": "wen-xiang"
+          },
+          {
+            "text": "刘锦棠",
+            "personId": "liu-jintang"
+          }
+        ]
+      }
     }
   ],
   "sources": [

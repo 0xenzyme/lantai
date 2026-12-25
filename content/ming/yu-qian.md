@@ -44,6 +44,7 @@ experiences:
       - work: 明史
         part: 于谦传
         kind: classic
+    personalActivity: true
   - id: beijing-baowei
     label: 北京保卫战
     yearAccuracy: unknown
@@ -53,6 +54,7 @@ experiences:
       - work: 明史
         part: 于谦传
         kind: classic
+    personalActivity: true
   - id: duomen-zhibian
     label: 夺门之变
     yearAccuracy: unknown

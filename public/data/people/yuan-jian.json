@@ -16,6 +16,10 @@
     "bei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "qingzhou",
+    "yecheng"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -67,7 +71,8 @@
           "kind": "classic"
         }
       ],
-      "note": "为青州刺史，讨平齐州清河民崔畜之乱。"
+      "note": "为青州刺史，讨平齐州清河民崔畜之乱。",
+      "personalActivity": true
     },
     {
       "id": "yuan-jian-peng",
@@ -82,6 +87,7 @@
         }
       ],
       "note": "法僧叛后回师讨之，于彭城南击萧衍所遣元略，大破尽俘；后失备为法僧所败。",
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -125,6 +131,11 @@
         "text": "青州",
         "kind": "place",
         "id": "qingzhou"
+      },
+      {
+        "text": "邺城",
+        "kind": "place",
+        "id": "yecheng"
       }
     ]
   }

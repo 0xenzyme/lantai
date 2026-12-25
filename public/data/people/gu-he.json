@@ -85,10 +85,46 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "gu-he",
+      "target": "gu-rong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "顾和为顾荣族子，荣谓其「此吾家麒麟，兴吾宗者，必此子也」。（《晋书》卷八十三·顾和传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "gu-he",
+      "target": "gu-zhong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "顾和为侍中顾众族子，同属吴郡顾氏。（《晋书》卷八十三·顾和传：「顾和，字君孝，侍中众之族子也」）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "gu-he",
+      "target": "gu-yong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "顾和为顾荣族子，同属吴郡顾氏。（晋书卷八十三·顾和传）"
+      ],
+      "topicIds": []
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "wujun-gushi"
+  ],
   "experiences": [
     {
       "id": "guhe-yushizhongcheng-335",
@@ -147,7 +183,21 @@
       "kind": "classic"
     }
   ],
+  "familyLinks": [
+    {
+      "collectionId": "wujun-gushi",
+      "kind": "member"
+    }
+  ],
   "bioLinks": [
+    {
+      "text": "顾众",
+      "personId": "gu-zhong"
+    },
+    {
+      "text": "顾荣",
+      "personId": "gu-rong"
+    },
     {
       "text": "王导",
       "personId": "wang-dao"

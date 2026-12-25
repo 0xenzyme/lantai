@@ -15,6 +15,9 @@ birthNote: 两部《五代史》均记龙德三年（923）遇害，年六十一
 death: 923
 deathAccuracy: exact
 deathNote: 龙德三年十月在中都兵败被俘，拒绝归降后在任城遇害。
+activePlaces:
+  - kaifeng
+  - weizhou
 title: 王铁枪，破德胜南城
 tags:
   - 五代
@@ -40,6 +43,7 @@ experiences:
       - work: 旧五代史
         part: 卷21·梁书·王彦章传
         kind: classic
+    personalActivity: true
   - id: weibo-mutiny
     label: 驻魏州遇兵变
     year: 915
@@ -53,6 +57,7 @@ experiences:
       - work: 新五代史
         part: 卷3·梁本纪下·贞明元年
         kind: classic
+    personalActivity: true
   - id: takes-desheng
     label: 攻下德胜南城
     year: 923
@@ -66,6 +71,7 @@ experiences:
       - work: 新五代史
         part: 卷32·死节传·王彦章·德胜、杨刘
         kind: classic
+    personalActivity: true
   - id: captured-zhongdu
     label: 中都被俘拒降
     year: 923

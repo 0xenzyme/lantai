@@ -11,6 +11,8 @@ categories:
   - historian
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - changan
 title: 周太史
 tags:
   - 太史

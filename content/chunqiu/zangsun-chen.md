@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -617
 deathAccuracy: exact
 deathNote: 《春秋左传正义》鲁文公十年（前617）经书“十年，春，王三月，辛卯，臧孙辰卒”。
+activePlaces:
+  - qufu
 title: 鲁大夫臧文仲
 sources:
   - work: 春秋左傳正義
@@ -46,6 +48,7 @@ experiences:
       - work: 春秋左傳正義
         part: 莊公二十有八年
         kind: classic
+    personalActivity: true
   - id: opposes-burning-shaman-in-drought
     label: 劝僖公勿焚巫尪求雨
     year: -639
@@ -55,6 +58,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公二十有一年
         kind: classic
+    personalActivity: true
   - id: seeks-chu-aid-with-xiangzhong
     label: 与东门襄仲赴楚乞师
     year: -634
@@ -64,6 +68,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公二十有六年
         kind: classic
+    personalActivity: true
 ---
 
 臧孙辰是鲁国大夫，又称臧文仲。鲁庄公二十八年，鲁国麦、禾歉收，臧孙辰赴齐国请求购粮。《左传》用“告糴”记这次出使，并称此举合礼；杜预注也以臧孙辰为鲁大夫臧文仲。同年经文还记鲁国“大无麦禾”，这次出使发生在粮食短缺之际。这个记录说明，鲁国遇到粮食不足时，文仲以对外购粮应急，并非只在朝廷议论礼制。

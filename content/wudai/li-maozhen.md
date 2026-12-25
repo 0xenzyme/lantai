@@ -37,6 +37,7 @@ experiences:
       - work: 新五代史
         part: 卷40·李茂贞传
         kind: classic
+    personalActivity: true
   - id: coerces-zhaozong
     label: 攻京师逼昭宗杀杜让能
     year: 893
@@ -57,6 +58,7 @@ experiences:
       - work: 新五代史
         part: 卷40·李茂贞传
         kind: classic
+    personalActivity: true
   - id: submits-later-tang
     label: 向后唐庄宗称臣
     year: 923
@@ -66,6 +68,7 @@ experiences:
       - work: 新五代史
         part: 卷40·李茂贞传
         kind: classic
+    personalActivity: true
 ---
 
 李茂贞本姓宋，名文通，出身深州博野的博野军，随军戍凤翔。黄巢入关时，他随郑畋击贼，由队长升为军校。光启元年，朱玫起兵，李茂贞在大唐峰击败王行瑜，护送僖宗东归，以功拜武定军节度使并获赐李姓名。凤翔节度使李昌符又与禁军争道兵变，僖宗命李茂贞讨杀，授凤翔陇右节度使。他从禁军小校起家，凭借近京军镇拥有干预朝廷的资本。

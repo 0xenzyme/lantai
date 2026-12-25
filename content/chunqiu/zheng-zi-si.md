@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -563
 deathAccuracy: exact
 deathNote: 《春秋左传正义》鲁襄公十年（前563）记十月戊辰尉止等人攻西宫，“杀子驷、子国、子耳”。
+activePlaces:
+  - xinzheng
 title: 郑简公时执政，死于西宫之乱
 sources:
   - work: 春秋左傳正義
@@ -37,6 +39,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公九年
         kind: classic
+    personalActivity: true
   - id: dies-in-west-palace
     label: 因田洫及尉止争执，死于西宫之乱
     year: -563

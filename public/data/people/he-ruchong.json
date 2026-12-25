@@ -42,6 +42,30 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "he-ruchong",
+      "target": "qian-xiangkun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "崇祯二年十二月何如宠与周延儒、钱象坤并命兼东阁大学士入阁辅政。（《明史·卷二百五十一·何如宠传》）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "he-ruchong",
+      "target": "wen-tiren",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "崇祯六年温体仁将为首辅时，周延儒谋请何如宠复出相抗，如宠畏体仁六疏辞谢。（《明史·卷二百五十一·何如宠传》）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [],
@@ -78,7 +102,15 @@
           "part": "卷110·表十一·宰辅年表二",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "钱象坤",
+            "personId": "qian-xiangkun"
+          }
+        ]
+      }
     },
     {
       "id": "chongzhen-4-resignation",
@@ -130,6 +162,14 @@
     {
       "text": "魏广微",
       "personId": "wei-guangwei"
+    },
+    {
+      "text": "钱象坤",
+      "personId": "qian-xiangkun"
+    },
+    {
+      "text": "温体仁",
+      "personId": "wen-tiren"
     }
   ],
   "proseLinks": {

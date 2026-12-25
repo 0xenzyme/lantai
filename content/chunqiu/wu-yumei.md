@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -527
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷47昭公十五年经记正月吴子夷末卒，对应前527年；《史記》余眛四年卒，年表前530为余昧元年，卒年同落前527。
+activePlaces:
+  - suzhou
 title: 吴国君主，吴子夷末
 sources:
   - work: 史記
@@ -50,6 +52,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷39
         kind: classic
+    personalActivity: true
   - id: wuyumei-died
     label: 正月去世
     year: -527

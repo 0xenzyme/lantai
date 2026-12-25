@@ -27,6 +27,7 @@ experiences:
       - work: 清史稿
         part: 卷447·丁宝桢传
         kind: classic
+    personalActivity: true
   - id: ding-baozhen-shandong-anchashi
     label: 擢山东按察使随僧格林沁治军
     year: 1863
@@ -45,6 +46,7 @@ experiences:
       - work: 清史稿
         part: 卷447·丁宝桢传
         kind: classic
+    personalActivity: true
   - id: ding-baozhen-beiyuan-dingzhou
     label: 西捻趋定州率军北援、加太子少保
     year: 1868

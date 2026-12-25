@@ -14,6 +14,10 @@ birth: 1186
 birthAccuracy: exact
 death: 1241
 deathAccuracy: exact
+activePlaces:
+  - mobei
+  - sanfengshan
+  - caizhou
 title: 元太宗，1229—1241 年在位
 tags:
   - 元
@@ -31,6 +35,7 @@ experiences:
       - work: 元史
         part: 太宗本纪
         kind: classic
+    personalActivity: true
   - id: sanfengshan-zhizhan
     label: 三峰山之战
     yearAccuracy: unknown
@@ -40,6 +45,7 @@ experiences:
       - work: 元史
         part: 太宗本纪
         kind: classic
+    personalActivity: true
   - id: wokuotai-jinmie
     label: 蔡州灭金
     yearAccuracy: unknown
@@ -49,6 +55,7 @@ experiences:
       - work: 元史
         part: 太宗本纪
         kind: classic
+    personalActivity: true
 ---
 
 窝阔台为太宗英文皇帝，成吉思汗第三子，母光献皇后弘吉剌氏。《太宗本纪》称太祖伐金、定西域时，帝攻城略地之功居多；太祖崩后，帝自霍博来会丧。《太祖本纪》又记帝曾与术赤、察合台为右军，循太行而南攻取诸州。

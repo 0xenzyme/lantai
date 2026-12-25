@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 本传享年74，虚岁上推生年1278，非精确生年。依据「年七十有四」（raw/元/元史/卷190.md:196）
 death: 1351
 deathAccuracy: exact
+activePlaces:
+  - shangdu-yuan
 title: 大食裔儒宗，明习刑名
 sources:
   - work: 元史
@@ -30,6 +32,7 @@ experiences:
       - work: 元史
         part: 卷190·儒学二·赡思
         kind: classic
+    personalActivity: true
   - id: shan-si-yushi
     label: 陕西御史十事封奏
     year: 1342
@@ -40,6 +43,7 @@ experiences:
       - work: 元史
         part: 卷190·儒学二·赡思
         kind: classic
+    personalActivity: true
 ---
 
 赡思字得之，先世大食人，国既内附，大父鲁坤东迁丰州，因家真定。父斡直从儒先生问学，轻财重义；赡思生九岁日记古经传至千言，弱冠就正于王思廉之门，博极群籍，践履笃实。延祐初诏科第取士，有劝就试者笑而不应，郭思贞、刘赓、王士熙交章论荐。泰定三年诏以遗逸征至上都，见帝于龙虎台；倒剌沙柄国西域人多附，赡思独不往见，以养亲辞归。天历三年召为应奉翰林文字，赐对奎章阁，进《帝王心法》；预修《经世大典》以议论不合求去，坚辞侍母。

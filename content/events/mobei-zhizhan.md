@@ -29,6 +29,7 @@ causes:
   - hexi-zhizhan
 consequences:
   - huhanxie-laichao
+  - suanmin-gaomin
 sources:
   - work: 史记
     part: 卫将军骠骑列传

@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -495
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷56鲁定公十五年经书五月壬申“公薨于高寝”，鲁定公十五年对应前495；《史记三家注·鲁周公世家》亦载十五年定公卒。
+activePlaces:
+  - qufu
 title: 夹谷会齐、支持孔子治鲁的鲁君
 sources:
   - work: 史記三家註

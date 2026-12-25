@@ -39,6 +39,7 @@ experiences:
       - work: 魏书
         part: 沮渠蒙逊传
         kind: classic
+    personalActivity: true
   - id: juqu-mengxun-guzang
     label: 迁姑臧
     year: 421
@@ -49,6 +50,7 @@ experiences:
       - work: 魏书
         part: 沮渠蒙逊传
         kind: classic
+    personalActivity: true
   - id: juqu-mengxun-fengwang
     label: 魏册凉王
     year: 433
@@ -59,6 +61,7 @@ experiences:
       - work: 魏书
         part: 沮渠蒙逊传
         kind: classic
+    personalActivity: true
   - id: juqu-mengxun-si
     label: 延和而薨
     year: 433

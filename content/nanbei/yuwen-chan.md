@@ -39,6 +39,7 @@ experiences:
       - work: 周书
         part: 卷八·帝纪第八·静帝
         kind: classic
+    personalActivity: true
   - id: xuandi-beng-jian-fuzheng
     label: 宣帝崩，帝居谅暗，百官听于左大丞相杨坚
     year: 580
@@ -67,6 +68,7 @@ experiences:
       - work: 周书
         part: 卷八·帝纪第八·静帝
         kind: classic
+    personalActivity: true
 ---
 
 宇文阐名衍，后改名阐，是周宣帝的长子，母亲为朱皇后。建德二年（573）六月，他生于东宫。大象元年（579）正月，受封鲁王，随即立为皇太子；二月辛巳，宣帝在邺宫传位授于他，静帝居正阳宫。

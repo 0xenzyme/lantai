@@ -43,6 +43,18 @@
       "topicIds": [
         "wudai"
       ]
+    },
+    {
+      "source": "han-wo",
+      "target": "li-maozhen",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "昭宗在凤翔时韩偓坚拒为韦贻范草复相制，李茂贞与宦官俱怨之。（《新唐书·卷一百八十三·韩偓传》）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
     }
   ],
   "events": [],
@@ -88,7 +100,8 @@
           "part": "卷183·韩偓传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "refuses-edict",
@@ -103,7 +116,8 @@
           "part": "卷183·韩偓传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "exiled-by-zhu",
@@ -118,7 +132,8 @@
           "part": "卷183·韩偓传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "goes-to-min",
@@ -133,7 +148,8 @@
           "part": "卷183·韩偓传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -159,6 +175,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "李茂贞",
+      "personId": "li-maozhen"
+    },
     {
       "text": "朱全忠",
       "personId": "zhu-wen"

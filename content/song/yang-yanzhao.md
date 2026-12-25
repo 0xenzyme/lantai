@@ -11,7 +11,8 @@ categories:
 primary: general
 birth: 958
 birthAccuracy: approx
-birthNote: 本传载大中祥符七年卒，年五十七。按虚岁由1014年逆推约为958年，未直载生年。
+birthNote: 本传载大中祥符七年卒，年五十七。按虚岁由1014年逆推约为958年，未直载生年。《宋史》卷272载其父杨业为并州太原人。
+birthPlaceId: taiyuan
 death: 1014
 deathAccuracy: exact
 deathNote: 《宋史》卷272明载大中祥符七年卒；《续资治通鉴》卷31系于辽开泰三年（宋大中祥符七年）春正月甲午，高阳关言副都部署英州防御使杨延昭卒。

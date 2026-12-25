@@ -17,6 +17,8 @@ people:
   - zhuan-zhu
   - wu-liao
   - ji-guang
+consequences:
+  - boju-zhizhan
 aliases:
   - 公子光弑王僚
   - 鱼肠剑

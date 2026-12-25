@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -501
 deathAccuracy: exact
 deathNote: 《春秋》鲁定公九年（前501）夏四月书郑伯蠆卒，六月书葬郑献公。《史记·郑世家》记献公在位十三年。
+activePlaces:
+  - xinzheng
 title: 郑献公，赴召陵会、盟皋鼬
 sources:
   - work: 史記
@@ -40,6 +42,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: joins-allied-conference-and-oath
     label: 与诸侯会于召陵、盟于皋鼬
     year: -506
@@ -52,6 +55,7 @@ experiences:
       - work: 春秋左傳正義
         part: 定公九年
         kind: classic
+    personalActivity: true
 ---
 
 郑献公名蠆，是郑定公之子。定公去世后，蠆继位；《史记·十二诸侯年表》列前513年为献公元年，《郑世家》记献公在位十三年后去世、其子声公胜继立。关于他的材料主要是年表、会盟经文与卒葬记录，并非一篇连续传记。

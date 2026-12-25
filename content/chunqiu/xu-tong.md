@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -574
 deathAccuracy: disputed
 deathNote: 《春秋左傳正義》成公十七年传记闰月乙卯晦胥童被杀，按年表为前574年；十八年春经书此事，杜注明为从告。《史记》也记闰月乙卯，却列晋厉公八年（年表前573年）。轴位按《左传》事发年。
+activePlaces:
+  - quwo
 title: 晋厉公宠臣，曾建议先清除三郤
 sources:
   - work: 春秋左傳正義
@@ -40,6 +42,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: killed-after-detaining-luan-shu
     label: 曾扣押栾书、中行偃，后来被二人所杀
     year: -574

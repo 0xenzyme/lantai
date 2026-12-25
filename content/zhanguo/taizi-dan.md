@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -226
 deathAccuracy: exact
 deathNote: 《資治通鑑》卷007始皇二十一年（前226）直记燕王使人斩丹；《史記·燕召公世家》燕王喜二十九年亦记斩丹献秦。
+activePlaces:
+  - beijing
 title: 燕太子，策划刺秦者
 tags:
   - 燕国
@@ -42,6 +44,7 @@ experiences:
       - work: 史記
         part: 燕召公世家
         kind: classic
+    personalActivity: true
   - id: dan-jingke
     label: 延请荆轲
     yearAccuracy: unknown
@@ -59,6 +62,7 @@ experiences:
       - work: 史記
         part: 刺客列傳
         kind: classic
+    personalActivity: true
   - id: qin-po-yan
     label: 秦破燕拔蓟
     event: qin-po-yan

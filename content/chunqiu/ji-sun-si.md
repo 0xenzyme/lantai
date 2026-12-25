@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -492
 deathAccuracy: exact
 deathNote: 《左传》哀公三年七月记季孙斯卒，系前492年。
+activePlaces:
+  - qufu
 title: 鲁季氏执政，参与堕费
 sources:
   - work: 春秋左傳正義
@@ -41,6 +43,7 @@ experiences:
       - work: 春秋左傳正義
         part: 定公十二年
         kind: classic
+    personalActivity: true
   - id: jisunsi-fazhu
     label: 率师伐邾
     year: -493
@@ -50,6 +53,7 @@ experiences:
       - work: 春秋左傳正義
         part: 哀公二年
         kind: classic
+    personalActivity: true
   - id: jisunsi-zushi
     label: 卒，康子继位
     year: -492

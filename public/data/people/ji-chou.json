@@ -19,6 +19,9 @@
     "jin-guo"
   ],
   "gender": "male",
+  "activePlaces": [
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -222,7 +225,7 @@
     {
       "id": "chou-sha-xiewang",
       "label": "杀王子余臣于携",
-      "yearAccuracy": "unknown",
+      "yearAccuracy": "exact",
       "note": "《今本竹书纪年》将此事系于平王二十一年。",
       "sources": [
         {
@@ -230,7 +233,10 @@
           "part": "晋纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "year": -750,
+      "yearNote": "《今本竹书纪年·晋纪》平王二十一年记晋文侯杀王子余臣于携，折合前750年。",
+      "personalActivity": true
     }
   ],
   "sources": [

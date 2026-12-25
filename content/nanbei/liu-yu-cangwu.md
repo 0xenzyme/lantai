@@ -48,6 +48,7 @@ experiences:
       - work: 宋书
         part: 后废帝纪
         kind: classic
+    personalActivity: true
   - id: liu-yu-cangwu-renshou
     label: 仁寿遇弑
     year: 477

@@ -12,6 +12,8 @@ categories:
 primary: royal-kin
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - shangqiu
 title: 宋左师子鱼，谏战泓水
 sources:
   - work: 春秋左傳正義

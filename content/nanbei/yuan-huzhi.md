@@ -33,6 +33,7 @@ experiences:
         part: 卷050·垣护之传
         kind: classic
     note: 百舸前锋，虏以铁锁三重断河，护之以长柯斧断之，仅失一舸。
+    personalActivity: true
   - id: yuan-huzhi-liang
     label: 梁山火攻破义宣
     year: 454
@@ -42,6 +43,7 @@ experiences:
         part: 卷050·垣护之传
         kind: classic
     note: 义宣反，护之赴梁山助玄谟，以火攻破贼舰，梁山平，封益阳县侯。
+    personalActivity: true
   - id: yuan-huzhi-si
     label: 大明七年卒
     year: 464

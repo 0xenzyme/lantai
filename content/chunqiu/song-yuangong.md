@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -517
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷51昭公二十五年經記十一月己亥「宋公佐卒于曲棘」，該年為前517年。《史記·宋微子世家》亦記元公十五年赴魯途中卒。
+activePlaces:
+  - shangqiu
 title: 宋公，为鲁昭公求归国
 sources:
   - work: 史記
@@ -43,6 +45,7 @@ experiences:
       - work: 史記
         part: 宋微子世家
         kind: classic
+    personalActivity: true
 ---
 
 宋元公名佐，是宋平公之子。平公去世后，佐继位为宋公。《史记》把此事系于平公四十四年；《十二诸侯年表》将元公元年排在前531年，与《宋微子世家》所记十五年在位相合。元公三年，楚公子弃疾弑灵王自立为平王；八年宋国发生火灾，都是史书所列的在位纪年。

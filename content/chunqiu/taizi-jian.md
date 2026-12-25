@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -520
 deathAccuracy: approx
 deathNote: 《史记·郑世家》记郑定公元年楚弃疾立为平王、八年建来奔、十年郑杀建；按定公元年约前529年顺推，杀建约前520年。原典仅给在位年，非确切卒日；旧稿前522年对应来奔，不能作卒年。
+activePlaces:
+  - jiangling
 title: 楚太子建，死于郑
 sources:
   - work: 史記
@@ -40,6 +42,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷48
         kind: classic
+    personalActivity: true
   - id: taizijian-bensong
     label: 奔宋
     year: -522
@@ -49,6 +52,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷49
         kind: classic
+    personalActivity: true
   - id: taizijian-benzheng
     label: 由宋奔郑
     year: -522
@@ -58,6 +62,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷49
         kind: classic
+    personalActivity: true
   - id: taizijian-shazheng
     label: 郑人杀建
     year: -520

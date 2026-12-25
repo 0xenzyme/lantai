@@ -37,6 +37,7 @@ experiences:
       - work: 周书
         part: 卷003·孝闵帝纪
         kind: classic
+    personalActivity: true
   - id: zhao-gui-mouhu
     label: 与独孤信谋诛护
     year: 557

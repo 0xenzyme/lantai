@@ -65,6 +65,7 @@ experiences:
       - work: 新五代史
         part: 卷31·周臣传·王朴
         kind: classic
+    personalActivity: true
   - id: jing-cheng-gui-hua
     label: 规划开封新城
     yearAccuracy: unknown

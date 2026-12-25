@@ -243,6 +243,18 @@
       "topicIds": [
         "qing"
       ]
+    },
+    {
+      "source": "guang-xu",
+      "target": "yi-huan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "醇贤亲王奕譞为德宗载湉本生父。（《清史稿·卷二百二十一·醇贤亲王奕譞传》）"
+      ],
+      "topicIds": [
+        "qing"
+      ]
     }
   ],
   "events": [
@@ -266,12 +278,24 @@
     },
     {
       "id": "jiawu-zhanzheng",
+      "activityDate": {
+        "year": 1894,
+        "yearAccuracy": "exact",
+        "yearNote": "光绪二十年七月日本侵朝鲜，下诏宣战。马关和约在光绪二十一年。",
+        "endYear": 1895,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "maguan-heyue",
+      "activityDate": {
+        "year": 1895,
+        "yearAccuracy": "exact",
+        "yearNote": "光绪二十一年马关会议，和约成。"
+      },
       "roles": [
         "person"
       ]
@@ -284,12 +308,22 @@
     },
     {
       "id": "wuxu-bianfa",
+      "activityDate": {
+        "year": 1898,
+        "yearAccuracy": "exact",
+        "yearNote": "光绪二十四年诏定国是，八月皇太后复垂帘于便殿训政。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "xinchou-heyue",
+      "activityDate": {
+        "year": 1901,
+        "yearAccuracy": "exact",
+        "yearNote": "光绪二十七年，与十一国公使议订和约十二款成。"
+      },
       "roles": [
         "person"
       ]
@@ -302,6 +336,11 @@
     },
     {
       "id": "yihetuan-qiyi",
+      "activityDate": {
+        "year": 1900,
+        "yearAccuracy": "exact",
+        "yearNote": "光绪二十六年拳匪起山东，号义和拳会。"
+      },
       "roles": [
         "person"
       ]
@@ -356,7 +395,8 @@
           "part": "卷24·德宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "maguan-heyue",
@@ -371,6 +411,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -393,6 +434,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -426,7 +468,8 @@
           "part": "卷214·后妃传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "xinchou-heyue",
@@ -446,6 +489,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -464,6 +508,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "醇贤亲王",
+      "personId": "yi-huan"
+    },
     {
       "text": "慈禧",
       "personId": "ci-xi"

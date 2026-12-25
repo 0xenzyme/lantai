@@ -15,6 +15,10 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "xiangyang",
+    "jiangling"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -32,6 +36,18 @@
       "directed": false,
       "notes": [
         "阔出（本纪作曲出）为太宗皇子，奉命与胡土虎伐宋。（《元史》卷2）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "kuo-chu",
+      "target": "kuo-duan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "阔出与阔端同为元太宗窝阔台皇子，太宗七年分路伐宋。（《元史·卷二·太宗纪》）"
       ],
       "topicIds": [
         "yuan"
@@ -54,7 +70,8 @@
           "part": "太宗纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "xianfeng-fasong",
@@ -77,6 +94,12 @@
       "work": "元史",
       "part": "太宗纪",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "阔端",
+      "personId": "kuo-duan"
     }
   ],
   "proseLinks": {

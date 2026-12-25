@@ -10,6 +10,8 @@ categories:
   - general
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - xianyang
 title: 秦将，随王翦攻楚并俘楚王
 sources:
   - work: 史記

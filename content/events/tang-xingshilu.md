@@ -17,6 +17,9 @@ people:
   - xu-jingzong
   - li-yi-fu
 result: 皇后家族列第一等；依仕唐官品定等，军功得五品者也可入士流
+causes:
+  - tang-shizuzhi
+  - fei-wang-li-wu
 sources:
   - work: 资治通鉴
     part: 卷二百·唐纪十六，显庆四年

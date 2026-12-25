@@ -157,11 +157,28 @@
       "topicIds": [
         "wudai"
       ]
+    },
+    {
+      "source": "li-cunxu",
+      "target": "guo-wei",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "庄宗灭梁后郭威入籍从马直，时年二十一。（《旧五代史·卷一百一十·周书太祖纪》）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
     }
   ],
   "events": [
     {
       "id": "guo-wei-jian-zhou",
+      "activityDate": {
+        "year": 951,
+        "yearAccuracy": "exact",
+        "yearNote": "《资治通鉴》卷290与《旧五代史》卷110均载广顺元年（951）正月丁卯郭威即位。刘承祐遇弑与澶州兵变发生于950年，是建周前情。"
+      },
       "roles": [
         "person"
       ]
@@ -270,6 +287,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -299,6 +317,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "李存勖",
+      "personId": "li-cunxu"
+    },
     {
       "text": "石敬瑭",
       "personId": "shi-jingtang"

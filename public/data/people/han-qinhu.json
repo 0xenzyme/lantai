@@ -21,7 +21,9 @@
   ],
   "gender": "unknown",
   "activePlaces": [
-    "nanjing"
+    "nanjing",
+    "caishi",
+    "changan"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -119,6 +121,13 @@
   "events": [
     {
       "id": "sui-mie-chen",
+      "activityDate": {
+        "year": 588,
+        "yearAccuracy": "exact",
+        "yearNote": "开皇八年（588）十月誓师多路南下，九年（589）正月贺若弼、韩擒虎渡江入建康。",
+        "endYear": 589,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person",
         "commander"
@@ -152,7 +161,8 @@
           "part": "卷一百七十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "sui-mie-chen",
@@ -171,7 +181,17 @@
           "part": "高祖纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "采石",
+            "kind": "place",
+            "id": "caishi"
+          }
+        ]
+      }
     },
     {
       "id": "jinwei-shangzhuguo",
@@ -252,5 +272,14 @@
       "text": "贺若弼",
       "personId": "he-ruo-bi"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "采石",
+        "kind": "place",
+        "id": "caishi"
+      }
+    ]
+  }
 }

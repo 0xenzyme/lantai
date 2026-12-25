@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 527
 deathAccuracy: exact
 deathNote: 据《魏书·肃宗纪》孝昌三年八月斩鉴于邺。
+activePlaces:
+  - qingzhou
+  - yecheng
 title: 北魏安乐王，据相州反诛
 sources:
   - work: 魏书
@@ -29,6 +32,7 @@ experiences:
         part: 卷009·肃宗纪
         kind: classic
     note: 为青州刺史，讨平齐州清河民崔畜之乱。
+    personalActivity: true
   - id: yuan-jian-peng
     label: 彭城大破元略
     year: 527
@@ -38,6 +42,7 @@ experiences:
         part: 卷009·肃宗纪
         kind: classic
     note: 法僧叛后回师讨之，于彭城南击萧衍所遣元略，大破尽俘；后失备为法僧所败。
+    personalActivity: true
   - id: yuan-jian-fan
     label: 据相州反见斩
     year: 527

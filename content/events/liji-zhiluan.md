@@ -23,6 +23,7 @@ people:
   - ji-chonger
 consequences:
   - jin-wengong-qinwang
+  - hanyuan-zhizhan
 aliases:
   - 骊姬谮申生
   - 申生缢于新城

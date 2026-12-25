@@ -219,6 +219,31 @@
       "topicIds": [
         "sanguo"
       ]
+    },
+    {
+      "source": "gu-tan",
+      "target": "lu-xun",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "顾谭为陆逊外甥，二宫之争中舅甥先后上疏力陈嫡庶之分（《资治通鉴》卷74：「太常顾谭，逊之甥也」）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
+    },
+    {
+      "source": "lu-xun",
+      "target": "zhou-fang-ziyu",
+      "type": "peer",
+      "directed": false,
+      "since": 228,
+      "notes": [
+        "黄武七年周鲂七笺断发诱敌，陆逊督诸军破曹休于石亭（《三国志》卷60·周鲂传）"
+      ],
+      "topicIds": [
+        "sanguo"
+      ]
     }
   ],
   "events": [
@@ -250,7 +275,9 @@
   ],
   "collections": [
     "dongwu-mingjiang",
-    "wujun-lushi"
+    "wujun-gushi",
+    "wujun-lushi",
+    "yixing-zhoushi"
   ],
   "aliases": [
     "陆逊",
@@ -425,8 +452,18 @@
   ],
   "familyLinks": [
     {
+      "collectionId": "wujun-gushi",
+      "kind": "related",
+      "role": "姻亲：吴郡陆氏成员，顾谭之舅，二宫之争中与顾谭先后疏争嫡庶"
+    },
+    {
       "collectionId": "wujun-lushi",
       "kind": "member"
+    },
+    {
+      "collectionId": "yixing-zhoushi",
+      "kind": "related",
+      "role": "同僚：石亭之战督诸军响应周鲂断发诱敌之策大破曹休"
     }
   ],
   "bioLinks": [
@@ -451,6 +488,10 @@
       "personId": "zhuge-liang"
     },
     {
+      "text": "周鲂",
+      "personId": "zhou-fang-ziyu"
+    },
+    {
       "text": "曹休",
       "personId": "cao-xiu"
     },
@@ -465,6 +506,10 @@
     {
       "text": "诸葛瑾",
       "personId": "zhuge-jin"
+    },
+    {
+      "text": "顾谭",
+      "personId": "gu-tan"
     }
   ],
   "proseLinks": {

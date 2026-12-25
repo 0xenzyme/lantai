@@ -28,6 +28,7 @@ consequences:
   - yingjian-chengzhou
   - zhougong-zhili
   - chengkang-zhizhi
+  - zhougong-ying-luoyi
 aliases:
   - 三监之乱
   - 管蔡之乱

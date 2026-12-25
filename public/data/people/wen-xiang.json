@@ -18,7 +18,8 @@
   "birthPlaceId": "shenyang",
   "activePlaces": [
     "beijing",
-    "shenyang"
+    "shenyang",
+    "rehe"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -88,6 +89,11 @@
     },
     {
       "id": "zongliyamen-sheli",
+      "activityDate": {
+        "year": 1860,
+        "yearAccuracy": "exact",
+        "yearNote": "咸丰十年冬设总理各国事务衙门。传记在十二月，仍属咸丰十年。"
+      },
       "roles": [
         "person"
       ]
@@ -116,6 +122,11 @@
           {
             "text": "奕䜣",
             "personId": "yi-xin"
+          },
+          {
+            "text": "热河",
+            "kind": "place",
+            "id": "rehe"
           }
         ]
       }
@@ -132,7 +143,8 @@
           "part": "卷386·文祥传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "wen-xiang-shenjiying-jianren",
@@ -250,6 +262,11 @@
   ],
   "proseLinks": {
     "bio": [
+      {
+        "text": "热河",
+        "kind": "place",
+        "id": "rehe"
+      },
       {
         "text": "总理衙门设立",
         "kind": "event",

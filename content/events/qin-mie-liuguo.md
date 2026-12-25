@@ -35,6 +35,9 @@ commanders:
 people:
   - ying-zheng
 result: 十年之间六国次第而亡，秦并天下、海内为郡县
+causes:
+  - qin-mie-xizhou
+  - wuguo-fuqin
 consequences:
   - qin-yitong
 sources:

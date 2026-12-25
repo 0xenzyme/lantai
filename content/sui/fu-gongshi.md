@@ -60,6 +60,7 @@ experiences:
       - work: 旧唐书
         part: 卷56·列传第六
         kind: classic
+    personalActivity: true
   - id: liyang-changshi
     label: 伏威据历阳称总管，署公祏为长史
     year: 617
@@ -74,6 +75,7 @@ experiences:
       - work: 旧唐书
         part: 卷56·列传第六
         kind: classic
+    personalActivity: true
   - id: guitang-shuguogong
     label: 拜行台左仆射，封舒国公
     year: 620
@@ -87,6 +89,7 @@ experiences:
       - work: 旧唐书
         part: 卷56·列传第六
         kind: classic
+    personalActivity: true
   - id: lishui-po-zitong
     label: 渡江讨李子通，溧水以长刀前锋破敌
     year: 620
@@ -118,6 +121,7 @@ experiences:
       - work: 资治通鉴
         part: 卷190·唐纪六
         kind: classic
+    personalActivity: true
 ---
 
 辅公祏，齐州临济人。隋末与章丘杜伏威为刎颈之交，俱亡命为群盗；大业九年（613），伏威年十六，每出则居前，入则殿后，其徒推以为帅，使公祏说下邳贼帅苗海潮：「若合为一，则足以敌隋矣。」海潮惧，帅其众来降。义宁元年（617）正月，伏威大破隋将陈棱，乘胜破高邮，引兵据历阳，自称总管，以公祏为长史，分遣诸将徇属县，江淮间小盗争附之。

@@ -13,6 +13,9 @@ birthPlaceId: chengdu
 death: 1754
 deathAccuracy: exact
 deathNote: 清史稿·卷296·岳钟琪传：乾隆十九年重庆民陈琨为乱，钟琪力疾亲往捕治，还，卒于资州，赐祭葬，谥襄勤。卷11·高宗本纪：十九年三月，四川提督岳钟琪卒。宁远大将军、川陕总督，平青海、定西藏、入金川勒乌围受降。
+activePlaces:
+  - lhasa
+  - chengdu
 title: 三朝武臣，定青海平金川
 aliases:
   - 威信公
@@ -33,6 +36,7 @@ experiences:
       - work: 清史稿
         part: 卷296·岳钟琪传
         kind: classic
+    personalActivity: true
   - id: yue-zhong-qi-lasa-1720
     label: 随噶尔弼入藏破敌
     year: 1720
@@ -42,6 +46,7 @@ experiences:
       - work: 清史稿
         part: 卷296·岳钟琪传
         kind: classic
+    personalActivity: true
   - id: yue-zhong-qi-qinghai-1724
     label: 奋威将军十五日定青海
     year: 1724
@@ -51,6 +56,7 @@ experiences:
       - work: 清史稿
         part: 卷296·岳钟琪传
         kind: classic
+    personalActivity: true
   - id: yue-zhong-qi-ningyuan-jiangjun-1730
     label: 宁远大将军出西路
     year: 1730
@@ -69,6 +75,7 @@ experiences:
       - work: 清史稿
         part: 卷296·岳钟琪传
         kind: classic
+    personalActivity: true
   - id: yue-zhong-qi-jinchuan-1748
     label: 起复四川提督平金川
     year: 1748
@@ -78,6 +85,7 @@ experiences:
       - work: 清史稿
         part: 卷296·岳钟琪传
         kind: classic
+    personalActivity: true
 ---
 
 岳钟琪，字东美，四川成都人。康熙末年从军，初以捐资任同知，随后请求改授武职，获任游击，继而升松潘镇中军游击、四川永宁协副将。康熙五十八年，准噶尔策妄阿喇布坦遣策凌敦多卜袭西藏，钟琪先驱至里塘，诛不受命的第巴，安定巴塘，周边乍丫、察木多、察哇诸番目也相继听命。康熙五十九年，他选通晓藏语的士兵换装潜行至洛隆宗，斩准噶尔使者并招降当地兵众；再随噶尔弼军渡江直逼拉萨，击破西藏军、俘获内应僧侣，策凌敦多卜败走，西藏平定。凯旋后授左都督、擢四川提督、赐孔雀翎；继而率兵平郭罗克诸部，夺寨并招降首领，获世职，康熙六十一年又平羊峒番、设南坪营。

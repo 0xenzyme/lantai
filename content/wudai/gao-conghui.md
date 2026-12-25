@@ -15,6 +15,8 @@ birthNote: 《新五代史》卷69、《十国春秋》卷101均记乾祐元年�
 death: 948
 deathAccuracy: exact
 deathNote: 《资治通鉴》卷288和《新五代史》卷69均记乾祐元年（948）卒；月次有异，《新五代史》作十月，《十国春秋》作十一月。卷276的928年是父病委事之年。
+activePlaces:
+  - jiangling
 title: 荆南文献王，世称高赖子
 sources:
   - work: 资治通鉴
@@ -40,6 +42,7 @@ experiences:
       - work: 新五代史
         part: 卷69·南平世家·高从诲
         kind: classic
+    personalActivity: true
   - id: returns-to-later-tang
     label: 递表归附后唐
     year: 930
@@ -49,6 +52,7 @@ experiences:
       - work: 新五代史
         part: 卷69·南平世家·高从诲·归唐
         kind: classic
+    personalActivity: true
   - id: invested-nanping
     label: 受封南平王
     year: 934
@@ -58,6 +62,7 @@ experiences:
       - work: 新五代史
         part: 卷69·南平世家·高从诲·归唐
         kind: classic
+    personalActivity: true
   - id: resumes-tribute-to-han
     label: 遣使恢复向后汉入贡
     year: 948
@@ -67,6 +72,7 @@ experiences:
       - work: 十国春秋
         part: 卷101·荆南二·高从诲世家
         kind: classic
+    personalActivity: true
 ---
 
 高从诲字遵圣，是高季兴长子。父亲在荆南任职时，高从诲先在后梁任供奉官，后迁鞍辔库使。一次获准回家探亲，高季兴把他留在军府，让他担任马步军都指挥使、行军司马。后唐天成三年（928），高季兴病重，命高从诲接手军府事务。高季兴死后，杨吴先任他为荆南节度使。高从诲担心父亲曾与后唐交恶，自己再受讨伐，便寻求改变荆南与后唐的关系。

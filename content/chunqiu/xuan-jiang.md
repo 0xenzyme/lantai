@@ -58,6 +58,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: forms-household-with-zhaobo
     label: 与昭伯成为卫戴公、文公的父母
     yearAccuracy: unknown

@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -541
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷41昭公元年傳直記「殺大宰伯州犁于郟」；經傳鏈對應前541年。
+activePlaces:
+  - jiangling
 title: 楚太宰，鄢陵之役辨晉軍動向
 sources:
   - work: 春秋左傳正義

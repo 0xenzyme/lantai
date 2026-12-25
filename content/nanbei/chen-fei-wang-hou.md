@@ -34,6 +34,7 @@ experiences:
       - work: 陈书
         part: 卷007·皇后
         kind: classic
+    personalActivity: true
   - id: chen-fei-wang-hou-linhai
     label: 降为临海王妃
     year: 569
@@ -44,6 +45,7 @@ experiences:
       - work: 陈书
         part: 卷007·皇后
         kind: classic
+    personalActivity: true
 ---
 
 王氏为金紫光禄大夫王固之女，出身琅琊名门，门第与南朝士族婚姻惯例相合。天嘉元年，拜为皇太子妃，事在东宫礼秩已定；皇太子即后来的临海王、陈朝第三位君主陈伯宗，妃位因而与嗣统名分紧相连属。待伯宗即位，以妃正位中宫，册立为皇后。其时陈室初定江东，六宫典仪渐循梁齐旧制，而后之家世清贵，正合以礼娶配储君之格。

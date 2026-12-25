@@ -14,6 +14,8 @@ birthNote: 《新五代史》卷61记卒年三十八，按其937年叙法约推9
 death: 938
 deathAccuracy: disputed
 deathNote: 《十国春秋》卷3系昇元二年（938）十月辛丑；《资治通鉴》卷281将辛丑卒事列在天福三年（938）十一月段。《新五代史》卷61在937年禅位后接记十二月卒。
+activePlaces:
+  - yangzhou
 title: 徐氏拥立的吴末主，禅位南唐李昪
 tags:
   - 十国
@@ -56,6 +58,7 @@ experiences:
       - work: 新五代史
         part: 卷61·吴世家第一
         kind: classic
+    personalActivity: true
   - id: dan-yang
     label: 丹阳去世
     year: 938

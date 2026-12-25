@@ -19,6 +19,10 @@
     "qing"
   ],
   "gender": "male",
+  "activePlaces": [
+    "beijing",
+    "rehe"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -141,12 +145,24 @@
   "events": [
     {
       "id": "taiping-qiyi",
+      "activityDate": {
+        "year": 1850,
+        "yearAccuracy": "exact",
+        "yearNote": "道光三十年金田起事，同治三年克复江宁。",
+        "endYear": 1864,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "tianjin-heyue",
+      "activityDate": {
+        "year": 1858,
+        "yearAccuracy": "exact",
+        "yearNote": "咸丰八年，英使提出五十六条，其后定和约五十六款。"
+      },
       "roles": [
         "person"
       ]
@@ -159,6 +175,13 @@
     },
     {
       "id": "yapian-zhanzheng-xianfeng",
+      "activityDate": {
+        "year": 1857,
+        "yearAccuracy": "exact",
+        "yearNote": "咸丰七年冬英人合法、美、俄攻城，十年战于八里桥。",
+        "endYear": 1860,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -204,6 +227,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -230,7 +254,8 @@
           "part": "卷20·文宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "tianjin-heyue",
@@ -245,6 +270,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

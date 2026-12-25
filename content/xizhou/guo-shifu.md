@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 前774年是《晋语一》叙及废立时的约略活动锚点，原典未载其卒年；不能将废立年当作卒年。
+activePlaces:
+  - changan
 title: 幽王时卿士
 tags:
   - 幽王朝

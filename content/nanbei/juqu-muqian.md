@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 447
 deathAccuracy: exact
 deathNote: 传文先书真君八年搜其家，至此赐昭仪死，是年赐牧犍死。
+activePlaces:
+  - wuwei
 title: 北凉末主，真君八年赐死
 tags:
   - 南北朝
@@ -34,6 +36,7 @@ experiences:
       - work: 魏书
         part: 沮渠蒙逊传
         kind: classic
+    personalActivity: true
   - id: juqu-muqian-xiangjiang
     label: 面缚降魏
     year: 439
@@ -43,6 +46,7 @@ experiences:
       - work: 魏书
         part: 沮渠蒙逊传
         kind: classic
+    personalActivity: true
   - id: juqu-muqian-sici
     label: 真君八年赐死
     year: 447

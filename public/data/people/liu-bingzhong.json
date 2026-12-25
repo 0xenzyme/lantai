@@ -22,6 +22,10 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "beijing",
+    "shangdu-yuan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -67,11 +71,40 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "liu-bingzhong",
+      "target": "guo-shoujing",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "郭荣遣孙郭守敬从刘秉忠学于紫金山，授以历算与水利之学。（《元史·卷一百六十四·郭守敬传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "liu-bingzhong",
+      "target": "xu-heng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "世祖朝许衡与太保刘秉忠、左丞张文谦同定官制，历考古今分并统属之序奏上。（《元史·卷一百五十八·许衡传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [
     {
       "id": "dayuan-jianguo",
+      "activityDate": {
+        "year": 1271,
+        "yearAccuracy": "exact",
+        "yearNote": "本纪系于至元八年十一月，不是至元七年或九年。改大都是下一年二月的另一件事。"
+      },
       "roles": [
         "person"
       ]
@@ -93,7 +126,8 @@
           "part": "刘秉忠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "liubing-zhongdu",
@@ -107,7 +141,8 @@
           "part": "刘秉忠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "dayuan-jianguo",
@@ -121,7 +156,8 @@
           "part": "刘秉忠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "liubing-death",
@@ -135,7 +171,16 @@
           "part": "刘秉忠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "上都",
+            "kind": "place",
+            "id": "shangdu-yuan"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -149,6 +194,19 @@
     {
       "text": "姚枢",
       "personId": "yao-shu"
+    },
+    {
+      "text": "许衡",
+      "personId": "xu-heng"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "上都",
+        "kind": "place",
+        "id": "shangdu-yuan"
+      }
+    ]
+  }
 }

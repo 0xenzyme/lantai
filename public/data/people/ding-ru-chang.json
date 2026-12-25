@@ -20,6 +20,10 @@
     "qing"
   ],
   "gender": "male",
+  "activePlaces": [
+    "tianjin",
+    "weihai"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -105,5 +109,14 @@
       "text": "李鸿章",
       "personId": "li-hongzhang"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "天津",
+        "kind": "place",
+        "id": "tianjin"
+      }
+    ]
+  }
 }

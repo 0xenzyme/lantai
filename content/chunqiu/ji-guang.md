@@ -38,6 +38,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷50（昭公二十三年傳）
         kind: classic
+    personalActivity: true
   - id: zhuanzhu-ciwangliao
     label: 专诸刺吴王僚
     yearAccuracy: unknown
@@ -47,6 +48,7 @@ experiences:
       - work: 史记
         part: 吴太伯世家
         kind: classic
+    personalActivity: true
   - id: boju-zhizhan
     label: 柏举之战
     yearAccuracy: unknown
@@ -56,6 +58,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷54（定公四年傳）
         kind: classic
+    personalActivity: true
   - id: zuili-zhizhan
     label: 槜李之战
     yearAccuracy: unknown
@@ -65,6 +68,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷56（定公十四年傳）
         kind: classic
+    personalActivity: true
 ---
 
 姬光是吴王诸樊之子。吴国王位由诸樊传给兄弟，原意终归季札；季札辞让后，王位落在王僚手里。光认为，若不传季札，诸樊一支本应继位，因此暗中延纳贤士，等待夺位之机。他在吴楚交兵时已经领兵，鸡父之战前指出楚方诸国虽众却各怀忧惧，主张先击弱军、再冲楚师。吴王僚采纳其计，光率右翼参战。这段经历既显示他的军事判断，也使他在王僚朝中掌握兵事。

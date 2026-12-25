@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -591
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷24鲁宣公十八年经直书十月壬戌“公薨于路寝”，鲁宣公十八年对应前591；《史记三家注·鲁周公世家》亦记宣公十八年卒。
+activePlaces:
+  - qufu
 title: 襄仲所立、尝谋削三桓的鲁君
 sources:
   - work: 史記三家註

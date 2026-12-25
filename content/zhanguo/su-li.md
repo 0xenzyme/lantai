@@ -10,6 +10,8 @@ categories:
   - diplomat
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - linzi
 title: 苏秦之弟，为齐致书赵王
 sources:
   - work: 史記

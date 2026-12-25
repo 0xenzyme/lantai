@@ -30,6 +30,10 @@ partOf:
       - work: 续资治通鉴
         part: 卷四十三
         kind: classic
+causes:
+  - sanchuankou-zhizhan
+consequences:
+  - dingchuanzhai-zhizhan
 sources:
   - work: 宋史
     part: 卷十一

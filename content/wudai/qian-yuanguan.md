@@ -15,6 +15,8 @@ birthNote: 《十国春秋》卷079记光启三年（887）十一月生于杭州
 death: 941
 deathAccuracy: exact
 deathNote: 《资治通鉴》卷282与《新五代史》卷67均载天福六年（941）卒。
+activePlaces:
+  - hangzhou
 title: 吴越文穆王，置择能院
 sources:
   - work: 资治通鉴
@@ -62,6 +64,7 @@ experiences:
       - work: 十国春秋
         part: 卷079·吴越三·文穆王世家·封爵
         kind: classic
+    personalActivity: true
   - id: intervenes-at-jianzhou
     label: 派兵参与建州战事
     year: 940
@@ -75,6 +78,7 @@ experiences:
       - work: 十国春秋
         part: 卷079·吴越三·文穆王世家·天福五年
         kind: classic
+    personalActivity: true
   - id: falls-ill-after-hangzhou-fire
     label: 杭州府署大火后病重
     year: 941
@@ -88,6 +92,7 @@ experiences:
       - work: 资治通鉴
         part: 卷282·后晋纪三·天福六年·钱元瓘卒
         kind: classic
+    personalActivity: true
 ---
 
 钱元瓘字明宝，原名钱传瓘，是吴越王钱镠第七子，生于杭州。徐绾、许再思在杭州作乱，宣州田頵借机逼钱镠送儿子作人质。钱传瓘主动请往，到了宣州以后，田頵战败便想杀他，田頵母亲多次将他保下。后来田頵出战前扬言，若再败就杀钱传瓘；田頵当天战死，钱传瓘这才得以回杭州。此后钱传瓘率舟师与吴军战于狼山江。他先避吴军顺风而下的巨舰，待其掉头便反乘风追击，军士扬灰散豆、用火油焚船，斩吴将彭彦章。其后在无锡失利，又重整队伍归来。《十国春秋》记吴国此后要求恢复通聘，水战与交涉相继发生。

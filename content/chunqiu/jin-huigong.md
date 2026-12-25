@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -637
 deathAccuracy: exact
 deathNote: 《史記·晉世家》記惠公十四年九月卒、太子圉立；《史記三家註·十二諸侯年表》前637年欄記晉十四年圉立；《今本竹書紀年·晉紀》襄王十五年亦記晉惠公卒。三者相合。
+activePlaces:
+  - quwo
 title: 秦齐纳立的晋君，韩原之战被俘
 tags:
   - 骊姬之乱
@@ -52,6 +54,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷12（僖公六、九年傳）
         kind: classic
+    personalActivity: true
   - id: ru-li-jin-jun
     label: 齐秦纳晋与正式立君
     year: -650
@@ -74,6 +77,7 @@ experiences:
       - work: 今本竹書紀年
         part: 晉紀·襄王
         kind: classic
+    personalActivity: true
   - id: bei-yue-bu-yu-qin-su
     label: 背秦约并拒借粮
     yearAccuracy: unknown
@@ -94,6 +98,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷13（僖公十五年經傳）
         kind: classic
+    personalActivity: true
   - id: huigong-zu
     label: 惠公卒，太子圉继位
     year: -637

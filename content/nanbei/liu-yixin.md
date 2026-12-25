@@ -12,6 +12,8 @@ primary: royal-kin
 birthAccuracy: unknown
 death: 439
 deathAccuracy: exact
+activePlaces:
+  - shouchun
 title: 长沙王，宋文帝所亲，镇寿春
 sources:
   - work: 宋书
@@ -31,6 +33,7 @@ experiences:
       - work: 宋书
         part: 卷051·宗室列传
         kind: classic
+    personalActivity: true
   - id: liu-yixin-shaoye
     label: 修芍陂堨
     yearAccuracy: unknown

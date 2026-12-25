@@ -12,6 +12,8 @@ birth: -508
 birthAccuracy: disputed
 birthNote: 《史记·仲尼弟子列传》正文记有若小孔子四十三岁，合孔子前551年生的主说推为约前508；孔子前552年异说则约前509。《史记三家注》另引《孔子家语》小三十三岁，可推约前518或前519；索隐又称“今此传”作四十二岁，可推约前509或前510。年龄差异载，所列前508是主说推算，不是出生实录。
 deathAccuracy: unknown
+activePlaces:
+  - qufu
 title: 孔门弟子，曾被同门推为师
 sources:
   - work: 史記

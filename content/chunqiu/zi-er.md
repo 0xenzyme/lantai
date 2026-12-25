@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -563
 deathAccuracy: exact
 deathNote: 《左传》鲁襄公十年（前563）冬十月戊辰记尉止等攻郑执政，杀子驷、子国、子耳。
+activePlaces:
+  - xinzheng
 title: 郑司空，内乱中遇害
 sources:
   - work: 春秋左傳正義
@@ -31,6 +33,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公八年
         kind: classic
+    personalActivity: true
   - id: campaigns-with-chu-zinang
     label: 随楚子囊伐宋并侵鲁
     year: -563
@@ -40,6 +43,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公十年
         kind: classic
+    personalActivity: true
 ---
 
 子耳是郑国卿族子良之子，曾任司空。襄公八年，传文记子国、子耳侵蔡，获蔡司马公子燮；杜注说郑人侵蔡意在求媚于晋，这是注家的动机解释，传文并未说明出兵缘由。疏文指出当时郑无蔡怨、也无晋令。

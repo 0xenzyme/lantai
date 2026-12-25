@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 558
 deathAccuracy: exact
 deathNote: 《北史》卷七在天保九年明记「是歲，殺永安王浚、上黨王渙」。
+activePlaces:
+  - luzhou
+  - qingzhou
 title: 永安王，谏死地牢
 tags:
   - 南北朝

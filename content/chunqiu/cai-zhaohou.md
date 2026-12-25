@@ -57,6 +57,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷54（定公四年經傳）
         kind: classic
+    personalActivity: true
   - id: zhaohou-qian-zhou-lai
     label: 私许吴人迁蔡于州来
     yearAccuracy: unknown

@@ -22,6 +22,8 @@ people:
   - wu-lin
   - wanyan-zongbi
 result: 吴玠、吴璘等大败兀术，金军自仙人关退走，宋保住入蜀关门。
+causes:
+  - heshangyuan-zhizhan
 aliases:
   - 杀金坪之战
 sources:

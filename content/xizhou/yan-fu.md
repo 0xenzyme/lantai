@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 卒年不详；前789年仅作为千亩之战的活动锚点。
+activePlaces:
+  - changan
 title: 千亩之战护宣王
 tags:
   - 赵

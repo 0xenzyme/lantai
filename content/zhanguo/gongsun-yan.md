@@ -12,6 +12,9 @@ categories:
 primary: diplomat
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - kaifeng
+  - xianyang
 title: 犀首，魏秦间纵横游说者
 tags:
   - 魏国

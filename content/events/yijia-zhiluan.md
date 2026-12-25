@@ -26,6 +26,8 @@ partOf:
       - work: 宋书
         part: 邓琬传
         kind: classic
+consequences:
+  - taishi-zhihuo
 aliases:
   - 义嘉之役
   - 寻阳之乱

@@ -24,6 +24,7 @@ people:
 result: 宋舟师挡住完颜亮渡江，亮焚舟转向淮东；同月被弑于扬州龟山寺。金军没有进入江南。
 causes:
   - jinjun-dujiang
+  - jin-qian-du-zhongdu
 consequences:
   - jin-shizong-jiwei
 aliases:

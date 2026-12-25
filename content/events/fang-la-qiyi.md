@@ -21,6 +21,8 @@ people:
   - tong-guan
   - zhao-ji
 result: 起义占睦、杭等州，宣和三年被童贯军扑灭，方腊伏诛。
+consequences:
+  - jingkang-zhibian
 aliases:
   - 青溪方腊
 sources:

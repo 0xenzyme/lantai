@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -485
 deathAccuracy: exact
 deathNote: 《春秋左傳正義·哀公十年》经书齐侯阳生卒，传记齐人弑悼公；《十二诸侯年表》列于前485年，《史记·齐太公世家》称弑者为鲍子，《左传》另载鲍牧早两年已被杀，不能确定为同一人。
+activePlaces:
+  - linzi
 title: 田乞拥立为齐君，后遇弑
 tags:
   - 田乞拥立
@@ -52,6 +54,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: tian-qi-installs-yangsheng
     label: 田乞迎阳生归齐即位
     year: -489
@@ -64,6 +67,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: invades-lu
     label: 遣鲍牧伐鲁
     year: -487
@@ -76,6 +80,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: murdered-in-qi
     label: 吴鲁攻齐时被弑
     year: -485

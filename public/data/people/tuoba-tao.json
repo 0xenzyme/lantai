@@ -20,6 +20,12 @@
     "bei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "datong",
+    "tongwancheng",
+    "wuwei",
+    "changan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -268,6 +274,10 @@
     },
     {
       "id": "beiwei-mie-beiliang",
+      "activityDate": {
+        "year": 439,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person",
         "commander"
@@ -281,6 +291,10 @@
     },
     {
       "id": "beiwei-po-rouran",
+      "activityDate": {
+        "year": 429,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person",
         "commander"
@@ -313,6 +327,11 @@
     },
     {
       "id": "taiwu-miefo",
+      "activityDate": {
+        "year": 446,
+        "yearAccuracy": "exact",
+        "yearNote": "太平真君七年（446）三月诏诸州坑沙门、毁诸佛像。"
+      },
       "roles": [
         "person"
       ]
@@ -325,6 +344,10 @@
     },
     {
       "id": "tongwan-zhizhan",
+      "activityDate": {
+        "year": 427,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person",
         "commander"
@@ -356,7 +379,8 @@
           "part": "世祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "beiwei-po-rouran",
@@ -370,7 +394,8 @@
           "part": "世祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "beiwei-mie-beiliang",
@@ -385,6 +410,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -412,6 +438,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

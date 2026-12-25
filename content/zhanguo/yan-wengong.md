@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -333
 deathAccuracy: exact
 deathNote: 《資治通鑑》卷002顯王三十六年（前333）直記燕文公薨，子易王立；《史記·燕召公世家》亦記文公二十九年卒。
+activePlaces:
+  - beijing
 title: 燕公，始与山东通
 tags:
   - 燕国
@@ -37,6 +39,7 @@ experiences:
       - work: 資治通鑑
         part: 卷002
         kind: classic
+    personalActivity: true
   - id: yan-wen-suqin
     label: 资助苏秦赴赵
     yearAccuracy: unknown

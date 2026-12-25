@@ -32,6 +32,8 @@ partOf:
       - work: 辽史
         part: 卷4
         kind: classic
+causes:
+  - yangcheng-zhizhan
 consequences:
   - qidan-mie-houjin
 aliases:

@@ -25,6 +25,10 @@ commanders:
 people:
   - guo-jia
 result: 曹操轻骑突袭击溃乌桓，蹋顿被斩，北方边患解除，曹操完成北征
+causes:
+  - guandu-zhizhan
+consequences:
+  - chibi-zhizhan
 sources:
   - work: 三国志
     part: 魏书·武帝纪

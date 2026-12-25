@@ -10,6 +10,8 @@ categories:
   - general
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - linzi
 title: 齐将，伐燕破楚
 tags:
   - 齐国

@@ -50,6 +50,7 @@ experiences:
       - work: 资治通鉴
         part: 卷五
         kind: classic
+    personalActivity: true
   - id: zheng-anping-death
     label: 以武阳君身份卒于赵
     year: -255

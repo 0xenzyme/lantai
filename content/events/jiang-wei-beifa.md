@@ -28,6 +28,10 @@ people:
   - deng-ai
   - fei-yi
 result: 大小十余役互有胜负：255洮西大破王经（众死者数万）为顶点，256段谷大败为转折，262侯和再败退沓中，蜀汉国力耗损殆尽
+causes:
+  - zhuge-liang-beifa
+consequences:
+  - wei-mie-shu-zhizhan
 aliases:
   - 姜维伐魏
   - 姜维北伐诸役

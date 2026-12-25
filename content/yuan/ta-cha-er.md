@@ -12,6 +12,8 @@ primary: general
 birthAccuracy: unknown
 death: 1238
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 蒙古开国将，从灭金源
 sources:
   - work: 元史
@@ -31,6 +33,7 @@ experiences:
       - work: 元史
         part: 卷119·附塔察儿
         kind: classic
+    personalActivity: true
   - id: ta-cha-er-death
     label: 戊戌卒
     year: 1238

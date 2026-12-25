@@ -33,6 +33,7 @@ experiences:
       - work: 清史稿
         part: 卷267·张玉书传
         kind: classic
+    personalActivity: true
   - id: zhang-yushu-kan-zhonghe-1688
     label: 偕图纳马齐勘中河
     year: 1688
@@ -45,6 +46,7 @@ experiences:
       - work: 清史稿
         part: 卷127·河渠志
         kind: classic
+    personalActivity: true
   - id: zhang-yushu-waihuadian-daxueshi-1690
     label: 拜文华殿大学士
     year: 1690
@@ -57,6 +59,7 @@ experiences:
       - work: 清史稿
         part: 卷174·大学士年表
         kind: classic
+    personalActivity: true
   - id: zhang-yushu-suji-gaerdan-1696
     label: 扈驾亲征噶尔丹预参帷幄
     year: 1696

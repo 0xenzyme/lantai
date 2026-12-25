@@ -26,8 +26,11 @@ people:
   - li-gang
   - chong-shidao
 result: 金军两路攻入，开封陷落，徽钦二帝北迁，北宋灭亡。
+causes:
+  - fang-la-qiyi
 consequences:
   - nansong-jianli
+  - weiqi
 aliases:
   - 靖康之难
   - 靖康之祸

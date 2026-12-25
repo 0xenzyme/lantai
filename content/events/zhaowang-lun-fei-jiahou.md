@@ -19,6 +19,8 @@ people:
   - sima-lun
   - jia-nanfeng
 result: 废贾后为庶人，幽于建始殿，收贾午、赵粲等付暴室考竟，并收捕贾氏亲党。
+causes:
+  - baxia-zhiluan
 aliases:
   - 废贾后
   - 贾后被废

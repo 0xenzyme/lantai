@@ -16,6 +16,8 @@ polity:
 people:
   - helian-bobo
 result: 铁弗匈奴赫连勃勃据朔方自称大夏天王，胡夏立国，为北魏统一北方最后劲敌
+consequences:
+  - beiwei-ke-tongwan
 tags:
   - state-founding
   - 十六国

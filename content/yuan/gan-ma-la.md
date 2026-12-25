@@ -14,6 +14,9 @@ birthAccuracy: approx
 birthNote: 生年为约数（上推），非精确生年。依据「甘麻剌，至元二十九年由梁王改封，出鎮大斡耳朵。大德六年薨」（raw/元/元史/卷108.md:45）
 death: 1302
 deathAccuracy: exact
+activePlaces:
+  - kunming
+  - mobei
 title: 晋王，让位成宗
 sources:
   - work: 元史
@@ -30,6 +33,7 @@ experiences:
       - work: 元史
         part: 卷115·显宗
         kind: classic
+    personalActivity: true
   - id: gai-feng-jin-wang
     label: 改封晋王
     year: 1292
@@ -40,6 +44,7 @@ experiences:
       - work: 元史
         part: 卷115·显宗
         kind: classic
+    personalActivity: true
 ---
 
 甘麻剌，裕宗长子，母徽仁裕圣皇后弘吉剌氏；少育祖母昭睿顺圣皇后，日侍世祖。至元中镇北边，岳木忽儿辈望风请降；二十七年封梁王镇云南，二十九年改封晋王移镇北边，统四大斡耳朵。三十年世祖崩赴上都，诸王大臣咸在，甘麻剌曰母弟铁木耳仁孝宜嗣大统，成宗即位，晋王归藩。

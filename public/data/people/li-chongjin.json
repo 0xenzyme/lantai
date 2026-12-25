@@ -24,7 +24,8 @@
   "birthPlaceId": "taiyuan",
   "activePlaces": [
     "shouchun",
-    "yangzhou"
+    "yangzhou",
+    "gaoping"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -107,6 +108,11 @@
   "events": [
     {
       "id": "shouzhou-zhizhan",
+      "activityDate": {
+        "year": 957,
+        "yearAccuracy": "exact",
+        "yearNote": "城降系于显德四年三月丙午（通鉴卷293：刘仁赡病甚，监军使周廷构等作仁赡表来降，戊申帝受降于寿春城北），公历957年3-4月。围城自显德二年十二月李谷攻寿州城下起（通鉴卷292），首尾逾两年；年份系于城降。"
+      },
       "roles": [
         "commander"
       ]
@@ -132,7 +138,8 @@
           "part": "卷291·後周紀二·顯德元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "shouzhou-zhizhan",
@@ -146,7 +153,8 @@
           "part": "卷484·周三臣传·李重进",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yangzhou-qi-bing",

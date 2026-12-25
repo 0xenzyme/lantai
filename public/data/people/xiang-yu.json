@@ -492,12 +492,22 @@
     },
     {
       "id": "hongmen-yan",
+      "activityDate": {
+        "year": -206,
+        "yearAccuracy": "exact",
+        "yearNote": "《史记·项羽本纪》系于汉元年十二月，即公元前206年。项伯、项庄、樊哙、范增之事并见本纪。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "julu-zhizhan",
+      "activityDate": {
+        "year": -207,
+        "yearAccuracy": "exact",
+        "yearNote": "项羽渡河会战、虏王离系于二世三年（前207），据卷006「三年，章邯等将其卒围钜鹿」；围城始于二世二年冬（前208），此处从会战之年。"
+      },
       "roles": [
         "commander"
       ]
@@ -551,6 +561,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -573,6 +584,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -599,6 +611,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -629,7 +642,8 @@
           "part": "卷007·项羽本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "gaixia-zhizhan",

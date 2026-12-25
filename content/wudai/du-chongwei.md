@@ -12,6 +12,9 @@ categories:
 birthAccuracy: unknown
 death: 948
 deathAccuracy: exact
+activePlaces:
+  - yangcheng-baituan
+  - yecheng
 title: 中渡举军降契丹，后以邺都拒汉
 tags:
   - 五代
@@ -39,6 +42,7 @@ experiences:
       - work: 新五代史
         part: 卷52·杜重威传
         kind: classic
+    personalActivity: true
   - id: yangcheng-zhizhan
     label: 阳城之战
     yearAccuracy: unknown
@@ -48,6 +52,7 @@ experiences:
       - work: 新五代史
         part: 卷52·杜重威传
         kind: classic
+    personalActivity: true
   - id: hutuo-zhizhan
     label: 滹沱之战
     yearAccuracy: unknown
@@ -57,6 +62,7 @@ experiences:
       - work: 新五代史
         part: 卷52·杜重威传
         kind: classic
+    personalActivity: true
   - id: du-chongwei-ye
     label: 邺都拒汉
     year: 947
@@ -67,6 +73,7 @@ experiences:
       - work: 新五代史
         part: 卷52·杜重威传
         kind: classic
+    personalActivity: true
 ---
 
 杜重威祖籍朔州，家族后迁太原，少时在后唐军中任护圣军校。他娶石敬瑭之妹，石敬瑭建后晋后，封妻为公主，命重威典禁军。天福二年，他与侯益在汜水平张从宾之乱，升潞州节度使；又参与招降范延光。安重荣据镇州反叛时，杜重威在宗城迎战，击败安重荣，因功任成德军节度使。功名的另一面是贪财：两部《五代史》都记他把镇州府库及安氏财物据为己有，又在治下重征赋税，境内民户困敝。

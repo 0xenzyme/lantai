@@ -30,6 +30,8 @@ partOf:
       - work: 資治通鑑
         part: 卷182
         kind: classic
+causes:
+  - yang-xuangan-zhiluan
 aliases:
   - 三征高丽
 sources:

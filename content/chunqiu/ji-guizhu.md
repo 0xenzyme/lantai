@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -651
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷12鲁僖公九年经直书“甲子，晋侯佹诸卒”；鲁僖公九年对应前651。史记《晋世家》记献公二十六年秋九月卒。
+activePlaces:
+  - quwo
 title: 扩张晋国、立奚齐而引发继嗣之争的国君
 tags:
   - 晋国
@@ -49,6 +51,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷11（僖公二年及五年經傳）
         kind: classic
+    personalActivity: true
   - id: jin-mie-guoyu
     label: 复借虞道灭虢、袭灭虞
     event: jin-mie-guoyu
@@ -61,6 +64,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷11（僖公二年及五年經傳）
         kind: classic
+    personalActivity: true
   - id: xiangong-tuoxi-qi
     label: 病重时嘱荀息辅立奚齐
     year: -651
@@ -73,6 +77,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷12（僖公九年經）
         kind: classic
+    personalActivity: true
   - id: xiangong-zu
     label: 晋侯佹诸卒
     year: -651

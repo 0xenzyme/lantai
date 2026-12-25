@@ -25,6 +25,10 @@ commanders:
     side: hou-tang
 result: 李存勖大破梁军王景仁于柏乡，辎重略尽；梁晋争衡之势自此而转。
 parent: liangjin-zhanzheng
+causes:
+  - jiazhai-zhizhan
+consequences:
+  - weibo-zhibian
 sources:
   - work: 资治通鉴
     part: 后梁纪·开平四年

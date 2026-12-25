@@ -16,6 +16,9 @@ birthNote: 中兴二年薨，年十五，上推生年。
 death: 502
 deathAccuracy: exact
 deathNote: 「丁卯，梁王奉帝為巴陵王……戊辰，薨，年十五」（南齐书·和帝纪），系中兴二年四月。
+activePlaces:
+  - jiangling
+  - nanjing
 title: 齐和帝，禅梁而薨于姑孰，南齐遂亡
 tags:
   - 南北朝
@@ -39,6 +42,7 @@ experiences:
       - work: 南齐书
         part: 和帝纪
         kind: classic
+    personalActivity: true
   - id: xiao-baorong-shanwei
     label: 禅位梁王
     year: 502
@@ -49,6 +53,7 @@ experiences:
       - work: 南齐书
         part: 和帝纪
         kind: classic
+    personalActivity: true
   - id: xiao-baorong-balang
     label: 巴陵王薨
     year: 502

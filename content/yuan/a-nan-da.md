@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 1307
 deathAccuracy: exact
 deathNote: 武宗即位后赐死，大德十一年。
+activePlaces:
+  - changan
+  - shangdu-yuan
 title: 安西王，谋立成后被赐死
 tags:
   - 元
@@ -34,6 +37,7 @@ experiences:
       - work: 元史
         part: 卷108·诸王表
         kind: classic
+    personalActivity: true
   - id: cheng-zong-beng-mou
     label: 成宗崩后谋称制
     year: 1307

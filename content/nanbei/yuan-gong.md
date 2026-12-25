@@ -38,6 +38,7 @@ experiences:
       - work: 魏书
         part: 前废帝纪
         kind: classic
+    personalActivity: true
   - id: yuan-gong-putai
     label: 普泰即位
     year: 531
@@ -47,6 +48,7 @@ experiences:
       - work: 魏书
         part: 前废帝纪
         kind: classic
+    personalActivity: true
   - id: yuan-gong-taichang
     label: 太昌遇弑
     year: 532

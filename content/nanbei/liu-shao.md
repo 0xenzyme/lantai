@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 453
 deathAccuracy: exact
 deathNote: 「劭、濬及劭四子……並梟首大航，暴尸於市」（宋书·二凶传），承元嘉三十年台城之陷纪传系年。
+activePlaces:
+  - nanjing
 title: 弑父自立之元凶，在位三月，枭首大航
 tags:
   - 南北朝
@@ -37,6 +39,7 @@ experiences:
       - work: 宋书
         part: 二凶传
         kind: classic
+    personalActivity: true
   - id: liu-shao-shijun
     label: 弑君自立
     year: 453
@@ -47,6 +50,7 @@ experiences:
       - work: 宋书
         part: 二凶传
         kind: classic
+    personalActivity: true
   - id: liu-shao-yuanxiong
     label: 元凶之乱
     event: yuanxiong-zhiluan

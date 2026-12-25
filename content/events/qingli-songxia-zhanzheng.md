@@ -28,6 +28,7 @@ causes:
 consequences:
   - qingli-xinzheng
   - qingli-heyi
+  - sanchuankou-zhizhan
 aliases:
   - 元昊攻宋
   - 宋夏战争

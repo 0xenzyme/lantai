@@ -15,6 +15,9 @@ birthAccuracy: approx
 birthNote: 本传不载生年，依壬辰年薨时年四十上下推得。
 death: 1232
 deathAccuracy: exact
+activePlaces:
+  - sanfengshan
+  - fengxiang
 title: 睿宗拖雷，成吉思汗幼子
 tags:
   - 元
@@ -42,6 +45,7 @@ experiences:
       - work: 元史
         part: 睿宗传
         kind: classic
+    personalActivity: true
   - id: tuo-lei-sanfengshan
     label: 三峰山大捷
     year: 1232
@@ -51,6 +55,7 @@ experiences:
       - work: 元史
         part: 睿宗传
         kind: classic
+    personalActivity: true
   - id: tuo-lei-jian-guo
     label: 戊子监国
     year: 1228
@@ -61,6 +66,7 @@ experiences:
         part: 太祖本纪
         kind: classic
     yearNote: 仅系岁次戊子，与公历岁次本传未对举。
+    personalActivity: true
   - id: tuo-lei-si
     label: 薨于北还
     year: 1232

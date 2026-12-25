@@ -18,6 +18,12 @@ deathAccuracy: exact
 deathNote: 至元十二年二月七日薨，年七十四。
 activePlaces:
   - xiangyang
+  - jinan
+  - qingzhou
+  - kaifeng
+  - caizhou
+  - diaoyucheng
+  - beijing
 title: 汉人世侯之首
 tags:
   - 元
@@ -36,6 +42,7 @@ experiences:
       - work: 元史
         part: 史天泽传
         kind: classic
+    personalActivity: true
   - id: shitian-zhongtong
     label: 中统拜相
     year: 1261
@@ -45,6 +52,7 @@ experiences:
       - work: 元史
         part: 史天泽传
         kind: classic
+    personalActivity: true
   - id: litan-zhiluan
     label: 李璮之乱
     yearAccuracy: unknown
@@ -63,6 +71,7 @@ experiences:
       - work: 元史
         part: 史天泽传
         kind: classic
+    personalActivity: true
   - id: shitian-death
     label: 薨于真定
     year: 1275

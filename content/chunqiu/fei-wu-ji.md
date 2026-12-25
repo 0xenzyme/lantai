@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -515
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷52于鲁昭公二十七年（前515）明记令尹子常杀费无极与鄢将师。
+activePlaces:
+  - jiangling
 title: 楚平王太子少师
 sources:
   - work: 春秋左傳正義
@@ -34,6 +36,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷48
         kind: classic
+    personalActivity: true
   - id: feiwuji-zen-jian
     label: 谮太子建
     year: -522
@@ -43,6 +46,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷49
         kind: classic
+    personalActivity: true
   - id: feiwuji-xian-xi-wan
     label: 陷害郤宛
     year: -515
@@ -52,6 +56,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷52
         kind: classic
+    personalActivity: true
   - id: feiwuji-bei-sha
     label: 被子常处死
     year: -515

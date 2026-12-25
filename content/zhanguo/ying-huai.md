@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -425
 deathAccuracy: exact
 deathNote: 《史記三家註·六國年表》前425年直記懷公四年庶長晁殺懷公；《秦本紀》同記懷公四年遭圍自殺。卒年從年表 exact。若以《秦本紀》簡公十六年、靈公十三年由《通鑑》簡公卒前400年逆推，會得到前429年；但年表逐年作簡公十五年、靈公十年，兩套在位年數不能混算。
+activePlaces:
+  - fengxiang
 title: 秦怀公，遭庶长围迫自杀
 tags:
   - 秦国
@@ -43,6 +45,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: qin-huai-death
     label: 怀公遭围自杀
     year: -425

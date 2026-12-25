@@ -31,6 +31,7 @@ experiences:
       - work: 清史稿
         part: 卷318·阿桂传
         kind: classic
+    personalActivity: true
   - id: a-gui-yili-tuntian
     label: 移驻伊犁屯田筑城
     year: 1760
@@ -40,6 +41,7 @@ experiences:
       - work: 清史稿
         part: 卷318·阿桂传
         kind: classic
+    personalActivity: true
   - id: a-gui-ping-wushi
     label: 长围克乌什
     year: 1765
@@ -49,6 +51,7 @@ experiences:
       - work: 清史稿
         part: 卷318·阿桂传
         kind: classic
+    personalActivity: true
   - id: a-gui-dingxi-jiangjun
     label: 温福溃后受任定西将军
     year: 1774
@@ -67,6 +70,7 @@ experiences:
       - work: 清史稿
         part: 卷318·阿桂传
         kind: classic
+    personalActivity: true
   - id: a-gui-wuyingdian-daxueshi
     label: 授武英殿大学士
     year: 1777
@@ -76,6 +80,7 @@ experiences:
       - work: 清史稿
         part: 卷318·阿桂传
         kind: classic
+    personalActivity: true
 ---
 
 阿桂，字广庭，章佳氏，初隶满洲正蓝旗，后因平回部、驻伊犁治事有劳改隶正白旗，是大学士阿克敦之子。乾隆三年中举，初以父荫授大理寺丞，累迁吏部员外郎、军机处章京。乾隆十三年他随班第参办金川军务，被岳钟琪指称结张广泗蔽讷亲而逮问；次年乾隆认为其罪与贻误军务不同，特旨宽宥。此后阿桂复官，先后任江西按察使、内阁侍读学士，又被派往乌里雅苏台督办台站。

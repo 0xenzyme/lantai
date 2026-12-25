@@ -41,6 +41,7 @@ experiences:
       - work: 旧五代史
         part: 卷23·梁书·刘鄩传
         kind: classic
+    personalActivity: true
   - id: xin-xian-ju-shou
     label: 屯莘县拒晋军
     year: 915
@@ -51,6 +52,7 @@ experiences:
       - work: 旧五代史
         part: 卷23·梁书·刘鄩传
         kind: classic
+    personalActivity: true
   - id: gu-yuancheng-bai
     label: 故元城失利
     year: 916
@@ -61,6 +63,7 @@ experiences:
       - work: 旧五代史
         part: 卷23·梁书·刘鄩传
         kind: classic
+    personalActivity: true
   - id: tongzhou-zhiyi
     label: 同州失利后被赐死
     year: 921

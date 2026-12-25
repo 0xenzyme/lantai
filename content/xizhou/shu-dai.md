@@ -12,6 +12,8 @@ birthAccuracy: unknown
 birthNote: 《史记·赵世家》与《新唐书·宰相世系表》均未记叔带生年。
 deathAccuracy: unknown
 deathNote: 两书未记叔带卒年；周幽王在位及叔带事晋文侯只能限定活动时期，不能定其卒年。
+activePlaces:
+  - changan
 title: 赵叔带，去周如晋
 tags:
   - 赵

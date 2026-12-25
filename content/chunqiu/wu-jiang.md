@@ -11,6 +11,8 @@ categories:
 primary: consort
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - xinzheng
 title: 郑武公夫人，郑庄公与共叔段之母
 sources:
   - work: 春秋左傳正義

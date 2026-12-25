@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -371
 deathAccuracy: disputed
 deathNote: 《史記·韓世家》哀侯六年遇弑承世家纪年系前371年；《資治通鑑》烈王二年则系前374年。两链相差三年，暂以前371年展示。
+activePlaces:
+  - xinzheng
 title: 韩侯，灭郑之君
 tags:
   - 韩国

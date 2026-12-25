@@ -19,6 +19,10 @@
     "wudai"
   ],
   "gender": "male",
+  "activePlaces": [
+    "yangcheng-baituan",
+    "yecheng"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -93,6 +97,11 @@
   "events": [
     {
       "id": "hutuo-zhizhan",
+      "activityDate": {
+        "year": 946,
+        "yearAccuracy": "exact",
+        "yearNote": "开运三年十一月甲寅晋军至中渡桥与契丹夹滹沱对峙、十二月丙寅杜威举军降（通鉴卷285，通鉴作「中度桥」）；辽史·太宗纪卷4系十一月丙申断河桥、十二月丙寅降，称「率所部二十万众来降」。丙寅降日当公历947年1月上旬。"
+      },
       "roles": [
         "commander"
       ]
@@ -111,6 +120,11 @@
     },
     {
       "id": "yangcheng-zhizhan",
+      "activityDate": {
+        "year": 945,
+        "yearAccuracy": "exact",
+        "yearNote": "开运二年三月（通鉴卷284：三月诸军自定州北上，晋军至阳城，庚申契丹大至；癸亥晋军至白团卫村决战），公历945年3月。白团卫村在阳城境内，两名一役；辽史·太宗纪卷4亦系三月（己未追至阳城，癸亥围白团卫村）。"
+      },
       "roles": [
         "person",
         "commander"
@@ -136,6 +150,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -157,7 +172,8 @@
           "part": "卷52·杜重威传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "hutuo-zhizhan",
@@ -171,7 +187,8 @@
           "part": "卷52·杜重威传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "du-chongwei-ye",
@@ -187,6 +204,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

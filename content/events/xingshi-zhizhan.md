@@ -34,6 +34,8 @@ people:
   - fei-yi
   - sima-yi
 result: 王平据兴势以少拒众，费祎进据三岭截击；魏军失亡甚众而还，关中虚耗，曹爽威望大损
+consequences:
+  - gaopingling-zhibian
 aliases:
   - 兴势防御战
   - 骆谷之役

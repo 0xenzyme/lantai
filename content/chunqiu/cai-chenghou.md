@@ -37,6 +37,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: chenghou-zu
     label: 在位十九年而卒
     year: -472

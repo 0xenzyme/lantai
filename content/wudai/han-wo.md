@@ -59,6 +59,7 @@ experiences:
       - work: 新唐书
         part: 卷183·韩偓传
         kind: classic
+    personalActivity: true
   - id: refuses-edict
     label: 拒草韦贻范复相诏
     year: 902
@@ -69,6 +70,7 @@ experiences:
       - work: 新唐书
         part: 卷183·韩偓传
         kind: classic
+    personalActivity: true
   - id: exiled-by-zhu
     label: 遭朱全忠排斥贬官
     year: 903
@@ -79,6 +81,7 @@ experiences:
       - work: 新唐书
         part: 卷183·韩偓传
         kind: classic
+    personalActivity: true
   - id: goes-to-min
     label: 南依王审知
     year: 905
@@ -89,6 +92,7 @@ experiences:
       - work: 新唐书
         part: 卷183·韩偓传
         kind: classic
+    personalActivity: true
 ---
 
 韩偓字致光，京兆万年人。进士及第后，他曾在河中幕府任职，入朝任左拾遗、左谏议大夫，又由王溥举荐为翰林学士，迁中书舍人。昭宗遭刘季述废黜时，韩偓与崔胤筹划诛杀刘季述，昭宗复位后列为功臣。皇帝打算尽除宦官，韩偓却劝其区分主谋与其余宦官：仓促扩大诛杀，只会令宫中人人自危。他主张先重新掌握朝廷权柄，再利用可任之人削弱宦官集团。昭宗信任他的判断，屡与他议机密。

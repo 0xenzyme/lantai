@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -573
 deathAccuracy: exact
 deathNote: 《史记·鲁周公世家》记成公十八年卒；成公元年前590年，十八年为前573年。
+activePlaces:
+  - qufu
 title: 鲁国君主，曾多次赴晋
 sources:
   - work: 史記
@@ -40,6 +42,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷26
         kind: classic
+    personalActivity: true
   - id: lucheng-jin
     label: 赴晋遭晋景公轻慢
     year: -587
@@ -49,6 +52,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
   - id: lucheng-stays-for-funeral-in-jin
     label: 赴晋，被留下为晋景公送葬
     year: -581
@@ -58,6 +62,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
 ---
 
 鲁成公名黑肱，是鲁宣公之子。宣公去世后，他继位。成公元年，《春秋》记鲁国「作丘甲」，即因防备齐国而加重兵甲征发。当时鲁国正加强甲兵，以防备齐国。

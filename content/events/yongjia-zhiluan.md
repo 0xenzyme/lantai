@@ -34,8 +34,12 @@ people:
 result: 洛阳陷落焚掠，晋怀帝被俘送平阳，中原腹地崩溃，西晋朝廷名存实亡，衣冠南渡由此而起
 causes:
   - baxia-zhiluan
+  - huidi-beng-huaidi-jiwei
+  - liuyuan-qiandu-pingyang
 consequences:
   - yiguan-nandu
+  - mindi-jiwei-changan
+  - zuti-beifa
 tags:
   - war
   - siege

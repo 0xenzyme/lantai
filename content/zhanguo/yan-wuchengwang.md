@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -258
 deathAccuracy: exact
 deathNote: 《資治通鑑》卷005赧王五十七年前258年直記武成王薨，子孝王立；《史記·燕召公世家》記武成王十四年卒。
+activePlaces:
+  - beijing
 title: 燕王，复国之后
 tags:
   - 燕国
@@ -37,6 +39,7 @@ experiences:
       - work: 資治通鑑
         part: 卷005
         kind: classic
+    personalActivity: true
   - id: yan-wucheng-zhongyang
     label: 田单伐燕取中阳
     year: -265

@@ -11,6 +11,8 @@ categories:
 primary: medicine
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - fengxiang
 title: 秦国医师，赴晋诊景公之疾
 sources:
   - work: 春秋左傳正義

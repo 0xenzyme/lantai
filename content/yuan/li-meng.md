@@ -12,8 +12,11 @@ categories:
 primary: minister
 birth: 1255
 birthAccuracy: exact
+birthPlaceId: luzhou
 death: 1321
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 仁宗之师，复科举
 tags:
   - 元
@@ -32,6 +35,7 @@ experiences:
       - work: 元史
         part: 李孟传
         kind: classic
+    personalActivity: true
   - id: qingnan-neinuan
     label: 定策迎武宗
     year: 1310
@@ -42,6 +46,7 @@ experiences:
       - work: 元史
         part: 李孟传
         kind: classic
+    personalActivity: true
   - id: huangqing-keju
     label: 力请复科举
     year: 1314
@@ -52,6 +57,7 @@ experiences:
       - work: 元史
         part: 李孟传
         kind: classic
+    personalActivity: true
 ---
 
 字道复，潞州上党人。少敏悟能文，博学强记，通贯经史。至元十四年随父入蜀，屡辟不赴；成宗诏采先朝圣政，陕西荐孟入京，徽仁裕圣皇后求师，大德元年武军北方、仁宗留宫，孟日讲论古今治乱，成宗嘉之而授官多沮。仁宗迁居怀州、官山，孟单骑随从四年，言孝悌、引古证今；成宗崩，阿難答谋位，孟劝仁宗奉太后急还、以义责奸谋，与哈剌哈孙定内难，迎武宗即位。

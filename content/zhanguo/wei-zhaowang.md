@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -277
 deathAccuracy: exact
 deathNote: 《史記·魏世家》记昭王十九年卒；《資治通鑑》卷004系周赧王三十八年前277年。
+activePlaces:
+  - kaifeng
 title: 魏王，伊阙败秦与济西伐齐
 tags:
   - 魏国
@@ -39,6 +41,7 @@ experiences:
       - work: 資治通鑑
         part: 卷004
         kind: classic
+    personalActivity: true
   - id: weizhao-hedong
     label: 予秦河东四百里
     year: -290
@@ -51,6 +54,7 @@ experiences:
       - work: 資治通鑑
         part: 卷004
         kind: classic
+    personalActivity: true
   - id: weizhao-liushiyi
     label: 秦取六十一城
     year: -289
@@ -76,6 +80,7 @@ experiences:
       - work: 資治通鑑
         part: 卷004
         kind: classic
+    personalActivity: true
 ---
 
 魏昭王，名遫，《资治通鉴》于「魏襄王薨，子昭王〔遫〕立」下记其名。《魏世家》则记「哀王卒，子昭王立」，两书世系相异，一说过继哀王之后，一说过继襄王之后，此处并存不混。周赧王十九年（前296）昭王立。即位之初秦国的压迫已至：元年秦拔襄城，二年与秦战不利。三年（前293）魏佐韩攻秦，秦以白起为将，败魏、韩之师于伊阙，斩首二十四万级，虏韩将公孙喜，又拔五城。昭王一朝对秦的弱势，从即位第三年起便已成定局。

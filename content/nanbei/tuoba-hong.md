@@ -13,6 +13,8 @@ birth: 454
 birthAccuracy: exact
 death: 476
 deathAccuracy: exact
+activePlaces:
+  - datong
 title: 北魏献文帝，传位后崩
 tags:
   - 南北朝
@@ -35,6 +37,7 @@ experiences:
       - work: 魏书
         part: 显祖纪
         kind: classic
+    personalActivity: true
   - id: tuoba-hong-lvliang
     label: 吕梁破宋
     year: 467
@@ -45,6 +48,7 @@ experiences:
       - work: 魏书
         part: 显祖纪
         kind: classic
+    personalActivity: true
   - id: tuoba-hong-shanwei
     label: 禅位太子
     year: 471
@@ -55,6 +59,7 @@ experiences:
       - work: 魏书
         part: 显祖纪
         kind: classic
+    personalActivity: true
 ---
 
 显祖献文皇帝讳弘，文成长子，母李贵人。兴光元年生于阴山，太安二年立太子，聪叡仁孝，礼师友，学涉经书，论者谓有济民之表。高宗崩后乙浑矫诏杀人，陆丽自汤泉赴难，帝与旧臣定计枭其首于禁中。

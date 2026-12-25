@@ -36,6 +36,7 @@ experiences:
       - work: 梁书
         part: 武帝纪
         kind: classic
+    personalActivity: true
   - id: hou-jing-han-guo
     label: 僭号汉
     year: 551
@@ -46,6 +47,7 @@ experiences:
       - work: 梁书
         part: 侯景传
         kind: classic
+    personalActivity: true
   - id: hou-jing-chengsheng-ping
     label: 承圣平景就戮
     year: 552

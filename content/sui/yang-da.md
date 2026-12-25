@@ -17,6 +17,7 @@ deathAccuracy: exact
 deathNote: 大业八年辽东之役，领右武卫将军，进位左光禄大夫，卒于师，时年六十二（隋书·观德王雄传附弟达）；资治通鉴卷一百八十一系其薨于大业八年五月壬午，故卒年作 exact。
 activePlaces:
   - luoyang
+  - changan
 title: 纳言，营建东都副监，卒于辽东之役
 tags:
   - 隋
@@ -63,6 +64,7 @@ experiences:
       - work: 隋书
         part: 卷一·高祖纪上
         kind: classic
+    personalActivity: true
   - id: pin-muzai-diyi
     label: 品天下牧宰第一，擢工部尚书
     year: 595
@@ -75,6 +77,7 @@ experiences:
       - work: 隋书
         part: 卷二·高祖纪下
         kind: classic
+    personalActivity: true
   - id: qian-nayan
     label: 迁纳言，参预帝后山陵制度
     year: 602
@@ -90,6 +93,7 @@ experiences:
       - work: 隋书
         part: 卷四十三·列传第八·观德王雄传附弟达
         kind: classic
+    personalActivity: true
   - id: yingjian-dongdu
     label: 领营东都副监，营建东京
     yearAccuracy: unknown
@@ -105,6 +109,7 @@ experiences:
       - work: 隋书
         part: 卷四十三·列传第八·观德王雄传附弟达
         kind: classic
+    personalActivity: true
   - id: liaodong-zhiyi-zushi
     label: 辽东之役卒于师
     year: 612

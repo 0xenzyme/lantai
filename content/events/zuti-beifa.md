@@ -33,6 +33,8 @@ people:
   - shi-le
   - shi-hu
 result: 黄河以南尽为晋土，与后赵隔河对峙；祖逖卒后成果尽失
+causes:
+  - yongjia-zhiluan
 tags:
   - campaign
   - 北伐

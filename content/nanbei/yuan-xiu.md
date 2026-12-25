@@ -14,6 +14,9 @@ birthAccuracy: approx
 birthNote: 生年无史料直书，由卒年与享年虚岁上推。据「閏十二月癸巳，帝為宇文黑獺所害，時年二十五」raw/北朝/魏書/卷11.md:146
 death: 534
 deathAccuracy: exact
+activePlaces:
+  - luoyang
+  - changan
 title: 北魏孝武帝，西迁依宇文泰
 sources:
   - work: 魏书
@@ -33,6 +36,7 @@ experiences:
         part: 卷011·废出三帝纪·出帝
         kind: classic
     note: 齐献武王与百官议立高祖后裔，修自平阳王继位。
+    personalActivity: true
   - id: yuan-xiu-xiguan
     label: 永熙西迁
     year: 534
@@ -42,6 +46,7 @@ experiences:
         part: 卷011·废出三帝纪·出帝
         kind: classic
     note: 七月己酉帝为斛斯椿等迫胁出长安，齐献武王迎驾；八月帝不听还洛，留关西。
+    personalActivity: true
   - id: yuan-xiu-yuhai
     label: 关中遇害
     year: 534

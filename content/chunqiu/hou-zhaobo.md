@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -517
 deathAccuracy: exact
 deathNote: 《左传》昭公二十五年记孟氏杀郈昭伯，系前517年。
+activePlaces:
+  - qufu
 title: 鲁大夫，助昭公攻季氏
 sources:
   - work: 春秋左傳正義
@@ -39,6 +41,7 @@ experiences:
       - work: 史记
         part: 魯周公世家
         kind: classic
+    personalActivity: true
   - id: hou-zhaobo-beisha
     label: 被孟氏所杀
     year: -517

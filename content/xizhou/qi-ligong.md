@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -816
 deathAccuracy: exact
 deathNote: 《今本竹书纪年》直系齐人弑厉公于宣王十二年；《十二诸侯年表》以宣王元年为前827年、十二年为前816年。
+activePlaces:
+  - linzi
 title: 齐厉公，齐人所弑
 tags:
   - 齐

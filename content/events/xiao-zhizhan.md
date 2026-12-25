@@ -28,6 +28,8 @@ people:
 result: 晋与姜戎设伏尽获秦三帅，秦师覆没，东进受挫
 causes:
   - chengpu-zhizhan
+consequences:
+  - qinmu-baxirong
 sources:
   - work: 春秋左傳正義
     part: 卷16

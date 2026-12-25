@@ -15,6 +15,8 @@ birthNote: 元人书史不载生年，近人多系于一二四六年前后。
 death: 1302
 deathAccuracy: approx
 deathNote: 常见著录系卒于大德六年（一三〇二）。
+activePlaces:
+  - hangzhou
 title: 困学草书，与赵齐名
 tags:
   - 元

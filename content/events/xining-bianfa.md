@@ -23,6 +23,9 @@ result: 青苗、免役、保甲、保马、方田、市易等作为一套新法
 consequences:
   - yuanyou-genghua
   - xihe-kaibian
+  - qingmiao-muyifa
+  - yuanfeng-songxia-zhanzheng
+  - wutai-shi-an
 aliases:
   - 王安石变法
   - 熙丰新法

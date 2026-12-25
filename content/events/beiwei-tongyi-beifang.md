@@ -27,6 +27,7 @@ people:
 result: 439 年灭北凉，北方归于统一，与刘宋形成南北对峙
 causes:
   - canhepo-zhizhan
+  - taiwudi-jiwei
 consequences:
   - beiwei-ke-tongwan
   - beiwei-mie-beiyan

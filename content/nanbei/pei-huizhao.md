@@ -29,6 +29,7 @@ experiences:
       - work: 南齐书
         part: 卷020·皇后
         kind: classic
+    personalActivity: true
   - id: pei-huizhao-taizi
     label: 建元为皇太子妃
     year: 479

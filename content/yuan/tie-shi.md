@@ -35,6 +35,7 @@ experiences:
       - work: 元史
         part: 卷二十七·英宗本纪
         kind: classic
+    personalActivity: true
   - id: tie-shi-dushu-yushi
     label: 独署御史台
     year: 1323
@@ -45,6 +46,7 @@ experiences:
       - work: 元史
         part: 卷二十八·英宗本纪
         kind: classic
+    personalActivity: true
   - id: nanpo-zhibian
     label: 南坡之变
     yearAccuracy: unknown
@@ -54,6 +56,7 @@ experiences:
       - work: 元史
         part: 卷二十八·英宗本纪
         kind: classic
+    personalActivity: true
 ---
 
 《元史·英宗本纪》记至治元年十一月辛巳命御史大夫铁失领左、右阿速卫；至治二年二月又赐铁失父祖碑；卷二十七又记其年十一月命御史大夫铁失领左、右阿速卫。他与已故权相铁木迭儿一系相联：同纪载铁木迭儿子前治书侍御史锁南参与南坡之谋，铁失弟宣徽使锁南亦在其列。英宗初政罢徽政、稽核赃案，至治三年五月毁铁木迭儿父祖碑并追夺官爵之后，铁失仍得以独署御史大夫事，正月又奉命振举台纲，台宪与兵权握于其手。

@@ -10,6 +10,8 @@ categories:
   - diplomat
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - beijing
 title: 纵横燕齐韩魏的游说士
 sources:
   - work: 史記

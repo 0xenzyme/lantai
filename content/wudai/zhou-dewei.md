@@ -14,6 +14,8 @@ deathAccuracy: exact
 deathNote: 天祐十五年十二月癸亥，周德威父子战死于胡柳陂。该日换算为公历 919 年初，史书系在天祐十五年（918）卷末。
 activePlaces:
   - beijing
+  - luzhou
+  - baixiang
 title: 解潞州围、取幽州的晋将
 tags:
   - 五代
@@ -41,6 +43,7 @@ experiences:
       - work: 新五代史
         part: 卷25·唐臣传·周德威
         kind: classic
+    personalActivity: true
   - id: defeats-liang-at-baixiang
     label: 柏乡击退梁军
     year: 911
@@ -54,6 +57,7 @@ experiences:
       - work: 旧五代史
         part: 卷56·唐书·周德威传·柏乡
         kind: classic
+    personalActivity: true
   - id: takes-youzhou
     label: 攻燕并领卢龙
     event: houdang-mie-yan
@@ -66,6 +70,7 @@ experiences:
       - work: 旧五代史
         part: 卷56·唐书·周德威传·平燕
         kind: classic
+    personalActivity: true
   - id: holds-youzhou
     label: 固守幽州待援
     event: youzhou-baowei
@@ -81,6 +86,7 @@ experiences:
       - work: 旧五代史
         part: 卷56·唐书·周德威、符存审传·幽州
         kind: classic
+    personalActivity: true
   - id: dies-at-huliubei
     label: 胡柳陂战殁
     year: 919

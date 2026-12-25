@@ -45,6 +45,7 @@ experiences:
       - work: 旧唐书
         part: 卷1·本纪第一 高祖
         kind: classic
+    personalActivity: true
   - id: tang-jian-guo
     label: 受禅登极称帝，建立大唐
     yearAccuracy: unknown
@@ -54,6 +55,7 @@ experiences:
       - work: 旧唐书
         part: 卷1·本纪第一 高祖
         kind: classic
+    personalActivity: true
   - id: zuyongdiao-zhidu
     label: 颁行武德令，确立租庸调法
     yearAccuracy: unknown
@@ -63,6 +65,7 @@ experiences:
       - work: 旧唐书
         part: 卷48·食货志
         kind: classic
+    personalActivity: true
   - id: xuanwu-zhibian
     label: 玄武门之变爆发，内禅传位
     yearAccuracy: unknown
@@ -72,6 +75,7 @@ experiences:
       - work: 旧唐书
         part: 卷1·本纪第一 高祖
         kind: classic
+    personalActivity: true
 ---
 
 陇西成纪人，西魏八柱国之一、唐国公李虎之孙，北周安州总管李昞之子，隋文帝独孤皇后之甥。李渊七岁袭封唐国公，沉雅博识，任侠好客，历任谯、陇、岐三州刺史，备受隋室倚重。大业末年天下大乱，盗贼蜂起，李渊受命出任太原留守，统领北境重兵，暗中招兵买马、结纳四方豪杰，蓄力待时。

@@ -36,6 +36,7 @@ experiences:
       - work: 清史稿
         part: 卷475·洪秀全传
         kind: classic
+    personalActivity: true
   - id: fys-suoyidu
     label: 先驱入湘，蓑衣渡中炮死
     year: 1852

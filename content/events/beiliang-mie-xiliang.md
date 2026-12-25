@@ -18,6 +18,8 @@ polity:
 people:
   - juqu-mengxun
 result: 蒙逊入酒泉，李恂弃敦煌奔北山，旋败死，西凉亡。
+consequences:
+  - juqu-mengxun-zu
 aliases:
   - 蒙逊灭西凉
 sources:

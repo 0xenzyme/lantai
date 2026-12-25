@@ -20,6 +20,9 @@ people:
   - yang-guang
   - yang-yong
 result: 废皇太子勇及诸子并为庶人，杀柱国史万岁；以晋王广为皇太子，诏东宫官属不得称臣于皇太子。
+consequences:
+  - renshou-gongbian
+  - yangdi-jiwei
 aliases:
   - 杨广立为太子
   - 废杨勇

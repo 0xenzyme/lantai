@@ -48,6 +48,7 @@ experiences:
       - work: 旧五代史
         part: 卷108·李崧传
         kind: classic
+    personalActivity: true
   - id: becomes-jin-chancellor
     label: 后晋拜相兼枢密使
     year: 936
@@ -57,6 +58,7 @@ experiences:
       - work: 旧五代史
         part: 卷108·李崧传
         kind: classic
+    personalActivity: true
   - id: executed-with-family
     label: 后汉遭诬族诛
     year: 948

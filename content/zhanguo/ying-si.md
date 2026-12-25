@@ -15,6 +15,8 @@ birthNote: 《秦本紀》記惠文君三年冠；《史記三家註》引《禮
 death: -311
 deathAccuracy: exact
 deathNote: 《資治通鑑》卷003赧王四年前311年記秦惠王薨、子武王立；《秦本紀》同記惠王卒、武王立。
+activePlaces:
+  - xianyang
 title: 秦王，车裂商鞅，用张仪取河西
 tags:
   - 秦国
@@ -57,6 +59,7 @@ experiences:
       - work: 資治通鑑
         part: 卷002
         kind: classic
+    personalActivity: true
   - id: qin-huiwen-chengwang
     label: 称王改元
     year: -325
@@ -69,6 +72,7 @@ experiences:
       - work: 史記
         part: 張儀列傳
         kind: classic
+    personalActivity: true
   - id: qin-huiwen-mianshu
     label: 司马错灭蜀
     year: -316
@@ -81,6 +85,7 @@ experiences:
       - work: 史記
         part: 張儀列傳
         kind: classic
+    personalActivity: true
   - id: qin-huiwen-danyang
     label: 丹阳败楚置汉中郡
     year: -312
@@ -93,6 +98,7 @@ experiences:
       - work: 資治通鑑
         part: 卷003
         kind: classic
+    personalActivity: true
   - id: qin-huiwen-death
     label: 惠文王卒
     year: -311

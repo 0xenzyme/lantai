@@ -12,6 +12,8 @@ categories:
 primary: royal-kin
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - xinzheng
 title: 郑穆公子罕，郑成公卒后当国
 sources:
   - work: 春秋左傳正義

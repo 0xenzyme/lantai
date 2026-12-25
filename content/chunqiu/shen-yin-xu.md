@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -506
 deathAccuracy: exact
 deathNote: 《春秋左传正义》卷54《定公四年传》记柏举之役吴入郢后，左司马戌在雍澨负伤而死；定公四年折合前506年。
+activePlaces:
+  - jiangling
 title: 楚左司马
 sources:
   - work: 春秋左傳正義
@@ -33,6 +35,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷53
         kind: classic
+    personalActivity: true
   - id: shen-yin-xu-jiao-wu
     label: 救潜与救弦
     year: -511
@@ -43,6 +46,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷53
         kind: classic
+    personalActivity: true
   - id: shen-yin-xu-boju
     label: 柏举之役战死
     yearAccuracy: unknown
@@ -52,6 +56,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷54
         kind: classic
+    personalActivity: true
 ---
 
 沈尹戌是楚国左司马。鲁昭公二十四年，楚王率舟师巡行吴境时，他进谏说不抚民却使百姓劳苦，吴国未动而楚先招致其来攻，楚境又缺乏防备，必会失邑。吴军后来沿楚军旧迹攻灭巢、钟离，沈尹戌称这是“亡郢之始”。他指出的危险不止是吴国出兵，也在楚国让边地守备空虚。

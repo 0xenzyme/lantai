@@ -211,6 +211,9 @@ relations:
   - source: ao-bai
     target: su-ke-sa-ha
     type: rival
+  - source: su-ke-sa-ha
+    target: suo-ni
+    type: peer
 events:
   - wudi-tuogu
   - baidi-tuogu

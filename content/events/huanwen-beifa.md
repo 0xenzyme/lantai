@@ -36,6 +36,8 @@ people:
   - murong-chui
   - fu-jian
 result: 三次皆未定中原：354年入关中粮尽退，356年一度收复洛阳（旋复失），369年枋头大败；桓温威望受挫后转谋废立
+causes:
+  - huanwen-mie-chenghan
 tags:
   - campaign
   - 北伐

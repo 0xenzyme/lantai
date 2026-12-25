@@ -18,6 +18,10 @@
     "yuan"
   ],
   "gender": "female",
+  "activePlaces": [
+    "beijing",
+    "shangdu-yuan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -35,6 +39,30 @@
       "directed": false,
       "notes": [
         "至正十四年并奉旨招谕方国珍"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "da-na-shi-li",
+      "target": "shun-di",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "答纳失里为元顺帝第一任皇后，至顺四年立为后、元统二年授册宝。（《元史·卷一百一十四·后妃一》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "da-na-shi-li",
+      "target": "yan-tiemuer",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "答纳失里为太师太平王燕铁木儿之女。（《元史·卷一百一十四·后妃一》）"
       ],
       "topicIds": [
         "yuan"
@@ -57,7 +85,16 @@
           "part": "后妃一",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "燕铁木儿",
+            "personId": "yan-tiemuer"
+          }
+        ]
+      }
     },
     {
       "id": "yuan-tong-shou-ce",
@@ -72,7 +109,8 @@
           "part": "后妃一",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "tang-qishi-an",
@@ -95,6 +133,12 @@
       "work": "元史",
       "part": "后妃一",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "燕铁木儿",
+      "personId": "yan-tiemuer"
     }
   ]
 }

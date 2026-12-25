@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -746
 deathAccuracy: approx
 deathNote: 《今本竹书纪年·晋纪》记平王二十五年晋文侯薨；前746年沿用既有王年换算，原典未直录公元前年，故作约略。
+activePlaces:
+  - luoyang
 title: 晋文侯，辅佐平王东迁
 tags:
   - 晋
@@ -68,12 +70,15 @@ experiences:
         kind: classic
   - id: chou-sha-xiewang
     label: 杀王子余臣于携
-    yearAccuracy: unknown
+    yearAccuracy: exact
     note: 《今本竹书纪年》将此事系于平王二十一年。
     sources:
       - work: 今本竹書紀年
         part: 晋纪
         kind: classic
+    year: -750
+    yearNote: 《今本竹书纪年·晋纪》平王二十一年记晋文侯杀王子余臣于携，折合前750年。
+    personalActivity: true
 ---
 
 晋文侯名仇，是晋穆侯太子。穆侯死后，其弟殇叔自立，太子仇出奔。《史记·晋世家》记仇后来率其徒袭殇叔而立；《今本竹书纪年·周纪》在幽王元年明确记太子仇归晋、杀殇叔，晋人立他为文侯。《史记》以殇叔四年叙此事，两书记事方式不同。

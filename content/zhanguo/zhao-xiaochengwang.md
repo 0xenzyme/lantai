@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -245
 deathAccuracy: exact
 deathNote: 《史記·趙世家》载孝成王二十年秦王政初立、二十一年卒；《資治通鑑·卷006》明确始皇帝元年为前246年、二年为前245年，二年记赵孝成王薨，故定前245年。
+activePlaces:
+  - handan
 title: 赵孝成王，受上党、长平败与邯郸解围时在位
 tags:
   - 赵国
@@ -44,6 +46,7 @@ experiences:
       - work: 史記
         part: 趙世家
         kind: classic
+    personalActivity: true
   - id: zhaoxiao-handan
     label: 邯郸获楚魏援兵解围
     yearAccuracy: unknown
@@ -53,6 +56,7 @@ experiences:
       - work: 史記
         part: 趙世家
         kind: classic
+    personalActivity: true
 ---
 
 赵惠文王死后，太子丹即位为孝成王。元年秦军攻赵，夺三城，王新立而太后主持朝政。赵向齐求援，齐要求长安君入质，太后起初不肯。左师触龙进见，以为子孙计长远为说，太后态度转变，赵最终得到齐军。这段记载说明新王初期重大对外交涉由太后掌握，不能把触龙与太后的决断直接写作孝成王个人决策。赵国此时已受秦军进逼，既要守城，又要以宗室人质换取外援。孝成王在位开局的结构，是王位新立、太后用事和秦赵边境压力同时发生。

@@ -29,6 +29,7 @@ experiences:
         part: 卷013·赵僭王招
         kind: classic
     yearNote: 建德五年步骑一万出华谷攻齐汾州诸城。
+    personalActivity: true
   - id: yuwen-zhao-jiuhu
     label: 讨稽胡擒没铎
     year: 577
@@ -39,6 +40,7 @@ experiences:
         part: 卷049·稽胡传
         kind: classic
     yearNote: 为行军长史与齐王宪讨稽胡，擒刘没铎斩之。
+    personalActivity: true
   - id: yuwen-zhao-yangjian
     label: 宴刺杨坚败诛
     year: 580

@@ -35,6 +35,7 @@ experiences:
       - work: 春秋左傳正義
         part: 文公二年
         kind: classic
+    personalActivity: true
   - id: shi-hu-625-rebellion
     label: 与箕郑父等作乱
     year: -619
@@ -44,6 +45,7 @@ experiences:
       - work: 春秋左傳正義
         part: 文公八年
         kind: classic
+    personalActivity: true
   - id: shi-hu-625-killed
     label: 晋人杀士縠
     year: -618

@@ -265,3 +265,12 @@
 | [wang-xianzhi](liangjin/wang-xianzhi.md) | 王献之 | 王献之 | full |
 | [wang-ningzhi](liangjin/wang-ningzhi.md) | 王凝之 | 王凝之 | brief |
 | [chang-qu](liangjin/chang-qu.md) | 常璩 | 常璩 | full |
+| [gu-rong](liangjin/gu-rong.md) | 顾荣 | 顾荣 | full |
+| [gu-zhong](liangjin/gu-zhong.md) | 顾众 | 顾众 | full |
+| [yu-tan](liangjin/yu-tan.md) | 虞潭 | 虞潭 | full |
+| [yu-xi](liangjin/yu-xi.md) | 虞喜 | 虞喜 | full |
+| [yu-yu](liangjin/yu-yu.md) | 虞预 | 虞预 | full |
+| [zhou-zha](liangjin/zhou-zha.md) | 周札 | 周札 | full |
+| [zhou-xie](liangjin/zhou-xie.md) | 周勰 | 周勰 | full |
+| [zhang-han-jiying](liangjin/zhang-han-jiying.md) | 张翰 | 张翰 | full |
+| [zhang-ping](liangjin/zhang-ping.md) | 张凭 | 张凭 | full |

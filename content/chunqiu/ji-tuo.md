@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -682
 deathAccuracy: exact
 deathNote: 《史記·周本紀》記莊王十五年崩、子釐王胡齊立；《史記三家註·十二諸侯年表》前696年欄為莊王元年、前682年欄為十五年、前681年欄為釐王元年。三處連成同一紀年鏈，故保留前682年；《今本竹書紀年·晉紀》未直記莊王卒年。
+activePlaces:
+  - luoyang
 title: 周王；挫敗周公黑肩立王子克之謀
 tags:
   - 周公黑肩
@@ -47,6 +49,7 @@ experiences:
       - work: 今本竹書紀年
         part: 晉紀
         kind: classic
+    personalActivity: true
   - id: heijian-zimou
     label: 周公黑肩謀立王子克
     yearAccuracy: unknown

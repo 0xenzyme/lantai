@@ -60,6 +60,30 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "chen-min",
+      "target": "gu-rong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "陈敏据江东反，顾荣佯受官而密联周玘、甘卓反正灭敏。（《晋书》卷六十八·顾荣传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "chen-min",
+      "target": "yu-tan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "陈敏反，虞潭东下讨敏弟陈赞于江州并平陈恢。（《晋书》卷七十六·虞潭传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [],
@@ -148,7 +172,15 @@
           "part": "卷100·陈敏传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "顾荣",
+            "personId": "gu-rong"
+          }
+        ]
+      }
     },
     {
       "id": "yongjia-one-jiangcheng-si",
@@ -174,6 +206,10 @@
           {
             "text": "周玘",
             "personId": "zhou-qi"
+          },
+          {
+            "text": "顾荣",
+            "personId": "gu-rong"
           }
         ]
       }
@@ -195,6 +231,10 @@
     {
       "text": "石冰",
       "personId": "shi-bing"
+    },
+    {
+      "text": "顾荣",
+      "personId": "gu-rong"
     },
     {
       "text": "周玘",

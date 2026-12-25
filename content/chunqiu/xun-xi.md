@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -651
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷12僖公九年傳明記獻公卒後十月里克殺奚齊、十一月殺公子卓而荀息死之，僖公九年為前651年；僖公十年經雖追書里克弑卓及荀息，注明從赴、弑事實在前年。
+activePlaces:
+  - quwo
 title: 借道伐虢的晋臣，守诺死于卓子之乱
 tags:
   - 假道伐虢
@@ -49,6 +51,7 @@ experiences:
       - work: 史記
         part: 晉世家
         kind: classic
+    personalActivity: true
   - id: xunxi-shougu
     label: 受献公托付辅奚齐
     yearAccuracy: unknown

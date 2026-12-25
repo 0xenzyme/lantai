@@ -71,6 +71,7 @@ experiences:
       - work: 资治通鉴
         part: 卷280·后晋纪·天福元年
         kind: classic
+    personalActivity: true
   - id: jian-jin
     label: 受援即位，建立后晋
     event: houjin-jianli
@@ -83,6 +84,7 @@ experiences:
       - work: 资治通鉴
         part: 卷280·后晋纪·天福元年
         kind: classic
+    personalActivity: true
   - id: zheng-an-chong-rong
     label: 杜重威在宗城击败安重荣
     year: 942

@@ -14,6 +14,10 @@ birthAccuracy: unknown
 death: 552
 deathAccuracy: exact
 deathNote: 「廢帝元年正月，土門發兵擊蠕蠕，大破之於懷荒北。阿那瓌自殺」（北史·突厥传），系西魏废帝元年。
+activePlaces:
+  - mobei
+  - woye-zhen
+  - luoyang
 title: 柔然可汗，助魏平六镇而复兴柔然，终为突厥所破自杀
 tags:
   - 南北朝
@@ -36,6 +40,7 @@ experiences:
       - work: 北史
         part: 卷004
         kind: classic
+    personalActivity: true
   - id: liuzhen-zhiluan
     label: 六镇之乱
     yearAccuracy: unknown
@@ -45,6 +50,7 @@ experiences:
       - work: 北史
         part: 突厥传
         kind: classic
+    personalActivity: true
   - id: tujue-po-rouran
     label: 突厥破柔然
     yearAccuracy: unknown

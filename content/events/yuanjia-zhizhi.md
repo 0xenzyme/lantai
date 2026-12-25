@@ -18,6 +18,10 @@ polity:
 people:
   - liu-yilong
 result: 江南出现三十年小康，453 年起为内乱与北伐失利所终结
+causes:
+  - liu-yu-dai-jin
+consequences:
+  - yuanjia-beifa
 aliases:
   - 元嘉治世
 sources:

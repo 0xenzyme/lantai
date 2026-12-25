@@ -23,6 +23,7 @@ causes:
   - mengan-mouke-zhi
 consequences:
   - hushibugang-zhizhan
+  - nvzhen-wenzi
 sources:
   - work: 金史
     part: 太祖本纪

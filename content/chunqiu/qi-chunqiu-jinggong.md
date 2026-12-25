@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -490
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷57鲁哀公五年经直书“秋九月癸酉齐侯杵臼卒”，鲁哀公五年对应前490；《史记·齐太公世家》亦记景公五十八年秋卒。
+activePlaces:
+  - linzi
 title: 久居齐君位，晚年立少子荼
 aliases:
   - 齐景公

@@ -30,6 +30,7 @@ experiences:
       - work: 元史
         part: 卷203·工艺·孙威
         kind: classic
+    personalActivity: true
   - id: sun-wei-death
     label: 岁庚子卒
     year: 1240

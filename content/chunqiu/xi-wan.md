@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -515
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷52昭公二十七年经记楚杀郤宛；传记郤氏遭攻后郤宛自杀，系于前515年。
+activePlaces:
+  - jiangling
 title: 楚左尹，费无极谗陷
 sources:
   - work: 春秋左傳正義
@@ -28,6 +30,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷52
         kind: classic
+    personalActivity: true
   - id: xiwan-slandered
     label: 费无极谗陷
     year: -515

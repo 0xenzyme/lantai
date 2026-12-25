@@ -70,6 +70,7 @@ experiences:
       - work: 资治通鉴
         part: 卷174·陈纪八
         kind: classic
+    personalActivity: true
   - id: renshou-youwei-shuai
     label: 仁寿初拜太子右卫率
     year: 601
@@ -80,6 +81,7 @@ experiences:
       - work: 隋书
         part: 卷60·列传第二十五 于仲文
         kind: classic
+    personalActivity: true
   - id: daye-youyi
     label: 炀帝即位迁右翊卫大将军
     year: 604
@@ -90,6 +92,7 @@ experiences:
       - work: 隋书
         part: 卷60·列传第二十五 于仲文
         kind: classic
+    personalActivity: true
   - id: congzheng-tugu-hun
     label: 从帝讨吐谷浑，进位光禄大夫
     year: 609
@@ -102,6 +105,7 @@ experiences:
       - work: 隋书
         part: 卷3·帝纪第三 炀帝纪上
         kind: classic
+    personalActivity: true
   - id: liaodong-shashui
     label: 辽东之役，萨水败绩独系忧卒
     year: 612

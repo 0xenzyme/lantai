@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -613
 deathAccuracy: exact
 deathNote: 《史記三家註·十二諸侯年表》列前618年為頃王元年、前613年為六年頃王崩；《今本竹書紀年·晉紀》頃王元年癸卯、六年記王陟；《春秋左傳正義》魯文公十四年傳亦記頃王崩。
+activePlaces:
+  - luoyang
 title: 周顷王，崩时王室公卿争政
 tags:
   - 周王室
@@ -50,6 +52,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: qingwang-beng
     label: 顷王崩
     year: -613

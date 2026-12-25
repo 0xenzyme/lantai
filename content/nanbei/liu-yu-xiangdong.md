@@ -15,6 +15,8 @@ birthNote: 本纪书「元嘉十六年十月戊寅生」（宋书·明帝纪）�
 death: 472
 deathAccuracy: exact
 deathNote: 「是日，上崩于景福殿，时年三十四」（宋书·明帝纪），系泰豫元年四月。
+activePlaces:
+  - nanjing
 title: 宋明帝，诛前废帝而入纂大统
 tags:
   - 南北朝
@@ -37,6 +39,7 @@ experiences:
       - work: 宋书
         part: 明帝纪
         kind: classic
+    personalActivity: true
   - id: liu-yu-jinghe-dengji
     label: 泰始即位
     year: 465
@@ -47,6 +50,7 @@ experiences:
       - work: 宋书
         part: 明帝纪
         kind: classic
+    personalActivity: true
   - id: liu-yu-shou-jiwei
     label: 诛前废帝入统
     year: 465
@@ -57,6 +61,7 @@ experiences:
       - work: 宋书
         part: 明帝纪
         kind: classic
+    personalActivity: true
   - id: liu-yu-shibei
     label: 失淮北四州
     year: 467
@@ -66,6 +71,7 @@ experiences:
       - work: 宋书
         part: 明帝纪
         kind: classic
+    personalActivity: true
 ---
 
 宋文帝第八子，元嘉十六年十月戊寅生，二十五年封淮阳王，二十九年改封湘东王。孝建、大明间历镇京口、徐州及雍梁北秦等边任，景和元年出镇南豫，部曲渐盛；废帝景和末被召入朝，留停都中，屡遭疑忌。时废帝左右常虑祸及，人人有异志，彧与阮佃夫、李道儿等密结，又赖宗越、谭金辈宿卫可恃，遂于十一月二十九日夜使寿寂之等弑帝于后堂，先行定策再奉笺迎立之议。

@@ -18,6 +18,9 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -88,6 +91,18 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "a-san",
+      "target": "tie-mu-dieer",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "延祐七年二月左丞相阿散与铁木迭儿同奏请拘四川平章赵世延入京，后受赐田宅。（《元史·卷二十七·英宗纪一》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [
@@ -128,7 +143,8 @@
           "part": "奸臣传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "tie-mudieer-sha-baiyang",

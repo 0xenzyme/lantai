@@ -16,6 +16,7 @@ deathNote: 至元二十六年十二月卒，年五十六。
 activePlaces:
   - xiangyang
   - hangzhou
+  - zhenjiang
 title: 逊都思名将，征日丧师
 tags:
   - 元
@@ -37,6 +38,7 @@ experiences:
       - work: 元史
         part: 卷129·列传第十六
         kind: classic
+    personalActivity: true
   - id: du-jiang-pojiashan
     label: 渡江破焦山舟师
     year: 1275
@@ -47,6 +49,7 @@ experiences:
       - work: 元史
         part: 卷129·列传第十六
         kind: classic
+    personalActivity: true
   - id: zheng-dong-sangshi
     label: 征东行省丧师
     year: 1281
@@ -57,6 +60,7 @@ experiences:
       - work: 元史
         part: 卷129·列传第十六
         kind: classic
+    personalActivity: true
 ---
 
 阿塔海，逊都思人，祖塔海拔都儿从太祖同饮黑河水，父卜花袭千户。阿塔海魁伟有度，袭千户后从兀良合歹征云南，还事世祖于潜邸。至元九年驰驿督诸军攻襄阳，下城后擢镇国上将军、淮西行枢密院副使，筑正阳东西城；宋将夏贵乘水溢来争，阿塔海击破之。

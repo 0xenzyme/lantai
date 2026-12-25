@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -506
 deathAccuracy: exact
 deathNote: 《春秋左传正义》鲁定公四年（前506）直书“反自召陵，郑子大叔未至而卒”；句中卒者为郑子大叔，晋赵简子随后为他临哭。
+activePlaces:
+  - xinzheng
 title: 郑卿游吉，继子产执政并论宽猛
 sources:
   - work: 春秋左傳正義
@@ -40,6 +42,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公二十年
         kind: classic
+    personalActivity: true
   - id: distinguishes-rites-and-forms
     label: 黄父之会向赵简子论礼与仪
     year: -517
@@ -49,6 +52,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公二十有五年
         kind: classic
+    personalActivity: true
   - id: dies-returning-from-shaoling
     label: 从召陵返郑，未至而卒
     year: -506

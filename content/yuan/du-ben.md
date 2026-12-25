@@ -30,6 +30,7 @@ experiences:
       - work: 元史
         part: 隐逸·杜本
         kind: classic
+    personalActivity: true
   - id: zhi-zheng-san-nian-zhao
     label: 至正三年诏征
     year: 1343
@@ -40,6 +41,7 @@ experiences:
       - work: 元史
         part: 隐逸·杜本
         kind: classic
+    personalActivity: true
 ---
 
 杜本字伯原，其先居京兆，后徙临江清江。博学善属文，江浙行省丞相忽剌朮得其救荒策，入为御史大夫后力荐于武宗；尝被召京师，未几归隐武夷。文宗闻其名，即位以币征，不起。

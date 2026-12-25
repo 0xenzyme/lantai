@@ -37,6 +37,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十有七年
         kind: classic
+    personalActivity: true
   - id: stays-in-power-after-jin-intervention
     label: 晋国欲纳捷菑，邾人坚持定公年长
     year: -613
@@ -55,6 +56,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十有七年
         kind: classic
+    personalActivity: true
 ---
 
 玃且是邾文公与元妃齐姜所生；二妃晋姬另生捷菑。文公去世后，邾人立玃且为君，捷菑出奔晋国。《左传》把两人分别置于不同母亲所生的继承背景中，后来邾人又以玃且年长为由拒绝更换君主，这一亲属与长幼次序成为继承争议的关键。

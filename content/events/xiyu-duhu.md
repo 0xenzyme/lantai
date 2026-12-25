@@ -17,6 +17,8 @@ polity:
 people:
   - zheng-ji
 result: 西域都护府立，汉廷正式设官统辖西域南北道
+consequences:
+  - chen-tang-gong-zhizhi
 aliases:
   - 初置西域都护
   - 郑吉为西域都护

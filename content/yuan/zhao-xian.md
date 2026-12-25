@@ -18,6 +18,10 @@ birthPlaceId: hangzhou
 death: 1323
 deathAccuracy: approx
 deathNote: 卒年本地原典无载：《宋史》本纪止于降封瀛国公；《元史》至顺元年（1330）已市故瀛国公田为大龙翔集庆寺永业，可知此前已卒。原稿 1323 存旧说，精度降为 approx。
+activePlaces:
+  - hangzhou
+  - shangdu-yuan
+  - beijing
 title: 宋恭帝，临安出降
 tags:
   - 宋
@@ -72,6 +76,7 @@ experiences:
       - work: 宋史
         part: 卷四十七·本纪第四十七·瀛国公
         kind: classic
+    personalActivity: true
   - id: chaoshang-jiangfeng
     label: 三月入朝，五月朝上都，降封开府仪同三司、瀛国公
     year: 1276
@@ -85,6 +90,7 @@ experiences:
       - work: 元史
         part: 卷九·世祖本纪六
         kind: classic
+    personalActivity: true
   - id: xuefo-tufan
     label: 至元二十五年赴土番学佛法，后号木波讲师
     year: 1288
@@ -98,6 +104,7 @@ experiences:
       - work: 续资治通鉴
         part: 卷一百八十八
         kind: classic
+    personalActivity: true
 ---
 
 赵㬎是度宗之子，母全皇后，咸淳七年九月己丑生于临安大内。九年十一月授左卫上将军，封嘉国公。度宗诸子中，异母兄赵昰年长，群议欲立昰，贾似道主立嫡，赵㬎遂以嫡承统。咸淳十年七月癸未度宗去世，赵㬎奉遗诏即位于柩前，年方四岁，尊谢太皇太后临朝称诏，全皇后为皇太后；诏命贾似道依文彦博故事独班起居，又以生日为天瑞节，改次年为德祐元年。

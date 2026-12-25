@@ -47,6 +47,7 @@ experiences:
       - work: 清史稿
         part: 卷224·列传十一·郑成功附子锦
         kind: classic
+    personalActivity: true
   - id: zhengjing-xidu-sanfan
     label: 应耿精忠之约渡海西攻
     year: 1674
@@ -56,6 +57,7 @@ experiences:
       - work: 清史稿
         part: 卷224·列传十一·郑成功附子锦
         kind: classic
+    personalActivity: true
   - id: zhengjing-fujian-shoufu
     label: 杰书下福建、诸郡尽复
     year: 1676
@@ -65,6 +67,7 @@ experiences:
       - work: 清史稿
         part: 卷224·列传十一·郑成功附子锦
         kind: classic
+    personalActivity: true
   - id: zhengjing-shimen-shoushi
     label: 厦门金门失守、退归台湾
     year: 1680

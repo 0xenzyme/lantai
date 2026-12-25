@@ -162,6 +162,18 @@
       "topicIds": [
         "nanbei"
       ]
+    },
+    {
+      "source": "hou-jing",
+      "target": "yang-kan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "侯景围台城，羊侃都督城内诸军事，作雉尾炬、地道破景攻具，拒守力战。（《梁书·羊侃传》）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
     }
   ],
   "events": [
@@ -191,7 +203,8 @@
           "part": "武帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "hou-jing-han-guo",
@@ -206,7 +219,8 @@
           "part": "侯景传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "hou-jing-chengsheng-ping",

@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -532
 deathAccuracy: exact
 deathNote: 《春秋左传正义》卷45《昭公十年传》记十二月宋平公卒；昭公十年折合前532年。
+activePlaces:
+  - shangqiu
 title: 宋国国君
 sources:
   - work: 史记
@@ -34,6 +36,7 @@ experiences:
       - work: 史记
         part: 宋微子世家
         kind: classic
+    personalActivity: true
   - id: song-pinggong-pengcheng
     label: 彭城失而复归
     year: -573
@@ -52,6 +55,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷38
         kind: classic
+    personalActivity: true
 ---
 
 子戌是宋共公的少子。共公去世后，司马唐山杀太子肥，并欲杀右师华元；华元一度奔晋，在左师鱼石劝阻后归来。宋人诛唐山，立子戌为君，是为宋平公。平公继位不是常规的太子承袭，而是一次继承危机的结果。《史记·宋微子世家》记共公少子戌受立，未给他记下即位时的政令。

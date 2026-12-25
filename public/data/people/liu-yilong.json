@@ -399,18 +399,36 @@
     },
     {
       "id": "yuanjia-beifa",
+      "activityDate": {
+        "year": 430,
+        "yearAccuracy": "exact",
+        "yearNote": "三次北伐（430、450、452），以 430 年第一次为起点。",
+        "endYear": 452,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "yuanjia-zhizhi",
+      "activityDate": {
+        "year": 424,
+        "yearAccuracy": "exact",
+        "yearNote": "取元嘉年号始终（424–453），以太子劭之乱终结。",
+        "endYear": 453,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "yuanxiong-zhiluan",
+      "activityDate": {
+        "year": 453,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -436,7 +454,8 @@
           "part": "文帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yuanjia-beifa",
@@ -451,6 +470,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -509,6 +529,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

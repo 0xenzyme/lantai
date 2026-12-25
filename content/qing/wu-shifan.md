@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 1681
 deathAccuracy: exact
 deathNote: 清史稿·卷474·吴三桂传附：三桂死后其孙世璠（吴应熊庶子，留云南）被部下拥称帝，改号洪化；康熙二十年十月昆明城陷前夕，线緎等谋执世璠以降，世璠与郭壮图皆自杀，城降后戮其尸、传首京师。
+activePlaces:
+  - kunming
 title: 吴三桂之孙，洪化伪主
 sources:
   - work: 清史稿
@@ -38,6 +40,7 @@ experiences:
       - work: 清史稿
         part: 卷474·列传二百六十一·逆臣传·吴三桂附吴世璠
         kind: classic
+    personalActivity: true
   - id: wushifan-panjiang-shanpo
     label: 高启隆拒战与盘江西坡之败
     year: 1680
@@ -47,6 +50,7 @@ experiences:
       - work: 清史稿
         part: 卷474·列传二百六十一·逆臣传·吴三桂附吴世璠
         kind: classic
+    personalActivity: true
   - id: wushifan-kunming-chengpo
     label: 昆明城破、洪化政权终结
     yearAccuracy: unknown

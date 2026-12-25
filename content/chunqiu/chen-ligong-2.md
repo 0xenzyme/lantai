@@ -31,6 +31,7 @@ experiences:
       - work: 春秋左傳正義
         part: 桓公六年
         kind: classic
+    personalActivity: true
   - id: zu
     label: 陈侯跃卒
     year: -700

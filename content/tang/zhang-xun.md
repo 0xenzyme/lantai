@@ -47,6 +47,7 @@ experiences:
       - work: 新唐书
         part: 张巡传
         kind: classic
+    personalActivity: true
   - id: suiyang-baowei-zhan
     label: 睢阳孤军血战十月，蔽遮江淮半壁
     yearAccuracy: unknown
@@ -59,6 +60,7 @@ experiences:
       - work: 新唐书
         part: 张巡传
         kind: classic
+    personalActivity: true
 ---
 
 邓州南阳人，《旧唐书》作蒲州河东人。张巡天资开敏，少有大志，博通群书，尤喜研读兵法战阵，开元末举进士第。天宝初出任太子通事舍人，后迁清河、真源二县县令。任真源令期间为政严肃仁厚，打击地方豪强不法，抚恤黎庶鳏寡，治民如家，深受吏民爱戴爱敬，县境内政通人和。

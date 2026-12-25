@@ -46,6 +46,30 @@
       "topicIds": [
         "wudai"
       ]
+    },
+    {
+      "source": "li-maozhen",
+      "target": "zhu-wen",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "天复元年至三年朱温围凤翔逾年，李茂贞屡战失利，遂杀韩全诲等向梁求和。（《新五代史·卷四十·李茂贞传》）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
+    },
+    {
+      "source": "han-wo",
+      "target": "li-maozhen",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "昭宗在凤翔时韩偓坚拒为韦贻范草复相制，李茂贞与宦官俱怨之。（《新唐书·卷一百八十三·韩偓传》）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
     }
   ],
   "events": [],
@@ -66,7 +90,8 @@
           "part": "卷40·李茂贞传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "coerces-zhaozong",
@@ -97,6 +122,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -119,7 +145,8 @@
           "part": "卷40·李茂贞传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -127,6 +154,12 @@
       "work": "新五代史",
       "part": "卷40·李茂贞传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "朱温",
+      "personId": "zhu-wen"
     }
   ],
   "proseLinks": {

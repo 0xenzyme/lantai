@@ -57,6 +57,7 @@ experiences:
       - work: 史記
         part: 魏世家
         kind: classic
+    personalActivity: true
   - id: weihui-maling
     label: 魏军败于马陵
     yearAccuracy: unknown

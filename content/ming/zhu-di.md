@@ -55,6 +55,7 @@ experiences:
       - work: 明史
         part: 成祖本纪
         kind: classic
+    personalActivity: true
   - id: xiu-yongle-dadian
     label: 敕修《永乐大典》
     yearAccuracy: unknown
@@ -64,6 +65,7 @@ experiences:
       - work: 明史
         part: 艺文志
         kind: classic
+    personalActivity: true
   - id: zhenghe-xiayang
     label: 遣郑和下西洋
     yearAccuracy: unknown
@@ -73,6 +75,7 @@ experiences:
       - work: 明史
         part: 成祖本纪
         kind: classic
+    personalActivity: true
   - id: yongle-beizheng
     label: 永乐北征
     yearAccuracy: unknown
@@ -82,6 +85,7 @@ experiences:
       - work: 明史
         part: 成祖本纪
         kind: classic
+    personalActivity: true
   - id: beijing-qiandu
     label: 迁都北京
     yearAccuracy: unknown
@@ -91,6 +95,7 @@ experiences:
       - work: 明史
         part: 成祖本纪
         kind: classic
+    personalActivity: true
 ---
 
 明成祖朱棣是太祖第四子，母孝慈高皇后，洪武三年封燕王，十三年之藩北平。《明史》称他「貌奇伟，美髭髯。智勇有大略，能推诚任人」。洪武二十三年，他与晋王同讨乃儿不花，晋王怯不敢进，他倍道趋迤都山，获其全部而还，太祖大喜；此后屡帅诸将出征，并令节制沿边士马，威名大振。太祖崩，皇太孙朱允炆即位，纳齐泰、黄子澄之谋，欲因事以次削除诸王；惮燕王强未发，先废周王橚以牵引燕邸，湘、代、齐、岷皆以罪废，燕王内自危，佯狂称疾。

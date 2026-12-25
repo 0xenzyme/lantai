@@ -66,6 +66,7 @@ experiences:
       - work: 十国春秋
         part: 卷28·韩熙载传
         kind: classic
+    personalActivity: true
   - id: mints-iron-cash
     label: 提议铸铁钱
     yearAccuracy: unknown

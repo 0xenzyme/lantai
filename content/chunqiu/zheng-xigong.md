@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -566
 deathAccuracy: exact
 deathNote: 《春秋》鲁襄公七年（前566）记郑伯髡顽卒于鄵；同年《左传》与《郑世家》均记子驷主使杀害，过程与对外所报死因有异。
+activePlaces:
+  - xinzheng
 title: 郑僖公，赴鄬会途中遇弑
 sources:
   - work: 史記
@@ -37,6 +39,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公七年
         kind: classic
+    personalActivity: true
   - id: visits-jin-in-first-regnal-year
     label: 即位后的元年朝晋
     year: -570
@@ -46,6 +49,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公七年
         kind: classic
+    personalActivity: true
   - id: dies-en-route-to-wei-conference
     label: 赴鄬会途中卒于鄵
     year: -566

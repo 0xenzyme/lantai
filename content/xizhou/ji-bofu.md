@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -771
 deathAccuracy: exact
 deathNote: 《今本竹书纪年·周纪》幽王十一年明记犬戎杀王子伯服，《史记三家注·十二诸侯年表》将该年列为前771年；《史记·周本纪》未记伯服之死。
+activePlaces:
+  - changan
 title: 幽王与褒姒之子
 tags:
   - 废嫡

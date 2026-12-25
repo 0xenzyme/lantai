@@ -13,6 +13,8 @@ birth: 392
 birthAccuracy: exact
 death: 423
 deathAccuracy: exact
+activePlaces:
+  - datong
 title: 北魏明元帝，泰常八年崩
 tags:
   - 南北朝
@@ -45,6 +47,7 @@ experiences:
       - work: 魏书
         part: 太宗纪
         kind: classic
+    personalActivity: true
   - id: tuoba-si-beng
     label: 泰常崩逝
     year: 423

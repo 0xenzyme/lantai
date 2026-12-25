@@ -38,6 +38,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公六年
         kind: classic
+    personalActivity: true
   - id: pinggong-dies
     label: 郁釐卒，杞葬平公
     year: -518

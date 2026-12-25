@@ -61,6 +61,7 @@ experiences:
       - work: 资治通鉴
         part: 卷182
         kind: classic
+    personalActivity: true
   - id: jianhao-chudi
     label: 僭号楚帝于冠军，建元昌达
     year: 618
@@ -81,6 +82,7 @@ experiences:
       - work: 资治通鉴
         part: 卷186
         kind: classic
+    personalActivity: true
   - id: xian-dengzhou
     label: 攻陷邓州，刺史吕子臧死之
     year: 618
@@ -113,6 +115,7 @@ experiences:
       - work: 新唐书
         part: 卷87·列传第十二·朱粲
         kind: classic
+    personalActivity: true
   - id: zhan-luoshui
     label: 东都平，与世充党尤大者同斩于洛水
     year: 621

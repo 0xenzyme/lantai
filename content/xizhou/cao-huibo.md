@@ -42,6 +42,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: huibo-sanshiliu-nian-zu
     label: 在位三十六年而卒
     year: -760

@@ -16,6 +16,10 @@ polity:
 people:
   - liu-yuan
 result: 刘渊即皇帝位，大赦，改元永凤，署置百官。
+causes:
+  - liu-yuan-jian-han
+consequences:
+  - liuyuan-qiandu-pingyang
 aliases:
   - 汉王渊称帝
   - 刘元海称帝

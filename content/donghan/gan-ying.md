@@ -12,6 +12,8 @@ categories:
 primary: explorer
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - tiaozhi
 title: 奉使大秦，抵条支临西海而还
 tags:
   - 东汉

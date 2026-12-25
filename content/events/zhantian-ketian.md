@@ -14,6 +14,8 @@ polity:
 people:
   - sima-yan
 result: 户调之式分别规定民户占田、课田数额，并按官品给定占田限额
+causes:
+  - jin-mie-wu-zhizhan
 sources:
   - work: 晋书
     part: 卷二十六·食货志

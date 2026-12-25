@@ -24,6 +24,8 @@ result: 永历帝被绞杀，清史稿写明亡
 parent: mingqing-zhanzheng
 causes:
   - shanhaiguan-zhizhan
+  - zhangxianzhong-daxi
+  - guilin-jushou
 aliases:
   - 永历之死
 sources:

@@ -21,6 +21,8 @@ people:
   - yong-zheng
   - qian-long
 result: 士大夫以诗文史笔贾祸，群趋于考据训诂而不敢言当代事
+causes:
+  - mingqing-zhanzheng
 aliases:
   - 清代文字狱
 sources:

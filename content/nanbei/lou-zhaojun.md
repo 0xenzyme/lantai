@@ -14,6 +14,9 @@ birthAccuracy: approx
 birthNote: 大宁二年崩，年六十二，上推生年。
 death: 562
 deathAccuracy: exact
+activePlaces:
+  - yecheng
+  - taiyuan
 title: 高欢之妻，两度下诏定帝
 tags:
   - 南北朝

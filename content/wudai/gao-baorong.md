@@ -51,6 +51,7 @@ experiences:
       - work: 十国春秋
         part: 卷101·荆南二·高保融世家·广顺、显德
         kind: classic
+    personalActivity: true
   - id: aids-zhou-in-huainan
     label: 遣军策应后周征淮
     year: 956
@@ -64,6 +65,7 @@ experiences:
       - work: 新五代史
         part: 卷69·南平世家·高保融
         kind: classic
+    personalActivity: true
   - id: sends-three-tributes
     label: 一年三次向北宋进贡
     year: 960
@@ -76,6 +78,7 @@ experiences:
       - work: 十国春秋
         part: 卷101·荆南二·高保融世家·建隆元年
         kind: classic
+    personalActivity: true
 ---
 
 高保融字德长，是南平文献王高从诲的第三子。《十国春秋》记他在后唐长兴初年凭门荫任太子舍人，后晋时又掌内外军务，任荆南节度副使，兼领峡州刺史。后汉乾祐元年（948），高从诲病重，让高保融主持内外兵马。高从诲死后，高保融暂管军府。十二月，后汉授他江陵尹、荆南节度使等职。他由此接掌祖父高季兴留下的荆、归、峡三州。

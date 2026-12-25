@@ -23,6 +23,9 @@
     "yang-hao"
   ],
   "result": "炀帝被弑、秦王浩被立为傀儡，隋朝实际终结",
+  "causes": [
+    "yangdi-xingjiangdu"
+  ],
   "consequences": [
     "tang-jian-guo"
   ],
@@ -105,7 +108,9 @@
       "gender": "male",
       "activePlaces": [
         "yangzhou",
-        "luoyang"
+        "luoyang",
+        "changan",
+        "renshou-gong"
       ],
       "lane": ""
     },
@@ -161,8 +166,13 @@
         "sui"
       ],
       "gender": "male",
+      "activePlaces": [
+        "yangzhou"
+      ],
       "lane": ""
     }
   ],
-  "collections": []
+  "collections": [
+    "huiji-yushi"
+  ]
 }

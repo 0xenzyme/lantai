@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -650
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷12鲁僖公十年传记晋惠公命里克死，里克伏剑；鲁僖公十年对应前650。《史记·晋世家》亦记惠公元年赐里克死。
+activePlaces:
+  - quwo
 title: 晋大夫，杀奚齐与卓子
 sources:
   - work: 史記
@@ -38,6 +40,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷12（僖公八至十年傳）
         kind: classic
+    personalActivity: true
   - id: like-ying-chonger
     label: 遣人迎重耳、夷吾继立
     yearAccuracy: unknown

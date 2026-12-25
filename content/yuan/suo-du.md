@@ -15,6 +15,11 @@ deathAccuracy: exact
 activePlaces:
   - xiangyang
   - quanzhou
+  - hangzhou
+  - guangzhou
+  - fuzhou
+  - nanjing
+  - zhancheng
 title: 元初骁将，死绥交趾
 sources:
   - work: 元史
@@ -34,6 +39,7 @@ experiences:
       - work: 元史
         part: 卷129·唆都
         kind: classic
+    personalActivity: true
   - id: suo-du-death
     label: 乾满江战死
     year: 1285

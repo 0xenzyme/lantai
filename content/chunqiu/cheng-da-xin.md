@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -615
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷19文公十二年传直接记“楚令尹大孫伯卒”；杜注卷19确认成大心即大孙伯，故前615为本人卒年。
+activePlaces:
+  - jiangling
 title: 楚令尹，大孙伯
 sources:
   - work: 春秋左傳正義
@@ -34,6 +36,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷19
         kind: classic
+    personalActivity: true
   - id: chengdaxin-mieliu
     label: 帅师灭六
     yearAccuracy: unknown

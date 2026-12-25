@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -627
 deathAccuracy: exact
 deathNote: 《史记·鲁周公世家》记釐公三十三年卒；釐公元年前659年，三十三年为前627年。
+activePlaces:
+  - qufu
 title: 鲁君，在位三十三年
 sources:
   - work: 史記
@@ -35,6 +37,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
   - id: luxi-fief
     label: 封鄪邑予季友
     year: -659
@@ -44,6 +47,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
   - id: luxi-jin
     label: 随齐桓公讨晋乱
     year: -651
@@ -53,6 +57,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
   - id: luxi-jiantu
     label: 与晋文公等盟于践土
     year: -632
@@ -62,6 +67,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷15
         kind: classic
+    personalActivity: true
 ---
 
 鲁僖公名申，是鲁庄公之子、鲁闵公之弟。《史记》作釐公。闵公被庆父所杀后，季友奉申入鲁，鲁人立他为君。这个继位过程倚重季友。庆父随后奔莒，季友通过鲁国与莒国的往来使其归鲁，庆父最终自杀；这套处理不应当写成僖公亲自捕获或处决庆父。《史记》记哀姜因参与庆父之乱被齐桓公杀害，僖公请求安葬她。这是原典明确归于僖公的个人请求，也说明他即位之初须处理前朝内乱及其后续丧葬。

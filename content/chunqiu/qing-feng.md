@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -538
 deathAccuracy: exact
 deathNote: 《春秋左傳正義·昭公四年》载楚军攻克朱方、执庆封并灭其族，楚王命速杀；《十二诸侯年表》列于前538年。杜注指出“八月甲申”日误，不影响年次。
+activePlaces:
+  - linzi
 title: 齐景公朝左相，奔吴后死于朱方
 sources:
   - work: 春秋左傳正義
@@ -47,6 +49,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公二十五年
         kind: classic
+    personalActivity: true
   - id: takes-power-after-cui
     label: 崔氏覆灭后专齐政
     year: -547
@@ -60,6 +63,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: flees-from-qi-to-wu
     label: 庆氏败，庆封奔吴
     year: -545
@@ -72,6 +76,7 @@ experiences:
       - work: 史記
         part: 齊太公世家
         kind: classic
+    personalActivity: true
   - id: captured-at-zhufang
     label: 楚克朱方，执庆封
     year: -538

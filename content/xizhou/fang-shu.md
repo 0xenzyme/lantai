@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 卒年不详。《今本竹书纪年》宣王五年秋八月所记伐荆蛮是活动记录，年表换算的前823年不作卒年。
+activePlaces:
+  - changan
 title: 宣王时帅师伐荆蛮
 tags:
   - 南征

@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -472
 deathAccuracy: approx
 deathNote: 《史记》记文种在灭吴、范蠡离越后受赐剑而死，未载卒年。《吴越春秋·勾践伐吴外传》系于勾践二十五年；按《史记》勾践元年与《十二诸侯年表》槜李之役对应前496年，换算约前472年。该篇把鲁哀公奔越放在此前，与《左传》哀公二十七年（前468年）的次序不合，故前472年只作约年。
+activePlaces:
+  - shaoxing
 title: 越大夫，受命守国，灭吴后被赐剑
 tags:
   - 越国
@@ -57,6 +59,7 @@ experiences:
       - work: 國語
         part: 卷20·越語上
         kind: classic
+    personalActivity: true
   - id: yue-shouguo
     label: 受命主持越国国政
     yearAccuracy: unknown
@@ -74,6 +77,7 @@ experiences:
       - work: 史记
         part: 越王勾践世家
         kind: classic
+    personalActivity: true
   - id: wenzhong-cisi
     label: 灭吴后被赐剑自杀
     year: -472

@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -314
 deathAccuracy: exact
 deathNote: 《資治通鑑》卷003赧王元年前314年直記齊軍殺燕王哙；《史記·燕召公世家》亦記伐燕後燕君哙死。
+activePlaces:
+  - beijing
 title: 燕王，让国者
 tags:
   - 燕国
@@ -49,6 +51,7 @@ experiences:
       - work: 資治通鑑
         part: 卷002
         kind: classic
+    personalActivity: true
   - id: yan-kuai-attack-qin
     label: 与楚、三晋攻秦，不胜而还
     year: -318
@@ -61,6 +64,7 @@ experiences:
       - work: 資治通鑑
         part: 卷003
         kind: classic
+    personalActivity: true
   - id: yan-kuai-cede
     label: 交权于子之
     year: -316
@@ -73,6 +77,7 @@ experiences:
       - work: 資治通鑑
         part: 卷003
         kind: classic
+    personalActivity: true
   - id: yan-kuai-death
     label: 齐伐燕，燕王哙死
     year: -314

@@ -15,6 +15,10 @@
     "qing"
   ],
   "gender": "male",
+  "activePlaces": [
+    "kashgar",
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -117,7 +121,8 @@
           "part": "卷313·兆惠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "zhao-hui-zhuibu-amei-1756",
@@ -131,7 +136,8 @@
           "part": "卷313·兆惠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "zhao-hui-tenigeer-1757",
@@ -145,7 +151,8 @@
           "part": "卷313·兆惠传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "zhao-hui-heishuiying-1758",
@@ -160,6 +167,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -186,7 +194,17 @@
           "part": "卷12·高宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "喀什",
+            "kind": "place",
+            "id": "kashgar"
+          }
+        ]
+      }
     },
     {
       "id": "zhao-hui-xieban-daxueshi-1764",
@@ -234,6 +252,11 @@
         "text": "军机处",
         "kind": "concept",
         "id": "junjichu-zouzhe"
+      },
+      {
+        "text": "喀什",
+        "kind": "place",
+        "id": "kashgar"
       }
     ]
   }

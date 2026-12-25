@@ -16,6 +16,8 @@ polity:
 people:
   - lv-guang
 result: 吕光西征归据姑臧建后凉，河西安定，与前后秦分立
+causes:
+  - feishui-zhizhan
 tags:
   - state-founding
   - 十六国

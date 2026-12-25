@@ -30,6 +30,7 @@ experiences:
         part: 卷035·萧子云
         kind: classic
     note: 一百一十卷，诏付秘阁。
+    personalActivity: true
   - id: xiao-ziyun-yue
     label: 定郊庙歌辞
     year: 531
@@ -40,6 +41,7 @@ experiences:
         part: 卷035·萧子云
         kind: classic
     note: 建言革牲牷旧辞，敕使撰定。
+    personalActivity: true
   - id: xiao-ziyun-si
     label: 馁死显灵寺
     year: 549

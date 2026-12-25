@@ -22,7 +22,8 @@
   "gender": "male",
   "activePlaces": [
     "xiangyang",
-    "yangzhou"
+    "yangzhou",
+    "dingjiazhou"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -81,11 +82,66 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "a-shu",
+      "target": "zhang-hongfan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元十二年瓜洲之战，张弘范佐都元帅阿术御宋扬州都统姜才，大破之。（《元史·卷一百五十六·张弘范传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "a-shu",
+      "target": "shi-tianze",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元十年春史天泽与平章阿术等进攻樊城，拔之，襄阳降。（《元史·卷一百五十五·史天泽传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "a-shu",
+      "target": "a-ta-hai",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元十二年阿塔海与阿术登南岸破焦山宋师，十三年复趋瓜洲共议淮南事宜。（《元史·卷一百二十九·阿塔海传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "a-shu",
+      "target": "mang-wu-tai",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "襄阳降后忙兀台从伯颜、阿术南征，破沙洋、新城、武矶。（《元史·卷一百三十一·忙兀台传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [
     {
       "id": "xiangyang-zhizhan",
+      "activityDate": {
+        "year": 1268,
+        "yearAccuracy": "exact",
+        "yearNote": "至元五年九月阿术围樊城，早于1271年改国号。至元六年正月史天泽董师襄阳。至元十年正月拔樊城，二月吕文焕以襄阳降。交战方按结局写作元与宋。",
+        "endYear": 1273,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "commander"
       ]
@@ -121,6 +177,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -143,7 +200,8 @@
           "part": "阿术传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "ashu-dingjiazhou",
@@ -158,6 +216,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -180,7 +239,8 @@
           "part": "阿术传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "ashu-zuoxiang",
@@ -195,6 +255,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

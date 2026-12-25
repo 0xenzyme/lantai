@@ -45,6 +45,7 @@ experiences:
       - work: 元史
         part: 耶律楚材传
         kind: classic
+    personalActivity: true
   - id: yelv-zhongshuling
     label: 拜中书令
     year: 1231
@@ -55,6 +56,7 @@ experiences:
       - work: 元史
         part: 耶律楚材传
         kind: classic
+    personalActivity: true
   - id: yelv-bianliang
     label: 谏止屠汴梁
     year: 1233
@@ -65,6 +67,7 @@ experiences:
       - work: 元史
         part: 耶律楚材传
         kind: classic
+    personalActivity: true
   - id: yelv-death
     label: 薨于位
     year: 1244

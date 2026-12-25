@@ -13,6 +13,11 @@ birth: 408
 birthAccuracy: exact
 death: 452
 deathAccuracy: exact
+activePlaces:
+  - datong
+  - tongwancheng
+  - wuwei
+  - changan
 title: 北魏太武帝，统一北方，灭佛
 tags:
   - 北朝
@@ -38,6 +43,7 @@ experiences:
       - work: 魏书
         part: 世祖纪
         kind: classic
+    personalActivity: true
   - id: beiwei-po-rouran
     label: 北魏破柔然
     yearAccuracy: unknown
@@ -47,6 +53,7 @@ experiences:
       - work: 魏书
         part: 世祖纪
         kind: classic
+    personalActivity: true
   - id: beiwei-mie-beiliang
     label: 北魏灭北凉
     yearAccuracy: unknown
@@ -56,6 +63,7 @@ experiences:
       - work: 魏书
         part: 世祖纪
         kind: classic
+    personalActivity: true
   - id: taiwu-miefo
     label: 太武帝灭佛
     yearAccuracy: unknown
@@ -65,6 +73,7 @@ experiences:
       - work: 魏书
         part: 世祖纪
         kind: classic
+    personalActivity: true
   - id: guabu-zhiyi
     label: 瓜步之役
     yearAccuracy: unknown

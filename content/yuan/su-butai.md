@@ -14,6 +14,10 @@ birthAccuracy: approx
 birthNote: 本传不载生年；戊申卒年七十三逆推。
 death: 1248
 deathAccuracy: exact
+activePlaces:
+  - sanfengshan
+  - kaifeng
+  - caizhou
 title: 四狗之一，追敌万里
 tags:
   - 元
@@ -39,6 +43,7 @@ experiences:
       - work: 元史
         part: 速不台传
         kind: classic
+    personalActivity: true
   - id: subutai-sanfengshan
     label: 三峰山大捷
     year: 1232
@@ -48,6 +53,7 @@ experiences:
       - work: 元史
         part: 速不台传
         kind: classic
+    personalActivity: true
   - id: subutai-bianjing
     label: 围汴破蔡
     year: 1234
@@ -66,6 +72,7 @@ experiences:
       - work: 元史
         part: 速不台传
         kind: classic
+    personalActivity: true
   - id: subutai-death
     label: 卒于秃剌河
     year: 1248

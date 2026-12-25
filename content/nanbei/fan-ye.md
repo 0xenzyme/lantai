@@ -72,6 +72,7 @@ experiences:
       - work: 宋书
         part: 范晔传
         kind: classic
+    personalActivity: true
   - id: fan-ye-mouni
     label: 与孔熙先谋反
     year: 445

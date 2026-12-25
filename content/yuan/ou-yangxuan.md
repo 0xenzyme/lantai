@@ -16,6 +16,8 @@ birthNote: 本传卒时年八十五、系于至正十七年，上推生年约一
 death: 1357
 deathAccuracy: approx
 deathNote: 本传至正十七年十二月戊戌卒于崇教里寓舍；腊月之际，或入一三五八年。
+activePlaces:
+  - beijing
 title: 三史总裁
 tags:
   - 元
@@ -51,6 +53,7 @@ experiences:
       - work: 元史
         part: 卷182·列传第六十九 欧阳玄
         kind: classic
+    personalActivity: true
   - id: ou-yangxuan-tianli
     label: 天历机务与奎章
     year: 1328
@@ -61,6 +64,7 @@ experiences:
       - work: 元史
         part: 卷182·列传第六十九 欧阳玄
         kind: classic
+    personalActivity: true
   - id: ou-yangxuan-sanshi
     label: 总裁三史
     year: 1343
@@ -71,6 +75,7 @@ experiences:
       - work: 元史
         part: 卷182·列传第六十九 欧阳玄
         kind: classic
+    personalActivity: true
 ---
 
 欧阳玄字原功，号圭斋，其先家庐陵，与文忠公修同所自出，曾大父新始迁居浏阳，故为浏阳人。幼年岐嶷，母李氏亲授《孝经》《论语》《小学》，八岁能成诵；从张贯之学，十岁赋诗百首见骇异，弱冠下帷数年，经史百家与伊洛诸儒源委尤淹贯。延祐元年诏设科取士，玄以尚书与贡，明年赐进士出身，授岳州路平江州同知。

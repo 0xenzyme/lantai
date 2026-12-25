@@ -39,6 +39,30 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "aiyou-shilidala",
+      "target": "shun-di",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "爱猷识理达腊为元顺帝长子，母奇皇后，后嗣位为北元昭宗。（《元史·卷一百七·宗室世系表》《卷四十七·顺帝纪》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "aiyou-shilidala",
+      "target": "kuokuo-tiemuer-1375",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至正二十七年太子总天下兵马命扩廓帖木儿分路进兵，北奔和林仍得其拥护。（《元史·卷四十七·顺帝纪》《明史·卷一百二十四·扩廓帖木儿传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -57,7 +81,8 @@
           "part": "卷042·顺帝本纪五",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yuce-taizi",
@@ -72,7 +97,8 @@
           "part": "卷044·顺帝本纪七",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "zongbing-zhao",
@@ -87,7 +113,16 @@
           "part": "卷047·顺帝本纪十",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "扩廓帖木儿",
+            "personId": "kuokuo-tiemuer-1375"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -131,6 +166,10 @@
     {
       "text": "奇皇后",
       "personId": "qi-huanghou"
+    },
+    {
+      "text": "扩廓帖木儿",
+      "personId": "kuokuo-tiemuer-1375"
     }
   ]
 }

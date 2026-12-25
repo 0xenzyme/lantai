@@ -15,6 +15,11 @@
     "qing"
   ],
   "gender": "male",
+  "activePlaces": [
+    "songshan-jinzhou",
+    "nanjing",
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -93,6 +98,13 @@
   "events": [
     {
       "id": "songjin-zhizhan",
+      "activityDate": {
+        "year": 1641,
+        "yearAccuracy": "exact",
+        "yearNote": "崇祯十四年七月驻松山，八月夜溃。崇德七年二月松山城陷。",
+        "endYear": 1642,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -112,7 +124,8 @@
           "part": "卷237·洪承畴传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "songjin-zhizhan",
@@ -127,11 +140,17 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
             "text": "范文程",
             "personId": "fan-wencheng"
+          },
+          {
+            "text": "松山",
+            "kind": "place",
+            "id": "songshan-jinzhou"
           }
         ]
       }
@@ -149,6 +168,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -170,7 +190,8 @@
           "part": "卷237·洪承畴传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "hong-chengchou-jinglue-wusheng",
@@ -184,7 +205,8 @@
           "part": "卷237·洪承畴传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "hong-chengchou-zu",
@@ -223,8 +245,7 @@
       {
         "text": "松山",
         "kind": "place",
-        "id": "songshan-jinzhou",
-        "occurrence": 1
+        "id": "songshan-jinzhou"
       }
     ]
   }

@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -514
 deathAccuracy: exact
 deathNote: 《左传》昭公二十八年记韩宣子卒，系前514年。
+activePlaces:
+  - quwo
 title: 晋正卿，韩宣子
 sources:
   - work: 春秋左傳正義
@@ -42,6 +44,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公二年
         kind: classic
+    personalActivity: true
   - id: hanqi-zushi
     label: 卒，魏舒继政
     year: -514

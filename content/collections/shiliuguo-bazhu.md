@@ -23,7 +23,7 @@ members:
   - id: fu-jian
     order: 3
     featured: true
-    role: 前秦皇帝，在苻坚与王猛辅佐下统一北方
+    role: 前秦皇帝，在王猛辅佐下统一北方
   - id: wang-meng
     order: 4
     featured: false
@@ -39,7 +39,7 @@ members:
   - id: yao-chang
     order: 7
     featured: false
-    role: 羌族首领，灭前秦称帝建立后秦
+    role: 羌族首领，擒杀苻坚称帝建立后秦
   - id: helian-bobo
     order: 8
     featured: false
@@ -95,13 +95,13 @@ path:
     view: members
 sources:
   - work: 晋书
-    part: 卷一百一《刘元海载记》、卷一百四《石勒载记》、卷一百十三《苻坚载记》、卷一百十四《王猛传附于苻坚载记》
+    part: 卷一百一《刘元海载记》、卷一百四及卷一百五《石勒载记》、卷一百十三及卷一百十四《苻坚载记》（附王猛传）
     kind: classic
   - work: 晋书
-    part: 卷一百十《慕容儁载记附慕容恪》、卷一百二十三《慕容垂载记》、卷一百十六《姚弋仲载记附姚苌》、卷一百三十《赫连勃勃载记》
+    part: 卷一百十一《慕容暐载记附慕容恪》、卷一百二十三《慕容垂载记》、卷一百十六《姚弋仲载记附姚苌》、卷一百三十《赫连勃勃载记》
     kind: classic
   - work: 魏书
-    part: 卷二《太祖道武帝纪》
+    part: 卷二《太祖纪》
     kind: classic
 ---
 

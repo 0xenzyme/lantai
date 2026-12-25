@@ -87,6 +87,11 @@
   "events": [
     {
       "id": "yangwu-jianli",
+      "activityDate": {
+        "year": 902,
+        "yearAccuracy": "exact",
+        "yearNote": "通鉴系唐天复二年三月杨行密进封吴王。天复二年公历902。"
+      },
       "roles": [
         "person"
       ]
@@ -113,7 +118,8 @@
           "part": "卷001·吴一·太祖世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "defeats-sun-ru",
@@ -129,6 +135,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -152,7 +159,8 @@
           "part": "卷61·吴世家·杨行密·清口",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "becomes-wu-king",
@@ -166,7 +174,8 @@
           "part": "卷001·吴一·太祖世家·封吴王",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

@@ -34,6 +34,7 @@ experiences:
         part: 文帝元皇后传
         kind: classic
     note: 孝武帝之妹，改封冯翊公主，以配太祖宇文泰。
+    personalActivity: true
   - id: yuan-hou-yuwen-si
     label: 大统七年薨
     year: 541

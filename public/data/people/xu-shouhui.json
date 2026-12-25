@@ -64,12 +64,24 @@
     },
     {
       "id": "hongjin-qiyi",
+      "activityDate": {
+        "year": 1351,
+        "yearAccuracy": "exact",
+        "yearNote": "至正十一年五月起于颍州。徐寿辉同年十月称天完。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "yuanmo-qunxiong",
+      "activityDate": {
+        "year": 1351,
+        "yearAccuracy": "exact",
+        "yearNote": "至正十一年红巾起，群雄并作；刘福通、徐寿辉、张士诚、方国珍、陈友谅、明玉珍相继起于江淮、江汉、荆湖、巴蜀。通以1351—1368为元末群雄之世。",
+        "endYear": 1368,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -89,7 +101,8 @@
           "part": "卷123·陈友谅传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "hongjin-qiyi",
@@ -104,6 +117,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -130,6 +144,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

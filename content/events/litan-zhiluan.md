@@ -18,6 +18,8 @@ people:
   - wang-wentong
   - shi-tianze
 result: 李璮败死，世侯军政被收紧
+causes:
+  - menggu-hanwei-zhi-zheng
 aliases:
   - 益都之变
 sources:

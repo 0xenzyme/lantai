@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -522
 deathAccuracy: exact
 deathNote: 左传·昭公二十年（前522）「及子產卒，仲尼聞之，出涕曰：古之遺愛也」。史记·郑世家误系于声公五年，从经传。
+activePlaces:
+  - xinzheng
 title: 郑执政，古之遗爱
 sources:
   - work: 春秋左傳正義

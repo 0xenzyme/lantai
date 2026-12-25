@@ -38,6 +38,7 @@ experiences:
       - work: 新五代史
         part: 卷65·南汉世家第五·刘玢
         kind: classic
+    personalActivity: true
   - id: zhang-yuxian
     label: 张遇贤起事
     year: 942
@@ -48,6 +49,7 @@ experiences:
       - work: 十国春秋
         part: 卷59·殇帝本纪
         kind: classic
+    personalActivity: true
   - id: changchun-gong
     label: 长春宫遇弑
     year: 943

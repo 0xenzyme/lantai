@@ -21,6 +21,10 @@ commanders:
   - id: lan-yu
     side: ming
 result: 明军袭破元嗣君，获数万人
+causes:
+  - dadu-xianluo
+consequences:
+  - lanyu-an
 aliases:
   - 捕鱼儿海
 sources:

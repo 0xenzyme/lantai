@@ -47,6 +47,7 @@ experiences:
         part: 始安王遥光传
         kind: classic
     note: 永元元年八月夜聚部曲于东府。
+    personalActivity: true
   - id: xiao-yaoguang-zhan
     label: 东府伏诛
     year: 499

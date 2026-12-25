@@ -25,7 +25,13 @@
   "gender": "male",
   "activePlaces": [
     "xiangyang",
-    "yashan"
+    "yashan",
+    "jinan",
+    "weizhou",
+    "dingjiazhou",
+    "nanjing",
+    "yangzhou",
+    "beijing"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -187,11 +193,52 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "dong-wenbing",
+      "target": "zhang-hongfan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元十二年焦山之战同破宋军，十三年张弘范从左丞董文炳由海道会丞相伯颜进次临安。（《元史·卷一百五十六·张弘范传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "a-shu",
+      "target": "zhang-hongfan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元十二年瓜洲之战，张弘范佐都元帅阿术御宋扬州都统姜才，大破之。（《元史·卷一百五十六·张弘范传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "li-heng-yuan",
+      "target": "zhang-hongfan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元十五、十六年张弘范荐李恒为己贰，二人水陆合兵平崖山。（《元史·卷一百二十九·李恒传》《卷一百五十六·张弘范传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [
     {
       "id": "dingjiazhou-zhizhan",
+      "activityDate": {
+        "year": 1275,
+        "yearAccuracy": "exact",
+        "yearNote": "德祐元年二月庚申。"
+      },
       "roles": [
         "person"
       ]
@@ -261,6 +308,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -290,6 +338,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -363,6 +412,10 @@
     {
       "text": "吕文焕",
       "personId": "lv-wenhuan"
+    },
+    {
+      "text": "阿术",
+      "personId": "a-shu"
     },
     {
       "text": "姜才",

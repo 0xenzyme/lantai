@@ -18,6 +18,10 @@ people:
   - wang-anshi
   - zhao-xu
 result: 青苗钱随夏秋税偿还，原须服役的人户按等输钱，由官府募人代役
+causes:
+  - xining-bianfa
+consequences:
+  - yuanyou-genghua
 sources:
   - work: 宋史
     part: 卷一百七十六·食货志

@@ -57,6 +57,7 @@ experiences:
       - work: 梁书
         part: 刘勰传
         kind: classic
+    personalActivity: true
   - id: liu-xie-wenxin
     label: 文心雕龙成书
     event: wenxin-diaolong
@@ -66,6 +67,7 @@ experiences:
       - work: 梁书
         part: 刘勰传
         kind: classic
+    personalActivity: true
   - id: liu-xie-chujia
     label: 出家慧地
     year: 520

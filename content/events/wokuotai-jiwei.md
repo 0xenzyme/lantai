@@ -19,6 +19,13 @@ polity:
 people:
   - wo-kuo-tai
 result: 窝阔台即大汗位，蒙古之国势转入经略中原与西征西域两路并进
+causes:
+  - damengguguo-jianguo
+consequences:
+  - badu-xi-zheng
+  - caizhou-zhizhan
+  - meng-li-zhanzheng
+  - mengge-jiwei
 sources:
   - work: 元史
     part: 太宗本纪

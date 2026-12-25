@@ -11,6 +11,8 @@ categories:
 primary: qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - qufu
 title: 鲁大夫，论用兵、舞佾与命氏
 sources:
   - work: 春秋左傳正義

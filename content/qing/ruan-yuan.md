@@ -28,6 +28,7 @@ experiences:
       - work: 清史稿
         part: 卷364·列传一百五十一·阮元
         kind: classic
+    personalActivity: true
   - id: ruan-yuan-shu-zhejiang-xunfu-chou-haikou
     label: 署浙江巡抚筹剿海寇
     year: 1799
@@ -37,6 +38,7 @@ experiences:
       - work: 清史稿
         part: 卷364·列传一百五十一·阮元
         kind: classic
+    personalActivity: true
   - id: ruan-yuan-yushan-mie-caiqian
     label: 议分兵隔断渔山歼蔡牵
     year: 1809
@@ -46,6 +48,7 @@ experiences:
       - work: 清史稿
         part: 卷364·列传一百五十一·阮元
         kind: classic
+    personalActivity: true
   - id: ruan-yuan-liangguang-zongdu-fang-yihuan
     label: 调两广总督迭疏预防夷患
     year: 1817
@@ -55,6 +58,7 @@ experiences:
       - work: 清史稿
         part: 卷364·列传一百五十一·阮元
         kind: classic
+    personalActivity: true
   - id: ruan-yuan-zhenxing-wenjiao
     label: 历官所至振兴文教
     yearAccuracy: unknown

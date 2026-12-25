@@ -20,6 +20,9 @@
     "bei"
   ],
   "gender": "male",
+  "activePlaces": [
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -37,6 +40,18 @@
       "directed": true,
       "notes": [
         "勰侍疾禁中摄百揆，受顾命"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
+    },
+    {
+      "source": "xiao-yan",
+      "target": "yuan-xie",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "萧衍等南朝军起时，彭城王元勰都督中外诸军事击破崔慧景、萧衍军。（《魏书·彭城王勰传》）"
       ],
       "topicIds": [
         "nanbei"
@@ -79,7 +94,8 @@
           "part": "彭城王勰传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yuan-xie-dengcheng",
@@ -93,7 +109,16 @@
           "part": "彭城王勰传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "萧衍",
+            "personId": "xiao-yan"
+          }
+        ]
+      }
     },
     {
       "id": "yuan-xie-shouyu",
@@ -107,7 +132,8 @@
           "part": "彭城王勰传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yuan-xie-yongping",
@@ -129,6 +155,12 @@
       "work": "魏书",
       "part": "彭城王勰传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "萧衍",
+      "personId": "xiao-yan"
     }
   ],
   "proseLinks": {

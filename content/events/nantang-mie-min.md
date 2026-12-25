@@ -21,6 +21,8 @@ belligerents:
 people:
   - li-jing-916
 result: 王延政降，闽亡；建、汀、泉、漳入南唐，福州寻附吴越。
+causes:
+  - libian-dai-wu
 sources:
   - work: 资治通鉴
     part: 后晋纪·开运二年

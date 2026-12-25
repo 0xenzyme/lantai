@@ -16,6 +16,9 @@
     "shiguo"
   ],
   "gender": "male",
+  "activePlaces": [
+    "fuzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -102,7 +105,8 @@
           "part": "卷091·闽二·惠宗本纪·长兴二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "proclaims-great-min",
@@ -122,7 +126,8 @@
           "part": "卷278·后唐纪七·长兴四年",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -161,8 +166,7 @@
       {
         "text": "福州",
         "kind": "place",
-        "id": "fuzhou",
-        "occurrence": 1
+        "id": "fuzhou"
       },
       {
         "text": "建州",

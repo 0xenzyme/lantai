@@ -37,6 +37,7 @@ experiences:
       - work: 春秋左傳正義
         part: 隱公元年
         kind: classic
+    personalActivity: true
   - id: renews-alliance-at-cui
     label: 在趡与鲁桓公重申旧盟
     year: -695
@@ -46,6 +47,7 @@ experiences:
       - work: 春秋左傳正義
         part: 桓公十有七年
         kind: classic
+    personalActivity: true
 ---
 
 邾仪父名克，“仪父”是他的字。《春秋》隐公元年记鲁隐公与邾仪父在蔑地结盟，传文称他为邾子克。杜预注解释，邾君当时未受王命，属于附庸，按例称名而不称爵；他能自通于大国、继好息民，所以经文特书其字以示尊重。杜疏另说，当时是鲁公求好于邾，邾君来到蔑地后由鲁公出面结盟。疏文还说明史书以鲁事为主，故用“公及”写鲁公与邾君结盟。

@@ -80,7 +80,8 @@
       ],
       "gender": "male",
       "activePlaces": [
-        "changan"
+        "changan",
+        "renshou-gong"
       ],
       "lane": ""
     }
@@ -114,7 +115,8 @@
       ],
       "gender": "male",
       "activePlaces": [
-        "changan"
+        "changan",
+        "renshou-gong"
       ],
       "lane": ""
     },
@@ -145,7 +147,9 @@
       "gender": "male",
       "activePlaces": [
         "yangzhou",
-        "luoyang"
+        "luoyang",
+        "changan",
+        "renshou-gong"
       ],
       "lane": ""
     },
@@ -208,7 +212,8 @@
       "gender": "male",
       "activePlaces": [
         "changan",
-        "luoyang"
+        "luoyang",
+        "renshou-gong"
       ],
       "lane": ""
     },
@@ -424,7 +429,8 @@
       ],
       "result": "韩擒虎入建康，陈后主被擒，陈亡，南北重归一统",
       "causes": [
-        "yang-jian-dai-zhou"
+        "yang-jian-dai-zhou",
+        "taijian-beifa"
       ],
       "aliases": [
         "灭陈一统",
@@ -598,6 +604,9 @@
         "yang-hao"
       ],
       "result": "炀帝被弑、秦王浩被立为傀儡，隋朝实际终结",
+      "causes": [
+        "yangdi-xingjiangdu"
+      ],
       "consequences": [
         "tang-jian-guo"
       ],
@@ -704,6 +713,7 @@
     "hedong-xueshi",
     "bohai-gaoshi",
     "chushi-xiyu",
+    "huiji-yushi",
     "lanling-xiaoshi",
     "lidai-nvzuozhe",
     "suichu-kaiguo-gongchen",
@@ -1205,6 +1215,9 @@
             "han"
           ],
           "gender": "male",
+          "activePlaces": [
+            "tiaozhi"
+          ],
           "lane": ""
         }
       ]
@@ -1359,7 +1372,8 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "changan"
+            "changan",
+            "renshou-gong"
           ],
           "lane": ""
         },
@@ -1956,7 +1970,8 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "changan"
+            "changan",
+            "renshou-gong"
           ],
           "lane": ""
         },
@@ -1994,6 +2009,198 @@
             "lingwu",
             "taiyuan",
             "fuzhou"
+          ],
+          "lane": ""
+        }
+      ]
+    },
+    {
+      "proseLinks": {
+        "summary": [
+          {
+            "text": "虞翻",
+            "personId": "yu-fan"
+          },
+          {
+            "text": "虞潭",
+            "personId": "yu-tan"
+          },
+          {
+            "text": "虞喜",
+            "personId": "yu-xi"
+          },
+          {
+            "text": "虞预",
+            "personId": "yu-yu"
+          },
+          {
+            "text": "虞世基",
+            "personId": "yu-shi-ji"
+          },
+          {
+            "text": "虞世南",
+            "personId": "yu-shi-nan"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
+          },
+          {
+            "text": "苏峻之乱",
+            "kind": "event",
+            "id": "sujun-zhiluan"
+          }
+        ]
+      },
+      "contractVersion": 1,
+      "id": "huiji-yushi",
+      "name": "会稽虞氏",
+      "aliases": [
+        "余姚虞氏",
+        "越州虞氏"
+      ],
+      "category": "era",
+      "summary": "会稽虞氏以余姚为望，东吴虞翻五世传《孟氏易》，罪放交州仍讲学注经不辍；东晋虞潭以忠勇平王敦、苏峻之乱，同族虞喜著《安天论》《志林》、虞预撰《晋书》《会稽典录》；隋唐之际虞世基、虞世南兄弟自余姚出仕，由学承顾野王至贞观朝献替书艺，绵延四百余年。",
+      "tags": [
+        "世家大族",
+        "江东"
+      ],
+      "views": [
+        "overview",
+        "members",
+        "timeline",
+        "relations",
+        "events",
+        "works"
+      ],
+      "listType": "curated",
+      "dynasties": [
+        "three-kingdoms",
+        "eastern-jin",
+        "sui",
+        "tang"
+      ],
+      "memberSearchTerms": [
+        "虞翻",
+        "虞仲翔",
+        "虞潭",
+        "虞思奥",
+        "虞喜",
+        "虞仲宁",
+        "虞预",
+        "虞茂",
+        "虞叔宁",
+        "虞世基",
+        "茂世",
+        "虞世南",
+        "吕蒙",
+        "吕子明",
+        "司马睿",
+        "晋元帝司马睿",
+        "晋元帝",
+        "司马昱",
+        "晋简文帝司马昱",
+        "晋简文帝"
+      ],
+      "memberIds": [
+        "yu-fan",
+        "yu-tan",
+        "yu-xi",
+        "yu-yu",
+        "yu-shi-ji",
+        "yu-shi-nan"
+      ],
+      "memberCount": 6,
+      "featuredMembers": [
+        {
+          "id": "yu-fan",
+          "name": "虞翻",
+          "display": "虞翻",
+          "birthAccuracy": "unknown",
+          "deathAccuracy": "unknown",
+          "deathNote": "《三国志·虞翻传》仅载「在南十馀年，年七十卒」，未直载卒年；《资治通鉴》系太和六年（232）至青龙元年（233）间魏田豫斩周贺后孙权召还翻而「会翻已卒」。",
+          "title": "孙吴经学大家，精《孟氏易》，以直言犯颜见徙交州，门徒数百",
+          "bio": "虞翻字仲翔，会稽余姚人，自高祖零陵太守虞光起世传《孟氏易》五世。汉末任会稽太守王朗功曹，孙策征会稽时劝朗避其锋锐未果，朗败后乃追随护卫至东部候官，待朗遣还始归奔父丧。孙策复命翻为功曹，待以交友之礼；又单骑徒步随策讨山越，后奉使往豫章说降太守华歆，出任富春长。\n\n孙权统事，以为骑都尉。虞翻性情疏直，数度犯颜直谏，先坐徙丹杨泾县。建安二十四年（219）吕蒙图取关羽，以翻兼知医术请以自随，俾得释归。糜芳出降时，蒙尚未入城而置酒沙上，翻急劝入城执其管籥，遂遏止城中伏变；关羽败走，又为孙权筮得「不出二日，必当断头」。其后在群臣间仍屡折魏降将于禁及吴将糜芳，不为俗所容。\n\n孙权既封吴王，宴饮行酒时翻伏地阳醉，孙权大怒欲手剑击之，赖大司农刘基抱劝得免；其后权与张昭论神仙，翻指昭直言世无仙人，权积怒遂徙翻于交州，后复因言辽东求马无益徙至苍梧猛陵。虞翻虽居罪放而讲学不倦，门徒常数百人，著《周易注》及《老子》《论语》《国语》训注，奏正郑玄《尚书》注百余事，在南十馀年年七十卒。后孙权遣使辽东果失周贺，悔而召翻，翻已前卒，乃归葬旧墓。其十一子多仕吴、晋，五子虞忠、四子虞汜、六子虞耸、八子虞昺尤著，孙虞潭为东晋名臣。",
+          "tags": [
+            "三国",
+            "孙吴",
+            "会稽虞氏"
+          ],
+          "categories": [
+            "scholar",
+            "classics",
+            "strategist",
+            "official"
+          ],
+          "primary": "scholar",
+          "polity": [
+            "wu"
+          ],
+          "gender": "male",
+          "birthPlaceId": "shaoxing",
+          "activePlaces": [
+            "shaoxing",
+            "nanjing"
+          ],
+          "lane": ""
+        },
+        {
+          "id": "yu-tan",
+          "name": "虞潭",
+          "display": "虞潭",
+          "birthAccuracy": "unknown",
+          "deathAccuracy": "unknown",
+          "deathNote": "《晋书·虞潭传》仅载咸康中进卫将军，后拜光禄大夫、开府仪同三司，「年七十九，卒于位」，未直载卒年。",
+          "title": "东晋卫将军、开府仪同三司，虞翻之孙，屡起义师讨陈敏、沈充、苏峻",
+          "bio": "虞潭字思奥，会稽余姚人，吴骑都尉虞翻之孙；父虞忠为吴宜都太守，晋军灭吴时坚守宜道不下而死节。虞潭外貌和弱而内秉刚正有胆决，初仕晋为祁乡令、醴陵令，张昌之乱中独起兵斩昌别帅邓穆，又讨陈敏弟陈赞于江州、平陈恢、破杜弢，以军功累迁南康太守、东乡侯。\n\n元帝镇江东及即位，虞潭历宗正卿。王敦再举兵时，潭方以疾归余姚，遂招合宗族及郡中大姓起兵万余人以赴国难，明帝手诏授冠军将军、领会稽内史，遣孔坦追击沈充；乱平后拜尚书、右卫将军。\n\n成帝咸和初为吴兴太守，苏峻作乱时受命督三吴、晋陵、宣城、义兴五郡军事，与王舒、顾众协力固守三吴，击退贼将韩晃，保全吴兴；战后表出仓米赈饥民，又筑沪渎垒以备海寇。咸康中进卫将军，服母忧后拜光禄大夫、开府仪同三司，年七十九卒于位，追赠左光禄大夫，谥曰孝烈。",
+          "tags": [
+            "两晋",
+            "东晋",
+            "会稽虞氏"
+          ],
+          "categories": [
+            "general",
+            "official",
+            "gentry"
+          ],
+          "primary": "general",
+          "polity": [
+            "jin"
+          ],
+          "gender": "male",
+          "birthPlaceId": "shaoxing",
+          "activePlaces": [
+            "nanjing"
+          ],
+          "lane": ""
+        },
+        {
+          "id": "yu-shi-nan",
+          "name": "虞世南",
+          "display": "虞世南",
+          "birth": 558,
+          "birthAccuracy": "approx",
+          "death": 638,
+          "deathAccuracy": "exact",
+          "birthNote": "本传未载生年，据贞观十二年卒年八十一逆推。 — raw/唐/舊唐書/卷72.md",
+          "title": "贞观名臣，五绝之一，书名与欧阳询并称",
+          "bio": "虞世南字伯施，越州余姚人。祖父虞检、父虞荔皆以才名，叔父虞寄无子，他承继其后，因而得字伯施。年少随兄虞世基从顾野王受学十余年，又向智永学王羲之书法；他沉静寡欲、勤学不倦，文章与书法俱有声誉。仕隋后历秘书郎、起居舍人，兄世基虽当朝贵盛，世南仍躬俭守素。\n\n隋亡之际，宇文化及将杀兄世基，世南抱持哭泣，请以身代，未能救兄，自己哀毁骨立。入唐后，太宗平窦建德，引为秦府参军，旋转记室、弘文馆学士，与房玄龄对掌文翰。太宗命他书写《列女传》装饰屏风，他凭记忆默写，不失一字；太宗即位后迁著作郎、兼弘文馆学士，贞观七年转秘书监，赐永兴县子。\n\n他年老仍上表请退，太宗不许；世南外貌柔弱，性情却抗直，每论古帝王治政得失，常以规谏补益。贞观八年，陇右山崩、大蛇屡见、山东及江淮水患，他认为阴雨过久恐有冤狱，建议省录囚徒；太宗听从，派使赈济饥民、审理狱讼。太宗称他兼有德行、忠直、博学、文辞、书翰五长，常在政务间隙与他论经史。\n\n他也不避直言：为高祖修筑厚葬陵寝而上封事，请依节俭古制减少规模；太宗好狩猎时又上疏劝止。贞观十二年再请致仕，太宗优诏准许，仍授银青光禄大夫、弘文馆学士；不久去世，年八十一。太宗亲自举哀，哭之甚恸，赐东园秘器，陪葬昭陵，追赠礼部尚书，谥文懿；并手书告魏王泰，追念其拾遗补阙、犯颜进谏之功。",
+          "tags": [
+            "唐",
+            "书法"
+          ],
+          "categories": [
+            "calligraphy"
+          ],
+          "primary": "calligraphy",
+          "polity": [
+            "tang"
+          ],
+          "gender": "male",
+          "activePlaces": [
+            "yangzhou",
+            "changan"
           ],
           "lane": ""
         }
@@ -2239,7 +2446,8 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "changan"
+            "changan",
+            "renshou-gong"
           ],
           "lane": ""
         },
@@ -2474,7 +2682,8 @@
           "birthPlaceId": "nanjing",
           "activePlaces": [
             "xiangyang",
-            "shouchun"
+            "shouchun",
+            "nanjing"
           ],
           "lane": ""
         },
@@ -2993,7 +3202,8 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "changan"
+            "changan",
+            "renshou-gong"
           ],
           "lane": ""
         },

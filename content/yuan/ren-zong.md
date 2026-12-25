@@ -13,6 +13,8 @@ birth: 1285
 birthAccuracy: exact
 death: 1320
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 复兴科举
 tags:
   - 元
@@ -42,6 +44,7 @@ experiences:
       - work: 元史
         part: 卷二十四·仁宗本纪
         kind: classic
+    personalActivity: true
   - id: ren-zong-dengji
     label: 大明殿即位
     year: 1311
@@ -60,6 +63,7 @@ experiences:
       - work: 元史
         part: 卷二十四·仁宗本纪
         kind: classic
+    personalActivity: true
 ---
 
 爱育黎拔力八达，元仁宗，顺宗答剌麻八剌次子，武宗海山之同母弟，母兴圣太后弘吉剌氏。本纪记至元二十二年三月丙子生。成宗不豫时，中宫秉政，诏帝与太后出居怀州；所过郡县供帐华侈，帝悉令撤去，严饬扈从毋扰于民。成宗崩，左丞相阿忽台等潜谋推皇后称制，右丞相哈剌哈孙密持其机，夜遣人启帝；三月丙寅，帝率卫士入内，诛阿忽台等，却诸王劝进之请，坚持迎兄海山即位。至上都与武宗相会后，武宗立其为皇太子，领中书令、枢密使；遣使旁求经籍，有人进《大学衍义》，帝曰「治天下，此一書足矣」，命与《孝经》等刊行赐臣下。东宫时美珠、七宝之献皆却，称「生民膏血，不可轻耗」。

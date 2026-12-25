@@ -45,6 +45,7 @@ experiences:
       - work: 史记
         part: 陈杞世家
         kind: classic
+    personalActivity: true
   - id: xigong-sanshiliu-nian-zu
     label: 在位三十六年而卒
     year: -796

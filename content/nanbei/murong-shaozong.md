@@ -15,6 +15,8 @@ birthNote: 武定七年投水死，年四十九，上推生年。
 death: 549
 deathAccuracy: exact
 deathNote: 「暴風從東北來……紹宗自度不免，遂投水而死，時年四十九」（北齐书·慕容绍宗传），承颍川之围系武定七年。
+activePlaces:
+  - yecheng
 title: 破侯景于涡阳的名将，颍川堰上遇风投水而死
 tags:
   - 南北朝
@@ -38,6 +40,7 @@ experiences:
       - work: 北齐书
         part: 慕容绍宗传
         kind: classic
+    personalActivity: true
   - id: murong-shaozong-yingchuan
     label: 颍川围王思政
     year: 549
@@ -58,6 +61,7 @@ experiences:
       - work: 北齐书
         part: 慕容绍宗传
         kind: classic
+    personalActivity: true
 ---
 
 慕容绍宗为慕容晃第四子太原王恪之后，曾祖腾归魏，世居代地。容貌恢毅，少言语，深沉有胆略，为尔朱荣从舅子，北乱中率家属投晋阳受厚遇。荣入洛时曾密议尽诛百官以制驭洛人，绍宗谏曰太后临朝淫虐，公握忠义之兵，若加歼夷多士非长策，荣不听；后无论从平羊侃、邢杲，又从高祖破步藩，韩陵败后绍宗反旗鸣角收聚散卒，并携荣妻子及兆余众归降，官爵如故，参谋军务。

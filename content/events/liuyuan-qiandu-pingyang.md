@@ -16,6 +16,10 @@ polity:
 people:
   - liu-yuan
 result: 刘渊自蒲子迁都平阳，改元河瑞。
+causes:
+  - liuyuan-chengdi
+consequences:
+  - yongjia-zhiluan
 aliases:
   - 汉迁都平阳
 sources:

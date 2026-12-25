@@ -15,6 +15,7 @@ deathAccuracy: exact
 deathNote: 大业八年辽东之役授左候卫大将军出南苏道，言辽东不可久顿，后数日卒于师（隋书·段文振传）；炀帝纪下系「三月辛卯，兵部尚书、左候卫大将军段文振卒」于大业八年，纪传两证。
 activePlaces:
   - yangzhou
+  - taiyuan
 title: 兵部尚书、左候卫大将军，胆略谏臣，卒于辽东
 tags:
   - 隋
@@ -50,6 +51,7 @@ experiences:
       - work: 资治通鉴
         part: 卷172·陈纪六
         kind: classic
+    personalActivity: true
   - id: ping-chen
     label: 开皇九年伐陈，为秦王司马
     year: 589
@@ -60,6 +62,7 @@ experiences:
       - work: 隋书
         part: 段文振传
         kind: classic
+    personalActivity: true
   - id: woye-podatou
     label: 沃野击破达头可汗
     year: 599
@@ -86,6 +89,7 @@ experiences:
       - work: 资治通鉴
         part: 卷181·隋纪五
         kind: classic
+    personalActivity: true
   - id: liaodong-zhiyi
     label: 辽东之役表谏速战，卒于师
     year: 612

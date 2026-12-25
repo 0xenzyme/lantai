@@ -31,6 +31,7 @@ experiences:
       - work: 元史
         part: 卷114·后妃一
         kind: classic
+    personalActivity: true
   - id: tai-huang-tai-hou
     label: 英宗尊皇太后
     year: 1321
@@ -41,6 +42,7 @@ experiences:
       - work: 元史
         part: 卷114·后妃一
         kind: classic
+    personalActivity: true
   - id: zhui-yi-sheng-ji
     label: 崩谥升祔仁宗庙
     year: 1322

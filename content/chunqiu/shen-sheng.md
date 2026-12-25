@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -656
 deathAccuracy: exact
 deathNote: 《春秋左传正义》卷11《僖公四年传》记十二月戊申申生缢于新城；本地该书总页纪年索引对应僖公四年为前656年。
+activePlaces:
+  - quwo
 title: 晋国太子
 sources:
   - work: 史记
@@ -37,6 +39,7 @@ experiences:
       - work: 史记
         part: 晋世家
         kind: classic
+    personalActivity: true
   - id: shen-sheng-fa-dongshan
     label: 奉命伐东山
     year: -660
@@ -46,6 +49,7 @@ experiences:
       - work: 史记
         part: 晋世家
         kind: classic
+    personalActivity: true
   - id: shen-sheng-newcity
     label: 新城自尽
     year: -656

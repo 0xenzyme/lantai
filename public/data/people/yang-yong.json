@@ -21,6 +21,11 @@
     "sui"
   ],
   "gender": "male",
+  "activePlaces": [
+    "changan",
+    "xianyang",
+    "renshou-gong"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -262,7 +267,17 @@
           "part": "卷175",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "咸阳",
+            "kind": "place",
+            "id": "xianyang"
+          }
+        ]
+      }
     },
     {
       "id": "fei-wei-shuren",
@@ -283,6 +298,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

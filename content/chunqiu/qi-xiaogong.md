@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -633
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷15魯僖公二十七年經直記夏六月庚寅「齊侯昭卒」，同年秋葬齊孝公，魯僖公二十七年為前633；《史記·齊太公世家》亦記孝公十年卒。
+activePlaces:
+  - linzi
 title: 齐桓公太子，宋军助立后亲伐宋鲁
 tags:
   - 桓公之子
@@ -53,6 +55,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷14（僖公二十三年經傳）
         kind: classic
+    personalActivity: true
   - id: xiaogong-fa-lu
     label: 率军伐鲁北鄙并对展喜发问
     year: -634
@@ -62,6 +65,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷15（僖公二十六年傳）
         kind: classic
+    personalActivity: true
 ---
 
 齐孝公名昭，是齐桓公之子。《史记·齐太公世家》记桓公与管仲曾将太子昭托付宋襄公。桓公死后，易牙、竖刁拥立公子无诡，太子昭出奔宋国。齐国多名公子各结党争位，宋襄公率诸侯兵送昭返齐；齐人杀无诡，四公子之徒又攻太子，昭再奔宋，宋军战胜四公子之师后立他为齐孝公。《史记》将护昭返齐记在孝公元年三月，五月宋军击败四公子并立昭；桓公因内乱到八月才下葬。这段继位经过有昭本人出奔的行为，也有宋军与齐人各自的行动，不能把无诡被杀或四公子兵败写成昭个人指挥。

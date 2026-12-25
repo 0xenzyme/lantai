@@ -38,6 +38,18 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "fan-peng",
+      "target": "wu-cheng",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "吴澄尝称范梈为特立独行之士，并为其作墓志。（《元史·卷一百八十一·虞集传附范梈》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -56,7 +68,8 @@
           "part": "虞集传附范梈",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "wen-xiu-ju-bi",
@@ -71,7 +84,8 @@
           "part": "虞集传附范梈",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -92,6 +106,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "吴澄",
+      "personId": "wu-cheng"
+    },
     {
       "text": "虞集",
       "personId": "yu-ji"

@@ -22,7 +22,10 @@
   ],
   "gender": "male",
   "activePlaces": [
-    "datong"
+    "datong",
+    "shengle",
+    "canhepo",
+    "yecheng"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -86,12 +89,21 @@
   "events": [
     {
       "id": "beiwei-jianli",
+      "activityDate": {
+        "year": 386,
+        "yearAccuracy": "exact",
+        "yearNote": "386 年（登国元年）拓跋珪复国称代王；改国号魏、称皇帝、都平城在 398 年（天兴元年），通史以 386 为北朝起点。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "canhepo-zhizhan",
+      "activityDate": {
+        "year": 395,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "commander"
       ]
@@ -135,7 +147,8 @@
           "part": "太祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "canhepo-zhizhan",
@@ -150,6 +163,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

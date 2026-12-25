@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 卒年不详。
+activePlaces:
+  - changan
 title: 共和时期的周公，宣王初年辅政
 tags:
   - 共和

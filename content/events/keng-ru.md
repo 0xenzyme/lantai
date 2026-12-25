@@ -17,6 +17,8 @@ people:
   - ying-zheng
   - ying-fusu
 result: 坑诸生四百六十余人于咸阳，诽谤者之禁益严
+causes:
+  - fen-shu
 aliases:
   - 坑术士
   - 焚书坑儒

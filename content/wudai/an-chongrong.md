@@ -46,6 +46,7 @@ experiences:
       - work: 新五代史
         part: 卷51·杂传第三十九·安重荣
         kind: classic
+    personalActivity: true
   - id: tuhun-yu-qidan
     label: 招纳吐浑，上表攻契丹
     year: 941
@@ -55,6 +56,7 @@ experiences:
       - work: 资治通鉴
         part: 卷282·后晋纪三·天福六年
         kind: classic
+    personalActivity: true
   - id: zongcheng-bingbai
     label: 宗城兵败
     year: 941
@@ -65,6 +67,7 @@ experiences:
       - work: 资治通鉴
         part: 卷282·后晋纪三·天福六年
         kind: classic
+    personalActivity: true
   - id: zhenzhou-fuzhu
     label: 镇州城破，被执处斩
     year: 942

@@ -37,6 +37,7 @@ experiences:
       - work: 春秋左傳正義
         part: 桓公十有一年
         kind: classic
+    personalActivity: true
   - id: defeats-jiao
     label: 伐绞，订城下之盟
     year: -700
@@ -46,6 +47,7 @@ experiences:
       - work: 春秋左傳正義
         part: 桓公十有二年
         kind: classic
+    personalActivity: true
   - id: dies-after-defeat-by-luo
     label: 伐罗兵败，自缢荒谷
     year: -699

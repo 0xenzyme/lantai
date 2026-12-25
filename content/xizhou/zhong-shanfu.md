@@ -10,6 +10,9 @@ categories:
   - qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - changan
+  - linzi
 title: 宣王时受命城齐的樊侯
 tags:
   - 宣王中兴

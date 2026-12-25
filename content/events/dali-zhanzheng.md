@@ -21,6 +21,8 @@ commanders:
   - id: hu-bi-lie
     side: mongol
 result: 大理平，蒙古取得西南通道
+causes:
+  - mengge-jiwei
 aliases:
   - 忽必烈征大理
 sources:

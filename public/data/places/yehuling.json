@@ -161,6 +161,10 @@
           "yuan"
         ],
         "gender": "male",
+        "activePlaces": [
+          "yehuling",
+          "beijing"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -170,7 +174,8 @@
         "mongol"
       ],
       "roles": [
-        "event"
+        "event",
+        "active"
       ],
       "sampleNote": "野狐岭之战",
       "sampleYear": 1211
@@ -207,7 +212,8 @@
           "datong",
           "beijing",
           "hexi",
-          "lingwu"
+          "lingwu",
+          "yehuling"
         ],
         "lane": ""
       },
@@ -223,7 +229,8 @@
         "成吉思汗"
       ],
       "roles": [
-        "event"
+        "event",
+        "active"
       ],
       "sampleNote": "野狐岭之战",
       "sampleYear": 1211
@@ -338,7 +345,11 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "hangzhou"
+            "hangzhou",
+            "xiangyang",
+            "dingjiazhou",
+            "shangdu-yuan",
+            "beijing"
           ],
           "lane": ""
         },
@@ -369,7 +380,13 @@
           "gender": "male",
           "activePlaces": [
             "xiangyang",
-            "yashan"
+            "yashan",
+            "jinan",
+            "weizhou",
+            "dingjiazhou",
+            "nanjing",
+            "yangzhou",
+            "beijing"
           ],
           "lane": ""
         },
@@ -398,7 +415,13 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "xiangyang"
+            "xiangyang",
+            "jinan",
+            "qingzhou",
+            "kaifeng",
+            "caizhou",
+            "diaoyucheng",
+            "beijing"
           ],
           "lane": ""
         }

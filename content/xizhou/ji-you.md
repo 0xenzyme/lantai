@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -771
 deathAccuracy: approx
 deathNote: 《史记·郑世家》记桓公与幽王同遭犬戎之难，《今本竹书纪年·周纪》系于幽王十一年；前771年沿用既有王年换算，非原典直录公元前年。
+activePlaces:
+  - changan
 title: 郑国始封之君，周司徒
 tags:
   - 郑国

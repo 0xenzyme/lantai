@@ -14,6 +14,8 @@ birthNote: 《史記三家註·六國年表》前428年「秦懷公元年」行�
 death: -415
 deathAccuracy: disputed
 deathNote: 《史記三家註·六國年表》前415年直列靈公十年卒，本站展示前415；《秦本紀》作靈公十三年卒，兩書在位年數異文，故標 disputed，不由簡公年數倒推覆蓋年表絕對年。
+activePlaces:
+  - fengxiang
 title: 秦灵公，少梁交兵与君位转折
 tags:
   - 秦国
@@ -45,6 +47,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: qin-ling-shaoliang
     label: 秦与晋争少梁
     yearAccuracy: unknown
@@ -65,6 +68,7 @@ experiences:
       - work: 史記三家註
         part: 六國年表
         kind: classic
+    personalActivity: true
   - id: qin-ling-death
     label: 灵公卒，简公立
     year: -415

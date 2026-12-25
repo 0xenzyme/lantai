@@ -15,6 +15,9 @@ birthNote: 天保二年殂，年二十八，上推生年。即位时年十一，
 death: 551
 deathAccuracy: exact
 deathNote: 魏书·孝静纪及本传系年：天保元年禅齐，二年十二月殂年二十八。
+activePlaces:
+  - luoyang
+  - yecheng
 title: 东魏孝静帝，禅齐后被杀
 tags:
   - 南北朝
@@ -36,6 +39,7 @@ experiences:
       - work: 魏书
         part: 孝静纪
         kind: classic
+    personalActivity: true
   - id: yuan-shanjian-qianye
     label: 迁都邺城
     year: 534
@@ -45,6 +49,7 @@ experiences:
       - work: 魏书
         part: 孝静纪
         kind: classic
+    personalActivity: true
   - id: yuan-shanjian-shanchan
     label: 禅位北齐
     year: 550
@@ -54,6 +59,7 @@ experiences:
       - work: 魏书
         part: 孝静纪
         kind: classic
+    personalActivity: true
   - id: yuan-shanjian-si
     label: 天保二年殂
     year: 551
@@ -63,6 +69,7 @@ experiences:
       - work: 魏书
         part: 孝静纪
         kind: classic
+    personalActivity: true
 ---
 
 元善见，清河文宣王亶世子，母胡妃。永熙三年拜通直散骑、开府仪同三司；出帝入关，高欢奉迎不克，与百僚推帝以奉肃宗之后，时年十一。天平元年十月丙寅即位于邺城东，大赦改元，以赵郡王谌为大司马、咸阳王坦为太尉、高盛为司徒、高昂为司空；诏迁都漳滏，述孝文经营洛邑之艰与河阴之变后京师残破，车驾北迁邺城，高欢留洛辅政，改相州为司州牧，百官随迁给复，青、齐附者复三年田租。东魏由此立号，与宇文泰所奉西魏文帝相峙。

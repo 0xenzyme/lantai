@@ -43,6 +43,7 @@ experiences:
       - work: 清史稿
         part: 卷17·宣宗本纪
         kind: classic
+    personalActivity: true
   - id: dao-guang-ming-lin-zexu
     label: 命林则徐查办广东海口
     year: 1838
@@ -52,6 +53,7 @@ experiences:
       - work: 清史稿
         part: 卷18·宣宗本纪
         kind: classic
+    personalActivity: true
   - id: yapian-zhanzheng
     label: 鸦片战争下诏议抚
     yearAccuracy: unknown
@@ -70,6 +72,7 @@ experiences:
       - work: 清史稿
         part: 卷18·宣宗本纪
         kind: classic
+    personalActivity: true
 ---
 
 旻宁为仁宗次子，母孝淑睿皇后，生于乾隆四十七年八月初十。清史稿本纪记他幼年好学，先后从秦承业、万承风受读，又与汪廷珍、徐頲朝夕讲论；秦承业为编修、万承风为检讨，汪廷珍时任礼部右侍郎，徐頲为翰林侍读学士。高宗行围时，旻宁曾引弓获鹿，获赐黄马褂、花翎。嘉庆四年，仁宗亲书其名藏于鐍匣，预立为皇太子。嘉庆十八年林清党突入宫禁时，旻宁持枪击退闯入者，事平后封智亲王。

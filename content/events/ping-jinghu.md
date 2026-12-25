@@ -29,6 +29,9 @@ partOf:
       - work: 宋史
         part: 卷1
         kind: classic
+causes:
+  - jingnan-jianli
+  - beisong-tongyi
 aliases:
   - 荆湖之役
   - 宋平荆南湖南

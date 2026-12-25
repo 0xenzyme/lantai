@@ -10,6 +10,8 @@ categories:
   - general
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - handan
 title: 赵将，封武襄君
 sources:
   - work: 史记

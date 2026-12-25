@@ -190,12 +190,25 @@
   "events": [
     {
       "id": "likui-bianfa",
+      "activityDate": {
+        "year": -445,
+        "yearAccuracy": "approx",
+        "yearNote": "变法起讫史无明文：学界通说以魏文侯即位（前445）任用李悝为起点，约前400渐次定型；《史记·平準書》作「魏用李克，盡地力，為彊君」，李克/李悝名称之辨是学术公案。《法经》为成文法典之祖。",
+        "endYear": -400,
+        "endYearAccuracy": "approx",
+        "endYearNote": "变法起讫史无明文，学界通说约前400年渐次定型。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "sanjia-fenjin",
+      "activityDate": {
+        "year": -403,
+        "yearAccuracy": "exact",
+        "yearNote": "年份取周威烈王二十三年（前403）初命晋大夫魏斯、赵籍、韩虔为诸侯（《资治通鉴》开篇）；另一常用开端为前453三家灭智氏、三分其地（通鉴卷一追叙），前376晋静公被废、晋绝不祀（《史记·晋世家》）为叙事终点。"
+      },
       "roles": [
         "person"
       ]
@@ -232,6 +245,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -253,7 +267,8 @@
           "part": "平準書",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "weiwen-zhongshan",

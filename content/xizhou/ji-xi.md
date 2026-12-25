@@ -12,6 +12,9 @@ birthAccuracy: unknown
 death: -807
 deathAccuracy: exact
 deathNote: 《史记·鲁周公世家》记懿公九年伯御攻弑懿公；《今本竹书纪年》记宣王二十一年伯御弑鲁懿公戏。《十二诸侯年表》以宣王元年为前827年，二十一年为前807年。
+activePlaces:
+  - qufu
+  - changan
 title: 鲁懿公，宣王所立
 tags:
   - 鲁

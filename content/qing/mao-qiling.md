@@ -12,6 +12,9 @@ primary: scholar
 birthAccuracy: unknown
 death: 1713
 deathAccuracy: exact
+activePlaces:
+  - hangzhou
+  - beijing
 title: 西河学者，博物洽闻
 sources:
   - work: 清史稿
@@ -27,6 +30,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传二·毛奇龄
         kind: classic
+    personalActivity: true
   - id: mao-qiling-bo-xue-hongru
     label: 荐举博学鸿儒授检讨
     year: 1679
@@ -36,6 +40,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传二·毛奇龄
         kind: classic
+    personalActivity: true
   - id: mao-qiling-tongkaoguan-jiagui
     label: 充会试同考官假归不复出
     year: 1685
@@ -45,6 +50,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传二·毛奇龄
         kind: classic
+    personalActivity: true
   - id: mao-qiling-yingjia-jiaxing
     label: 嘉兴迎驾进乐本解说
     year: 1699
@@ -54,6 +60,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传二·毛奇龄
         kind: classic
+    personalActivity: true
   - id: mao-qiling-zu
     label: 卒于家年九十一
     year: 1713

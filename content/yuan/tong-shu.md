@@ -12,8 +12,11 @@ primary: confucian
 birth: 1254
 birthAccuracy: approx
 birthNote: 本传享年78，虚岁上推生年1254，非精确生年。依据「至順二年卒，年七十八」（raw/元/元史/卷189.md:122）
+birthPlaceId: changan
 death: 1331
 deathAccuracy: exact
+activePlaces:
+  - changan
 title: 奉元大儒，授徒自立
 sources:
   - work: 元史
@@ -30,6 +33,7 @@ experiences:
       - work: 元史
         part: 卷189·儒学一·同恕
         kind: classic
+    personalActivity: true
   - id: tong-shu-zu
     label: 至顺二年卒
     year: 1331

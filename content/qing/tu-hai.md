@@ -47,6 +47,7 @@ experiences:
       - work: 清史稿
         part: 卷251·图海传
         kind: classic
+    personalActivity: true
   - id: tu-hai-dalu-buerdni-1675
     label: 达禄大破察哈尔布尔尼
     year: 1675
@@ -71,6 +72,7 @@ experiences:
       - work: 清史稿
         part: 卷6·圣祖本纪
         kind: classic
+    personalActivity: true
   - id: tu-hai-silu-jinqu-1679
     label: 分四路进取汉中
     year: 1679
@@ -80,6 +82,7 @@ experiences:
       - work: 清史稿
         part: 卷251·图海传
         kind: classic
+    personalActivity: true
   - id: tu-hai-zu-1681
     label: 病征还卒谥文襄
     year: 1681

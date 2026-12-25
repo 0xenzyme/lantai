@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -731
 deathAccuracy: approx
 deathNote: 《今本竹书纪年·晋纪》记周平王四十年曲沃桓叔成师卒；前731年是由王年换算的约略值，原典未直载公元前年。
+activePlaces:
+  - quwo
 title: 曲沃桓叔，穆侯少子
 tags:
   - 晋

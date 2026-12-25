@@ -17,6 +17,8 @@ polity:
 people:
   - hu-bi-lie
   - ba-si-ba
+causes:
+  - liangzhou-huimeng
 sources:
   - work: 元史
     part: 卷006·世祖紀、卷202·釋老傳

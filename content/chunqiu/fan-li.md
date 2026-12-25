@@ -10,6 +10,8 @@ categories:
   - official
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - shaoxing
 title: 越大夫；灭吴后去越，晚年居陶
 aliases:
   - 少伯
@@ -60,6 +62,7 @@ experiences:
       - work: 國語
         part: 卷19·吳語
         kind: classic
+    personalActivity: true
   - id: mie-wu-juhe
     label: 劝勾践拒吴请和并鼓兵
     event: yue-mie-wu
@@ -69,6 +72,7 @@ experiences:
       - work: 史記
         part: 越王句踐世家
         kind: classic
+    personalActivity: true
   - id: qu-yue
     label: 辞勾践，乘舟去越
     yearAccuracy: unknown

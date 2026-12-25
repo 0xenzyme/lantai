@@ -13,6 +13,11 @@ birthAccuracy: unknown
 death: 952
 deathAccuracy: approx
 deathNote: 《十国春秋》卷092载保大九年（951）徙封光山王，未几去世；依此约系 952，不作确年。旧字段 943 是王延政称帝之年。
+activePlaces:
+  - jianzhou-fujian
+  - fuzhou
+  - poyanghu
+  - nanjing
 title: 殷帝，据建州称帝
 sources:
   - work: 资治通鉴
@@ -32,6 +37,7 @@ experiences:
       - work: 资治通鉴
         part: 卷282·后晋纪三·天福五年
         kind: classic
+    personalActivity: true
   - id: proclaims-yin
     label: 在建州称帝，国号大殷
     year: 943
@@ -45,6 +51,7 @@ experiences:
       - work: 十国春秋
         part: 卷092·闽三·天德帝本纪·天德元年
         kind: classic
+    personalActivity: true
   - id: yields-to-southern-tang
     label: 建州失守后向南唐投降
     year: 945
@@ -55,6 +62,7 @@ experiences:
       - work: 十国春秋
         part: 卷092·闽三·天德帝本纪·天德三年建州陷落
         kind: classic
+    personalActivity: true
   - id: is-invested-prince-of-guangshan
     label: 南唐改封光山王
     year: 951
@@ -64,6 +72,7 @@ experiences:
       - work: 十国春秋
         part: 卷092·闽三·天德帝本纪·降南唐后
         kind: classic
+    personalActivity: true
 ---
 
 王延政是王审知之子，王曦的弟弟。王曦接掌福州后，王延政镇守建州。因王曦多次追究宗室旧怨，王延政数次写信劝谏，兄弟渐生嫌隙。王曦派鄴翘、杜汉崇分监建州军和南镇军。鄴翘与王延政争执后逃走，福州随即派潘师逵、吴行真攻建州，遭王延政击败。王延政最初向吴越求援，援军抵达时战事已解，拒绝退走；他转而向王曦求援，打退吴越军。南唐从中调停，兄弟虽有盟约，仍彼此猜忌。永隆三年王延政筑建州城二十里，又请将建州改为威武军，自领节度使；王曦拒绝让出福州原有军额，仅设镇安军。王延政反改称镇武军，分立的意向更加明显。

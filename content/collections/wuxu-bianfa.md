@@ -180,6 +180,12 @@ relations:
   - source: liu-guangdi
     target: yang-rui
     type: contact
+  - source: liang-qichao
+    target: tan-sitong
+    type: peer
+  - source: rong-lu
+    target: yuan-shikai
+    type: peer
 events:
   - wuxu-bianfa
 dynasties:

@@ -16,6 +16,8 @@ death: 1643
 deathAccuracy: exact
 activePlaces:
   - beijing
+  - shenyang
+  - songshan-jinzhou
 title: 改国号为清
 tags:
   - 清
@@ -53,6 +55,7 @@ experiences:
       - work: 清史稿
         part: 卷88·礼志
         kind: classic
+    personalActivity: true
   - id: lifanyuan-sheli
     label: 设蒙古衙门后称理藩院
     yearAccuracy: unknown
@@ -62,6 +65,7 @@ experiences:
       - work: 清史稿
         part: 卷115·职官志
         kind: classic
+    personalActivity: true
   - id: songjin-zhizhan
     label: 围锦州破松山
     yearAccuracy: unknown
@@ -71,6 +75,7 @@ experiences:
       - work: 清史稿
         part: 卷216·宗室传
         kind: classic
+    personalActivity: true
 ---
 
 《清史稿》记皇太极为努尔哈赤第八子，生于壬辰年（1592），母为孝慈高皇后。天命元年，努尔哈赤将他列为四大贝勒之一。太祖去世后储嗣未定，代善与岳托、萨哈廉称皇太极才德出众，议请他继位；他辞让再三，最终在天命十一年九月于沈阳即位，诏以次年为天聪元年。

@@ -15,6 +15,8 @@ polity:
 people:
   - yelv-abaoji
 result: 契丹大字奉诏颁行，耶律迭剌另创小字
+causes:
+  - qidan-jianguo
 sources:
   - work: 辽史
     part: 卷二·太祖纪下

@@ -22,6 +22,9 @@
     "jin-guo"
   ],
   "gender": "male",
+  "activePlaces": [
+    "quwo"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -144,6 +147,11 @@
   "events": [
     {
       "id": "jin-mie-lushi",
+      "activityDate": {
+        "year": -594,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·宣公十五年》「六月，癸卯，晉師滅赤狄潞氏，以潞子嬰兒歸」；《史記·晉世家》景公七年（前593）「晉使隨會滅赤狄」（對應宣公十六年士會滅甲氏、留吁、鐸辰）。宣公十五年＝前594。"
+      },
       "roles": [
         "person"
       ]
@@ -185,6 +193,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -288,5 +297,14 @@
       "text": "赵武",
       "personId": "zhao-wu"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "曲沃",
+        "kind": "place",
+        "id": "quwo"
+      }
+    ]
+  }
 }

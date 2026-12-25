@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 death: -473
 deathAccuracy: exact
+activePlaces:
+  - suzhou
 title: 吴末代之王
 tags:
   - 吴国
@@ -34,6 +36,7 @@ experiences:
       - work: 史记
         part: 吴太伯世家
         kind: classic
+    personalActivity: true
   - id: ailing-zhizhan
     label: 艾陵之战
     yearAccuracy: unknown
@@ -43,6 +46,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷58（哀公十一年傳）
         kind: classic
+    personalActivity: true
   - id: huangchi-zhihui
     label: 黄池之会
     yearAccuracy: unknown
@@ -52,6 +56,7 @@ experiences:
       - work: 史记
         part: 吴太伯世家
         kind: classic
+    personalActivity: true
   - id: lize-zhizhan
     label: 笠泽之战
     yearAccuracy: unknown
@@ -61,6 +66,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷60（哀公十七年傳）
         kind: classic
+    personalActivity: true
   - id: yue-mie-wu
     label: 越灭吴
     yearAccuracy: unknown

@@ -11,6 +11,8 @@ categories:
 primary: vassal
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - xinzheng
 title: 郑国末主
 aliases:
   - 郑康公

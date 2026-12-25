@@ -14,6 +14,9 @@ birth: 515
 birthAccuracy: exact
 death: 572
 deathAccuracy: exact
+activePlaces:
+  - luoyang
+  - yecheng
 title: 北齐左丞相，落雕都督，被谮族诛
 tags:
   - 北朝
@@ -37,6 +40,7 @@ experiences:
       - work: 北齐书
         part: 斛律金传
         kind: classic
+    personalActivity: true
   - id: hulv-guang-yiyang
     label: 宜阳筑城退周师
     year: 570
@@ -47,6 +51,7 @@ experiences:
       - work: 北齐书
         part: 斛律金传
         kind: classic
+    personalActivity: true
   - id: hulv-guang-zhu
     label: 凉风堂遇害
     year: 572

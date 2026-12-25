@@ -29,6 +29,7 @@ experiences:
         part: 卷011·废出三帝纪·后废帝
         kind: classic
     note: 冬十月壬寅，即皇帝位信都，称中兴元年，以齐献武为丞相录尚书事。
+    personalActivity: true
   - id: yuan-lang-guang
     label: 广阿大破尔朱兆
     year: 531
@@ -39,6 +40,7 @@ experiences:
         part: 卷011·废出三帝纪·后废帝
         kind: classic
     note: 齐献武王大破尔朱天光、兆于韩陵，前废帝镇军贺拔胜等降。
+    personalActivity: true
   - id: yuan-lang-shan
     label: 逊位孝武
     year: 532
@@ -48,6 +50,7 @@ experiences:
         part: 卷011·废出三帝纪·后废帝
         kind: classic
     note: 中兴二年四月安定王请逊位，奉孝武；五月封朗为安定郡王，后以罪殂门下外省，年二十。
+    personalActivity: true
 ---
 
 元朗，章武王融第三子，字仲哲。少称明悟，为冀州渤海太守。尔朱乱后，齐献武王高欢起义兵讨暴，诸将推戴朗为帝以正名号。冬十月壬寅，即皇帝位于信都西，称中兴元年，以齐献武为丞相、大将军、录尚书事，见《魏书·后废帝纪》。朗本疏远宗室，得位仗欢力，政令军权不在己手，史载赐官滥赏、巡河邺都诸事，皆出欢意。

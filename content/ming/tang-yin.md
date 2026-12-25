@@ -63,6 +63,32 @@ works:
       - work: 清史稿
         part: 卷504·艺术三·金廷标
         kind: classic
+experiences:
+  - id: nanjing-jieyuan
+    label: 弘治十一年举乡试第一
+    year: 1498
+    yearAccuracy: exact
+    place: 南京
+    note: 《明史》卷286载唐寅举弘治十一年（戊午）乡试第一，座主梁储奇其文。
+    sources:
+      - work: 明史
+        part: 卷286·文苑二·唐寅
+        kind: classic
+    personalActivity: true
+  - id: huishi-an
+    label: 弘治十二年会试被牵连下狱，黜为吏
+    year: 1499
+    yearAccuracy: exact
+    place: 北京
+    note: 弘治十二年会试中给事中华昶劾程敏政鬻题，唐寅被牵连下狱，黜为吏，耻不就归。
+    sources:
+      - work: 明史
+        part: 卷286·文苑二·唐寅
+        kind: classic
+      - work: 明史
+        part: 卷70·选举志二
+        kind: classic
+    personalActivity: true
 ---
 
 唐寅，字伯虎，一字子畏，吴县人。《明史》本传称他「性颖利」；少年与乡里狂生张灵纵酒，不事诸生业。祝允明规劝之后，唐寅闭门读书浃岁。弘治十一年（1498）乡试，他中第一；座主梁储赏识其文，返京后将文章示给学士程敏政，程也称许。由早年的纵饮游荡到乡试得魁，本传先写其性情与才名，再转入会试案，后来的骤变因此更显突出。

@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -545
 deathAccuracy: exact
 deathNote: 《春秋左传正义》鲁襄公二十八年经记十二月甲寅天王崩，注明灵王；《史记三家注·十二诸侯年表》此年为前545年，《今本竹书纪年·晋纪》灵王二十七年亦记王陟。
+activePlaces:
+  - luoyang
 title: 周灵王，遣使赐齐侯命
 aliases:
   - 周灵王
@@ -50,6 +52,7 @@ experiences:
       - work: 今本竹書紀年
         part: 晉紀·靈王
         kind: classic
+    personalActivity: true
   - id: qiu-hou-yu-qi
     label: 向齐求王后
     yearAccuracy: unknown

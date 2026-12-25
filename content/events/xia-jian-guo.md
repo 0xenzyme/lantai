@@ -12,6 +12,8 @@ yearNote: 夏商周断代工程《夏商周年表》定夏代约始于前2070，
 polity:
   - xia
 result: 禹受诸侯拥戴即天子位，建立夏后氏政权；启继位后王位世袭取代禅让，开「家天下」格局。
+consequences:
+  - gan-zhizhan
 aliases:
   - 禹建立夏朝
   - 夏后氏立国

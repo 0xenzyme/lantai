@@ -49,6 +49,18 @@
       "topicIds": [
         "tang"
       ]
+    },
+    {
+      "source": "sikong-tu",
+      "target": "wang-zhongrong",
+      "type": "contact",
+      "directed": false,
+      "notes": [
+        "司空图归隐王官谷时，河中节度使王重荣父子赠财物不受，尝为其作碑。（《新唐书·卷一百九十四·司空图传》）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
     }
   ],
   "events": [],
@@ -96,6 +108,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -131,7 +144,8 @@
           "part": "卷194·司空图传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -149,6 +163,12 @@
       "work": "资治通鉴",
       "part": "卷266·后梁纪一",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "王重荣",
+      "personId": "wang-zhongrong"
     }
   ],
   "proseLinks": {

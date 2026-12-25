@@ -46,6 +46,7 @@ experiences:
       - work: 清史稿
         part: 卷24·德宗本纪
         kind: classic
+    personalActivity: true
   - id: yuan-shikai-zhili-zongdu
     label: 署旋实授直隶总督北洋大臣
     year: 1902
@@ -75,6 +76,7 @@ experiences:
       - work: 清史稿
         part: 卷25·宣统皇帝本纪
         kind: classic
+    personalActivity: true
   - id: hongxian-dizhi
     label: 建号称帝旋败
     yearAccuracy: unknown

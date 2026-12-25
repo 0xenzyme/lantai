@@ -37,6 +37,8 @@ partOf:
       - work: 元史
         part: 顺帝本纪
         kind: classic
+causes:
+  - chen-youliang-chengdi
 consequences:
   - hongwu-chengdi
 aliases:

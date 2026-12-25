@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -333
 deathAccuracy: exact
 deathNote: 《史記·韓世家》载昭侯二十六年高门成而卒；《資治通鑑》系此年于周显王三十六年（前333），故定前333。
+activePlaces:
+  - xinzheng
 title: 韩昭侯，任申不害治韩
 tags:
   - 韩国
@@ -36,6 +38,7 @@ experiences:
       - work: 史記
         part: 韓世家
         kind: classic
+    personalActivity: true
   - id: hanzhao-yiyang
     label: 秦拔韩宜阳
     yearAccuracy: unknown

@@ -38,6 +38,7 @@ experiences:
       - work: 宋书
         part: 柳元景传
         kind: classic
+    personalActivity: true
   - id: liu-yuanjing-taizi
     label: 世祖讨元凶
     year: 453
@@ -48,6 +49,7 @@ experiences:
       - work: 宋书
         part: 柳元景传
         kind: classic
+    personalActivity: true
   - id: liu-yuanjing-yongguang
     label: 永光诛杀
     year: 465

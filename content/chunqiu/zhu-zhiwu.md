@@ -12,6 +12,8 @@ categories:
 primary: diplomat
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - xinzheng
 title: 烛之武，夜出围城说秦退兵
 tags:
   - 春秋

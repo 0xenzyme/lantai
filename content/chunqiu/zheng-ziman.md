@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -694
 deathAccuracy: exact
 deathNote: 《春秋左传正义》鲁桓公十八年（前694）记七月戊戌齐人杀子亹；《史记·郑世家》亦记其在齐遇杀。
+activePlaces:
+  - xinzheng
 title: 郑子亹，赴首止会齐侯而遇杀
 sources:
   - work: 春秋左傳正義
@@ -37,6 +39,7 @@ experiences:
       - work: 史記
         part: 鄭世家
         kind: classic
+    personalActivity: true
   - id: killed-at-shouzhi
     label: 赴首止会齐襄公，遭齐人杀害
     year: -694

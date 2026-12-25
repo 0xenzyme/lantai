@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -660
 deathAccuracy: exact
 deathNote: 《春秋左传正义》卷10闵公二年经记秋八月辛丑公薨，传记庆父使卜齮弑公于武闱；闵公二年为前660年。
+activePlaces:
+  - qufu
 title: 鲁君，在武闱遇害
 sources:
   - work: 史記
@@ -40,6 +42,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷09
         kind: classic
+    personalActivity: true
   - id: lumin-tutor-land
     label: 未阻止公傅夺田
     yearAccuracy: unknown

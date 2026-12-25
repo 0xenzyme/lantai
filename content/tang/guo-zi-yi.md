@@ -43,6 +43,7 @@ experiences:
       - work: 旧唐书
         part: 郭子仪传
         kind: classic
+    personalActivity: true
   - id: xiangjisi-zhizhan
     label: 香积寺决战大捷，光复两京
     yearAccuracy: unknown
@@ -52,6 +53,7 @@ experiences:
       - work: 旧唐书
         part: 郭子仪传
         kind: classic
+    personalActivity: true
   - id: tubo-ru-changan
     label: 吐蕃入寇长安，设疑兵复京师
     yearAccuracy: unknown
@@ -61,6 +63,7 @@ experiences:
       - work: 旧唐书
         part: 代宗本纪、郭子仪传
         kind: classic
+    personalActivity: true
   - id: danqi-tui-huihe
     label: 泾阳免胄见回纥，合兵破吐蕃
     year: 765
@@ -71,6 +74,7 @@ experiences:
       - work: 旧唐书
         part: 郭子仪传
         kind: classic
+    personalActivity: true
 ---
 
 华州郑县人，北魏大理卿郭祚之后。郭子仪武勇过人，早年以武举高等补左卫长史，沉潜行伍数十年，历任单于副都护、振远军使。天宝十四载安史之乱爆发，玄宗拔擢子仪为朔方节度使，率朔方精锐出单于府，收静边军，斩贼将周万顷，又击破来寇河曲的贼将高秀岩。次年二月，子仪与李光弼率师下井陉、拔常山，南攻赵郡，遏制叛军东出，威震河北。

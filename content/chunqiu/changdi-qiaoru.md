@@ -31,6 +31,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷19
         kind: classic
+    personalActivity: true
   - id: qiaoru-si-xian
     label: 在咸地被杀
     year: -616

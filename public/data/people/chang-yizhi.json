@@ -20,6 +20,9 @@
     "nan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "zhongli"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -70,6 +73,10 @@
   "events": [
     {
       "id": "zhongli-zhizhan",
+      "activityDate": {
+        "year": 507,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person",
         "commander"
@@ -111,6 +118,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

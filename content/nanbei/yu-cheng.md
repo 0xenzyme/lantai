@@ -35,6 +35,7 @@ experiences:
         part: 卷098·蠕蠕传
         kind: classic
     note: 精兵五千挑战，斩首五万级。
+    personalActivity: true
   - id: yu-cheng-hun
     label: 延兴求通婚聘
     year: 476
@@ -45,6 +46,7 @@ experiences:
         part: 卷098·蠕蠕传
         kind: classic
     note: 献文世更不求婚。
+    personalActivity: true
   - id: yu-cheng-si
     label: 太和九年卒
     year: 485

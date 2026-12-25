@@ -15,6 +15,8 @@ birthNote: 《新五代史》卷61记天祐五年（908）卒，年二十三；�
 death: 908
 deathAccuracy: exact
 deathNote: 新五代史·卷61 吴世家作「五年五月…執渥縊殺之，時年二十三，謚曰景」（raw/五代/新五代史/卷61.md:51），天祐五年即 908；台账以开平元年（907）活动年为锚，此处取卒年。
+activePlaces:
+  - yangzhou
 title: 继承杨行密基业，受徐温、张颢兵变而被弑的吴主
 sources:
   - work: 资治通鉴
@@ -36,6 +38,7 @@ experiences:
       - work: 十国春秋
         part: 卷2·烈祖世家
         kind: classic
+    personalActivity: true
   - id: hong-zhou
     label: 取洪州
     year: 906
@@ -45,6 +48,7 @@ experiences:
       - work: 十国春秋
         part: 卷2·烈祖世家
         kind: classic
+    personalActivity: true
   - id: bing-jian
     label: 徐温、张颢兵谏
     year: 907
@@ -54,6 +58,7 @@ experiences:
       - work: 十国春秋
         part: 卷2·烈祖世家
         kind: classic
+    personalActivity: true
   - id: yu-hai
     label: 遇弑
     year: 908

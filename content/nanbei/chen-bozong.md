@@ -44,6 +44,7 @@ experiences:
       - work: 陈书
         part: 废帝纪
         kind: classic
+    personalActivity: true
   - id: chen-bozong-taijian
     label: 太建薨
     year: 570

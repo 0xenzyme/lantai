@@ -36,6 +36,30 @@
       "topicIds": [
         "song"
       ]
+    },
+    {
+      "source": "miao-fu",
+      "target": "zhao-fu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "建炎三年三月苗傅、刘正彦兵变逼宋高宗逊位于三岁皇子魏国公赵旉。（《宋史·宗室三》《苗傅传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
+    },
+    {
+      "source": "han-shizhong",
+      "target": "miao-fu",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "苗刘兵变后韩世忠率军勤王，临平之战大破苗傅、刘正彦军。（《宋史·苗傅传》《韩世忠传》）"
+      ],
+      "topicIds": [
+        "song"
+      ]
     }
   ],
   "events": [],
@@ -51,6 +75,10 @@
     {
       "text": "刘正彦",
       "personId": "liu-zhengyan"
+    },
+    {
+      "text": "韩世忠",
+      "personId": "han-shizhong"
     }
   ],
   "proseLinks": {

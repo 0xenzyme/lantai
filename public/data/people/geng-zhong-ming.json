@@ -17,6 +17,10 @@
     "qing"
   ],
   "gender": "male",
+  "activePlaces": [
+    "dengzhou",
+    "shenyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -107,8 +111,7 @@
           {
             "text": "登州",
             "kind": "place",
-            "id": "dengzhou",
-            "occurrence": 1
+            "id": "dengzhou"
           }
         ]
       }
@@ -125,7 +128,8 @@
           "part": "卷234·列传二十一·耿仲明",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "gengzhongming-niren-an",
@@ -139,7 +143,8 @@
           "part": "卷234·列传二十一·耿仲明",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "gengzhongming-ruguan-xizheng",
@@ -154,6 +159,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -175,7 +181,8 @@
           "part": "卷234·列传二十一·耿仲明",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "gengzhongming-feng-jingnanwang-zijing",

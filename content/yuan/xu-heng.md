@@ -13,6 +13,7 @@ categories:
 primary: neo-confucian
 birth: 1209
 birthAccuracy: exact
+birthPlaceId: xinzheng
 death: 1281
 deathAccuracy: exact
 activePlaces:
@@ -38,20 +39,26 @@ works:
 experiences:
   - id: xu-heng-guozi
     label: 任国子祭酒
-    yearAccuracy: unknown
+    yearAccuracy: exact
     note: 以国子祭酒教蒙古弟子，立斋长制度，诸生尊师敬业。
     sources:
       - work: 元史
         part: 许衡传
         kind: classic
+    year: 1260
+    yearNote: 《元史》卷158《许衡传》记中统元年（1260）改命衡国子祭酒。
+    personalActivity: true
   - id: xu-heng-shoushi-li
     label: 领修授时历
-    yearAccuracy: unknown
+    yearAccuracy: exact
     note: 教领太史院事，与郭守敬等制仪象测定气朔，历成赐名授时。
     sources:
       - work: 元史
         part: 许衡传
         kind: classic
+    year: 1276
+    yearNote: 《元史》卷158《许衡传》记至元十三年（1276）领太史院事定新历。
+    personalActivity: true
 ---
 
 许衡字仲平，怀之河内人也，世为农。幼有异质，七岁入学，师谓读书取科第，衡曰如斯而已乎，师奇之而辞去。遭世乱贫无书，从柳城姚枢得伊洛程氏及新安朱氏书，与枢、窦默相讲习，慨然以道为己任，尝语人曰纲常不可一日而亡于天下。家贫躬耕，粟熟则食，粟不熟则食糠覈菜茹；热中过河阳，道有梨，众人争取啖之，衡独危坐树下，人问之则曰非其有而取之不可也。

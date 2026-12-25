@@ -38,6 +38,7 @@ experiences:
       - work: 清史稿
         part: 卷255·赵良栋传
         kind: classic
+    personalActivity: true
   - id: zhao-liang-dong-ningxia-tidu-1674
     label: 授宁夏提督定兵变
     year: 1674
@@ -47,6 +48,7 @@ experiences:
       - work: 清史稿
         part: 卷255·赵良栋传
         kind: classic
+    personalActivity: true
   - id: zhao-liang-dong-hanzhong-1679
     label: 独当一路复汉中
     year: 1679
@@ -56,6 +58,7 @@ experiences:
       - work: 清史稿
         part: 卷255·赵良栋传
         kind: classic
+    personalActivity: true
   - id: zhao-liang-dong-chengdu-1680
     label: 白水坝渡江十日复成都
     year: 1680
@@ -65,6 +68,7 @@ experiences:
       - work: 清史稿
         part: 卷255·赵良栋传
         kind: classic
+    personalActivity: true
   - id: zhao-liang-dong-nanba-1681
     label: 夜袭南坝云南平
     year: 1681

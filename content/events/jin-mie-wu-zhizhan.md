@@ -37,6 +37,7 @@ people:
 result: 六路并进，王濬水军先入石头受降，孙皓出降，吴亡；三国鼎立终结，汉末以来近百年的分裂重归统一
 consequences:
   - taikang-zhizhi
+  - zhantian-ketian
 tags:
   - war
   - unification

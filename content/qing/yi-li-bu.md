@@ -28,6 +28,7 @@ experiences:
       - work: 清史稿
         part: 卷370·伊里布传
         kind: classic
+    personalActivity: true
   - id: yi-li-bu-liangjiang-zongdu
     label: 调两江总督
     year: 1839
@@ -37,6 +38,7 @@ experiences:
       - work: 清史稿
         part: 卷370·伊里布传
         kind: classic
+    personalActivity: true
   - id: yi-li-bu-qincha-zhenhai
     label: 钦差大臣驻镇海筹防
     year: 1840
@@ -46,6 +48,7 @@ experiences:
       - work: 清史稿
         part: 卷370·伊里布传
         kind: classic
+    personalActivity: true
   - id: yi-li-bu-chizhi-juntai
     label: 褫协办大学士、遣戍军台
     year: 1841
@@ -55,6 +58,7 @@ experiences:
       - work: 清史稿
         part: 卷370·伊里布传
         kind: classic
+    personalActivity: true
   - id: yi-li-bu-hui-zhe-jiangning-heyi
     label: 七品顶戴随耆英赴浙、偕赴江宁议和
     year: 1842

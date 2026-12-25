@@ -91,6 +91,7 @@ experiences:
       - work: 南史
         part: 卷十·陈本纪下
         kind: classic
+    personalActivity: true
   - id: hong-luoyang-604
     label: 薨于洛阳，封长城县公
     year: 604

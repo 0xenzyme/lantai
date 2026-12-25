@@ -17,6 +17,8 @@ polity:
 people:
   - wu-zetian
 result: 庭州置北庭都护府，府城与天山以南的西州交河有路相通。
+causes:
+  - wuzhou-jianli
 sources:
   - work: 新唐书
     part: 卷040·地理志·西州、北庭大都护府

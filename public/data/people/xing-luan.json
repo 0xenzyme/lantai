@@ -50,6 +50,18 @@
       "topicIds": [
         "nanbei"
       ]
+    },
+    {
+      "source": "cui-hong",
+      "target": "xing-luan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "永平中崔鸿曾从邢峦征讨豫州城叛乱。（《魏书·卷六十七·崔光附崔鸿传》）"
+      ],
+      "topicIds": [
+        "nanbei"
+      ]
     }
   ],
   "events": [],
@@ -68,7 +80,8 @@
           "kind": "classic"
         }
       ],
-      "note": "夏侯道迁内附，峦督征梁汉，开地七百里，获郡十四，逼涪城。"
+      "note": "夏侯道迁内附，峦督征梁汉，开地七百里，获郡十四，逼涪城。",
+      "personalActivity": true
     },
     {
       "id": "xing-luan-xuyi",
@@ -84,6 +97,7 @@
         }
       ],
       "note": "都督东讨，大破萧衍军，宿豫既平，淮阳亦退。",
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

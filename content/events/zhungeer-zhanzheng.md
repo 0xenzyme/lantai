@@ -21,6 +21,7 @@ people:
 result: 获达瓦齐，准部平
 consequences:
   - huibu-zhanzheng
+  - tulhute-guifu
 sources:
   - work: 清史稿
     part: 卷十一

@@ -59,6 +59,7 @@ experiences:
       - work: 史記
         part: 呂不韋列傳
         kind: classic
+    personalActivity: true
   - id: qin-zichu-zhou
     label: 灭东周、置三川郡
     year: -249
@@ -71,6 +72,7 @@ experiences:
       - work: 資治通鑑
         part: 卷006
         kind: classic
+    personalActivity: true
   - id: qin-zichu-taiyuan
     label: 蒙骜定太原、拔高都汲
     year: -248
@@ -84,6 +86,7 @@ experiences:
       - work: 資治通鑑
         part: 卷006
         kind: classic
+    personalActivity: true
   - id: qin-zichu-death
     label: 庄襄王卒，子政立
     year: -247

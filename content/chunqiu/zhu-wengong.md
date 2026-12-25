@@ -34,6 +34,7 @@ experiences:
       - work: 春秋左傳正義
         part: 文公十有三年
         kind: classic
+    personalActivity: true
   - id: uses-viscount-of-zeng-at-ceremony
     label: 受宋公命以鄫子祭次睢之社
     year: -641
@@ -43,6 +44,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公十有九年
         kind: classic
+    personalActivity: true
   - id: moves-seat-to-yi
     label: 决定把国都迁到绎
     year: -614
@@ -52,6 +54,7 @@ experiences:
       - work: 春秋左傳正義
         part: 文公十有三年
         kind: classic
+    personalActivity: true
 ---
 
 邾文公名蘧蒢，是邾子琐之子。《左传正义》疏记他在鲁庄公二十九年即位，并在鲁僖公元年与鲁国盟于犖。早年的仕履主要由注疏补出；传文中较清楚的两段记载，分别涉及他受宋命祭鄫与决定迁都。

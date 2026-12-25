@@ -19,6 +19,7 @@ activePlaces:
   - changan
   - tongguan
   - luoyang
+  - shayuan
 title: 西魏权臣，府兵之制，北周之基
 tags:
   - 北朝
@@ -45,6 +46,7 @@ experiences:
       - work: 周书
         part: 文帝纪
         kind: classic
+    personalActivity: true
   - id: shayuan-zhizhan
     label: 沙苑之战
     yearAccuracy: unknown
@@ -54,6 +56,7 @@ experiences:
       - work: 周书
         part: 文帝纪
         kind: classic
+    personalActivity: true
   - id: taoyue-yue
     label: 讨侯莫陈悦据关陇
     year: 534
@@ -73,6 +76,7 @@ experiences:
       - work: 周书
         part: 文帝纪
         kind: classic
+    personalActivity: true
 ---
 
 代武川鲜卑人，德皇帝少子，字黑獭，少有大度，不事家人生业，轻财好施，以交结贤士大夫。遭葛荣之乱与尔朱氏屠戮，言辞慷慨得免；后从贺拔岳入关，军令严明，将士莫及。岳谋镇夏州，众皆曰「宇文左丞即其人也」；岳死，赫连达驰告泰，愿勿稽留以慰众望，泰遂权掌兵事，薄发赴平凉，永熙三年四月追斩侯莫陈悦于牵屯山，入上邽收其府库山积，尽以赏士卒，毫厘无所取。魏帝诏以为大都督，与诸将盟誓同奖王室，军令肃然。

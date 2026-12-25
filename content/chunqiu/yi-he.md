@@ -11,6 +11,8 @@ categories:
 primary: medicine
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - fengxiang
 title: 秦医，论六气
 sources:
   - work: 春秋左傳正義

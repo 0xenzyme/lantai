@@ -18,7 +18,9 @@
   ],
   "gender": "male",
   "activePlaces": [
-    "guilin"
+    "guilin",
+    "dengzhou",
+    "shenyang"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -123,8 +125,7 @@
           {
             "text": "登州",
             "kind": "place",
-            "id": "dengzhou",
-            "occurrence": 1
+            "id": "dengzhou"
           }
         ]
       }
@@ -141,7 +142,8 @@
           "part": "卷234·列传二十一·孔有德",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "kongyoude-ruguan-xiazuo",
@@ -156,6 +158,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -178,6 +181,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

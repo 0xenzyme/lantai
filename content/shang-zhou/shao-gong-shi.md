@@ -12,6 +12,10 @@ categories:
 primary: vassal
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - changan
+  - luoyang
+  - beijing
 title: 周初太保，受封北燕，分陕治西方
 aliases:
   - 召公奭

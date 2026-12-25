@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -636
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷14僖公二十四年记郤芮与瑕甥谋焚晋宫未得文公，逃河上后被秦伯诱杀，对应前636年。
+activePlaces:
+  - quwo
 title: 晋惠公旧臣，郤克之祖父
 sources:
   - work: 春秋左傳正義
@@ -37,6 +39,7 @@ experiences:
       - work: 史記
         part: 晉世家
         kind: classic
+    personalActivity: true
   - id: xirui-kill-pizheng
     label: 杀丕郑等人
     year: -650
@@ -46,6 +49,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷12
         kind: classic
+    personalActivity: true
   - id: xirui-died
     label: 河上遭秦杀
     year: -636

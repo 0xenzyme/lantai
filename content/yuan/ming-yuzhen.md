@@ -31,6 +31,7 @@ experiences:
         kind: classic
     year: 1363
     yearAccuracy: exact
+    personalActivity: true
   - id: binggu-beng
     label: 病卒于渝
     note: 病革嘱将帅辅嗣子，卒年三十六，凡立五年。

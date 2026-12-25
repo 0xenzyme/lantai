@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -685
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷07魯莊公九年經傳均記春季齊人、雍廩殺無知，魯莊公九年為前685；《史記·齊太公世家》作雍林人殺無知，施害者記法有別而卒年相同。
+activePlaces:
+  - linzi
 title: 齐公孙，弑襄公后短暂自立
 sources:
   - work: 史記
@@ -45,6 +47,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷07（莊公八年經傳）
         kind: classic
+    personalActivity: true
   - id: wuzhi-zili
     label: 弑君后自立为齐君
     year: -686
@@ -57,6 +60,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷07（莊公八年經傳）
         kind: classic
+    personalActivity: true
 ---
 
 公孙无知是齐僖公同母弟夷仲年之子，与齐襄公诸儿为从兄弟。《史记·齐太公世家》记齐僖公喜爱无知，让他的衣服、禄秩和供养比照太子。襄公尚未即位时曾与无知争斗；继位后降低无知的服秩，无知因此怀怨。这段宗室恩怨解释了他参与宫变的动机，但僖公给他的待遇与襄公削减待遇，分别是两位齐君的行动，不能归作无知自己的施政。

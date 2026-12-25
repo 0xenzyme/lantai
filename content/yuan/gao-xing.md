@@ -12,8 +12,12 @@ primary: general
 birth: 1245
 birthAccuracy: approx
 birthNote: 本传享年69，虚岁上推生年1245，非精确生年。依据「皇慶二年秋九月，卒，年六十九」（raw/元/元史/卷162.md:105）
+birthPlaceId: caizhou
 death: 1313
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - fuzhou
 title: 蔡州宿将，平江南
 sources:
   - work: 元史
@@ -33,6 +37,7 @@ experiences:
       - work: 元史
         part: 高兴传
         kind: classic
+    personalActivity: true
   - id: wu-zong-zuo-cheng
     label: 武宗拜左丞相
     year: 1307
@@ -43,6 +48,7 @@ experiences:
       - work: 元史
         part: 高兴传
         kind: classic
+    personalActivity: true
 ---
 
 高兴字功起，蔡州人，其先自蓟徙汴，世农。力挽二石弓，步猎南阳发一矢毙虎。至元十一年谒宋制置陈奕，十二年随奕降伯颜，授千户常为先锋：破溧阳、银墅，由间道夺独松关擒张濡，下婺衢七战破章焴，追嗣秀王与檡入闽擒之，降陈文龙等；迁万户，平玉山盗、福建山寨、黄华、陈吊眼，高安寨以薪焚栅平之。历宣慰、行省平章，征爪哇后深言释土罕必阇耶之失计，纵爪哇者获罪而兴以功多赉金。

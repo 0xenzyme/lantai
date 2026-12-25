@@ -29,6 +29,8 @@ people:
   - dao-guang
   - guan-tianpei
 result: 英人陷定海，白门条约成
+causes:
+  - magani-shituan
 consequences:
   - baimen-heyue
 sources:

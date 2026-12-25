@@ -85,6 +85,7 @@ experiences:
       - work: 资治通鉴
         part: 卷266·后梁纪一·开平元年
         kind: classic
+    personalActivity: true
   - id: tianbao-san-nian
     label: 吴越天宝三年去世
     year: 910

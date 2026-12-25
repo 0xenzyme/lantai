@@ -61,6 +61,7 @@ experiences:
       - work: 新唐书
         part: 卷86·列传第十一
         kind: classic
+    personalActivity: true
   - id: xiangtang-fujiande
     label: 请降唐拜兖州总管，旋附窦建德，洛阳平后复归于唐
     year: 619
@@ -74,6 +75,7 @@ experiences:
       - work: 资治通鉴
         part: 卷189·唐纪五
         kind: classic
+    personalActivity: true
   - id: zhiyanshi-juwang
     label: 执盛彦师举兵反，自称鲁王应刘黑闼
     year: 621
@@ -87,6 +89,7 @@ experiences:
       - work: 旧唐书
         part: 卷1·本纪第一·高祖
         kind: classic
+    personalActivity: true
   - id: baiwang-beisha
     label: 穷蹙弃城走，为野人所杀
     year: 623

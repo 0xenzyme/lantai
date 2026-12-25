@@ -48,6 +48,7 @@ experiences:
       - work: 資治通鑑
         part: 卷006
         kind: classic
+    personalActivity: true
   - id: changping-ying
     label: 徙于郢
     yearAccuracy: unknown
@@ -68,6 +69,7 @@ experiences:
       - work: 資治通鑑
         part: 卷007
         kind: classic
+    personalActivity: true
   - id: changping-death
     label: 秦军破荆，昌平君死
     year: -223

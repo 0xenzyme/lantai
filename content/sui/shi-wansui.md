@@ -16,6 +16,8 @@ deathNote: 隋书卷2高祖纪下系于开皇二十年冬十月乙丑，皇太�
 activePlaces:
   - yecheng
   - dunhuang
+  - mayi
+  - changan
 title: 开皇名将，北破达头、南平夷獠，废储之日枉死
 tags:
   - 隋
@@ -49,6 +51,7 @@ experiences:
       - work: 隋书
         part: 卷1·帝纪第一 高祖纪上
         kind: classic
+    personalActivity: true
   - id: cong-su-ding-jiangnan
     label: 从杨素讨高智慧
     year: 590
@@ -62,6 +65,7 @@ experiences:
       - work: 隋书
         part: 卷2·帝纪第二 高祖纪下
         kind: classic
+    personalActivity: true
   - id: tao-nanning-cuanwan
     label: 讨南宁爨翫
     year: 597
@@ -75,6 +79,7 @@ experiences:
       - work: 隋书
         part: 卷2·帝纪第二 高祖纪下
         kind: classic
+    personalActivity: true
   - id: dajinshan-po-datou
     label: 大斤山破达头
     year: 600
@@ -89,6 +94,7 @@ experiences:
       - work: 隋书
         part: 卷2·帝纪第二 高祖纪下
         kind: classic
+    personalActivity: true
   - id: wangsha-tongri
     label: 与废太子勇同日被杀
     year: 600

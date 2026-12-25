@@ -43,6 +43,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷21
         kind: classic
+    personalActivity: true
   - id: bi-zhizhan
     label: 邲之战
     yearAccuracy: unknown
@@ -52,6 +53,7 @@ experiences:
       - work: 史记
         part: 楚世家
         kind: classic
+    personalActivity: true
   - id: chuzhuang-weisong
     label: 楚庄王围宋
     yearAccuracy: unknown
@@ -64,6 +66,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷24（宣公十四年傳）
         kind: classic
+    personalActivity: true
 ---
 
 庄王侣是楚穆王之子。穆王十二年去世后，他继位为楚君。《史记·楚世家》记载，他即位三年不出号令，日夜作乐，且禁止臣下进谏。伍举用三年不飞不鸣的鸟作隐语，庄王回答飞将冲天、鸣将惊人。此后苏从再进谏，庄王罢乐听政，任伍举、苏从参与政事，并在这一年灭庸。所谓鸣将惊人的叙述，在本传中首先是臣下冒险进谏和君主转向听政的故事，并非庄王从未理政的独立年谱证据。

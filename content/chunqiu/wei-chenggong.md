@@ -43,6 +43,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷15
         kind: classic
+    personalActivity: true
   - id: weichenggong-first-return
     label: 第一次归卫
     year: -632
@@ -52,6 +53,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷15
         kind: classic
+    personalActivity: true
   - id: weichenggong-jin-captivity
     label: 与元咺诉讼后被晋执
     year: -632
@@ -70,6 +72,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷16
         kind: classic
+    personalActivity: true
   - id: weichenggong-chaoyang
     label: 朝晋襄公
     year: -623
@@ -82,6 +85,7 @@ experiences:
       - work: 史記三家註
         part: 卷014
         kind: classic
+    personalActivity: true
 ---
 
 卫成公名郑，是卫文公之子。文公死后他继位。《史记》年表以成公元年为前634年。他在位第三年，晋国为救宋向卫国要求借道，又征求卫兵；卫成公两次不许。《史记》说元咺攻成公，成公出奔；《左传》说成公得知楚军战败后奔楚，随后到了陈国。《史记》记晋文公伐卫并划卫地给宋，以追究卫国此前的失礼与拒绝救宋。

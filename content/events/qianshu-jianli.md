@@ -15,6 +15,10 @@ polity:
 people:
   - wang-jian-918
 result: 王建即皇帝位于成都，国号大蜀，不奉后梁正朔，史称前蜀；三川之别为一国
+causes:
+  - zhu-wen-dai-tang
+consequences:
+  - houtang-mie-qianshu
 aliases:
   - 王建称帝
   - 大蜀建立

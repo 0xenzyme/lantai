@@ -24,6 +24,9 @@ result: 燕王即皇帝位
 consequences:
   - beijing-qiandu
   - zhenghe-xiayang
+  - yongle-dadian
+  - jiaozhi-neishu
+  - yongle-beizheng
 aliases:
   - 靖难
 sources:

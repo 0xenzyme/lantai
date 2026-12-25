@@ -11,6 +11,9 @@ categories:
   - strategist
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - xianyang
+  - jiangling
 title: 先事秦后事楚，识破张仪商于之计
 tags:
   - 秦国

@@ -84,6 +84,7 @@ experiences:
       - work: 十国春秋
         part: 卷020·南唐六·宋齐丘·元宗朝
         kind: classic
+    personalActivity: true
   - id: exiled-to-jiuhua
     label: 被遣归九华山
     year: 958
@@ -97,6 +98,7 @@ experiences:
       - work: 十国春秋
         part: 卷020·南唐六·宋齐丘·退处青阳
         kind: classic
+    personalActivity: true
 ---
 
 宋齐丘字子嵩，祖籍有庐陵、豫章两说：《十国春秋》记其家世居庐陵，马令《南唐书》称他为豫章人。父亲宋诚曾为洪州钟传的副使。钟氏失势后，宋齐丘东下，经姚克赡引荐，见到时任升州刺史的徐知诰，即后来的李昪。他曾以登凤凰台的诗篇表明志向，受到徐知诰礼遇。徐知诰入广陵平定朱瑾杀徐知训后的变局时，他参与谋议，又建议明赏罚、礼贤能、减轻征赋。《十国春秋》记这些建议多被采用。

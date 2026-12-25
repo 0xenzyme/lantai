@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 623
 deathAccuracy: exact
 deathNote: 旧唐书卷55本传系馆陶之败于武德六年二月、斩于洺州在其后；资治通鉴卷190系饶阳被执、并弟十善斩于洺州于武德六年正月己卯。两书系月有出入，卒年同为武德六年（623）。生年两书均不载，birth 留空。
+activePlaces:
+  - yecheng
 title: 窦建德旧部，两度复起，僭称汉东王
 tags:
   - 隋末
@@ -41,6 +43,7 @@ experiences:
       - work: 旧唐书
         part: 卷55·列传第五 刘黑闼
         kind: classic
+    personalActivity: true
   - id: cheng-handong-wang
     label: 僭称汉东王，建元天造
     year: 622
@@ -54,6 +57,7 @@ experiences:
       - work: 资治通鉴
         part: 卷190·唐纪六
         kind: classic
+    personalActivity: true
   - id: mingshui-lijue
     label: 洺水决战，决堰而溃
     year: 622

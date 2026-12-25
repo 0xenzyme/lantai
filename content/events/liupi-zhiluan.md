@@ -18,6 +18,10 @@ people:
   - li-chun
   - du-huang-shang
 result: 唐军收复东川、鹿头关和成都，刘辟被擒杀，剑南西川重新受朝廷控制
+causes:
+  - yongzhen-gexin
+consequences:
+  - yuanhe-huaixi
 aliases:
   - 刘辟反
   - 西川之乱

@@ -24,6 +24,7 @@ people:
 result: 元师再举，皆为飓风所破；日本号曰神风，终元之世不复东伐
 causes:
   - dayuan-jianguo
+  - meng-li-zhanzheng
 consequences:
   - hongan-zhiyi
 aliases:

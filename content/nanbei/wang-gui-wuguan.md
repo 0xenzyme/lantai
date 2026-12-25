@@ -47,6 +47,7 @@ experiences:
       - work: 周书
         part: 王轨传
         kind: classic
+    personalActivity: true
   - id: wang-gui-death
     label: 大象元年就徐州被杀
     year: 579

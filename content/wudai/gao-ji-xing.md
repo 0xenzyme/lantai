@@ -40,6 +40,7 @@ experiences:
       - work: 新五代史
         part: 卷69·南平世家·高季兴
         kind: classic
+    personalActivity: true
   - id: jingnan-jianli
     label: 受封南平王
     event: jingnan-jianli
@@ -55,6 +56,7 @@ experiences:
       - work: 新五代史
         part: 卷69·南平世家·高季兴
         kind: classic
+    personalActivity: true
   - id: jing-xia-gui
     label: 据守荆、归、峡
     yearAccuracy: unknown

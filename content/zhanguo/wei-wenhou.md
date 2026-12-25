@@ -47,6 +47,7 @@ experiences:
       - work: 資治通鑑
         part: 卷001
         kind: classic
+    personalActivity: true
   - id: likui-bianfa
     label: 李悝变法
     yearAccuracy: unknown
@@ -56,6 +57,7 @@ experiences:
       - work: 史記
         part: 平準書
         kind: classic
+    personalActivity: true
   - id: weiwen-zhongshan
     label: 伐中山
     yearAccuracy: unknown

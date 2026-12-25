@@ -27,6 +27,10 @@ partOf:
       - work: 魏書
         part: 卷106上 地形志
         kind: classic
+causes:
+  - beiwei-ke-tongwan
+consequences:
+  - helian-xia-miewang
 aliases:
   - 擒赫连昌
 sources:

@@ -59,6 +59,15 @@ relations:
   - source: dai-zhen
     target: zhang-xuecheng
     type: peer
+  - source: duan-yucai
+    target: wang-niansun
+    type: peer
+  - source: dai-zhen
+    target: qian-daxin
+    type: peer
+  - source: duan-yucai
+    target: qian-daxin
+    type: contact
 dynasties:
   - qing
 views:

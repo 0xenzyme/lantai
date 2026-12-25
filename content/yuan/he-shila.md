@@ -13,6 +13,8 @@ birth: 1300
 birthAccuracy: exact
 death: 1329
 deathAccuracy: exact
+activePlaces:
+  - mobei
 title: 武宗长子，谪边而召还
 tags:
   - 元
@@ -34,6 +36,7 @@ experiences:
       - work: 元史
         part: 明宗本纪
         kind: classic
+    personalActivity: true
   - id: heshila-tianli
     label: 和宁即位
     year: 1329
@@ -43,6 +46,7 @@ experiences:
       - work: 元史
         part: 明宗本纪
         kind: classic
+    personalActivity: true
   - id: heshila-sudden-death
     label: 王忽察都暴崩
     year: 1329

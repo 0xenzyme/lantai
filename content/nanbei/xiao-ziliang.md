@@ -39,6 +39,7 @@ experiences:
         part: 竟陵文宣王子良传
         kind: classic
     note: 礼才好士，沈约、谢朓等号竟陵八友。
+    personalActivity: true
   - id: xiao-ziliang-jian
     label: 谏射雉持斋
     year: 493

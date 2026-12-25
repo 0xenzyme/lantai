@@ -44,6 +44,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: yigong-yuannian
     label: 陈夷公元年
     year: -780
@@ -53,6 +54,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: yigong-san-nian-zu
     label: 在位三年而卒，平公继位
     year: -778

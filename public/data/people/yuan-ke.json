@@ -21,6 +21,9 @@
   ],
   "gender": "male",
   "birthPlaceId": "datong",
+  "activePlaces": [
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -112,7 +115,8 @@
           "part": "世宗纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yuan-ke-huainan",
@@ -127,7 +131,8 @@
           "part": "世宗纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yuan-ke-qinzheng",
@@ -142,7 +147,8 @@
           "part": "世宗纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -160,6 +166,11 @@
   ],
   "proseLinks": {
     "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
       {
         "text": "六镇之乱",
         "kind": "event",

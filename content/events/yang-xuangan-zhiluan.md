@@ -22,6 +22,8 @@ people:
 result: 杨玄感兵败被杀，统治集团公开发难自此人始
 causes:
   - sui-zheng-gaogouli
+consequences:
+  - yangdi-san-zheng-gaogouli
 aliases:
   - 杨玄感起兵
   - 黎阳之变

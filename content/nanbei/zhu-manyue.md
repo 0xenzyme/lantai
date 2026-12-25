@@ -40,6 +40,7 @@ experiences:
       - work: 周书
         part: 卷009·皇后
         kind: classic
+    personalActivity: true
   - id: zhu-manyue-ni
     label: 开皇出家
     year: 581
@@ -49,6 +50,7 @@ experiences:
       - work: 周书
         part: 卷009·皇后
         kind: classic
+    personalActivity: true
 ---
 
 宣帝朱皇后名满月，吴人。其家坐事没入东宫，后年长太子十余年，本非良家子，选掌帝衣服。太子时召而幸之，遂生静帝宇文衍，然疏贱无宠，位次远逊于杨皇后等正夫人。大象元年宣帝嗣位，初立为天元帝后，寻改天皇后，又改天大皇后，册书训以“无愆礼正”，实以静帝故特加尊崇，班亚杨后而仍不得专宠。

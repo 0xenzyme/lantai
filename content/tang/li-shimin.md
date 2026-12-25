@@ -75,6 +75,7 @@ experiences:
       - work: 旧唐书
         part: 高祖本纪
         kind: classic
+    personalActivity: true
   - id: tang-jian-guo
     label: 唐朝建立，拜秦王
     yearAccuracy: unknown
@@ -84,6 +85,7 @@ experiences:
       - work: 旧唐书
         part: 高祖本纪
         kind: classic
+    personalActivity: true
   - id: hulao-zhizhan
     label: 虎牢大战擒窦建德，迫降王世充
     yearAccuracy: unknown
@@ -93,6 +95,7 @@ experiences:
       - work: 旧唐书
         part: 太宗本纪
         kind: classic
+    personalActivity: true
   - id: xuanwu-zhibian
     label: 发动玄武门之变，继皇帝位
     yearAccuracy: unknown
@@ -102,6 +105,7 @@ experiences:
       - work: 旧唐书
         part: 太宗本纪上
         kind: classic
+    personalActivity: true
   - id: zhenguan-zhizhi
     label: 励精图治，开创贞观之治
     yearAccuracy: unknown
@@ -111,6 +115,7 @@ experiences:
       - work: 旧唐书
         part: 太宗本纪
         kind: classic
+    personalActivity: true
   - id: wen-cheng-gongzhu-ru-zang
     label: 遣文成公主入藏和亲
     yearAccuracy: unknown
@@ -120,6 +125,7 @@ experiences:
       - work: 旧唐书
         part: 吐蕃传
         kind: classic
+    personalActivity: true
   - id: tang-taizong-zheng-gaogouli
     label: 亲征高句丽，围安市城班师
     yearAccuracy: unknown
@@ -132,6 +138,7 @@ experiences:
       - work: 资治通鉴
         part: 卷一百九十八
         kind: classic
+    personalActivity: true
 ---
 
 唐高祖李渊次子，母太穆皇后窦氏。隋末群雄并起，李世民年十八，劝父李渊于晋阳起兵，率军南下破霍邑、渡黄河、克长安，改封秦国公。唐朝建立后进封秦王，李世民受命统帅大军四出征伐，先后削平薛仁杲、刘武周、宋金刚；武德四年在洛阳与虎牢关前打出军事生涯巅峰之战，一举生擒河北窦建德、迫降洛阳王世充，为大唐奠定一统中原之基，高祖特置天策上将以宠之。大业末，炀帝被突厥围于雁门，世民随军赴援，建议以旌旗相续、夜间鼓声造成援兵云集之势，突厥侦骑误报后解围离去。起兵后他又率军徇西河；霍邑久雨、粮尽之际，高祖一度想退守太原，世民哭于军门陈说退师将使义军离散，终于促成继续西进。

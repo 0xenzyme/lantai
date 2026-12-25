@@ -16,6 +16,10 @@
     "minbian"
   ],
   "gender": "male",
+  "activePlaces": [
+    "shouchun",
+    "yingzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -78,7 +82,8 @@
           "part": "卷21·穆宗本纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "mpl-capture-yucheng-1862",
@@ -97,7 +102,16 @@
           "part": "卷475·洪秀全传",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "颍州",
+            "kind": "place",
+            "id": "yingzhou"
+          }
+        ]
+      }
     },
     {
       "id": "mpl-huaiyuan-mengcheng-1863",
@@ -142,7 +156,8 @@
           "part": "卷21·穆宗本纪一",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "mpl-death-1863",

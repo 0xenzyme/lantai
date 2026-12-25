@@ -27,6 +27,9 @@ result: 闰四月李嗣源袭取郓州楔入梁腹地；十月唐军自郓州兼
 parent: liangjin-zhanzheng
 causes:
   - weibo-zhibian
+  - huliubei-zhizhan
+consequences:
+  - xingjiaomen-zhibian
 aliases:
   - 汴州之战
   - 同光灭梁

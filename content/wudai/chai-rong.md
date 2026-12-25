@@ -16,6 +16,7 @@ deathAccuracy: exact
 activePlaces:
   - kaifeng
   - shouchun
+  - gaoping
 title: 后周世宗，高平却敌，南征北伐
 tags:
   - 五代
@@ -59,6 +60,7 @@ experiences:
       - work: 宋史
         part: 卷1·太祖本纪
         kind: classic
+    personalActivity: true
   - id: jun-tian-he-zu
     label: 颁均田图，核括民租
     event: xiande-gaige
@@ -68,6 +70,7 @@ experiences:
       - work: 新五代史
         part: 卷12·周本纪·世宗
         kind: classic
+    personalActivity: true
   - id: zheng-huai-nan
     label: 分次用兵取淮南
     event: shizong-zheng-nantang
@@ -77,6 +80,7 @@ experiences:
       - work: 新五代史
         part: 卷12·周本纪·世宗
         kind: classic
+    personalActivity: true
   - id: qu-guan-nan
     label: 北征取得关南
     event: shizong-beifa
@@ -89,6 +93,7 @@ experiences:
       - work: 旧五代史
         part: 卷119·周书·世宗纪六
         kind: classic
+    personalActivity: true
 ---
 
 柴荣是邢州龙冈人，生父柴守礼，姑母是郭威的妻子。柴荣幼时随姑母在郭家生活，郭威把家中事务交给他料理，后来收他为养子。郭威在后汉任职，柴荣也进入军中，曾领天雄军牙内，郭威由邺都起兵时留他守城。后周建国，柴荣出镇澶州，整治街巷和官署。郭威后来授他开封尹，封晋王，在病中又令他总领内外兵马。显德元年正月，郭威去世，柴荣在灵柩前继位。此前在澶州与开封任职、继而执掌兵权，使他的继位有了逐步形成的基础。

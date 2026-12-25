@@ -182,6 +182,12 @@ relations:
   - source: lao-zi
     target: kong-zi
     type: mentor
+  - source: shen-dao
+    target: zou-yan
+    type: peer
+  - source: meng-zi
+    target: zou-yan
+    type: peer
 events:
   - guanzhong-gaige
   - kongzi-zu

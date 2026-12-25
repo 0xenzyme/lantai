@@ -54,6 +54,30 @@
       "topicIds": [
         "ming"
       ]
+    },
+    {
+      "source": "shen-li",
+      "target": "shen-yiguan",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "万历末沈鲤与首辅沈一贯同在阁，在国本、妖书等事上意见相左。（《明史·卷二百一十七·沈鲤传》）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
+    },
+    {
+      "source": "shen-yiguan",
+      "target": "zhu-geng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "万历二十九年沈一贯请增阁臣而朱赓入阁；妖书案起朱赓致信沈一贯请勿株连。（《明史·卷二百一十九·朱赓传》）"
+      ],
+      "topicIds": [
+        "ming"
+      ]
     }
   ],
   "events": [],
@@ -73,6 +97,16 @@
       "work": "明史",
       "part": "卷21·神宗二·光宗",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "沈鲤",
+      "personId": "shen-li"
+    },
+    {
+      "text": "朱赓",
+      "personId": "zhu-geng"
     }
   ],
   "proseLinks": {

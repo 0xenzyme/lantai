@@ -20,7 +20,9 @@
   "gender": "male",
   "activePlaces": [
     "taiyuan",
-    "beijing"
+    "beijing",
+    "baixiang",
+    "weizhou"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -98,6 +100,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -130,7 +133,17 @@
           "part": "卷269·后梁纪四·贞明二年",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "魏州",
+            "kind": "place",
+            "id": "weizhou"
+          }
+        ]
+      }
     },
     {
       "id": "fortifies-desheng",
@@ -151,6 +164,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -174,6 +188,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -221,6 +236,11 @@
         "text": "柏乡",
         "kind": "place",
         "id": "baixiang"
+      },
+      {
+        "text": "魏州",
+        "kind": "place",
+        "id": "weizhou"
       }
     ]
   }

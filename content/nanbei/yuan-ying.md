@@ -15,6 +15,7 @@ deathAccuracy: exact
 deathNote: 「永平三年，英薨」（魏书·元英传）。
 activePlaces:
   - hanzhong
+  - zhongli
 title: 北魏宗室名将，统军南征，淮南汉水之间无所不至
 tags:
   - 南北朝
@@ -38,6 +39,7 @@ experiences:
       - work: 魏书
         part: 元英传
         kind: classic
+    personalActivity: true
   - id: yuan-ying-yiyang
     label: 克义阳复三关
     year: 504
@@ -48,6 +50,7 @@ experiences:
       - work: 魏书
         part: 元英传
         kind: classic
+    personalActivity: true
   - id: zhongli-zhizhan
     label: 钟离之战
     yearAccuracy: unknown

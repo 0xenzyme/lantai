@@ -16,6 +16,8 @@ birthNote: 本传不载生年；轴上原锚点一二二七据外典推定，本
 death: 1304
 deathAccuracy: exact
 deathNote: 大德八年六月卒。
+activePlaces:
+  - beijing
 title: 秋涧先生
 tags:
   - 元
@@ -59,6 +61,7 @@ experiences:
       - work: 元史
         part: 卷167·列传第五十四 王恽
         kind: classic
+    personalActivity: true
   - id: wang-yushitai
     label: 首拜监察御史
     year: 1288
@@ -69,6 +72,7 @@ experiences:
       - work: 元史
         part: 卷167·列传第五十四 王恽
         kind: classic
+    personalActivity: true
   - id: wang-ju-lushirong
     label: 拒卢世荣召命
     year: 1285
@@ -79,6 +83,7 @@ experiences:
       - work: 元史
         part: 卷167·列传第五十四 王恽
         kind: classic
+    personalActivity: true
   - id: wang-shizong-lu
     label: 纂修世祖实录
     year: 1295
@@ -89,6 +94,7 @@ experiences:
       - work: 元史
         part: 卷167·列传第五十四 王恽
         kind: classic
+    personalActivity: true
 ---
 
 王恽字仲谋，卫州汲县人；曾祖经，祖宇仕金官敦武校尉，父天铎金正大初以律学中首选，仕至户部主事。恽有材干，操履端方，好学善属文，与东鲁王博文、渤海王旭齐名。史天泽将兵攻宋过卫，一见接以宾礼。中统元年左丞姚枢宣抚东平，辟为详议官；省部初建，令诸路各上儒吏之能理财者一人，恽以选至京师上书论时政，与渤海周正并擢为中书省详定官。二年春转翰林修撰、同知制诰，兼国史院编修官，寻兼中书省左右司都事，治钱谷、擢才能、议典礼、考制度咸究所长，同僚服之。

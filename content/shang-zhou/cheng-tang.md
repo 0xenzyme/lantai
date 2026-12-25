@@ -12,6 +12,8 @@ categories:
 primary: monarch
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - ming-tiao
 title: 商朝建立者，率诸侯伐夏
 aliases:
   - 成汤

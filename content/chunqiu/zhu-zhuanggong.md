@@ -34,6 +34,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公十有一年
         kind: classic
+    personalActivity: true
   - id: returns-lady-of-yu-after-attack
     label: 邾人攻取鄅后送还鄅君夫人
     year: -524
@@ -43,6 +44,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公十有八年
         kind: classic
+    personalActivity: true
 ---
 
 邾庄公名穿。左传正义将他的即位系于鲁昭公二年；昭公十一年，他与鲁大夫孟僖子在祲祥结盟，传文称这是修好、合礼之举。疏文把这次盟会与昭公二十六年的鄟陵之盟并列，说明其在位时与鲁两次同盟。祲祥会盟既关乎邾鲁关系，也成为后续追述庄公时期盟会的依据。

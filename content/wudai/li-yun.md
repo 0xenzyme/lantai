@@ -15,6 +15,8 @@ birthPlaceId: taiyuan
 death: 960
 deathAccuracy: exact
 deathNote: 《续资治通鉴》卷1系建隆元年（960）六月泽州陷后李筠赴火死；《宋史》卷484正文作赴水，传末又作赴火，死法存异。
+activePlaces:
+  - luzhou
 title: 后周昭义节度使，抗宋兵败泽州
 tags:
   - 后周
@@ -36,6 +38,7 @@ experiences:
       - work: 宋史
         part: 卷484·周三臣传·李筠
         kind: classic
+    personalActivity: true
   - id: commands-zhaoyi
     label: 任昭义军节度使
     yearAccuracy: unknown
@@ -53,6 +56,7 @@ experiences:
       - work: 宋史
         part: 卷484·周三臣传·李筠
         kind: classic
+    personalActivity: true
   - id: dies-at-zezhou
     label: 泽州城破身亡
     year: 960

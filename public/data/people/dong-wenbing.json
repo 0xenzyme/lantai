@@ -19,6 +19,11 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "zhenjiang",
+    "hangzhou",
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -52,6 +57,30 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "bo-yan",
+      "target": "dong-wenbing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元十一年董文炳会伯颜于安庆请为前锋，临安平后伯颜命文炳入城安抚，入朝奏其功居多。（《元史·卷一百五十六·董文炳传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "dong-wenbing",
+      "target": "zhang-hongfan",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "至元十二年焦山之战同破宋军，十三年张弘范从左丞董文炳由海道会丞相伯颜进次临安。（《元史·卷一百五十六·张弘范传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -72,7 +101,8 @@
           "part": "董文炳传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "dong-wenbing-linan",
@@ -87,7 +117,8 @@
           "part": "董文炳传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "dong-wenbing-nanfang",
@@ -102,7 +133,8 @@
           "part": "董文炳传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -114,6 +146,11 @@
   ],
   "proseLinks": {
     "bio": [
+      {
+        "text": "临安",
+        "kind": "place",
+        "id": "hangzhou"
+      },
       {
         "text": "上都",
         "kind": "place",

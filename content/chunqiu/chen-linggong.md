@@ -31,6 +31,7 @@ experiences:
       - work: 史记
         part: 陈杞世家
         kind: classic
+    personalActivity: true
   - id: xia-shi
     label: 夏姬事与泄冶被杀
     year: -600

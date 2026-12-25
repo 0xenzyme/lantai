@@ -12,6 +12,8 @@ categories:
 primary: general
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - linzi
 title: 齐大司马，军法斩庄贾
 aliases:
   - 田穰苴

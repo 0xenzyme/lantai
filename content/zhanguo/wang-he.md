@@ -43,6 +43,7 @@ experiences:
       - work: 史記
         part: 白起王翦列傳
         kind: classic
+    personalActivity: true
   - id: wang-he-pilao
     label: 攻取皮牢
     year: -259
@@ -52,6 +53,7 @@ experiences:
       - work: 史記
         part: 白起王翦列傳
         kind: classic
+    personalActivity: true
   - id: wang-he-handan
     label: 代王陵围邯郸而未克
     year: -258
@@ -62,6 +64,7 @@ experiences:
       - work: 史記
         part: 白起王翦列傳
         kind: classic
+    personalActivity: true
   - id: wang-he-shangdang-late
     label: 攻上党诸城、初置太原郡
     year: -247
@@ -75,6 +78,7 @@ experiences:
       - work: 史記
         part: 秦本紀
         kind: classic
+    personalActivity: true
   - id: wang-he-death
     label: 秦王政三年卒
     year: -244

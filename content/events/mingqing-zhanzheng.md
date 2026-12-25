@@ -25,8 +25,11 @@ commanders:
   - id: nu-er-ha-chi
     side: qing
 result: 永历帝被杀，清史稿写明亡
+causes:
+  - houjin-jianguo
 consequences:
   - saerhu-zhizhan
+  - wenziyu
 aliases:
   - 辽东战争
 sources:

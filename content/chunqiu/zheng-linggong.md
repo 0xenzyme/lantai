@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -605
 deathAccuracy: exact
 deathNote: 《春秋》鲁宣公四年（前605）夏六月，记郑公子归生弑其君夷；《史记·郑世家》亦记灵公元年夏被弑。
+activePlaces:
+  - xinzheng
 title: 郑灵公，因鼋羹之争遇弑
 sources:
   - work: 春秋左傳正義
@@ -51,6 +53,7 @@ experiences:
       - work: 史記
         part: 鄭世家
         kind: classic
+    personalActivity: true
   - id: is-killed-by-zheng-ministers
     label: 被公子宋、归生谋弑
     year: -605

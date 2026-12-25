@@ -12,6 +12,9 @@ primary: general
 birthAccuracy: unknown
 death: 1297
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - quanzhou
 title: 元初宿将，征宋伐爪哇
 sources:
   - work: 元史
@@ -38,6 +41,7 @@ experiences:
       - work: 元史
         part: 卷162·史弼传
         kind: classic
+    personalActivity: true
 ---
 
 史弼字君佐，一名塔剌浑，蠡州博野人；曾祖彬有胆勇，木华黎兵南下时率乡人数百家请降。弼长通国语，力挽强弓，里门凿石狮重四百斤举之，世祖召试远垛连发中的，令给事左右，赐马五匹。从刘整伐宋，攻樊东北隅十四昼夜破之，斩其将牛都统；随丞相伯颜南征，沙洋堡中飞矢、阳罗堡誓众先登南岸，论功第一。屯瓜洲扬子桥，料姜才必攻新栅，三战三胜，手刃数十百人，才奔泰州。

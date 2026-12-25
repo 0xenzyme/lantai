@@ -53,6 +53,7 @@ experiences:
       - work: 辽史
         part: 卷4·太宗本纪
         kind: classic
+    personalActivity: true
   - id: qidan-mie-houjin
     label: 契丹灭后晋
     yearAccuracy: unknown
@@ -62,6 +63,7 @@ experiences:
       - work: 新五代史
         part: 卷72·四夷附录第一
         kind: classic
+    personalActivity: true
   - id: qidan-gaihao-liao
     label: 入汴改号大辽
     yearAccuracy: unknown
@@ -71,6 +73,7 @@ experiences:
       - work: 辽史
         part: 卷4·太宗本纪
         kind: classic
+    personalActivity: true
 ---
 
 耶律德光是耶律阿保机的次子，唐天复二年生。辽史记他年轻时受命统六军南征，随父东平渤海，屡立战功。阿保机去世后，皇后述律氏暂理军国；天显二年，长子耶律倍率群臣推举德光继承帝位。德光即位，仍沿用天显年号。他承接的契丹政权已有渤海与北方诸部的广阔势力，却仍面对后唐在幽州、定州一线的抵御。天显三年，他出兵援定州王都，部将为唐军击败，辽史记他因此厚恤战死将领之家。

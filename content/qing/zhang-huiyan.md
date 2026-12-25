@@ -29,6 +29,7 @@ experiences:
       - work: 清史稿
         part: 卷482·儒林传
         kind: classic
+    personalActivity: true
   - id: zhang-huiyan-jinshi
     label: 嘉庆四年进士、朱珪特奏改庶吉士
     year: 1799
@@ -38,6 +39,7 @@ experiences:
       - work: 清史稿
         part: 卷482·儒林传
         kind: classic
+    personalActivity: true
   - id: zhang-huiyan-bianxiu
     label: 散馆特奏授翰林院编修
     year: 1801
@@ -47,6 +49,7 @@ experiences:
       - work: 清史稿
         part: 卷482·儒林传
         kind: classic
+    personalActivity: true
   - id: zhang-huiyan-zu
     label: 嘉庆七年卒
     year: 1802

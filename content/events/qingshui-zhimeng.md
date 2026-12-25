@@ -15,6 +15,10 @@ polity:
 people:
   - hun-jian
 result: 唐蕃约定停战和好，但吐蕃随后劫持盟使，和约未能稳定执行
+causes:
+  - tubo-ru-changan
+consequences:
+  - changqing-huimeng
 aliases:
   - 清水会盟
   - 平凉会盟

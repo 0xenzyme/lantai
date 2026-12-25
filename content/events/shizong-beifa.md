@@ -25,6 +25,10 @@ commanders:
 people:
   - zhao-kuangyin
 result: 三关入周，莫、瀛、易三州降；世宗病，谋取幽州不果。
+causes:
+  - shizong-zheng-nantang
+consequences:
+  - chenqiao-bingbian
 sources:
   - work: 资治通鉴
     part: 后周纪·显德六年

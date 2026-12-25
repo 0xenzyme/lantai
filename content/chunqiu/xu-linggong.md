@@ -40,6 +40,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷26
         kind: classic
+    personalActivity: true
   - id: xulinggong-move
     label: 请楚迁许于叶
     year: -576
@@ -49,6 +50,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷27
         kind: classic
+    personalActivity: true
   - id: xulinggong-died
     label: 赴楚请伐郑，卒于楚
     year: -547

@@ -17,6 +17,11 @@
     "minbian"
   ],
   "gender": "male",
+  "activePlaces": [
+    "wuchang",
+    "nanjing",
+    "yingzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -175,7 +180,8 @@
           "part": "卷475·洪秀全传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "cyc-anqing-relief-1861",
@@ -190,6 +196,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -230,6 +237,11 @@
           {
             "text": "苗沛霖",
             "personId": "miao-peilin"
+          },
+          {
+            "text": "颍州",
+            "kind": "place",
+            "id": "yingzhou"
           }
         ]
       }

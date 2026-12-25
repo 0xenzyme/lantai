@@ -18,6 +18,10 @@ polity:
 people:
   - xiao-ze
 result: 宋室甫亡而齐政粗定，十年间吴会殷阜，为南齐唯一治世
+causes:
+  - xiao-daocheng-dai-song
+consequences:
+  - xiao-yan-dai-qi
 aliases:
   - 永明小康
 sources:

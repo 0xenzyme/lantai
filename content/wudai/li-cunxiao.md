@@ -13,6 +13,9 @@ categories:
 birthAccuracy: unknown
 death: 894
 deathAccuracy: exact
+activePlaces:
+  - taiyuan
+  - luzhou
 title: 晋王养子，勇冠诸军而叛死邢州
 tags:
   - 唐末
@@ -37,6 +40,7 @@ experiences:
       - work: 旧五代史
         part: 卷53·李存孝传
         kind: classic
+    personalActivity: true
   - id: captures-sun-kui
     label: 伏击擒孙揆
     year: 890
@@ -46,6 +50,7 @@ experiences:
       - work: 旧五代史
         part: 卷53·李存孝传
         kind: classic
+    personalActivity: true
   - id: governs-xingzhou
     label: 取得邢州节钺
     year: 891
@@ -55,6 +60,7 @@ experiences:
       - work: 旧五代史
         part: 卷53·李存孝传
         kind: classic
+    personalActivity: true
   - id: rebels-against-jin
     label: 通赵附梁，反晋王
     year: 892
@@ -65,6 +71,7 @@ experiences:
       - work: 旧五代史
         part: 卷53·李存孝传
         kind: classic
+    personalActivity: true
   - id: executed-in-taiyuan
     label: 邢州降后在太原车裂
     year: 894

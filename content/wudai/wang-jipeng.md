@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: 939
 deathAccuracy: exact
 deathNote: 《十国春秋》卷91系其遇害于通文四年（939）闰月；旧稿936年仅为改元通文之年。
+activePlaces:
+  - fuzhou
 title: 杀父继位的闽帝，因禁军兵变被执杀
 tags:
   - 十国
@@ -39,6 +41,7 @@ experiences:
       - work: 资治通鉴
         part: 卷279·后唐纪八
         kind: classic
+    personalActivity: true
   - id: executes-li-fang
     label: 诛杀李倣
     year: 935
@@ -66,6 +69,7 @@ experiences:
       - work: 十国春秋
         part: 卷91·康宗本纪
         kind: classic
+    personalActivity: true
   - id: overthrown-and-killed
     label: 禁军兵变，被执杀
     year: 939

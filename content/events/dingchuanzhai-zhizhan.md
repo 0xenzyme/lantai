@@ -29,6 +29,8 @@ partOf:
       - work: 续资治通鉴
         part: 卷四十四
         kind: classic
+causes:
+  - haoshuichuan-zhizhan
 consequences:
   - qingli-heyi
 aliases:

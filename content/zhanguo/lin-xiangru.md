@@ -10,6 +10,8 @@ categories:
   - diplomat
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - handan
 title: 赵上卿，完璧归赵与渑池抗秦
 sources:
   - work: 史記

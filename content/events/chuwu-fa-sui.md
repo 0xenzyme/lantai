@@ -26,6 +26,8 @@ commanders:
   - id: xiong-tong
     side: chu
 result: 楚败随师于速杞，随与楚平，熊通自立为武王，楚始僭王号
+consequences:
+  - chu-wen-beijin
 aliases:
   - 楚武王侵随
   - 速杞之战

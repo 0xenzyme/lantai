@@ -197,18 +197,35 @@
   "events": [
     {
       "id": "nantang-mie-chu",
+      "activityDate": {
+        "year": 951,
+        "yearAccuracy": "exact",
+        "yearNote": "通鉴系后周广顺元年、南唐保大九年，边镐入长沙，马希崇降；公历951。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "nantang-mie-min",
+      "activityDate": {
+        "year": 945,
+        "yearAccuracy": "exact",
+        "yearNote": "通鉴系后晋开运二年、南唐保大三年，唐师取建州，王延政降；公历945。"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "shizong-zheng-nantang",
+      "activityDate": {
+        "year": 955,
+        "yearAccuracy": "exact",
+        "yearNote": "起显德二年（955）十一月始伐淮南，止显德五年（958）春李璟献江北之地、去帝号。淮上之役首尾三年，历四次用师。",
+        "endYear": 958,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -281,6 +298,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -303,6 +321,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -330,7 +349,8 @@
           "part": "卷62·南唐世家·李璟",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "qian-nan-du",

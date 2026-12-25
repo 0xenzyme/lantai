@@ -11,6 +11,8 @@ categories:
 primary: diplomat
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - xianyang
 title: 秦臣，与李斯共毁韩非
 sources:
   - work: 史記

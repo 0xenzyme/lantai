@@ -17,6 +17,10 @@
     "shiguo"
   ],
   "gender": "male",
+  "activePlaces": [
+    "changsha",
+    "nanjing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -81,6 +85,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -109,6 +114,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -136,7 +142,17 @@
           "part": "卷290·后周纪一·广顺元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "长沙",
+            "kind": "place",
+            "id": "changsha"
+          }
+        ]
+      }
     },
     {
       "id": "enters-later-zhou-service",
@@ -152,6 +168,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -199,8 +216,7 @@
       {
         "text": "长沙",
         "kind": "place",
-        "id": "changsha",
-        "occurrence": 1
+        "id": "changsha"
       },
       {
         "text": "金陵",

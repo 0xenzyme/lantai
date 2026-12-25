@@ -50,6 +50,7 @@ experiences:
       - work: 新五代史
         part: 卷09·晋本纪第九
         kind: classic
+    personalActivity: true
   - id: qidan-mie-houjin
     label: 契丹灭后晋
     yearAccuracy: unknown
@@ -59,6 +60,7 @@ experiences:
       - work: 新五代史
         part: 卷09·晋本纪第九
         kind: classic
+    personalActivity: true
   - id: shi-chonggui-exile
     label: 北迁建州
     year: 949
@@ -69,6 +71,7 @@ experiences:
       - work: 新五代史
         part: 卷17·晋家人传第五
         kind: classic
+    personalActivity: true
 ---
 
 石重贵是石敬瑭兄石敬儒之子，父亲早逝，被叔父收养。少时谨厚，长于骑射，石敬瑭曾命王震教授《礼记》，他却不能通晓大义。石敬瑭借契丹之力建立后晋，准备南下时请契丹主择子留守太原，耶律德光选中重贵。重贵由此主持北京和河东军府，后入朝任右金吾卫上将军，又任开封尹、封郑王。石敬瑭巡幸邺都时，他留守东京，随后改任广晋尹、进封齐王。石敬瑭亲生诸子多早亡，重睿尚幼，这为重贵后来继位创造了条件。

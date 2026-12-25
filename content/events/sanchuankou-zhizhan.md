@@ -29,6 +29,10 @@ partOf:
       - work: 宋史
         part: 卷四百八十五
         kind: classic
+causes:
+  - qingli-songxia-zhanzheng
+consequences:
+  - haoshuichuan-zhizhan
 aliases:
   - 延州之战
 sources:

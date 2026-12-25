@@ -19,6 +19,8 @@ polity:
 people:
   - yelv-abaoji
 result: 剌葛、迭剌等次第被诛，汗位定于阿保机一系，契丹部落世选之制自此废
+consequences:
+  - qidan-jianguo
 tags:
   - civil-war
   - succession

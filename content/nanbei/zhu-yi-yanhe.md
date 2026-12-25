@@ -17,6 +17,8 @@ birthPlaceId: hangzhou
 death: 548
 deathAccuracy: exact
 deathNote: 「异因慚憤，發病卒，時年六十七」（梁书·朱异传），系太清二年。
+activePlaces:
+  - nanjing
 title: 梁武帝晚年所倚信，居权要而致侯景之祸
 tags:
   - 南北朝
@@ -48,6 +50,7 @@ experiences:
       - work: 梁书
         part: 朱异传
         kind: classic
+    personalActivity: true
   - id: zhu-yi-si
     label: 太清惭愤卒
     year: 548

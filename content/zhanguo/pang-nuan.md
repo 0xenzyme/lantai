@@ -10,6 +10,8 @@ categories:
   - general
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - handan
 title: 赵将，胜燕将剧辛并率诸侯攻秦
 sources:
   - work: 史記

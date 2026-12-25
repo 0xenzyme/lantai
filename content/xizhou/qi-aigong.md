@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -859
 deathAccuracy: approx
 deathNote: 《今本竹书纪年》记夷王三年烹齐哀公。若以厉王十三年共伯和摄政对应《十二诸侯年表》前841年共和元年庚申，按连续王年逆推，夷王元年庚子约前861年，三年约前859年；此为王年换算，非原典直记公元前年。
+activePlaces:
+  - linzi
 title: 齐哀公，为周所烹
 tags:
   - 齐

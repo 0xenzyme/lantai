@@ -29,6 +29,7 @@ causes:
   - hongjin-qiyi
 consequences:
   - hongwu-chengdi
+  - huizhou-gai-xingan-fu
 aliases:
   - 元末割据
 sources:

@@ -23,6 +23,11 @@
     "wudai"
   ],
   "gender": "male",
+  "activePlaces": [
+    "yangcheng-baituan",
+    "luzhou",
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -113,7 +118,8 @@
           "part": "卷251·符彦卿传·家世与早年",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "wins-yangcheng",
@@ -128,7 +134,8 @@
           "part": "卷251·符彦卿传·阳城",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "campaign-in-taiyuan",
@@ -148,6 +155,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -170,7 +178,17 @@
           "part": "卷251·符彦卿传·入宋与卒",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -210,6 +228,11 @@
   "proseLinks": {
     "bio": [
       {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
         "text": "阳城",
         "kind": "place",
         "id": "yangcheng-baituan"
@@ -218,6 +241,11 @@
         "text": "青州",
         "kind": "place",
         "id": "qingzhou"
+      },
+      {
+        "text": "潞州",
+        "kind": "place",
+        "id": "luzhou"
       }
     ]
   }

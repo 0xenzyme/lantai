@@ -15,7 +15,7 @@
   ],
   "summary": "巴蜀盆地核心都会，蜀汉、成汉、前后蜀都城及历代西南重镇。",
   "eventCount": 20,
-  "personCount": 109,
+  "personCount": 112,
   "dynasties": [
     "warring-states",
     "eastern-han",
@@ -77,6 +77,9 @@
         "zhang-yi"
       ],
       "result": "蜀入秦为郡县，秦控江源，得蜀以饶、得其地以并楚",
+      "consequences": [
+        "yanying-zhizhan"
+      ],
       "aliases": [
         "司马错伐蜀"
       ],
@@ -221,7 +224,8 @@
       ],
       "result": "刘备破雒城（庞统中流矢死）、进围成都，刘璋出降；备兼并益州自领益州牧，跨有荆益",
       "consequences": [
-        "xiangshui-huajie"
+        "xiangshui-huajie",
+        "hanzhong-zhizhan"
       ],
       "aliases": [
         "刘备入蜀",
@@ -414,6 +418,9 @@
         "sima-yi"
       ],
       "result": "王平据兴势以少拒众，费祎进据三岭截击；魏军失亡甚众而还，关中虚耗，曹爽威望大损",
+      "consequences": [
+        "gaopingling-zhibian"
+      ],
       "aliases": [
         "兴势防御战",
         "骆谷之役"
@@ -534,6 +541,9 @@
         "qiao-zhou"
       ],
       "result": "钟会与姜维相持剑阁不克，邓艾偷渡阴平破诸葛瞻于绵竹、兵临成都，刘禅听谯周议出降，蜀汉亡",
+      "causes": [
+        "jiang-wei-beifa"
+      ],
       "consequences": [
         "jin-jian-guo"
       ],
@@ -669,6 +679,9 @@
         "li-xiong"
       ],
       "result": "流民武装起兵据广汉、进围成都，约法三章收蜀人心；李特败死后李流、李雄继起，304 年据成都建大成国（成汉），益州脱离西晋",
+      "causes": [
+        "qi-wannian-chengdi"
+      ],
       "consequences": [
         "chenghan-jianli"
       ],
@@ -780,6 +793,9 @@
       "causes": [
         "li-te-liumin-qiyi"
       ],
+      "consequences": [
+        "huanwen-mie-chenghan"
+      ],
       "aliases": [
         "李雄称成都王",
         "大成建国",
@@ -868,6 +884,13 @@
         "huan-wen"
       ],
       "result": "成汉灭亡，益州入晋，东晋疆域唯一一次向外大扩张；桓温以功进征西大将军、开府",
+      "causes": [
+        "chenghan-jianli"
+      ],
+      "consequences": [
+        "huayang-guozhi",
+        "huanwen-beifa"
+      ],
       "aliases": [
         "桓温伐蜀",
         "桓温平蜀"
@@ -974,7 +997,8 @@
         "liangshui-fa",
         "suiyang-baowei-zhan",
         "tubo-ru-changan",
-        "jingyuan-zhibian"
+        "jingyuan-zhibian",
+        "xiangjisi-zhizhan"
       ],
       "aliases": [
         "安禄山史思明之乱",
@@ -1079,6 +1103,12 @@
         "du-huang-shang"
       ],
       "result": "唐军收复东川、鹿头关和成都，刘辟被擒杀，剑南西川重新受朝廷控制",
+      "causes": [
+        "yongzhen-gexin"
+      ],
+      "consequences": [
+        "yuanhe-huaixi"
+      ],
       "aliases": [
         "刘辟反",
         "西川之乱"
@@ -1150,6 +1180,12 @@
         "wang-jian-918"
       ],
       "result": "王建即皇帝位于成都，国号大蜀，不奉后梁正朔，史称前蜀；三川之别为一国",
+      "causes": [
+        "zhu-wen-dai-tang"
+      ],
+      "consequences": [
+        "houtang-mie-qianshu"
+      ],
       "aliases": [
         "王建称帝",
         "大蜀建立",
@@ -1234,6 +1270,9 @@
         "meng-zhixiang"
       ],
       "result": "王衍出降、大军入成都凡七十五日，前蜀亡，后唐疆域至此达于极盛；战后孟知祥为西川节度使镇蜀，埋下后蜀之基",
+      "causes": [
+        "qianshu-jianli"
+      ],
       "consequences": [
         "houshu-jianli"
       ],
@@ -1324,6 +1363,9 @@
       "result": "孟知祥并东川后即皇帝位于成都，国号蜀，两川复别为一国，史称后蜀；同年卒、子孟昶继位，后蜀偏安至 965 年亡于宋",
       "causes": [
         "houtang-mie-qianshu"
+      ],
+      "consequences": [
+        "mie-houshu"
       ],
       "aliases": [
         "孟知祥称帝",
@@ -1428,6 +1470,12 @@
         "chenqiao-bingbian",
         "shizong-zheng-nantang"
       ],
+      "consequences": [
+        "ping-jinghu",
+        "mie-houshu",
+        "mie-nanhan",
+        "mie-nantang"
+      ],
       "aliases": [
         "宋灭诸国",
         "宋平列国"
@@ -1458,7 +1506,16 @@
           "part": "卷4",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "desc": [
+          {
+            "text": "平荆湖",
+            "kind": "event",
+            "id": "ping-jinghu"
+          }
+        ]
+      }
     },
     {
       "id": "mie-houshu",
@@ -1509,6 +1566,10 @@
             }
           ]
         }
+      ],
+      "causes": [
+        "beisong-tongyi",
+        "houshu-jianli"
       ],
       "aliases": [
         "宋平后蜀",
@@ -1681,6 +1742,12 @@
         "zhang-xianzhong"
       ],
       "result": "献忠据成都称制，三年而灭；蜀地残破，一时为甚",
+      "causes": [
+        "mingmo-minbian"
+      ],
+      "consequences": [
+        "yongli-zhongjie"
+      ],
       "aliases": [
         "大西政权",
         "张献忠入蜀"
@@ -1807,6 +1874,9 @@
           "qin"
         ],
         "gender": "male",
+        "activePlaces": [
+          "xianyang"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -1843,6 +1913,9 @@
           "qin"
         ],
         "gender": "male",
+        "activePlaces": [
+          "xianyang"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -1954,6 +2027,9 @@
           "qin"
         ],
         "gender": "male",
+        "activePlaces": [
+          "xianyang"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -2879,6 +2955,55 @@
       ],
       "sampleNote": "尊为皇太后",
       "sampleYear": 223
+    },
+    {
+      "person": {
+        "id": "zhang-wen-huishu",
+        "name": "张温",
+        "display": "张温",
+        "birth": 193,
+        "birthAccuracy": "approx",
+        "deathAccuracy": "unknown",
+        "birthNote": "《三国志·张温传》载使蜀「时年三十二」，《吴主传》系使蜀于黄武三年（224），据虚岁逆推约生于193年。",
+        "deathNote": "《三国志·张温传》载斥还本郡「后六年，温病卒」，斥还事在黄武三至四年（224—225）间，未直载具体卒年。",
+        "title": "孙吴使蜀重臣、太子太傅，因暨艳案获罪斥还",
+        "bio": "张温字惠恕，吴郡吴人，父张允为孙权东曹掾。温少修节操，容貌奇伟。孙权尝问公卿温当今与谁为比，太常顾雍称「温当今无辈」；及延见占对，张昭亦执其手托以朝意，由是拜议郎、选曹尚书，迁太子太傅，甚见信重。\n\n黄武三年（224），张温时年三十二，以辅义中郎将出使蜀汉。临行孙权谓以吴方对曹魏权宜通聘，恐诸葛亮疑贰，故屈温远行；温至蜀诣阙拜章，文辞弘雅，蜀中群臣及诸葛亮皆深贵其才。归吴后复入豫章部伍出兵。\n\n张温素引同郡暨艳为选曹郎、累迁尚书。暨艳好清议，核选三署率贬高就下，一时怨愤盈路，又交恶于丞相孙邵；孙权亦阴衔温称美蜀政、嫌其声名太盛，适逢暨艳与选曹郎徐彪坐专用私情自杀，遂幽系张温，历数其罪而斥还吴郡本乡，以给厮吏。将军骆统上表切言其才可惜、罪可恕，权终不纳。余姚虞俊尝早叹温「才多智少，华而不实」，诸葛亮亦悟其失在「于清浊太明，善恶太分」。温斥还后六年病卒，二弟祗、白亦废；其妹先嫁顾雍孙顾承，后吴朝亦嘉温姊妹节行。",
+        "tags": [
+          "三国",
+          "孙吴",
+          "吴郡张氏"
+        ],
+        "categories": [
+          "diplomat",
+          "official",
+          "gentry"
+        ],
+        "primary": "diplomat",
+        "polity": [
+          "wu"
+        ],
+        "gender": "male",
+        "birthPlaceId": "suzhou",
+        "activePlaces": [
+          "chengdu",
+          "nanchang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "eastern-han",
+        "three-kingdoms"
+      ],
+      "aliases": [
+        "张温",
+        "张惠恕"
+      ],
+      "roles": [
+        "experience",
+        "active"
+      ],
+      "sampleNote": "黄武三年以辅义中郎将使蜀通好",
+      "sampleYear": 224
     },
     {
       "person": {
@@ -3853,6 +3978,51 @@
     },
     {
       "person": {
+        "id": "yang-xiu-618",
+        "name": "杨秀",
+        "display": "庶人杨秀",
+        "birthAccuracy": "unknown",
+        "death": 618,
+        "deathAccuracy": "approx",
+        "deathNote": "文帝第四子，封蜀王，仁寿二年坐废为庶人，禁锢如初。传文：「宇文化及之弑逆也，欲立秀为帝，群议不许，于是害之，并其诸子」（隋书·文四子传·庶人秀）。通鉴卷185：「化及弑帝，欲奉秀立之，众议不可，乃杀秀及其七男」。卒年系江都弑逆事件，义宁二年三月而非当日，作约略。",
+        "title": "蜀王，废为庶人而遇害",
+        "bio": "杨秀是隋文帝杨坚第四子，与房陵王杨勇、炀帝杨广、秦孝王杨俊、汉王杨谅同为文献皇后所生。开皇元年（581）立为越王，未几徙封于蜀，拜柱国、益州刺史，总管二十四州诸军事；次年进位上柱国、西南道行台尚书令，岁余罢府。开皇十二年（592）入朝为内史令、右领军大将军，寻复出镇于蜀。史称他「有胆气，容貌瑰伟，美须髯，多武艺，甚为朝臣所惮」，文帝曾对献皇后说：「秀必以恶终。我在当无虑，至兄弟必反。」\n\n秀渐奢侈，违犯制度，车马被服拟于天子。兵部侍郎元衡出使益州，秀深相结合；元衡还京后为之请增左右，文帝不许。大将军刘哙讨西爨，文帝令上开府杨武通将兵继进，秀却任用嬖人万智光为杨武通行军司马，文帝以任非其人加以谴责，说：「坏我法者，必在子孙乎？」于是分割其所统。\n\n太子杨勇以谗毁废、晋王广立为皇太子后，秀意甚不平。杨广恐秀终为后变，阴令杨素求其罪而谮之。仁寿二年（602）征还京师，文帝见而不语，翌日遣使切责，秀谢罪称「忝荷国恩，出临籓岳，不能奉法，罪当万死」。开府庆整进谏，文帝大怒欲断其舌，说：「当斩秀于市，以谢百姓。」乃令杨素、苏威、牛弘、柳述、赵绰等推治。杨广又阴作偶人，书上及汉王姓名，缚手钉心埋于华山下，令杨素发掘；再作檄文「逆臣贼子，专弄威柄」，置于秀集之中奏闻。于是废为庶人，幽内侍省，不得与妻子相见，仅给獠婢二人驱使，连坐者百余人。秀上表自陈「蒙天慈鞠养，九岁荣贵，唯知富乐，未尝忧惧」，乞与爱子相见、请赐一穴以葬；文帝下诏历数其罪凡十事。后复听与其子同处。\n\n炀帝即位，禁锢如初；此后炀帝每出巡幸，常以秀自随，囚于骁果营。义宁二年（618）宇文化及弑逆，欲奉秀为帝，众议不许，遂杀秀及其七男。至此高祖五子无一善终，史臣论曰：「高祖之子五人，莫有终其天命，异哉！」又谓「秀窥岷蜀之阻，谅起晋阳之甲」，「隋室将亡之效，众庶皆知之矣」。",
+        "tags": [
+          "隋",
+          "蜀王",
+          "宗室",
+          "仁寿废黜"
+        ],
+        "categories": [
+          "royal-kin"
+        ],
+        "primary": "royal-kin",
+        "polity": [
+          "sui"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "chengdu",
+          "changan"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "northern-southern",
+        "sui",
+        "tang"
+      ],
+      "aliases": [
+        "杨秀",
+        "蜀王秀",
+        "庶人秀"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "cui-xuanwei",
         "name": "崔玄暐",
         "display": "崔玄暐",
@@ -4153,6 +4323,11 @@
           "tang"
         ],
         "gender": "male",
+        "activePlaces": [
+          "taiyuan",
+          "changan",
+          "xuzhou"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -4288,6 +4463,9 @@
           "tang"
         ],
         "gender": "female",
+        "activePlaces": [
+          "changan"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -5070,6 +5248,11 @@
           "wudai"
         ],
         "gender": "male",
+        "activePlaces": [
+          "weizhou",
+          "luoyang",
+          "chengdu"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -5081,7 +5264,8 @@
       ],
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "以招讨使随军伐蜀",
       "sampleYear": 925
@@ -6320,6 +6504,42 @@
     },
     {
       "person": {
+        "id": "nian-gengyao",
+        "name": "年羹尧",
+        "display": "年羹尧",
+        "birth": 1679,
+        "birthAccuracy": "exact",
+        "death": 1726,
+        "deathAccuracy": "exact",
+        "title": "抚远大将军",
+        "bio": "年羹尧，字亮工，汉军镶黄旗人，康熙三十九年进士，改庶吉士、授检讨，后任内阁学士。康熙四十八年出任四川巡抚；四十九年罗都等生番掠宁番卫，他奉命与岳升龙提督合办剿抚，赴平番卫时罗都已被擒。川陕总督音泰弹劾其无功，朝廷未夺其职。五十六年越巂卫属番起事，他派游击张玉平定。\n\n西藏战事使年羹尧从四川地方官进入边疆军务中枢。康熙五十七年，他命护军统领温普驻里塘，增设打箭炉至里塘驿站，并请增四川驻防兵；康熙嘉其治事明敏，特授四川总督兼管巡抚。五十八年，四川提督康泰部队哗变，年羹尧请赴藏备边；朝廷令法喇进兵，他另遣知府迟维德招降乍丫、察木多、察哇等番目。次年延信率军从青海入藏，年羹尧受定西将军印，自拉里会师；他主张把巴塘、里塘划归四川，作为入藏运粮要路，朝廷采纳。\n\n康熙六十年，年羹尧兼理四川、陕西总督，参与平定郭罗克。他判断郭罗克三处隘口险峻、不宜骑兵，主张借受其侵扰的瓦斯、杂谷诸土司兵力“以番攻番”，并命岳钟琪率土兵进剿。岳钟琪随后攻下四十余寨，擒获首领，余众降服。康熙六十一年，年羹尧密疏称西藏驻军不睦，请撤驻藏官兵；廷臣以其擅议撤兵请下部严议，雍正帝原宥，撤军建议未获执行，继而召回相关人员，另遣四川巡抚色尔图、陕西布政使塔琳赴藏佐策旺诺尔布驻守。\n\n雍正即位后，年羹尧管理大将军印务；青海战事起，朝廷授他抚远大将军印，四川、陕西、云南督抚提镇和防边理饷诸臣均向他报告军务。岳钟琪军抵敌方巢穴，罗卜藏丹津逃走，青海平定，年羹尧封一等公。年羹尧初到西宁时主力尚未集结，叛军破傍城堡寨并围攻南堡；他率数十人坐镇城楼不动，待岳钟琪援军到后反攻，叛军大溃。战后他将察罕丹津及其族属迁居兰州，并提出打箭炉外筑城、驻兵、增设游击等边防安排。雍正三年案辞列大逆五、欺罔九、僭越十六、狂悖十三、专擅六、忌刻六、残忍四、贪黩十八、侵蚀十五等九十二款，拟大辟并亲属缘坐；皇帝却称谋逆“事迹未著”，念其青海之功，不忍加极刑，仍命年羹尧在狱中自尽。其父年遐龄、兄年希尧被夺官免罪，子年富被斩，其他年满十五岁的儿子戍边。",
+        "tags": [
+          "清"
+        ],
+        "categories": [
+          "official",
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "qing"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "beijing",
+          "chengdu"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "qing"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "yue-zhong-qi",
         "name": "岳钟琪",
         "display": "岳钟琪",
@@ -6337,6 +6557,10 @@
         ],
         "gender": "male",
         "birthPlaceId": "chengdu",
+        "activePlaces": [
+          "lhasa",
+          "chengdu"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -6346,6 +6570,7 @@
         "威信公"
       ],
       "roles": [
+        "active",
         "origin"
       ]
     },
@@ -6756,7 +6981,8 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "changan"
+            "changan",
+            "renshou-gong"
           ],
           "lane": ""
         },
@@ -7636,6 +7862,9 @@
             "tang"
           ],
           "gender": "male",
+          "activePlaces": [
+            "luoyang"
+          ],
           "lane": ""
         },
         {
@@ -7982,6 +8211,11 @@
     {
       "eraId": "northern-southern",
       "eraName": "南北朝",
+      "eventCount": 0
+    },
+    {
+      "eraId": "sui",
+      "eraName": "隋",
       "eventCount": 0
     },
     {

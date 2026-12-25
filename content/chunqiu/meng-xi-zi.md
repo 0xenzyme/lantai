@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -518
 deathAccuracy: exact
 deathNote: 《春秋左传正义》昭公二十四年经记「仲孙玃卒」，即前518年；注释指明他就是孟僖子。
+activePlaces:
+  - qufu
 title: 鲁卿，临终嘱子学礼于孔子
 sources:
   - work: 春秋左傳正義
@@ -40,6 +42,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公七年
         kind: classic
+    personalActivity: true
   - id: mengxizi-xueli
     label: 讲学礼仪并托子于孔子
     yearAccuracy: unknown
@@ -57,6 +60,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公十年
         kind: classic
+    personalActivity: true
 ---
 
 孟僖子名仲孙玃，是鲁国卿大夫。鲁昭公七年，他以介随鲁昭公赴楚。郑伯在师之梁慰劳鲁君，传文紧接着记下孟僖子“不能相仪”；抵楚后，他又“不能答郊劳”。两处记载分别写郑伯劳鲁与楚国郊劳，传文把他的不足落在应礼和答礼上。该段传文没有交代他的生年或出使以前的经历，现存记事从这次楚行写起。

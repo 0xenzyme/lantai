@@ -18,6 +18,8 @@ people:
   - anda-han
   - zhu-zaiji
 result: 俺答受封顺义王
+causes:
+  - gengxu-zhibian
 aliases:
   - 隆庆和议
   - 封顺义王

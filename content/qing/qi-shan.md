@@ -13,6 +13,10 @@ primary: diplomat
 birthAccuracy: unknown
 death: 1854
 deathAccuracy: exact
+activePlaces:
+  - tianjin
+  - guangzhou
+  - beijing
 title: 罢战主和的两广总督
 sources:
   - work: 清史稿
@@ -28,6 +32,7 @@ experiences:
       - work: 清史稿
         part: 卷370·琦善传
         kind: classic
+    personalActivity: true
   - id: qi-shan-wangjiajian-shijian
     label: 王家营减坝失机降内阁学士
     year: 1827
@@ -37,6 +42,7 @@ experiences:
       - work: 清史稿
         part: 卷370·琦善传
         kind: classic
+    personalActivity: true
   - id: qi-shan-tianjin-choufang-fuyue
     label: 鸦片战争间驻天津筹防、授钦差大臣赴粤查办
     year: 1840
@@ -46,6 +52,7 @@ experiences:
       - work: 清史稿
         part: 卷370·琦善传
         kind: classic
+    personalActivity: true
   - id: qi-shan-shan-yu-xianggang
     label: 擅许香港褫职逮治
     year: 1841

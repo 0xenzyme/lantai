@@ -28,6 +28,7 @@ experiences:
         part: 卷026·长孙肥传
         kind: classic
     yearNote: 太宗在外，翰与元磨浑等潜谋奉迎即位。
+    personalActivity: true
   - id: zhangsun-han-yunzhong
     label: 拒击蠕蠕阿伏干
     year: 425
@@ -38,6 +39,7 @@ experiences:
         part: 卷026·长孙肥传
         kind: classic
     yearNote: 大檀寇云中，翰等击别帅于柞山，斩首数千获马万余。
+    personalActivity: true
   - id: zhangsun-han-damo
     label: 分道绝漠击大檀
     year: 429
@@ -47,6 +49,7 @@ experiences:
       - work: 魏书
         part: 卷103·蠕蠕传
         kind: classic
+    personalActivity: true
 ---
 
 长孙翰少有父长孙肥之风。太祖时以善骑射为猎郎。太宗在外，翰与元磨浑等潜谋奉迎，太宗即位迁散骑常侍，与磨浑等拾遗左右。以功迁平南将军，率众镇北境，威名甚著，蠕蠕惮之；世祖即位征还，进封平阳王，加安集将军。论讨赫连、蠕蠕何先，翰与长孙嵩、奚斤主先讨蠕蠕，与崔浩议异；帝终从浩西征西伐赫连。

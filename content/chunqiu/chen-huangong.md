@@ -47,6 +47,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷02（隱公四年經傳）
         kind: classic
+    personalActivity: true
   - id: huanggong-ju-zheng-ping
     label: 拒绝郑国求和
     yearAccuracy: unknown
@@ -64,6 +65,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷03（隱公七年傳）
         kind: classic
+    personalActivity: true
   - id: huanggong-hui-ji
     label: 在稷与鲁、齐、郑会盟
     year: -710
@@ -73,6 +75,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷04（桓公二年經）
         kind: classic
+    personalActivity: true
 ---
 
 陈桓公名鲍，是陈文公的长子。《史记·陈杞世家》记陈文公死后由鲍继位，至桓公三十八年而卒。他在位的后半段，陈国与宋、卫、郑之间的结盟和冲突屡见《春秋》经传。经传用“陈侯”记他参与的国事；其生年没有可靠记载，不能由在位年数倒推为出生年。《史记》又把鲁隐公初立系在桓公二十三年，陈桓公在位横跨鲁隐、鲁桓两朝。

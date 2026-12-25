@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -682
 deathAccuracy: exact
 deathNote: 《春秋左傳正義·莊公十有二年》经记宋万弑宋闵公及其大夫仇牧，《十二诸侯年表》系于前682年。
+activePlaces:
+  - shangqiu
 title: 宋国大夫，君被弑后遇害
 sources:
   - work: 春秋左傳正義

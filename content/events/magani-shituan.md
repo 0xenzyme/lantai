@@ -19,6 +19,10 @@ polity:
 people:
   - qian-long
 result: 英请通商、驻使皆不得遂；中西两种世界秩序之交，于此启其端
+causes:
+  - zhehai-jinbo
+consequences:
+  - yapian-zhanzheng
 aliases:
   - 英使觐见
   - 马戛尔尼来华

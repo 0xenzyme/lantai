@@ -106,8 +106,8 @@ test('李隆基关系网：节点记全关系类型，关系多的图给分类�
   assert.equal(nodes[0].id, 'li-long-ji');
   assert.equal(nodes[0].isCenter, true);
   assert.equal(nodes[0].types.length, 4, '中心人物记全涉及的关系类型');
-  assert.equal(nodes.length, 42); // 1 中心 + 41 关联人物（随专题关系编译增量更新）
-  assert.equal(edges.length, 42);
+  assert.equal(nodes.length, 43); // 1 中心 + 42 关联人物（随专题关系编译增量更新）
+  assert.equal(edges.length, 45);
 
   assert.ok(nodes.some((n) => n.id === 'gao-xian-zhi'));
   assert.ok(nodes.some((n) => n.id === 'ge-shu-han'));

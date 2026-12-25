@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 生卒不詳。《十月之交》及《漢書·古今人表》所見是篇中官稱與後出表文，沒有記家伯本人卒年；年表列前777年為幽王五年、前773年為九年，原稿所據前773年不能作其卒年。
+activePlaces:
+  - changan
 title: 《十月之交》家伯维宰
 tags:
   - 十月之交

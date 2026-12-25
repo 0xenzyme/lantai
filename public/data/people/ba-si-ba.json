@@ -22,6 +22,9 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -51,6 +54,30 @@
       "directed": false,
       "notes": [
         "同出萨斯迦，先后为帝师国师而领释教"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "ba-si-ba",
+      "target": "a-nige",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "中统元年八思巴建黄金塔于吐蕃，命阿尼哥监其役，塔成后祝发为八思巴弟子。（《元史·卷二百三·阿尼哥传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "ba-si-ba",
+      "target": "a-lu-hun-sa-li",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "阿鲁浑萨理幼聪慧，受业于国师八思巴，通诸国语。（《元史·卷一百三十·阿鲁浑萨理传》）"
       ],
       "topicIds": [
         "yuan"
@@ -86,7 +113,8 @@
           "part": "释老传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "menggu-xinzi",
@@ -101,7 +129,8 @@
           "part": "释老传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "si-beng-1280",

@@ -15,7 +15,7 @@
   ],
   "summary": "长江与大运河交汇渡口京口，东晋北府兵驻地与南宋文天祥脱险北返之处。",
   "eventCount": 8,
-  "personCount": 61,
+  "personCount": 63,
   "dynasties": [
     "eastern-han",
     "western-jin",
@@ -203,6 +203,9 @@
         "shi-hu"
       ],
       "result": "黄河以南尽为晋土，与后赵隔河对峙；祖逖卒后成果尽失",
+      "causes": [
+        "yongjia-zhiluan"
+      ],
       "tags": [
         "campaign",
         "北伐"
@@ -289,6 +292,9 @@
         "xie-yan"
       ],
       "result": "历时十二年之乱终被镇压，三吴残破；刘裕以北府兵屡破孙恩卢循，威权骤升，为日后代晋奠基",
+      "consequences": [
+        "huanxuan-cuanwei"
+      ],
       "aliases": [
         "孙恩之乱",
         "卢循之乱",
@@ -486,7 +492,8 @@
       ],
       "result": "韩擒虎入建康，陈后主被擒，陈亡，南北重归一统",
       "causes": [
-        "yang-jian-dai-zhou"
+        "yang-jian-dai-zhou",
+        "taijian-beifa"
       ],
       "aliases": [
         "灭陈一统",
@@ -648,7 +655,8 @@
         "nansong-jianli"
       ],
       "consequences": [
-        "caishi-zhizhan"
+        "caishi-zhizhan",
+        "huangtiandang-zhizhan"
       ],
       "aliases": [
         "建炎渡江"
@@ -730,6 +738,9 @@
         "guan-tianpei"
       ],
       "result": "英人陷定海，白门条约成",
+      "causes": [
+        "magani-shituan"
+      ],
       "consequences": [
         "baimen-heyue"
       ],
@@ -2079,7 +2090,9 @@
         ],
         "gender": "unknown",
         "activePlaces": [
-          "nanjing"
+          "nanjing",
+          "caishi",
+          "changan"
         ],
         "lane": ""
       },
@@ -2125,7 +2138,9 @@
         "gender": "unknown",
         "activePlaces": [
           "yangzhou",
-          "zhenjiang"
+          "zhenjiang",
+          "nanjing",
+          "renshou-gong"
         ],
         "lane": ""
       },
@@ -2172,7 +2187,8 @@
         ],
         "gender": "male",
         "activePlaces": [
-          "changan"
+          "changan",
+          "renshou-gong"
         ],
         "lane": ""
       },
@@ -3110,6 +3126,46 @@
     },
     {
       "person": {
+        "id": "dong-wenbing",
+        "name": "董文炳",
+        "display": "董文炳",
+        "birth": 1217,
+        "birthAccuracy": "exact",
+        "death": 1278,
+        "deathAccuracy": "exact",
+        "title": "藁城董氏，江南之役",
+        "bio": "董文炳字彦明，俊之长子，真定藁城人。父董俊卒时年始十六，率诸幼弟事母李夫人；以父任为藁城令，吏不敢仰视，以私谷数千石宽县、代偿军兴贷息，籍闲田与贫民为业。世祖在潜邸受命宪宗南征诏，文炳率义士四十六骑从行，人马道死殆尽，徒行取死马肉续食，世祖命文忠以尚厩五马迎之，由是日亲贵用事。己未伐宋至台山寨取之，请试锋于阳罗堡，与诸弟鼓棹疾趋，宋师大败。\n\n中统元年宣慰燕南，奏人久弛纵不可骤束以法，请赦天下更始。李璮反济南，围之既久而禽璮，言主将曰彼为璮所胁，杀之恐乖天子仁圣之意。俄为山东东路经略使，单科骑衣冠入益都府，召璮故吏立庭安抚。至元代史氏万户镇邓州，造战艦五百习水战，谏大发河北民丁并请颁将校俸钱，帝始以秩为差颁将校俸。正阳两城夹淮为备，十年拜参知政事，夏贵舟师十万来攻，文炳创甚命子士选代战，获其将仆而死，贵遂不敢复来。十一年会伯颜于安庆，请先军前驱，攻和州采石。\n\n世杰等大舰万艘碇焦山，文炳身犯之，自寅至午宋师大败，俘甲士万余悉纵不杀，获战船七百艘。由江并海趋临安，盐官欲屠而止之，戍浙江亭使宋主不能亡海；入城罢宋官府，收礼乐器图籍，劝李槃悉收宋史五千余册归国史院，伯颜奏怀徕安集之功文炳居多，拜中书左丞。进兵台州、闽中，禁士马蹂田麦，下令纵所俘州民，漳泉建宁诸郡皆送款，闽人庙而祀之。\n\n十四年帝在上都北边有警报，急召文炳，命山以南国之根本尽以托卿，中书枢密事无大小咨卿而行；奏阿里伯检括宋藏贷宝人实苦之，即诏罢之，又为蒲寿庚专佩虎符请罪，帝大嘉之更赐金虎符。至大都更日至中书枢密不署案，平章阿合马恃宠用事，惟畏文炳。十五年夏疾，拜佥书枢密院事，九月十三日疾笃就枕卒，帝悼痛良久，赠金紫光禄大夫、平章政事，谥忠献。",
+        "tags": [
+          "元"
+        ],
+        "categories": [
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "yuan"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "zhenjiang",
+          "hangzhou",
+          "beijing"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "song",
+        "xixia",
+        "jin-chao",
+        "mongol",
+        "yuan"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
         "id": "lu-xiufu",
         "name": "陆秀夫",
         "display": "陆秀夫",
@@ -3256,6 +3312,43 @@
       "aliases": [
         "张少保",
         "越国公"
+      ],
+      "roles": [
+        "active"
+      ]
+    },
+    {
+      "person": {
+        "id": "a-ta-hai",
+        "name": "阿塔海",
+        "display": "阿塔海",
+        "birthAccuracy": "unknown",
+        "death": 1289,
+        "deathAccuracy": "exact",
+        "deathNote": "至元二十六年十二月卒，年五十六。",
+        "title": "逊都思名将，征日丧师",
+        "bio": "阿塔海，逊都思人，祖塔海拔都儿从太祖同饮黑河水，父卜花袭千户。阿塔海魁伟有度，袭千户后从兀良合歹征云南，还事世祖于潜邸。至元九年驰驿督诸军攻襄阳，下城后擢镇国上将军、淮西行枢密院副使，筑正阳东西城；宋将夏贵乘水溢来争，阿塔海击破之。\n\n渡江后与丞相伯颜军合，克池州，破镇江援军，分立木栅保障居民，分屯瓜洲絶扬州之援。至元十二年与阿术登南岸破张世杰、孙虎臣焦山舟师；并入中书行省为右丞，降平江、嘉兴，会兵临安。十四年授平章政事，移治临安。\n\n宋军退出镇江一带时，阿塔海面对的不是一座已经安定的降城。摄守石祖忠虽已遣使请降，扬州的李庭芝仍能出兵，附近真州、泰州也还在宋军手中。镇江地处水陆往来的咽喉，旧城防不牢，他先在城中立栅，给居民一个可以守御的地方，又分兵驻瓜洲，截断扬州方面的接应。焦山江面两军相持时，他与阿术在南岸督战；待宋将张彦、刘师勇改袭吕城，他派去应敌的是万户怀都。沿江作战、守护降城、派兵救援邻城，是这位右丞在同一阶段接连处理的三件事。\n\n十三年会兵临安，宋降以其幼主、母后入觐；诏复趋瓜洲，与阿术议淮南事宜。十四年授平章政事移治临安，督诸路转输以镇新附诸城。二十年迁征东行省丞相征日本，遇风舟坏，丧师十七八；二十二年起行同知沿江枢密，二十三年行江西中书，扈从征乃颜。二十六年十二月卒，年五十六，赠推忠翊运宣力功臣，追封顺昌郡王，谥武敏。子阿里麻累官至江南诸道行御史台大夫。其念襄、樊至瓜洲、焦山诸役，皆与伯颜、阿术并书，遂入统一战争水军最核心一列；惟征日本一役风暴丧师，损其晚节，而世祖仍追赠郡王，以军功谥武敏，盖视为开国宿将而非仅用征东成败臧否。与唆都、李恒之属并列同卷末附，正可见元灭宋主战场与海外开拓诸将同列于一门军事编年中。",
+        "tags": [
+          "元"
+        ],
+        "categories": [
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "yuan"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "xiangyang",
+          "hangzhou",
+          "zhenjiang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "song",
+        "yuan"
       ],
       "roles": [
         "active"
@@ -3824,7 +3917,8 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "changan"
+            "changan",
+            "renshou-gong"
           ],
           "lane": ""
         },
@@ -4381,7 +4475,8 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "changan"
+            "changan",
+            "renshou-gong"
           ],
           "lane": ""
         },
@@ -4653,7 +4748,8 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "changan"
+            "changan",
+            "renshou-gong"
           ],
           "lane": ""
         },

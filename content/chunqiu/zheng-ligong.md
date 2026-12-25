@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -673
 deathAccuracy: exact
 deathNote: 史记·郑世家「秋，厲公卒，子文公踕立」。厉公前680复入，据文公元年前672上推，卒于前673。
+activePlaces:
+  - xinzheng
 title: 郑厉公，自栎复入郑
 sources:
   - work: 史记
@@ -28,6 +30,7 @@ experiences:
       - work: 史记
         part: 郑世家
         kind: classic
+    personalActivity: true
   - id: ju-li
     label: 出居栎地
     year: -697
@@ -37,6 +40,7 @@ experiences:
       - work: 史记
         part: 郑世家
         kind: classic
+    personalActivity: true
   - id: fu-ru
     label: 自栎复入郑
     year: -680
@@ -46,6 +50,7 @@ experiences:
       - work: 史记
         part: 郑世家
         kind: classic
+    personalActivity: true
   - id: fu-wang
     label: 助周惠王复位
     yearAccuracy: unknown
@@ -55,6 +60,7 @@ experiences:
         part: 郑世家
         kind: classic
     event: wangzitui-zhiluan
+    personalActivity: true
 ---
 
 郑厉公名突，是郑庄公与宋雍氏女所生之子。庄公去世后，祭仲拥立太子忽；宋庄公闻讯，派人拘执祭仲，以不立突便杀死他相胁，并拘突索取财物。祭仲答应宋国要求，与宋盟誓后带突回郑，突即位为厉公。史记还说雍氏在宋受宠。这次即位既由宋国施压促成，也经由祭仲拥立，厉公的君位从一开始就受两方介入。

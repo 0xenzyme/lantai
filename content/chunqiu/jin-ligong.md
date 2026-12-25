@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -573
 deathAccuracy: exact
 deathNote: 《春秋左传正义》鲁成公十八年经传记正月庚申栾书、中行偃使程滑弑晋厉公州蒲；《史记三家注·十二诸侯年表》此年为前573年，《今本竹书纪年·晋纪》简王十三年亦记晋厉公卒。
+activePlaces:
+  - quwo
 title: 鄢陵战楚，后为栾书等所弑
 tags:
   - 鄢陵之战
@@ -63,6 +65,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷28（成公十六至十八年經傳）
         kind: classic
+    personalActivity: true
   - id: zhu-san-xi
     label: 命胥童攻杀三郤
     yearAccuracy: unknown

@@ -19,6 +19,10 @@ people:
   - shun-di
   - yan-tiemuer
 result: 妥懽帖睦尔立，权归伯颜；数年而后帝躬亲政
+causes:
+  - tianli-zhibian
+consequences:
+  - chaofa-baihuai
 aliases:
   - 妥懽帖睦尔即位
 sources:

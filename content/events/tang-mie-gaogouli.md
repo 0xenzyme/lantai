@@ -29,6 +29,7 @@ people:
 result: 李世勣围平壤，高句丽王出降，高句丽亡
 causes:
   - dongtujue-zhanzheng
+  - tang-taizong-zheng-gaogouli
 sources:
   - work: 旧唐书
     part: 高宗本纪、李勣传、高丽传

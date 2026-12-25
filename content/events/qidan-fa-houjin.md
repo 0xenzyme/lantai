@@ -31,6 +31,7 @@ causes:
   - shi-jingtang-jie-bing
 consequences:
   - qidan-mie-houjin
+  - yangcheng-zhizhan
 aliases:
   - 契丹灭后晋
   - 契丹灭晋

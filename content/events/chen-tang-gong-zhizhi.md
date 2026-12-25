@@ -26,6 +26,8 @@ people:
   - chen-tang
   - gan-yanshou
 result: 汉军攻破郅支城，斩郅支单于，传首长安
+causes:
+  - xiyu-duhu
 consequences:
   - zhaojun-chusai
 aliases:

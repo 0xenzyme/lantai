@@ -15,6 +15,10 @@ birthNote: 孝闵帝践阼后逼令自尽，年五十五，上推生年。
 death: 557
 deathAccuracy: exact
 deathNote: 「晉公護又欲殺之……逼令自盡於家。時年五十五」（周书·独孤信传），承孝闵帝践阼后纪传系年。
+activePlaces:
+  - luoyang
+  - jiangling
+  - changan
 title: 西魏八柱国之一，风姿独绝，为宇文护所逼自尽
 tags:
   - 南北朝
@@ -37,6 +41,7 @@ experiences:
       - work: 周书
         part: 独孤信传
         kind: classic
+    personalActivity: true
   - id: dugu-xin-jingzhou
     label: 克荆州
     year: 534
@@ -46,6 +51,7 @@ experiences:
       - work: 周书
         part: 独孤信传
         kind: classic
+    personalActivity: true
   - id: dugu-xin-longyou
     label: 镇陇右
     year: 540
@@ -56,6 +62,7 @@ experiences:
       - work: 周书
         part: 独孤信传
         kind: classic
+    personalActivity: true
   - id: dugu-xin-zisi
     label: 被逼自尽
     year: 557

@@ -38,6 +38,7 @@ experiences:
       - work: 陈书
         part: 高祖纪
         kind: classic
+    personalActivity: true
   - id: wang-sengbian-zhibian
     label: 王僧辩之变
     yearAccuracy: unknown
@@ -47,6 +48,7 @@ experiences:
       - work: 陈书
         part: 高祖纪
         kind: classic
+    personalActivity: true
   - id: chen-ba-xian-dai-liang
     label: 陈霸先代梁
     yearAccuracy: unknown
@@ -56,6 +58,7 @@ experiences:
       - work: 陈书
         part: 高祖纪
         kind: classic
+    personalActivity: true
 ---
 
 吴兴长城下若里人，汉太丘长陈寔之后，世居颍川。高祖以梁天监二年癸未岁生，少倜傥有大志，不治生产；既长，读兵书、多武艺，明达果断，身长七尺五寸、日角龙颜、垂手过膝。初为里司、油库吏，以军功起家。大同初依吴兴太守萧映，随府之镇，招集士马众至千人；讨李贲时率精兵三千卷甲兼行，频战屡捷，屈獠斩贲传首京师，梁武帝授直閤将军、封新安子。侯景寇京师，高祖于南海集义兵，自大庾岭出兵，破蔡路养，湘东王承制授官，累迁豫州、江州诸镇。

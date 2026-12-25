@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -766
 deathAccuracy: exact
 deathNote: 《史记·秦本纪》记襄公七年周幽王遇害、十二年伐戎至岐而卒；按幽王遇害在前771年推为前766年。
+activePlaces:
+  - luoyang
 title: 秦始列为诸侯
 tags:
   - 秦
@@ -52,6 +54,7 @@ experiences:
       - work: 史记
         part: 秦本纪
         kind: classic
+    personalActivity: true
   - id: fa-rong-zhi-qi
     label: 伐戎至岐而卒
     year: -766

@@ -49,6 +49,7 @@ experiences:
         part: 长沙宣武王懿传
         kind: classic
     note: 平慧景后授尚书令、都督征讨水陆诸军事。
+    personalActivity: true
   - id: xiao-yi-linxiang-si
     label: 遇害省中
     year: 500

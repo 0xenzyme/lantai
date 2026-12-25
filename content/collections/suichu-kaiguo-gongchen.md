@@ -27,7 +27,7 @@ members:
   - id: he-ruo-bi
     order: 4
     featured: false
-    role: 以行军总管自广陵渡江，攻占建康
+    role: 以行军总管自吴州渡江克京口，于蒋山破陈军并入建康
   - id: han-qinhu
     order: 5
     featured: false
@@ -144,7 +144,7 @@ path:
     view: members
 sources:
   - work: 隋书
-    part: 卷一《高祖纪》、卷四十一《高颎传》、卷四十八《杨素传》
+    part: 卷一、卷二《高祖纪》、卷四十一《高颎传》、卷四十八《杨素传》
     kind: classic
   - work: 隋书
     part: 卷五十二《贺若弼传》《韩擒虎传》、卷四十一《苏威传》、卷四十九《牛弘传》、卷六十八《宇文恺传》

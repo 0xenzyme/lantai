@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -296
 deathAccuracy: exact
 deathNote: 《史記·楚世家》记顷襄王三年怀王卒于秦；《資治通鑑》卷004直系周赧王十九年前296年。
+activePlaces:
+  - jiangling
 title: 楚王，受张仪欺而客死秦国
 tags:
   - 楚国
@@ -39,6 +41,7 @@ experiences:
       - work: 史記
         part: 楚世家
         kind: classic
+    personalActivity: true
   - id: huai-zhang
     label: 受张仪欺而绝齐
     year: -313
@@ -49,6 +52,7 @@ experiences:
       - work: 史記
         part: 楚世家
         kind: classic
+    personalActivity: true
   - id: huai-defeat
     label: 丹阳蓝田战败
     year: -312
@@ -61,6 +65,7 @@ experiences:
       - work: 資治通鑑
         part: 卷003
         kind: classic
+    personalActivity: true
   - id: huai-captive
     label: 武关会秦被留
     year: -299
@@ -73,6 +78,7 @@ experiences:
       - work: 資治通鑑
         part: 卷003
         kind: classic
+    personalActivity: true
   - id: huai-death
     label: 客死秦国
     year: -296

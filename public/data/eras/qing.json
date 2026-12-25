@@ -226,7 +226,8 @@
         "beijing",
         "datong",
         "taiyuan",
-        "changan"
+        "changan",
+        "rehe"
       ],
       "lane": ""
     }
@@ -450,6 +451,9 @@
         "guan-tianpei"
       ],
       "result": "英人陷定海，白门条约成",
+      "causes": [
+        "magani-shituan"
+      ],
       "consequences": [
         "baimen-heyue"
       ],
@@ -874,7 +878,8 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "changan"
+            "changan",
+            "renshou-gong"
           ],
           "lane": ""
         },
@@ -1339,7 +1344,8 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "changan"
+            "changan",
+            "renshou-gong"
           ],
           "lane": ""
         },
@@ -2455,7 +2461,8 @@
             "beijing",
             "datong",
             "taiyuan",
-            "changan"
+            "changan",
+            "rehe"
           ],
           "lane": ""
         }
@@ -2810,6 +2817,10 @@
             "qing"
           ],
           "gender": "male",
+          "activePlaces": [
+            "beijing",
+            "chengdu"
+          ],
           "lane": ""
         },
         {
@@ -2830,6 +2841,10 @@
           ],
           "gender": "male",
           "birthPlaceId": "chengdu",
+          "activePlaces": [
+            "lhasa",
+            "chengdu"
+          ],
           "lane": ""
         }
       ]
@@ -2954,7 +2969,8 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "beijing"
+            "beijing",
+            "nanjing"
           ],
           "lane": ""
         },
@@ -3883,7 +3899,13 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "jiuquan"
+            "jiuquan",
+            "changsha",
+            "poyanghu",
+            "hangzhou",
+            "fuzhou",
+            "nanjing",
+            "beijing"
           ],
           "lane": ""
         }

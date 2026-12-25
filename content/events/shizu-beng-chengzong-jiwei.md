@@ -22,6 +22,8 @@ people:
 result: 世祖崩于紫檀殿，在位三十五年，寿八十；皇孙铁穆耳至上都即皇帝位，是为成宗。
 causes:
   - dayuan-jianguo
+consequences:
+  - wuzong-jiwei
 aliases:
   - 忽必烈去世
 sources:

@@ -15,6 +15,10 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "beijing",
+    "quanzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -93,7 +97,8 @@
           "part": "卷162·史弼传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -112,5 +117,14 @@
       "text": "高兴",
       "personId": "gao-xing"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "泉州",
+        "kind": "place",
+        "id": "quanzhou"
+      }
+    ]
+  }
 }

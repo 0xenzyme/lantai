@@ -25,6 +25,7 @@ causes:
   - dayunhe-kaozhuo
 consequences:
   - jinyang-qibing
+  - wagang-xingluocang
 aliases:
   - 隋末民变
   - 王薄首义

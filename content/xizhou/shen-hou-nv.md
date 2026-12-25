@@ -10,6 +10,8 @@ categories:
   - consort
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - changan
 title: 幽王后，平王之母
 tags:
   - 废嫡

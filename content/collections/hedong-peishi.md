@@ -147,6 +147,9 @@ relations:
   - source: pei-xing-jian
     target: pei-yan
     type: rival
+  - source: pei-shuye
+    target: pei-sui
+    type: kin
 events:
   - pei-songzhi-zhu-sanguozhi
   - yuanhe-huaixi

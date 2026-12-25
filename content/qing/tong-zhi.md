@@ -46,6 +46,7 @@ experiences:
       - work: 清史稿
         part: 卷214·后妃传
         kind: classic
+    personalActivity: true
   - id: tong-zhi-ke-jiangning
     label: 江宁克复江南平
     year: 1864
@@ -64,6 +65,7 @@ experiences:
       - work: 清史稿
         part: 卷22·穆宗本纪
         kind: classic
+    personalActivity: true
   - id: tong-zhi-beng-yangxindian
     label: 崩于养心殿立载湉
     year: 1875

@@ -1,0 +1,350 @@
+{
+  "id": "gu-rong",
+  "name": "顾荣",
+  "display": "顾荣",
+  "birthAccuracy": "unknown",
+  "death": 312,
+  "deathAccuracy": "exact",
+  "deathNote": "《资治通鉴》卷八十八系永嘉六年（312）十二月卒官；《建康实录》卷五亦系是年。",
+  "title": "东晋开国元勋、南士领袖，入洛与二陆号三俊，辅司马睿镇江东",
+  "bio": "顾荣字彦先，吴国吴人，吴丞相顾雍之孙，父顾穆为吴宜都太守。弱冠仕吴为黄门侍郎、太子辅义都尉。吴亡后，顾荣与陆机、陆云同入洛阳，时人号为「三俊」，历任尚书郎、廷尉正。\n\n赵王伦、齐王冏相继专政之际，顾荣沉机应变。任齐王冏大司马主簿时，见政局险恶，常饮酒避祸、私与同郡张翰约言全身退隐；赵王伦诛后以讨葛旟功封嘉兴伯。及陈敏自称楚公割据江东，强起顾荣为右将军、丹杨内史。顾荣阳承伪命而阴结周玘、纪瞻、甘卓共图反正，于建康大桁临阵挥白羽扇，敏众奔溃，江南复定。\n\n永嘉元年（307），琅邪王司马睿南渡镇建业，名望未著，顾荣倾心归附，为安东军司马、散骑常侍，凡朝廷政事皆咨访之，又力荐贺循等吴中旧望，令南士归心。永嘉六年（312）十二月卒官，司马睿亲临哀恸，后追赠侍中、骠骑将军、仪同三司，谥曰元。",
+  "tags": [
+    "两晋",
+    "东晋",
+    "吴郡顾氏"
+  ],
+  "categories": [
+    "official",
+    "gentry",
+    "strategist"
+  ],
+  "primary": "official",
+  "polity": [
+    "jin"
+  ],
+  "gender": "male",
+  "birthPlaceId": "suzhou",
+  "activePlaces": [
+    "luoyang",
+    "nanjing"
+  ],
+  "contractVersion": 1,
+  "profile": "full",
+  "topics": [
+    {
+      "id": "liangjin",
+      "title": "两晋 · 十六国",
+      "lane": "dongjin"
+    }
+  ],
+  "relations": [
+    {
+      "source": "gu-rong",
+      "target": "gu-zhong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "顾众为顾荣族弟，同出吴郡顾氏。（《晋书》卷七十六·顾众传：「顾众，字长始，吴郡吴人，荣之族弟也」）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "gu-he",
+      "target": "gu-rong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "顾和为顾荣族子，荣谓其「此吾家麒麟，兴吾宗者，必此子也」。（《晋书》卷八十三·顾和传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "gu-rong",
+      "target": "lu-ji",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "吴平后顾荣与陆机、陆云同入洛阳，时人号为「三俊」。（《晋书》卷六十八·顾荣传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "gu-rong",
+      "target": "lu-yun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "吴平后顾荣与陆云、陆机同入洛阳，时人号为「三俊」。（《晋书》卷六十八·顾荣传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "chen-min",
+      "target": "gu-rong",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "陈敏据江东反，顾荣佯受官而密联周玘、甘卓反正灭敏。（《晋书》卷六十八·顾荣传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "gu-rong",
+      "target": "zhou-qi",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "陈敏之乱，顾荣与周玘、甘卓同起义兵破敏于建康。（《晋书》卷六十八·顾荣传；卷五十八·周玘传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-rui",
+      "target": "gu-rong",
+      "type": "ruler-subject",
+      "directed": true,
+      "since": 307,
+      "notes": [
+        "司马睿初镇江东，以顾荣为安东军司马、散骑常侍，招徕南土名士。（《晋书》卷六十八·顾荣传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "sima-jiong",
+      "target": "gu-rong",
+      "type": "ruler-subject",
+      "directed": true,
+      "notes": [
+        "齐王冏以顾荣为大司马主簿，荣沉机饮酒避祸。（《晋书》卷六十八·顾荣传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "gu-rong",
+      "target": "zhang-han-jiying",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "同郡相知，齐王冏执权时张翰劝顾荣早自防虑，荣怆然言欲与翰共饮三江水。（《晋书》卷九十二·张翰传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "gu-rong",
+      "target": "gu-yong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "顾荣是顾雍之孙（父顾穆为顾雍次子）。（三国志卷五十二·顾雍传；晋书卷六十八·顾荣传）"
+      ],
+      "topicIds": []
+    }
+  ],
+  "events": [],
+  "collections": [
+    "wujun-gushi",
+    "wujun-zhangshi"
+  ],
+  "aliases": [
+    "顾荣",
+    "顾彦先"
+  ],
+  "experiences": [
+    {
+      "id": "gurong-sanjun",
+      "label": "吴亡入洛，与陆机、陆云号称三俊",
+      "yearAccuracy": "unknown",
+      "place": "洛阳",
+      "note": "弱冠仕吴为黄门侍郎、太子辅义都尉；吴平后入洛阳，与陆机、陆云同赴京师，并称三俊，仕历尚书郎、齐王冏大司马主簿等。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷六十八·顾荣传",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陆机",
+            "personId": "lu-ji"
+          },
+          {
+            "text": "陆云",
+            "personId": "lu-yun"
+          },
+          {
+            "text": "齐王冏",
+            "personId": "sima-jiong"
+          },
+          {
+            "text": "洛阳",
+            "kind": "place",
+            "id": "luoyang"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gurong-chenmin-307",
+      "label": "联结周玘、甘卓平陈敏之乱",
+      "year": 307,
+      "yearAccuracy": "approx",
+      "yearNote": "永嘉元年（307）陈敏败亡，传载敏谋割据江东时荣佯受官而密结甘卓、周玘反正。",
+      "place": "建康",
+      "note": "南归后值陈敏据江东，敏引荣为右将军、丹杨内史；荣密联周玘，复于大桁发白羽扇挥众并劝甘卓反正，遂破敏于建康。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷六十八·顾荣传",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈敏",
+            "personId": "chen-min"
+          },
+          {
+            "text": "周玘",
+            "personId": "zhou-qi"
+          },
+          {
+            "text": "建康",
+            "kind": "place",
+            "id": "nanjing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gurong-simarui",
+      "label": "辅佐司马睿镇建业，引荐江南名士",
+      "year": 307,
+      "yearAccuracy": "approx",
+      "yearNote": "琅邪王司马睿于永嘉元年（307）移镇建业，以荣为安东军司马。",
+      "place": "建康",
+      "note": "司马睿初镇江东，以荣为安东军司马，委以谋画、招引贺循与诸南土名流，东晋基业自此奠定；永嘉六年（312）卒于官。",
+      "sources": [
+        {
+          "work": "晋书",
+          "part": "卷六十八·顾荣传",
+          "kind": "classic"
+        },
+        {
+          "work": "资治通鉴",
+          "part": "卷八十八·晋纪十",
+          "kind": "classic"
+        }
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "司马睿",
+            "personId": "sima-rui"
+          },
+          {
+            "text": "东晋",
+            "kind": "era",
+            "id": "eastern-jin"
+          }
+        ]
+      }
+    }
+  ],
+  "sources": [
+    {
+      "work": "晋书",
+      "part": "卷六十八·顾荣传",
+      "kind": "classic"
+    },
+    {
+      "work": "资治通鉴",
+      "part": "卷八十八·晋纪十",
+      "kind": "classic"
+    },
+    {
+      "work": "建康实录",
+      "part": "卷五·中宗元皇帝",
+      "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "wujun-gushi",
+      "kind": "member"
+    },
+    {
+      "collectionId": "wujun-zhangshi",
+      "kind": "related",
+      "role": "同郡相知：吴郡顾氏成员，张翰临归劝荣早自防虑"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "顾雍",
+      "personId": "gu-yong"
+    },
+    {
+      "text": "陆机",
+      "personId": "lu-ji"
+    },
+    {
+      "text": "陆云",
+      "personId": "lu-yun"
+    },
+    {
+      "text": "齐王冏",
+      "personId": "sima-jiong"
+    },
+    {
+      "text": "张翰",
+      "personId": "zhang-han-jiying"
+    },
+    {
+      "text": "陈敏",
+      "personId": "chen-min"
+    },
+    {
+      "text": "周玘",
+      "personId": "zhou-qi"
+    },
+    {
+      "text": "司马睿",
+      "personId": "sima-rui"
+    }
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "洛阳",
+        "kind": "place",
+        "id": "luoyang"
+      },
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ]
+  }
+}

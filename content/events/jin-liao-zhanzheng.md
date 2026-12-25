@@ -26,6 +26,7 @@ commanders:
 result: 辽五京尽失，天祚帝被俘，辽亡；金全有辽故壤，与宋以燕云为界
 consequences:
   - haishang-zhi-meng
+  - xiliao-jianguo
 sources:
   - work: 金史
     part: 太祖本纪

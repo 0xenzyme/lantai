@@ -15,6 +15,10 @@ birthNote: 周书、北史皆记大统九年生于同州，大统九年即公元
 death: 578
 deathAccuracy: exact
 deathNote: 周书、北史记宣政元年六月丁酉崩于乘舆，时年三十六；宣政元年即公元578年，与年三十六相合。
+activePlaces:
+  - changan
+  - yecheng
+  - qingzhou
 title: 北周武帝，诛宇文护，灭齐灭佛
 tags:
   - 北朝
@@ -55,6 +59,7 @@ experiences:
       - work: 周书
         part: 武帝纪上
         kind: classic
+    personalActivity: true
   - id: jiande-miefo
     label: 建德毁佛
     yearAccuracy: unknown
@@ -64,6 +69,7 @@ experiences:
       - work: 周书
         part: 武帝纪上
         kind: classic
+    personalActivity: true
   - id: pingyang-zhizhan
     label: 平阳之战
     yearAccuracy: unknown
@@ -73,6 +79,7 @@ experiences:
       - work: 周书
         part: 武帝纪下
         kind: classic
+    personalActivity: true
   - id: beizhou-mie-beiqi
     label: 北周灭北齐
     yearAccuracy: unknown
@@ -82,6 +89,7 @@ experiences:
       - work: 周书
         part: 武帝纪下
         kind: classic
+    personalActivity: true
 ---
 
 宇文邕字祢罗突，宇文泰第四子，母叱奴太后，大统九年生于同州，有神光照室。他幼年孝敬，聪敏而有器质，宇文泰异之，说「成吾志者，必此儿也」。十二岁封辅城郡公。孝闵帝时拜大将军，出镇同州；明帝时迁柱国，授蒲州刺史。武成元年入朝为大司空、治御正，进封鲁国公，领宗师，朝廷大事多与参议。他性深沉有远识，非因顾问不辄言，明帝常叹「夫人不言，言必有中」。武成二年四月明帝崩，遗诏传位；他固让，百官劝进，乃于壬寅即位，大赦。

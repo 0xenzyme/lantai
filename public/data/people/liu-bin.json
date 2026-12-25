@@ -42,6 +42,18 @@
       "topicIds": [
         "wudai"
       ]
+    },
+    {
+      "source": "liu-bin",
+      "target": "liu-yan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "刘玢为南汉高祖刘龑之子，高祖崩后继位。（《新五代史·卷六十五·南汉世家》）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
     }
   ],
   "events": [],
@@ -63,7 +75,16 @@
           "part": "卷65·南汉世家第五·刘玢",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "刘龑",
+            "personId": "liu-yan"
+          }
+        ]
+      }
     },
     {
       "id": "zhang-yuxian",
@@ -78,7 +99,8 @@
           "part": "卷59·殇帝本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "changchun-gong",
@@ -109,6 +131,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "南汉高祖",
+      "personId": "liu-yan"
+    },
     {
       "text": "刘晟",
       "personId": "liu-sheng"

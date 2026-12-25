@@ -13,6 +13,8 @@ birth: 1303
 birthAccuracy: exact
 death: 1323
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 南坡遇弑
 tags:
   - 元
@@ -36,6 +38,7 @@ experiences:
       - work: 元史
         part: 卷二十七·英宗本纪
         kind: classic
+    personalActivity: true
   - id: ying-zong-dengji
     label: 大明殿即位
     year: 1320
@@ -45,6 +48,7 @@ experiences:
       - work: 元史
         part: 卷二十七·英宗本纪
         kind: classic
+    personalActivity: true
   - id: ying-zong-tongzhi
     label: 颁行大元通制
     year: 1323
@@ -54,6 +58,7 @@ experiences:
       - work: 元史
         part: 卷二十八·英宗本纪
         kind: classic
+    personalActivity: true
   - id: nanpo-zhibian
     label: 南坡之变
     yearAccuracy: unknown

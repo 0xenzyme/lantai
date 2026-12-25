@@ -24,6 +24,10 @@ commanders:
   - id: zhou-dewei
     side: hou-tang
 result: 晋军先败，周德威父子战死。晋军夺土山后反击梁军，双方伤亡甚重。
+causes:
+  - weibo-zhibian
+consequences:
+  - houdang-mie-houliang
 aliases:
   - 胡柳坡之战
 sources:

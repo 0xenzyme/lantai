@@ -11,6 +11,8 @@ categories:
 primary: astronomy
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - xinzheng
 title: 郑国星占者
 sources:
   - work: 春秋左傳正義

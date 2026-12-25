@@ -50,6 +50,7 @@ experiences:
       - work: 旧唐书
         part: 安禄山传
         kind: classic
+    personalActivity: true
   - id: jianling-sanzhen
     label: 媚结玄宗贵妃恩宠，兼领平卢范阳河东三镇
     year: 751
@@ -60,6 +61,7 @@ experiences:
       - work: 旧唐书
         part: 安禄山传
         kind: classic
+    personalActivity: true
   - id: anshi-zhiluan
     label: 诈称讨杨国忠范阳起兵，席卷两京僭号大燕
     yearAccuracy: unknown
@@ -69,6 +71,7 @@ experiences:
       - work: 旧唐书
         part: 安禄山传
         kind: classic
+    personalActivity: true
   - id: luoyang-beishi
     label: 疽发失明暴虐失心，洛阳行宫为子庆绪所戕
     year: 757

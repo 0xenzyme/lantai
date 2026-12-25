@@ -48,6 +48,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: daibo-yuannian
     label: 戴伯元年
     year: -825
@@ -60,6 +61,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: daibo-sannian-zu
     label: 在位三十年而卒
     year: -796

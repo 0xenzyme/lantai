@@ -66,6 +66,7 @@ experiences:
       - work: 旧唐书
         part: 卷五十四·列传第四·王世充
         kind: classic
+    personalActivity: true
   - id: luoyang-hulao-jiang
     label: 固守东都待援无望，虎牢败绩素服出降
     yearAccuracy: unknown

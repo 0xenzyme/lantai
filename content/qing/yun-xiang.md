@@ -37,6 +37,7 @@ experiences:
       - work: 清史稿
         part: 卷220·圣祖诸子·怡贤亲王允祥传
         kind: classic
+    personalActivity: true
   - id: yunxiang-feng-yiqinwang
     label: 世宗即位封怡亲王、总理户部三库
     year: 1722
@@ -46,6 +47,7 @@ experiences:
       - work: 清史稿
         part: 卷220·圣祖诸子·怡贤亲王允祥传
         kind: classic
+    personalActivity: true
   - id: yunxiang-ge-chuse-bi
     label: 革除三库加色加平诸弊
     year: 1724
@@ -55,6 +57,7 @@ experiences:
       - work: 清史稿
         part: 卷220·圣祖诸子·怡贤亲王允祥传
         kind: classic
+    personalActivity: true
   - id: yunxiang-zongli-shuili
     label: 总理京畿水利营田
     year: 1725
@@ -64,6 +67,7 @@ experiences:
       - work: 清史稿
         part: 卷220·圣祖诸子·怡贤亲王允祥传
         kind: classic
+    personalActivity: true
   - id: yunxiang-sihe-siju
     label: 分直隶诸河为四局
     year: 1726
@@ -73,6 +77,7 @@ experiences:
       - work: 清史稿
         part: 卷220·圣祖诸子·怡贤亲王允祥传
         kind: classic
+    personalActivity: true
   - id: yunxiang-xibei-junji
     label: 办理西北两路军机
     year: 1729

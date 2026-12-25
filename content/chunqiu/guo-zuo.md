@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -573
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷28成公十八年（前573）直记齐侯命士华免杀国佐于内宫之朝，为明确卒年。
+activePlaces:
+  - linzi
 title: 齐大夫宾媚人，鞍后使晋
 sources:
   - work: 春秋左傳正義
@@ -32,6 +34,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷25
         kind: classic
+    personalActivity: true
   - id: guozuo-meng
     label: 盟于爰娄
     year: -589
@@ -41,6 +44,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷25
         kind: classic
+    personalActivity: true
   - id: guozuo-fan
     label: 杀庆克据谷
     year: -574
@@ -50,6 +54,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷28
         kind: classic
+    personalActivity: true
   - id: guozuo-si
     label: 死于内宫之朝
     year: -573

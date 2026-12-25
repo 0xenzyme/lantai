@@ -29,6 +29,7 @@ causes:
   - xiapi-zhizhan
 consequences:
   - caocao-jianweiguo
+  - bailangshan-zhizhan
 sources:
   - work: 三国志
     part: 魏书·武帝纪

@@ -41,6 +41,30 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "da-la-ma-ba-la",
+      "target": "hai-shan",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "顺宗答剌麻八剌为武宗海山之父。（《元史·卷一百一十五·顺宗传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "da-la-ma-ba-la",
+      "target": "ren-zong",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "顺宗答剌麻八剌为仁宗爱育黎拔力八达之父。（《元史·卷一百一十五·顺宗传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -82,6 +106,16 @@
       "work": "元史",
       "part": "宗室传",
       "kind": "classic"
+    }
+  ],
+  "bioLinks": [
+    {
+      "text": "海山",
+      "personId": "hai-shan"
+    },
+    {
+      "text": "爱育黎拔力八达",
+      "personId": "ren-zong"
     }
   ]
 }

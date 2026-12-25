@@ -21,6 +21,9 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "shangdu-yuan"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -88,7 +91,8 @@
           "part": "泰定帝本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "asujiba-gai-yuan-tianshun",
@@ -102,7 +106,8 @@
           "part": "天顺帝本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "asujiba-shangdu-bingbai",
@@ -117,6 +122,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -126,8 +132,7 @@
           {
             "text": "上都",
             "kind": "place",
-            "id": "shangdu-yuan",
-            "occurrence": 2
+            "id": "shangdu-yuan"
           }
         ]
       }

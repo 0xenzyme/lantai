@@ -24,6 +24,9 @@
     "dali"
   ],
   "gender": "male",
+  "activePlaces": [
+    "dali"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -86,6 +89,11 @@
   "events": [
     {
       "id": "dali-jianli",
+      "activityDate": {
+        "year": 937,
+        "yearAccuracy": "exact",
+        "yearNote": "通鉴系后晋天福二年段思平入羊苴咩城，建国号大理；南诏野史作文德元年，同是937。"
+      },
       "roles": [
         "person"
       ]
@@ -106,6 +114,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -142,6 +151,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -164,7 +174,8 @@
           "part": "大理国·太祖·施政及卒",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 618
 deathAccuracy: approx
 deathNote: 文帝第四子，封蜀王，仁寿二年坐废为庶人，禁锢如初。传文：「宇文化及之弑逆也，欲立秀为帝，群议不许，于是害之，并其诸子」（隋书·文四子传·庶人秀）。通鉴卷185：「化及弑帝，欲奉秀立之，众议不可，乃杀秀及其七男」。卒年系江都弑逆事件，义宁二年三月而非当日，作约略。
+activePlaces:
+  - chengdu
+  - changan
 title: 蜀王，废为庶人而遇害
 tags:
   - 隋
@@ -41,6 +44,7 @@ experiences:
       - work: 隋书
         part: 文四子传·庶人秀
         kind: classic
+    personalActivity: true
   - id: ru-chao-fuzhen
     label: 开皇十二年入为内史令、右领军大将军，寻复出镇蜀
     year: 592
@@ -51,6 +55,7 @@ experiences:
       - work: 隋书
         part: 文四子传·庶人秀
         kind: classic
+    personalActivity: true
   - id: renshou-fei-shuren
     label: 仁寿二年征还京师，废为庶人幽内侍省
     year: 602
@@ -61,6 +66,7 @@ experiences:
       - work: 隋书
         part: 文四子传·庶人秀
         kind: classic
+    personalActivity: true
   - id: huaji-nibian-yuhai
     label: 宇文化及弑逆，欲奉立为帝不果，遇害并及其七子
     year: 618

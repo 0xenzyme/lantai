@@ -38,6 +38,7 @@ experiences:
       - work: 明史
         part: 卷122·韩林儿传
         kind: classic
+    personalActivity: true
   - id: yuanmo-qunxiong
     label: 元末群雄
     yearAccuracy: unknown
@@ -47,6 +48,7 @@ experiences:
       - work: 明史
         part: 卷122·韩林儿传
         kind: classic
+    personalActivity: true
 ---
 
 韩山童，栾城人，见《明史·韩林儿传》。或言为李氏子；其先世以白莲会烧香惑众，谪徙永年。元末山童鼓妖言，谓「天下当大乱，弥勒佛下生」，河南、江淮间愚民多信之，白莲教网络由此深入乡里。

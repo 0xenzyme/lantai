@@ -14,6 +14,8 @@ birthAccuracy: approx
 birthNote: 本传享年87，虚岁上推生年1260，非精确生年。依据「至正六年卒，年八十七」（raw/元/元史/卷189.md:98）
 death: 1346
 deathAccuracy: exact
+activePlaces:
+  - jiujiang
 title: 资州经师，覃思第一
 sources:
   - work: 元史
@@ -30,6 +32,7 @@ experiences:
       - work: 元史
         part: 儒学一·黄泽
         kind: classic
+    personalActivity: true
   - id: sixijing-yiwen-qianyu
     label: 掲六经疑义千余条
     year: 1330
@@ -40,6 +43,7 @@ experiences:
       - work: 元史
         part: 儒学一·黄泽
         kind: classic
+    personalActivity: true
 ---
 
 字楚望，其先长安人，唐末徙资州内江。泽生有异质，慨然以明经学道为志，于名物度数考核精审，而义理宗程、朱；作《易》《春秋》二经解及二礼祭祀述略。大德中，江西行省相臣闻名，授江州景星书院山长，食禄施教；又为洪之东湖书院山长，受学者益众。屡梦见夫子、手授所校六经，遂悟旧解多徇俗说，作《思古吟》十章，秩满归家闭门授徒养亲，不再言仕。

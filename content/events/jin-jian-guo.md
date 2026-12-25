@@ -23,6 +23,7 @@ result: 曹魏禅让，司马炎即皇帝位，国号晋，改元泰始，定都
 causes:
   - huainan-sanpan
   - wei-mie-shu-zhizhan
+  - simazhao-shijun
 tags:
   - dynasty-change
   - abdication

@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -532
 deathAccuracy: exact
 deathNote: 《史記·晉世家》平公二十六年卒；《今本竹書紀年·晉紀》景王十三年十月记卒，《史記三家註·十二諸侯年表》对应前532年。
+activePlaces:
+  - quwo
 title: 晋君，伐齐与栾逞之乱
 tags:
   - 晋国

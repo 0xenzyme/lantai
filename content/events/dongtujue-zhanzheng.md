@@ -35,6 +35,7 @@ causes:
 consequences:
   - xitu-jue-zhanzheng
   - tang-mie-gaogouli
+  - tang-taizong-zheng-gaogouli
 sources:
   - work: 旧唐书
     part: 太宗本纪上

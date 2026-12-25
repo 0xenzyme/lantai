@@ -40,6 +40,7 @@ experiences:
       - work: 魏书
         part: 奚斤传
         kind: classic
+    personalActivity: true
   - id: xi-jin-pingliang
     label: 平凉之败被擒
     year: 428
@@ -50,6 +51,7 @@ experiences:
       - work: 魏书
         part: 奚斤传
         kind: classic
+    personalActivity: true
   - id: xi-jin-si-tu
     label: 真君九年薨
     year: 448

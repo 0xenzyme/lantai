@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -731
 deathAccuracy: exact
 deathNote: 《史记·齐太公世家》记庄公六十四年卒，但不直书公元前年；《十二诸侯年表》前731年行列齐庄公六十四年，次年前730年列厘公元年；《今本竹书纪年·晋纪》列平王四十年齐庄公卒。前731年据年表年代栏及平王元年前770年换算，非《齐太公世家》直接载年。
+activePlaces:
+  - linzi
 title: 齐庄公，在位六十四年
 tags:
   - 齐
@@ -41,6 +43,7 @@ experiences:
       - work: 史記三家註
         part: 卷014·十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: qi-zhuanggong-death
     label: 庄公卒，子厘公继立
     year: -731

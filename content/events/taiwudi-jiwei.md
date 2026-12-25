@@ -18,6 +18,8 @@ polity:
 people:
   - tuoba-tao
 result: 世祖拓跋焘即位，大赦；葬明元帝于金陵，庙号太宗。
+consequences:
+  - beiwei-tongyi-beifang
 aliases:
   - 拓跋焘即位
 sources:

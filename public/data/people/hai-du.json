@@ -70,6 +70,30 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "hai-du",
+      "target": "na-mu-han",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "那木罕统诸军驻阿力麻里备海都内向。（《元史·卷一百二十七·伯颜传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "chuang-wu-er",
+      "target": "hai-du",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "大德元年床兀儿袭父职渡金山破海都援将，累败海都、都哇诸部。（《元史·卷一百二十八·床兀儿传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [],
@@ -101,7 +125,8 @@
           "part": "宪宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "hai-du-da-de-wu",

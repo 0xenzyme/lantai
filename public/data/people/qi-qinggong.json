@@ -21,6 +21,9 @@
     "qi"
   ],
   "gender": "male",
+  "activePlaces": [
+    "linzi"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -83,6 +86,11 @@
   "events": [
     {
       "id": "an-zhizhan",
+      "activityDate": {
+        "year": -589,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·成公二年》「六月，癸酉…戰於鞍，齊師敗績」；《左傳》欒書將下軍、韓厥為司馬以救魯衛，癸酉師陳於鞍。成公二年＝前589。《春秋左传正义》正字作「鞍」，通行本作「鞌」。"
+      },
       "roles": [
         "commander"
       ]
@@ -102,7 +110,8 @@
           "part": "齊太公世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "qinggong-chao-jin",

@@ -28,6 +28,7 @@ causes:
   - chuzhuang-wending
 consequences:
   - yanling-zhizhan
+  - chuzhuang-weisong
 sources:
   - work: 春秋左傳正義
     part: 卷23

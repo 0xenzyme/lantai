@@ -14,6 +14,8 @@ birthNote: 《新五代史》卷61记武义二年（920）卒，年二十四，�
 death: 920
 deathAccuracy: exact
 deathNote: 《新五代史》卷61记武义二年五月卒。
+activePlaces:
+  - yangzhou
 title: 徐温专政下受拥立、建国称王的吴主
 tags:
   - 十国
@@ -56,6 +58,7 @@ experiences:
       - work: 十国春秋
         part: 卷2·高祖世家
         kind: classic
+    personalActivity: true
   - id: shizu
     label: 武义二年病卒
     year: 920

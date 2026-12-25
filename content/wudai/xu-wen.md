@@ -36,6 +36,7 @@ experiences:
       - work: 新五代史
         part: 卷61·吴世家第一·徐温
         kind: classic
+    personalActivity: true
   - id: zhan-zhang-hao
     label: 诛张颢并专吴政
     year: 908
@@ -46,6 +47,7 @@ experiences:
       - work: 新五代史
         part: 卷61·吴世家第一·徐温
         kind: classic
+    personalActivity: true
   - id: jinling-yaojue
     label: 移镇金陵，遥决吴政
     yearAccuracy: unknown
@@ -65,6 +67,7 @@ experiences:
       - work: 新五代史
         part: 卷61·吴世家第一·徐温
         kind: classic
+    personalActivity: true
   - id: shunyi-qi-nian
     label: 请杨溥称帝前病卒
     year: 927

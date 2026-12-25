@@ -53,6 +53,7 @@ experiences:
       - work: 梁书
         part: 韦叡传
         kind: classic
+    personalActivity: true
   - id: wei-rui-zhizhi
     label: 普通元年卒于家
     year: 520

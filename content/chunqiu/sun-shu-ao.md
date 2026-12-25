@@ -12,6 +12,8 @@ categories:
 primary: chancellor
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - jiangling
 title: 楚令尹，循吏之首
 sources:
   - work: 春秋左傳正義

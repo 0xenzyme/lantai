@@ -20,6 +20,10 @@
     "nan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "changan",
+    "nanjing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -118,6 +122,13 @@
   "events": [
     {
       "id": "taijian-beifa",
+      "activityDate": {
+        "year": 573,
+        "yearAccuracy": "exact",
+        "yearNote": "太建五年（573）吴明彻统十万收淮南；九年（577）再伐彭城；十年（578）吕梁兵败，吴明彻被俘。",
+        "endYear": 578,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -141,7 +152,8 @@
           "part": "宣帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "chen-xu-jiwei",
@@ -156,7 +168,8 @@
           "part": "宣帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "chen-xu-zhougui",
@@ -170,7 +183,8 @@
           "part": "宣帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "chen-xu-lvliang-sheng",
@@ -184,7 +198,8 @@
           "part": "宣帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "chen-xu-lvliang-bai",
@@ -198,7 +213,8 @@
           "part": "宣帝纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

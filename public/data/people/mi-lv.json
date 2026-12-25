@@ -158,18 +158,36 @@
   "events": [
     {
       "id": "bi-zhizhan",
+      "activityDate": {
+        "year": -597,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·宣公十二年》「夏，六月，乙卯，晉荀林父帥師及楚子戰於邲，晉師敗績」；《史記·晉世家》景公三年（前597）。宣公十二年＝前597。"
+      },
       "roles": [
         "commander"
       ]
     },
     {
       "id": "chuzhuang-weisong",
+      "activityDate": {
+        "year": -595,
+        "yearAccuracy": "exact",
+        "yearNote": "《春秋·宣公十四年》「秋，九月，楚子圍宋」（前595起），《宣公十五年》「夏，五月，宋人及楚人平」（前594解）；《史記·宋微子世家》文公十六年（前595）九月圍宋，《楚世家》系莊王二十年（前594，圍解年）。圍城九閱月。",
+        "endYear": -594,
+        "endYearAccuracy": "exact",
+        "endYearNote": "《春秋·宣公十五年》「夏，五月，宋人及楚人平」，围解之年。"
+      },
       "roles": [
         "commander"
       ]
     },
     {
       "id": "chuzhuang-wending",
+      "activityDate": {
+        "year": -606,
+        "yearAccuracy": "exact",
+        "yearNote": "左传宣公三年（前606）楚子伐陆浑之戎遂至于雒观兵于周疆，问鼎之大小轻重；史记楚世家系庄王八年（前606），史记周本纪系定王元年，三处一致。"
+      },
       "roles": [
         "person"
       ]
@@ -195,7 +213,8 @@
           "part": "卷21",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "bi-zhizhan",
@@ -209,7 +228,8 @@
           "part": "楚世家",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "chuzhuang-weisong",
@@ -228,7 +248,8 @@
           "part": "卷24（宣公十四年傳）",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

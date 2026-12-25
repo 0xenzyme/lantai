@@ -15,6 +15,9 @@ birth: 1196
 birthAccuracy: exact
 death: 1280
 deathAccuracy: exact
+activePlaces:
+  - shangdu-yuan
+  - beijing
 title: 苏门讲学之侣
 tags:
   - 元
@@ -33,6 +36,7 @@ experiences:
       - work: 元史
         part: 窦默传
         kind: classic
+    personalActivity: true
   - id: mian-chi-wen-wentong
     label: 面斥王文统
     year: 1262
@@ -43,6 +47,7 @@ experiences:
       - work: 元史
         part: 窦默传
         kind: classic
+    personalActivity: true
   - id: zhao-wen-guan-da-xue-shi
     label: 昭文馆大学士
     year: 1280

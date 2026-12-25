@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -526
 deathAccuracy: exact
 deathNote: 《史記·晉世家》记昭公六年卒；《今本竹書紀年·晉紀》系周景王十九年，《史記三家註·十二諸侯年表》对应前526年。
+activePlaces:
+  - quwo
 title: 晋平公之子，六年而卒
 tags:
   - 晋国

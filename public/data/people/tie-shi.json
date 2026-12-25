@@ -84,6 +84,11 @@
   "events": [
     {
       "id": "nanpo-zhibian",
+      "activityDate": {
+        "year": 1323,
+        "yearAccuracy": "exact",
+        "yearNote": "至治三年八月癸亥。续资译作特克实、拜珠。"
+      },
       "roles": [
         "person"
       ]
@@ -104,7 +109,8 @@
           "part": "卷二十七·英宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "tie-shi-dushu-yushi",
@@ -119,7 +125,8 @@
           "part": "卷二十八·英宗本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "nanpo-zhibian",
@@ -134,6 +141,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

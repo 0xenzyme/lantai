@@ -32,6 +32,7 @@ experiences:
       - work: 元史
         part: 张珪传
         kind: classic
+    personalActivity: true
   - id: zhang-gui-ying-zong-reform
     label: 英宗朝论铁木迭儿
     year: 1322

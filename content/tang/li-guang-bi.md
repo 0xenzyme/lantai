@@ -14,6 +14,10 @@ birthAccuracy: approx
 birthNote: 本传未直载生年；广德二年七月薨于徐州时年五十七，按享年逆推约708年。
 death: 764
 deathAccuracy: exact
+activePlaces:
+  - taiyuan
+  - changan
+  - xuzhou
 title: 临淮郡王，守太原河阳，与郭子仪齐名
 tags:
   - 唐
@@ -36,6 +40,7 @@ experiences:
       - work: 旧唐书
         part: 卷110·列传第六十 李光弼
         kind: classic
+    personalActivity: true
   - id: henyang-zhan
     label: 移军河阳，嘉山、河阳大破思明
     year: 759
@@ -46,6 +51,7 @@ experiences:
       - work: 旧唐书
         part: 卷110·列传第六十 李光弼
         kind: classic
+    personalActivity: true
   - id: lingyange-guangbi
     label: 图形凌烟阁
     year: 762

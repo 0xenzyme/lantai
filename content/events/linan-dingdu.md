@@ -15,6 +15,8 @@ polity:
 people:
   - zhao-gou
 result: 高宗至临安，本纪书始定都于杭，行在从此稳定在临安。
+causes:
+  - nansong-jianli
 aliases:
   - 绍兴定都
 sources:

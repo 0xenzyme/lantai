@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -393
 deathAccuracy: disputed
 deathNote: 《史記·晉世家》烈公二十七年卒，承周威烈王命三家前403年系前395年；《今本竹書紀年·晉紀》及《資治通鑑》安王九年记其卒于前393年。暂以前393年展示，继位者称谓亦有异文。
+activePlaces:
+  - quwo
 title: 晋侯，三家受命之世
 tags:
   - 晋国

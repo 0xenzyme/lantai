@@ -22,6 +22,7 @@
     "yuan"
   ],
   "gender": "male",
+  "birthPlaceId": "xinzheng",
   "activePlaces": [
     "changan",
     "beijing"
@@ -131,6 +132,30 @@
       "topicIds": [
         "yuan"
       ]
+    },
+    {
+      "source": "liu-bingzhong",
+      "target": "xu-heng",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "世祖朝许衡与太保刘秉忠、左丞张文谦同定官制，历考古今分并统属之序奏上。（《元史·卷一百五十八·许衡传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "xu-heng",
+      "target": "zhang-wenqian",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "张文谦蚤从刘秉忠、晚交许衡，与许衡、刘秉忠同定官制，又与窦默请立国学以许衡为祭酒。（《元史·卷一百五十七·张文谦传》《卷一百五十八·许衡传》）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
     }
   ],
   "events": [
@@ -178,7 +203,7 @@
     {
       "id": "xu-heng-guozi",
       "label": "任国子祭酒",
-      "yearAccuracy": "unknown",
+      "yearAccuracy": "exact",
       "note": "以国子祭酒教蒙古弟子，立斋长制度，诸生尊师敬业。",
       "sources": [
         {
@@ -186,12 +211,15 @@
           "part": "许衡传",
           "kind": "classic"
         }
-      ]
+      ],
+      "year": 1260,
+      "yearNote": "《元史》卷158《许衡传》记中统元年（1260）改命衡国子祭酒。",
+      "personalActivity": true
     },
     {
       "id": "xu-heng-shoushi-li",
       "label": "领修授时历",
-      "yearAccuracy": "unknown",
+      "yearAccuracy": "exact",
       "note": "教领太史院事，与郭守敬等制仪象测定气朔，历成赐名授时。",
       "sources": [
         {
@@ -200,6 +228,9 @@
           "kind": "classic"
         }
       ],
+      "year": 1276,
+      "yearNote": "《元史》卷158《许衡传》记至元十三年（1276）领太史院事定新历。",
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -225,6 +256,14 @@
     {
       "text": "窦默",
       "personId": "dou-mo"
+    },
+    {
+      "text": "刘秉忠",
+      "personId": "liu-bingzhong"
+    },
+    {
+      "text": "张文谦",
+      "personId": "zhang-wenqian"
     },
     {
       "text": "郭守敬",

@@ -31,6 +31,7 @@ experiences:
       - work: 元史
         part: 卷206·叛臣传
         kind: classic
+    personalActivity: true
   - id: muer-guwu-che-pan
     label: 胁宗王索国玺
     yearAccuracy: unknown

@@ -37,6 +37,8 @@ partOf:
       - work: 资治通鉴
         part: 卷七十一
         kind: classic
+causes:
+  - zhuge-liang-beifa
 aliases:
   - 街亭之败
 sources:

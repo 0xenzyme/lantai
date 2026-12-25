@@ -17,6 +17,10 @@ polity:
 people:
   - yuan-shikai
 result: 湖口、南京起兵讨袁，两月俱败
+causes:
+  - zhonghua-minguo-chengli
+consequences:
+  - hongxian-dizhi
 aliases:
   - 癸丑之役
   - 赣宁之役

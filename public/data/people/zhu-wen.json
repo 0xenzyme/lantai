@@ -236,6 +236,30 @@
       "topicIds": [
         "wudai"
       ]
+    },
+    {
+      "source": "li-cunxu",
+      "target": "zhu-wen",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "李存勖继晋王后承父志与后梁朱温争霸，解潞州夹城之围，终灭后梁。（《新五代史·卷四·唐本纪庄宗》）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
+    },
+    {
+      "source": "li-maozhen",
+      "target": "zhu-wen",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "天复元年至三年朱温围凤翔逾年，李茂贞屡战失利，遂杀韩全诲等向梁求和。（《新五代史·卷四十·李茂贞传》）"
+      ],
+      "topicIds": [
+        "wudai"
+      ]
     }
   ],
   "events": [
@@ -247,6 +271,12 @@
     },
     {
       "id": "huangchao-zhi-luan",
+      "activityDate": {
+        "year": 875,
+        "yearAccuracy": "exact",
+        "endYear": 884,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -259,12 +289,21 @@
     },
     {
       "id": "zhu-wen-dai-tang",
+      "activityDate": {
+        "year": 907,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "zhu-yougui-shibi",
+      "activityDate": {
+        "year": 912,
+        "yearAccuracy": "exact",
+        "yearNote": "资治通鉴卷268系于乾化二年六月（912）：丁丑朔出友珪为莱州刺史，戊寅友珪与韩勍牙兵中夜斩关入寝殿、冯廷谔弑帝，己卯矫诏，辛巳发丧即皇帝位。"
+      },
       "roles": [
         "person"
       ]
@@ -293,6 +332,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -358,6 +398,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -385,6 +426,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -428,6 +470,10 @@
     {
       "text": "唐昭宗",
       "personId": "li-ye"
+    },
+    {
+      "text": "李茂贞",
+      "personId": "li-maozhen"
     },
     {
       "text": "李柷",

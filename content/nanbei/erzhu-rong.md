@@ -15,6 +15,9 @@ birth: 493
 birthAccuracy: exact
 death: 530
 deathAccuracy: exact
+activePlaces:
+  - taiyuan
+  - luoyang
 title: 契胡酋帅，河阴之变，为孝庄所杀
 tags:
   - 北朝
@@ -36,6 +39,7 @@ experiences:
       - work: 魏书
         part: 尔朱荣传
         kind: classic
+    personalActivity: true
   - id: erzhu-rong-ge-rong
     label: 滏口破葛荣
     year: 528
@@ -45,6 +49,7 @@ experiences:
       - work: 魏书
         part: 尔朱荣传
         kind: classic
+    personalActivity: true
   - id: erzhu-rong-yuanhao
     label: 平元颢复洛
     year: 529
@@ -54,6 +59,7 @@ experiences:
       - work: 魏书
         part: 尔朱荣传
         kind: classic
+    personalActivity: true
   - id: erzhu-rong-mingshan
     label: 明光殿伏诛
     year: 530

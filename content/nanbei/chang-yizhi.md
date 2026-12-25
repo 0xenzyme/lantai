@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 523
 deathAccuracy: exact
 deathNote: 「普通三年，徵爲護軍將軍……四年十月，卒」（梁书·昌义之传）。
+activePlaces:
+  - zhongli
 title: 钟离之战守城主将，以三千人抗魏数十万
 tags:
   - 南北朝
@@ -45,6 +47,7 @@ experiences:
       - work: 梁书
         part: 昌义之传
         kind: classic
+    personalActivity: true
   - id: chang-yizhi-fushan
     label: 荆山浮山堰役
     yearAccuracy: unknown

@@ -32,6 +32,7 @@ experiences:
       - work: 清史稿
         part: 卷475·洪秀全传
         kind: classic
+    personalActivity: true
   - id: xcg-changsha-death-1852
     label: 轻袭长沙，攻南门殪
     year: 1852

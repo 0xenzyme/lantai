@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -628
 deathAccuracy: exact
 deathNote: 《春秋左传正义》鲁僖公三十二年（前628）经书“郑伯捷卒”，杜注为郑文公；《史记·郑世家》以“踕”记其名，并称文公四十五年卒。
+activePlaces:
+  - xinzheng
 title: 郑文公，奉周襄王于氾，后受晋秦围郑
 sources:
   - work: 史記
@@ -40,6 +42,7 @@ experiences:
       - work: 史記
         part: 鄭世家
         kind: classic
+    personalActivity: true
   - id: shelters-king-xiang-at-fan
     label: 周襄王出奔时安置于氾
     year: -636
@@ -52,6 +55,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公二十有四年
         kind: classic
+    personalActivity: true
   - id: responds-to-jin-qin-siege
     label: 应对晋、秦围郑
     year: -630
@@ -64,6 +68,7 @@ experiences:
       - work: 春秋左傳正義
         part: 僖公三十年
         kind: classic
+    personalActivity: true
 ---
 
 郑文公名踕，是郑厉公之子。《郑世家》记厉公卒后踕继位；《左传》鲁僖公三十二年经文写作“郑伯捷卒”，杜注称“文公也”。《左传》还记鲁庄公二十一年郑伯与虢叔入周，杀王子颓及五大夫，随后记郑厉公卒；这场攻杀发生在厉公在位时，不能记作文公的功业。

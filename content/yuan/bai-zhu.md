@@ -13,6 +13,8 @@ birth: 1298
 birthAccuracy: exact
 death: 1323
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 南坡同死之相
 tags:
   - 元
@@ -31,6 +33,7 @@ experiences:
       - work: 元史
         part: 列传第二十三·拜住
         kind: classic
+    personalActivity: true
   - id: tai-miao-qinxian
     label: 亲享太庙
     year: 1322
@@ -40,6 +43,7 @@ experiences:
       - work: 元史
         part: 列传第二十三·拜住
         kind: classic
+    personalActivity: true
   - id: nanpo-zhibian
     label: 南坡之变
     yearAccuracy: unknown

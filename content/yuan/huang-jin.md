@@ -59,6 +59,7 @@ experiences:
       - work: 元史
         part: 黄溍传
         kind: classic
+    personalActivity: true
   - id: ninghai-zhixian
     label: 宁海丞理狱
     yearAccuracy: unknown

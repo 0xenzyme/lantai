@@ -14,6 +14,7 @@ death: 1304
 deathAccuracy: exact
 activePlaces:
   - xiangyang
+  - dingjiazhou
 title: 蒲察氏将，讨哈丹
 sources:
   - work: 元史
@@ -33,6 +34,7 @@ experiences:
       - work: 元史
         part: 李庭传
         kind: classic
+    personalActivity: true
   - id: dingcunzhi
     label: 丁家洲败宋军
     year: 1275
@@ -43,6 +45,7 @@ experiences:
       - work: 元史
         part: 李庭传
         kind: classic
+    personalActivity: true
   - id: taipingyang-hadan
     label: 讨哈丹秃鲁干
     year: 1288
@@ -53,6 +56,7 @@ experiences:
       - work: 元史
         part: 李庭传
         kind: classic
+    personalActivity: true
 ---
 
 小字劳山，本金人蒲察氏，改称李氏，家济阴后徙寿光。至元六年以材武选隶军籍，从伐宋围襄阳：吕文焕攻万山堡，庭单骑横枪入阵，败之；攻樊城、万山堡，屡中炮伤裹创再登。十一年从伯颜发襄阳，攻沙洋、新城，中炮坠城，伯颜命剖水牛腹纳其中复活；汉口水战、常州鏖战皆有功。十二年与孙虎臣战丁家洲，宋师大溃；守临安、护宋主北行，世祖宴坐左手诸王之下、百官之上。

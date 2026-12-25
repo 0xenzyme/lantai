@@ -20,6 +20,11 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "sanfengshan",
+    "kaifeng",
+    "caizhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -58,6 +63,13 @@
   "events": [
     {
       "id": "badu-xi-zheng",
+      "activityDate": {
+        "year": 1236,
+        "yearAccuracy": "exact",
+        "yearNote": "元史太宗本纪系八年（1236）春，诸王拔都、速不台等西征钦察、罗斯诸部；窝阔台凶问至军，1242 年东还。",
+        "endYear": 1242,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "commander"
       ]
@@ -70,6 +82,13 @@
     },
     {
       "id": "tie-mu-zhen-xi-zheng",
+      "activityDate": {
+        "year": 1219,
+        "yearAccuracy": "exact",
+        "yearNote": "元史太祖本纪系十四年（1219）秋大会于也儿的石河，亲征花剌子模；二十一年（1225）东还。",
+        "endYear": 1225,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "commander"
       ]
@@ -104,7 +123,8 @@
           "part": "速不台传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "subutai-sanfengshan",
@@ -119,6 +139,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -165,6 +186,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {

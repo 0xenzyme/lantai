@@ -55,6 +55,7 @@ experiences:
       - work: 宋史
         part: 卷二十四·高宗纪一
         kind: classic
+    personalActivity: true
   - id: jinjun-dujiang
     label: 建炎三年金兀术渡江南下追击，奔明州入海避兵
     yearAccuracy: unknown
@@ -64,6 +65,7 @@ experiences:
       - work: 宋史
         part: 卷二十五·高宗纪二
         kind: classic
+    personalActivity: true
   - id: linan-dingdu
     label: 绍兴八年正式定临安府为行都，南宋偏安格局自此确立
     yearAccuracy: unknown
@@ -73,6 +75,7 @@ experiences:
       - work: 建炎以来系年要录
         part: 卷一百一十八至卷一百一十九
         kind: classic
+    personalActivity: true
   - id: shaoxing-shoubing
     label: 绍兴十一年重演杯酒释兵权，罢免韩世忠岳飞张俊兵柄
     yearAccuracy: unknown
@@ -82,6 +85,7 @@ experiences:
       - work: 宋史
         part: 卷二十九·高宗纪六
         kind: classic
+    personalActivity: true
   - id: shaoxing-heyi
     label: 任用秦桧杀岳飞并与金订绍兴和议，称臣割地岁贡银绢
     yearAccuracy: unknown
@@ -91,6 +95,7 @@ experiences:
       - work: 宋史
         part: 卷二十九·高宗纪六
         kind: classic
+    personalActivity: true
   - id: caishi-zhizhan
     label: 采石矶大破金亮后次年内禅孝宗，退居德寿宫年八十一崩
     yearAccuracy: unknown
@@ -100,6 +105,7 @@ experiences:
       - work: 宋史
         part: 卷三十二·高宗纪九
         kind: classic
+    personalActivity: true
 ---
 
 赵构为宋徽宗第九子，封康王。靖康元年（1126）金兵围困东京开封，康王挺身充当人质出使金营议和，因镇定刚毅被金帅怀疑为将门之子而遣还。次年金军再南下，命康王任河北兵马大元帅驻相州。靖康二年（1127）四月汴京陷落，徽钦二宗及宗室三千余人被掳北去，唯独康王因身在外府幸免于难。同年五月一日，赵构在南京应天府（今河南商丘）登基称帝，改元建炎，重建大宋政权，是为宋高宗。

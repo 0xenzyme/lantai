@@ -24,6 +24,10 @@
     "sui"
   ],
   "gender": "male",
+  "activePlaces": [
+    "yangzhou",
+    "luoyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -127,7 +131,8 @@
           "part": "卷59·列传第二十四 炀三子·齐王暕",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yansheng-shiqu",
@@ -160,7 +165,8 @@
           "part": "卷4·帝纪第四 炀帝纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "jiangdu-yuhai",
@@ -228,6 +234,11 @@
   ],
   "proseLinks": {
     "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      },
       {
         "text": "定襄",
         "kind": "place",

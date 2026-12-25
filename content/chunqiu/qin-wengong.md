@@ -34,6 +34,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: establishes-fu-altar
     label: 初建鄜畤
     year: -756
@@ -46,6 +47,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: recovers-western-zhou-lands
     label: 击败戎人，收周余民
     year: -750
@@ -55,6 +57,7 @@ experiences:
       - work: 史記
         part: 秦本紀
         kind: classic
+    personalActivity: true
   - id: dies-grandson-succeeds
     label: 文公去世，孙宁公继位
     year: -716

@@ -14,6 +14,9 @@ birthAccuracy: approx
 birthNote: 隋書·卷41、北史·卷63 本傳只作「卒於家，時年八十二」而無年號；資治通鑑·卷189 繫武德四年（621）「既老且貧，無復官爵，卒於家，年八十二」（raw/通代/資治通鑑/卷189.md:78）。生年由卒年與年數上推，非以年數為壽數。
 death: 621
 deathAccuracy: exact
+activePlaces:
+  - changan
+  - taiyuan
 title: 开皇名相，定律轻赋
 tags:
   - 隋
@@ -66,6 +69,7 @@ experiences:
       - work: 隋书
         part: 卷1·帝纪第一 高祖上
         kind: classic
+    personalActivity: true
   - id: jianfuyi
     label: 奏减赋役，务从轻典
     year: 581
@@ -79,6 +83,7 @@ experiences:
       - work: 资治通鉴
         part: 卷175·陈纪九
         kind: classic
+    personalActivity: true
   - id: gengding-xinlv
     label: 开皇三年更定新律
     year: 583
@@ -100,6 +105,7 @@ experiences:
       - work: 隋书
         part: 卷41·列传第六 苏威
         kind: classic
+    personalActivity: true
   - id: he-tuo-pengdang-an
     label: 坐朋党免官爵
     year: 592
@@ -112,6 +118,7 @@ experiences:
       - work: 资治通鉴
         part: 卷178·隋纪二
         kind: classic
+    personalActivity: true
   - id: yanmen-jian-diqi
     label: 雁门之围谏止轻骑
     year: 615
@@ -124,6 +131,7 @@ experiences:
       - work: 资治通鉴
         part: 卷182·隋纪六
         kind: classic
+    personalActivity: true
 ---
 
 苏威，字无畏，京兆武功人，父绰官魏度支尚书。少有至性，五岁丧父，哀毁有若成人。周太祖时袭爵美阳县公，仕郡功曹；大冢宰宇文护见而礼之，以其女新兴主妻焉，威见护专权，恐祸及己，逃入山中，为叔父所逼卒不获免，每屏居山寺，以讽读为娱。有从父妹适河南元雄，雄与突厥有隙，突厥入朝请雄及其妻子，威遂标卖田宅，罄家所有以赎雄，论者义之。武帝亲总万机，拜稍伯下大夫，前后所授并辞疾不拜；宣帝嗣位，就拜开府。杨坚为丞相，高颎屡言其贤，文帝亦素重其名，召入卧内与语大悦；居月余威闻禅代之议，遁归田里，高祖曰「此不欲预吾事，且置之」。

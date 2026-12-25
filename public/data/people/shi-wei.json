@@ -14,6 +14,9 @@
     "jin-guo"
   ],
   "gender": "male",
+  "activePlaces": [
+    "quwo"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -113,6 +116,11 @@
           {
             "text": "申生",
             "personId": "shen-sheng"
+          },
+          {
+            "text": "曲沃",
+            "kind": "place",
+            "id": "quwo"
           }
         ]
       }
@@ -160,8 +168,7 @@
       {
         "text": "曲沃",
         "kind": "place",
-        "id": "quwo",
-        "occurrence": 1
+        "id": "quwo"
       }
     ]
   }

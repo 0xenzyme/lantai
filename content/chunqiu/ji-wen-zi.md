@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -568
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷30鲁襄公五年经直书“辛未，季孙行父卒”，鲁襄公五年对应前568；传记季文子卒，相三君而无私积。
+activePlaces:
+  - qufu
 title: 鲁国正卿，历相三君
 sources:
   - work: 國語
@@ -58,6 +60,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷25（成公二年經傳）
         kind: classic
+    personalActivity: true
   - id: wenzi-wu-siji
     label: 历相三君而无私积
     yearAccuracy: unknown

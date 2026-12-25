@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -529
 deathAccuracy: exact
 deathNote: 《左传》鲁昭公十三年（前529）记子比、子皙自杀。《史记·楚世家》楚灵王十二年亦记二人同死。
+activePlaces:
+  - jiangling
 title: 楚公子黑肱，归楚任令尹
 sources:
   - work: 春秋左傳正義
@@ -35,6 +37,7 @@ experiences:
       - work: 春秋左傳正義
         part: 昭公元年
         kind: classic
+    personalActivity: true
   - id: returns-and-becomes-chu-chief-minister
     label: 随公子比等入楚，被任为令尹
     year: -529
@@ -47,6 +50,7 @@ experiences:
       - work: 史記
         part: 楚世家
         kind: classic
+    personalActivity: true
   - id: dies-after-rumors-of-kings-return
     label: 在楚国内乱中与公子比自杀
     year: -529

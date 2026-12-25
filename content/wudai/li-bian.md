@@ -49,6 +49,7 @@ experiences:
       - work: 新五代史
         part: 卷62·南唐世家第二·李昪
         kind: classic
+    personalActivity: true
   - id: restores-li-name
     label: 复姓李并改国号唐
     year: 938

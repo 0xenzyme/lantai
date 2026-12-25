@@ -48,6 +48,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: youbo-bei-su-sha
     label: 被公子苏杀害
     year: -826

@@ -12,6 +12,8 @@ primary: qingshi
 birthAccuracy: unknown
 death: -543
 deathAccuracy: exact
+activePlaces:
+  - xinzheng
 title: 郑卿伯有，见杀羊肆
 sources:
   - work: 春秋左傳正義
@@ -44,6 +46,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷38
         kind: classic
+    personalActivity: true
   - id: liangxiao-gongsunhei
     label: 命公孙黑使楚引发争执
     year: -544
@@ -53,6 +56,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷39
         kind: classic
+    personalActivity: true
   - id: liangxiao-death
     label: 与驷氏争斗后被杀
     year: -543

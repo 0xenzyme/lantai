@@ -47,6 +47,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: advises-court-visit-and-campaigns-against-wei
     label: 劝晋侯朝周王，与胥臣攻卫
     year: -626
@@ -59,6 +60,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: commands-at-pengya
     label: 率中军在彭衙击败秦军
     year: -625
@@ -71,6 +73,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: returns-to-pengya-with-allied-army
     label: 与宋、陈、郑合兵攻秦
     year: -625
@@ -80,6 +83,7 @@ experiences:
       - work: 春秋左傳正義
         part: 文公二年
         kind: classic
+    personalActivity: true
 ---
 
 先且居是先轸之子，父亲在箕之战中战死。此前他曾任下军大夫。鲁僖公三十三年（前627年），晋襄公从箕返回后，以三命命先且居统率中军。注疏解释，晋侯进用他与父亲死于敌阵有关；先且居由此继领晋军的核心指挥职位，此后成为晋国主要将领。

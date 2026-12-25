@@ -41,6 +41,7 @@ experiences:
       - work: 清史稿
         part: 卷290·列传·方苞
         kind: classic
+    personalActivity: true
   - id: fang-bao-huishi-gui
     label: 会试中式闻母病归侍
     year: 1706
@@ -50,6 +51,7 @@ experiences:
       - work: 清史稿
         part: 卷290·列传·方苞
         kind: classic
+    personalActivity: true
   - id: fang-bao-nanshanji-yu
     label: 南山集案辞连下狱
     year: 1711
@@ -59,6 +61,7 @@ experiences:
       - work: 清史稿
         part: 卷290·列传·方苞
         kind: classic
+    personalActivity: true
   - id: fang-bao-zhi-nanshufang
     label: 免罪入旗、召直南书房
     year: 1713
@@ -68,6 +71,7 @@ experiences:
       - work: 清史稿
         part: 卷290·列传·方苞
         kind: classic
+    personalActivity: true
   - id: fang-bao-sanli-yishu
     label: 乾隆元年充三礼义疏副总裁
     year: 1736
@@ -77,6 +81,7 @@ experiences:
       - work: 清史稿
         part: 卷290·列传·方苞
         kind: classic
+    personalActivity: true
   - id: fang-bao-zu
     label: 乾隆十四年卒
     year: 1749

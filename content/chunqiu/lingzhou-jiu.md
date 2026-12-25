@@ -11,6 +11,8 @@ categories:
 primary: music
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - luoyang
 title: 周景王乐官，论钟律与政和
 sources:
   - work: 國語

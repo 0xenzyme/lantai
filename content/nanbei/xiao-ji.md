@@ -38,6 +38,7 @@ experiences:
         part: 武陵王纪传
         kind: classic
     note: 久镇益梁，抚御一方。
+    personalActivity: true
   - id: xiao-ji-di
     label: 僭号成都
     year: 552

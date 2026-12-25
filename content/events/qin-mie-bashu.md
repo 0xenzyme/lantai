@@ -22,6 +22,8 @@ people:
   - sima-cuo
   - zhang-yi
 result: 蜀入秦为郡县，秦控江源，得蜀以饶、得其地以并楚
+consequences:
+  - yanying-zhizhan
 aliases:
   - 司马错伐蜀
 sources:

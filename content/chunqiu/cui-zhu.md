@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -546
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷38鲁襄公二十七年传记崔氏内乱，崔杼归家无所归而自缢；《史記三家註·齊太公世家》亦记其自杀。前546年为本人直接死事，非约推。
+activePlaces:
+  - linzi
 title: 齐右相，弑齐庄公
 sources:
   - work: 春秋左傳正義
@@ -51,6 +53,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷36
         kind: classic
+    personalActivity: true
   - id: cuizhu-li-jinggong
     label: 立齐景公并任右相
     year: -548
@@ -60,6 +63,7 @@ experiences:
       - work: 史記三家註
         part: 齊太公世家
         kind: classic
+    personalActivity: true
   - id: cuizhu-zijin
     label: 崔氏内乱后自缢
     year: -546

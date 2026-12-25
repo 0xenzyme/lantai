@@ -39,6 +39,7 @@ experiences:
       - work: 梁书
         part: 卷032·陈庆之传
         kind: classic
+    personalActivity: true
   - id: chen-qingzhi-beifa
     label: 护元颢入洛
     year: 528
@@ -49,6 +50,7 @@ experiences:
       - work: 梁书
         part: 卷032·陈庆之传
         kind: classic
+    personalActivity: true
   - id: chen-qingzhi-sengqiang
     label: 讨僧强伯龙
     year: 532
@@ -59,6 +61,7 @@ experiences:
       - work: 梁书
         part: 卷032·陈庆之传
         kind: classic
+    personalActivity: true
   - id: chen-qingzhi-houjing
     label: 淮上却侯景
     year: 536
@@ -68,6 +71,7 @@ experiences:
       - work: 梁书
         part: 卷032·陈庆之传
         kind: classic
+    personalActivity: true
 ---
 
 陈庆之字子云，义兴国山人。幼年即从高祖萧衍，帝性好棋常彻旦，同辈多倦寝，惟庆之闻呼即至，甚见亲赏。从高祖东下平建邺，稍为主书，散财聚士，常思效用；除奉朝请后屡历军役，普通中送豫章王综镇徐州，虽因综奔魏众溃，庆之斩关夜退而军士得全，已见临阵不乱之略。

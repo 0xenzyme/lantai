@@ -65,6 +65,13 @@
         "personId": "yang-jian"
       }
     ],
+    "member:he-ruo-bi": [
+      {
+        "text": "建康",
+        "kind": "place",
+        "id": "nanjing"
+      }
+    ],
     "member:han-qinhu": [
       {
         "text": "建康",
@@ -116,7 +123,7 @@
       "id": "he-ruo-bi",
       "order": 4,
       "featured": false,
-      "role": "以行军总管自广陵渡江，攻占建康"
+      "role": "以行军总管自吴州渡江克京口，于蒋山破陈军并入建康"
     },
     {
       "id": "han-qinhu",
@@ -303,7 +310,7 @@
   "sources": [
     {
       "work": "隋书",
-      "part": "卷一《高祖纪》、卷四十一《高颎传》、卷四十八《杨素传》",
+      "part": "卷一、卷二《高祖纪》、卷四十一《高颎传》、卷四十八《杨素传》",
       "kind": "classic"
     },
     {
@@ -345,7 +352,8 @@
       ],
       "gender": "male",
       "activePlaces": [
-        "changan"
+        "changan",
+        "renshou-gong"
       ],
       "lane": "",
       "bioLinks": [
@@ -599,7 +607,9 @@
       "gender": "unknown",
       "activePlaces": [
         "yangzhou",
-        "zhenjiang"
+        "zhenjiang",
+        "nanjing",
+        "renshou-gong"
       ],
       "lane": "",
       "bioLinks": [
@@ -671,7 +681,9 @@
       ],
       "gender": "unknown",
       "activePlaces": [
-        "nanjing"
+        "nanjing",
+        "caishi",
+        "changan"
       ],
       "lane": "",
       "bioLinks": [
@@ -692,6 +704,15 @@
           "personId": "he-ruo-bi"
         }
       ],
+      "proseLinks": {
+        "bio": [
+          {
+            "text": "采石",
+            "kind": "place",
+            "id": "caishi"
+          }
+        ]
+      },
       "aliases": [
         "韩擒虎",
         "韩子通"
@@ -726,7 +747,8 @@
       "gender": "male",
       "activePlaces": [
         "changan",
-        "luoyang"
+        "luoyang",
+        "renshou-gong"
       ],
       "lane": "",
       "bioLinks": [
@@ -859,6 +881,10 @@
         "sui"
       ],
       "gender": "male",
+      "activePlaces": [
+        "changan",
+        "taiyuan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -938,6 +964,9 @@
         "sui"
       ],
       "gender": "male",
+      "activePlaces": [
+        "changan"
+      ],
       "lane": "",
       "bioLinks": [
         {
@@ -1340,6 +1369,9 @@
         "yang-su"
       ],
       "result": "文帝崩于仁寿宫，杨广继位，弑逆之说留疑",
+      "causes": [
+        "li-yangguang-weishitaizi"
+      ],
       "consequences": [
         "dayunhe-kaozhuo",
         "sui-ping-tuyuhun",
@@ -1439,7 +1471,8 @@
       ],
       "result": "韩擒虎入建康，陈后主被擒，陈亡，南北重归一统",
       "causes": [
-        "yang-jian-dai-zhou"
+        "yang-jian-dai-zhou",
+        "taijian-beifa"
       ],
       "aliases": [
         "灭陈一统",

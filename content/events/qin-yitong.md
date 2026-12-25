@@ -40,6 +40,8 @@ consequences:
   - shutongwen
   - mengtian-beiji-xiongnu
   - shiqiu-jiabeng
+  - qin-nanzheng-baiyue
+  - epang-gong-chidao
 sources:
   - work: 史记
     part: 卷006 秦始皇本紀

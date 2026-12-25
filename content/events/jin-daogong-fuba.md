@@ -21,6 +21,8 @@ people:
   - jin-daogong
   - xun-yan
   - zhao-wu
+causes:
+  - yanling-zhizhan
 consequences:
   - xiangxu-mibing
 aliases:

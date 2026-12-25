@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -564
 deathAccuracy: exact
 deathNote: 左传·襄公九年（前564）「穆姜薨於東宮」。鲁宣公夫人、成公之母，成公十六年谋废成公而徙居东宫。
+activePlaces:
+  - qufu
 title: 鲁宣公夫人，鲁成公之母
 sources:
   - work: 春秋左傳正義
@@ -40,6 +42,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷28
         kind: classic
+    personalActivity: true
   - id: mujiang-donggong
     label: 徙居东宫
     yearAccuracy: unknown

@@ -37,6 +37,7 @@ experiences:
       - work: 南齐书
         part: 海陵王纪
         kind: classic
+    personalActivity: true
   - id: xiao-zhaowen-jiangwang
     label: 降封海陵
     year: 494
@@ -47,6 +48,7 @@ experiences:
       - work: 南齐书
         part: 海陵王纪
         kind: classic
+    personalActivity: true
   - id: xiao-zhaowen-shasi
     label: 建武殒命
     year: 494

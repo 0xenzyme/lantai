@@ -33,6 +33,7 @@ causes:
   - qidan-fa-houjin
 consequences:
   - liu-zhiyuan-jian-han
+  - qidan-gaihao-liao
 aliases:
   - wudai-947
   - 契丹入汴

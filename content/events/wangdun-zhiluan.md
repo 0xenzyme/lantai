@@ -27,6 +27,10 @@ people:
   - wen-qiao
   - sima-rui
 result: 王敦两度犯阙，明帝太宁二年讨平，敦党悉平；皇权与门阀方镇以武力再平衡
+causes:
+  - simarui-dengji
+consequences:
+  - sujun-zhiluan
 tags:
   - revolt
   - gate-clan

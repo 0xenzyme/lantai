@@ -33,6 +33,7 @@ experiences:
       - work: 元史
         part: 张柔传
         kind: classic
+    personalActivity: true
   - id: zhangrou-yuantianze
     label: 援史天泽败武仙
     year: 1225
@@ -43,6 +44,7 @@ experiences:
       - work: 元史
         part: 张柔传
         kind: classic
+    personalActivity: true
   - id: zhangrou-baozhou
     label: 移镇营建保州
     year: 1227
@@ -53,6 +55,7 @@ experiences:
       - work: 元史
         part: 张柔传
         kind: classic
+    personalActivity: true
   - id: zhangrou-fajin
     label: 从伐金汴蔡
     year: 1232
@@ -63,6 +66,7 @@ experiences:
       - work: 元史
         part: 张柔传
         kind: classic
+    personalActivity: true
   - id: zhangrou-zhishi
     label: 致仕封国公而卒
     year: 1268

@@ -37,6 +37,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷34
         kind: classic
+    personalActivity: true
   - id: ningxi-mengxian
     label: 与献公议归国
     year: -548
@@ -46,6 +47,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷36
         kind: classic
+    personalActivity: true
   - id: ningxi-shipiao
     label: 弑剽迎献公
     year: -547
@@ -55,6 +57,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷37
         kind: classic
+    personalActivity: true
   - id: ningxi-beisha
     label: 免余杀宁喜
     year: -546

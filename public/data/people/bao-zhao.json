@@ -21,6 +21,10 @@
     "nan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "nanjing",
+    "jiangling"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -116,7 +120,8 @@
           "part": "卷051·附鲍照",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "bao-zhao-jingzhou",
@@ -131,7 +136,8 @@
           "part": "卷051·附鲍照",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "bao-zhao-death",
@@ -165,5 +171,14 @@
       "text": "临川王刘义庆",
       "personId": "liu-yiqing"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "江陵",
+        "kind": "place",
+        "id": "jiangling"
+      }
+    ]
+  }
 }

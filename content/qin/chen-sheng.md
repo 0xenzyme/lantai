@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -208
 deathAccuracy: approx
 deathNote: 《陈涉世家》与《汉书·陈胜项籍传》只记「腊月」，《秦始皇本纪》把「杀陈胜城父」系于二世二年冬。秦以十月为岁首，二世二年腊月当今公元前 208 年初，故系于前 208 年、作约略；此为被杀之年，非寿数。
+activePlaces:
+  - dazexiang
 title: 大泽乡首事，张楚王
 tags:
   - 秦末
@@ -57,6 +59,7 @@ experiences:
       - work: 汉书
         part: 卷031·陈胜项籍传
         kind: classic
+    personalActivity: true
   - id: ju-chen-cheng-wang
     label: 入据陈县，立为张楚王
     year: -209
@@ -73,6 +76,7 @@ experiences:
       - work: 汉书
         part: 卷031·陈胜项籍传
         kind: classic
+    personalActivity: true
   - id: qian-jiang-xun-di
     label: 遣诸将徇地，武臣自立赵王
     year: -209
@@ -87,6 +91,7 @@ experiences:
       - work: 史记
         part: 卷089·张耳陈馀列传
         kind: classic
+    personalActivity: true
   - id: zhou-wen-xi-ji
     label: 周文西至戏，兵败自刭
     year: -208

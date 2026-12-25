@@ -22,6 +22,10 @@
     "sui"
   ],
   "gender": "male",
+  "activePlaces": [
+    "jinan",
+    "xingyang"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -107,7 +111,8 @@
           "part": "隋纪·大业九年",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "taishan-po-wang-bo",
@@ -128,6 +133,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -155,7 +161,8 @@
           "part": "诚节传·张须陀",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "dahai-si-zhanshi",
@@ -185,6 +192,11 @@
           {
             "text": "李密",
             "personId": "li-mi"
+          },
+          {
+            "text": "荥阳",
+            "kind": "place",
+            "id": "xingyang"
           }
         ]
       }
@@ -229,5 +241,14 @@
       "text": "李密",
       "personId": "li-mi"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "荥阳",
+        "kind": "place",
+        "id": "xingyang"
+      }
+    ]
+  }
 }

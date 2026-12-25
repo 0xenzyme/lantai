@@ -19,6 +19,9 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -36,6 +39,18 @@
       "directed": false,
       "notes": [
         "设尚书省时桑哥用事，朝廷命阿鲁浑萨理同他一起处理政务，阿鲁浑萨理辞而不获准。（《元史》卷130）"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "ba-si-ba",
+      "target": "a-lu-hun-sa-li",
+      "type": "mentor",
+      "directed": true,
+      "notes": [
+        "阿鲁浑萨理幼聪慧，受业于国师八思巴，通诸国语。（《元史·卷一百三十·阿鲁浑萨理传》）"
       ],
       "topicIds": [
         "yuan"
@@ -58,7 +73,8 @@
           "part": "卷130·列传第十八",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "pingzhang-zhengli",
@@ -74,6 +90,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -108,6 +125,10 @@
   ],
   "bioLinks": [
     {
+      "text": "八思巴",
+      "personId": "ba-si-ba"
+    },
+    {
       "text": "桑哥",
       "personId": "sang-ge"
     }
@@ -118,6 +139,11 @@
         "text": "国子监",
         "kind": "concept",
         "id": "shuyuan-taixue"
+      },
+      {
+        "text": "北京",
+        "kind": "place",
+        "id": "beijing"
       }
     ]
   }

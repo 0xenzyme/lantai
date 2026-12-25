@@ -40,6 +40,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
   - id: sun-linfu-flees-to-jin
     label: 孙林父出奔晋
     year: -584
@@ -58,6 +59,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十有四年
         kind: classic
+    personalActivity: true
   - id: appoints-kan-and-dies
     label: 命立太子衎，同年冬卒
     year: -577
@@ -70,6 +72,7 @@ experiences:
       - work: 史記三家註
         part: 十二諸侯年表
         kind: classic
+    personalActivity: true
 ---
 
 臧是卫穆公的儿子。穆公去世后，臧承继卫国，是为卫定公。《十二诸侯年表》以前588年为定公元年，原典没有留下他的生年。在现存叙事中，定公最清楚的政治抉择集中在如何处置出奔的世卿孙林父，以及病重时如何安排继承。

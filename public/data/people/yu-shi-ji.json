@@ -22,6 +22,11 @@
     "sui"
   ],
   "gender": "male",
+  "activePlaces": [
+    "nanjing",
+    "changan",
+    "yangzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -140,7 +145,9 @@
     }
   ],
   "events": [],
-  "collections": [],
+  "collections": [
+    "huiji-yushi"
+  ],
   "aliases": [
     "虞世基",
     "茂世"
@@ -193,7 +200,8 @@
           "part": "卷02·纪第2 高祖纪下",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "liaodong-jinwei-jinzi",
@@ -213,7 +221,8 @@
           "part": "卷63·列传第28 卫玄传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yanmen-xiance",
@@ -234,7 +243,8 @@
           "part": "卷67·列传第32 裴矩传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "jiangdu-nan-yuhai",
@@ -310,6 +320,12 @@
       "work": "隋书",
       "part": "卷85·列传第50 宇文化及传",
       "kind": "classic"
+    }
+  ],
+  "familyLinks": [
+    {
+      "collectionId": "huiji-yushi",
+      "kind": "member"
     }
   ],
   "bioLinks": [

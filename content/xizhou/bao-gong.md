@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 《何人斯》毛序及诗文未记暴公卒事，现存材料未载其死亡年月。
+activePlaces:
+  - changan
 title: 《何人斯》暴公
 tags:
   - 诗序

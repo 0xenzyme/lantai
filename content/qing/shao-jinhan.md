@@ -28,6 +28,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传二·邵晋涵
         kind: classic
+    personalActivity: true
   - id: shao-jinhan-guangxi-zhengkaoguan
     label: 充广西乡试正考官
     year: 1780
@@ -37,6 +38,7 @@ experiences:
       - work: 清史稿
         part: 卷481·儒林传二·邵晋涵
         kind: classic
+    personalActivity: true
   - id: shao-jinhan-ji-wudaishi
     label: 自永乐大典辑薛居正五代史
     yearAccuracy: unknown

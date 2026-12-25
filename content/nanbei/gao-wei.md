@@ -14,6 +14,10 @@ birthAccuracy: exact
 death: 577
 deathAccuracy: disputed
 deathNote: 《资治通鉴》卷173系于陈太建九年（577）；《北齐书》卷8记北周建德七年（578）。故保留两说。
+activePlaces:
+  - yecheng
+  - taiyuan
+  - qingzhou
 title: 北齐后主，国亡赐死
 tags:
   - 南北朝
@@ -42,6 +46,7 @@ experiences:
       - work: 北齐书
         part: 卷008·后主幼主纪
         kind: classic
+    personalActivity: true
   - id: gao-wei-mie
     label: 禅位幼主后奔青州被擒
     year: 577

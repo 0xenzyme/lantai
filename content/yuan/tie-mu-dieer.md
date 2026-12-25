@@ -12,6 +12,8 @@ primary: regent
 birthAccuracy: unknown
 death: 1322
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 太后所庇之权相
 tags:
   - 元
@@ -40,6 +42,7 @@ experiences:
       - work: 元史
         part: 奸臣传
         kind: classic
+    personalActivity: true
   - id: tie-mudieer-sha-baiyang
     label: 复相杀萧拜住
     year: 1320

@@ -38,6 +38,7 @@ experiences:
       - work: 南齐书
         part: 高帝纪
         kind: classic
+    personalActivity: true
   - id: ping-guiyang-xiufan
     label: 新亭破桂阳王休范
     year: 474

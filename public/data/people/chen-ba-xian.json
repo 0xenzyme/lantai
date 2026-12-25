@@ -134,18 +134,32 @@
   "events": [
     {
       "id": "chen-ba-xian-dai-liang",
+      "activityDate": {
+        "year": 557,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "houjing-zhi-luan",
+      "activityDate": {
+        "year": 548,
+        "yearAccuracy": "exact",
+        "endYear": 552,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "wang-sengbian-zhibian",
+      "activityDate": {
+        "year": 555,
+        "yearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
@@ -173,6 +187,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -199,6 +214,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -220,7 +236,8 @@
           "part": "高祖纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

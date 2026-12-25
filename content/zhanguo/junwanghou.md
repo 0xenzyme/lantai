@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -249
 deathAccuracy: exact
 deathNote: 《史記·田敬仲完世家》齊王建十六年直記君王后卒；《史記三家註·六國年表》前249年齊欄直列十六年，故卒年為前249。
+activePlaces:
+  - linzi
 title: 齐襄王后，齐王建时主国事
 tags:
   - 齐国
@@ -53,6 +55,7 @@ experiences:
       - work: 資治通鑑
         part: 卷005
         kind: classic
+    personalActivity: true
   - id: junwanghou-changping
     label: 王建六年拒粟不救赵
     year: -260
@@ -65,6 +68,7 @@ experiences:
       - work: 資治通鑑
         part: 卷005
         kind: classic
+    personalActivity: true
   - id: junwanghou-death
     label: 齐王建十六年卒
     year: -249

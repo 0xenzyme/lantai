@@ -27,6 +27,7 @@ experiences:
       - work: 元史
         part: 卷114·宣慈惠圣皇后
         kind: classic
+    personalActivity: true
   - id: zhen-ge-changqiu
     label: 皇庆二年立长秋寺
     year: 1313
@@ -36,6 +37,7 @@ experiences:
       - work: 元史
         part: 卷114·宣慈惠圣皇后
         kind: classic
+    personalActivity: true
 ---
 
 真哥皇后，弘吉剌氏，脱怜子迸不剌之女，属蒙古大姓世女后之家。武宗海山即位之初，中宫需正位以齐教化；至大三年四月，册为皇后。册文谓乾坤四时相成、日月万象并著，皇后宜睿聪淑哲、端懿诚庄，宝婺分辉而缨徽迪庆，命摄太尉持节授玉册宝章，俾母仪天下。

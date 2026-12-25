@@ -38,6 +38,7 @@ experiences:
       - work: 清史稿
         part: 卷504·艺术三·恽格
         kind: classic
+    personalActivity: true
   - id: yun-shouping-lingyin-chongfeng
     label: 灵隐寺父子重逢得归奉父
     yearAccuracy: unknown

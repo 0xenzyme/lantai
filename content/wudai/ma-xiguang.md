@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 950
 deathAccuracy: exact
 deathNote: 《资治通鉴》卷289系于后汉乾祐三年（950）；长沙陷落后，马希广被俘，随后受命赐死。《新五代史》卷66明写缢死。
+activePlaces:
+  - changsha
 title: 楚废王，兄弟相残
 sources:
   - work: 十国春秋
@@ -48,6 +50,7 @@ experiences:
       - work: 资治通鉴
         part: 卷287·后汉纪二·奔丧
         kind: classic
+    personalActivity: true
   - id: loses-changsha
     label: 长沙陷落后被俘处死
     year: 950

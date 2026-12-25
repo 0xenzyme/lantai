@@ -17,6 +17,8 @@ placeNow: 今广东广州
 polity:
   - minguo
 result: 护法军政府与北京政府对峙，约法与法统之争未决
+causes:
+  - zhang-xun-fubi
 aliases:
   - 护法战争
   - 护法军政府

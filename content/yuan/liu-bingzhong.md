@@ -15,6 +15,9 @@ birth: 1216
 birthAccuracy: exact
 death: 1274
 deathAccuracy: exact
+activePlaces:
+  - beijing
+  - shangdu-yuan
 title: 忽必烈谋主，设计大都
 tags:
   - 元
@@ -33,6 +36,7 @@ experiences:
       - work: 元史
         part: 刘秉忠传
         kind: classic
+    personalActivity: true
   - id: liubing-zhongdu
     label: 筑大都
     year: 1267
@@ -42,6 +46,7 @@ experiences:
       - work: 元史
         part: 刘秉忠传
         kind: classic
+    personalActivity: true
   - id: dayuan-jianguo
     label: 建国号大元
     yearAccuracy: unknown
@@ -51,6 +56,7 @@ experiences:
       - work: 元史
         part: 刘秉忠传
         kind: classic
+    personalActivity: true
   - id: liubing-death
     label: 卒于南屏山
     year: 1274

@@ -36,6 +36,7 @@ people:
 result: 韩擒虎入建康，陈后主被擒，陈亡，南北重归一统
 causes:
   - yang-jian-dai-zhou
+  - taijian-beifa
 aliases:
   - 灭陈一统
   - 后主亡陈

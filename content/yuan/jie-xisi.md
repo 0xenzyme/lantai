@@ -14,6 +14,8 @@ birth: 1274
 birthAccuracy: exact
 death: 1344
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 总三史之笔
 tags:
   - 元
@@ -49,6 +51,7 @@ experiences:
       - work: 元史
         part: 卷181·列传第六十八 揭傒斯
         kind: classic
+    personalActivity: true
   - id: jie-xisi-kuizhang
     label: 奎章阁授经
     year: 1328
@@ -59,6 +62,7 @@ experiences:
       - work: 元史
         part: 卷181·列传第六十八 揭傒斯
         kind: classic
+    personalActivity: true
   - id: jie-xisi-sanshi
     label: 总裁三史
     year: 1343

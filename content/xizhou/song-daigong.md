@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -766
 deathAccuracy: exact
 deathNote: 《史记·十二诸侯年表》将戴公三十四年系于公元前766年；《今本竹書紀年》亦记平王五年宋戴公薨。
+activePlaces:
+  - shangqiu
 title: 宋戴公
 tags:
   - 宋

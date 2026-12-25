@@ -10,6 +10,9 @@ categories:
   - diplomat
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - handan
+  - xianyang
 title: 赵人，曾任秦相并议赵秦割地
 sources:
   - work: 資治通鑑

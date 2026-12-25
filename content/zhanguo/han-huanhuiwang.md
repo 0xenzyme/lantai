@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -239
 deathAccuracy: exact
 deathNote: 《史記·韓世家》记桓惠王三十四年卒；《資治通鑑》始皇帝八年（前239年）记其薨，子安立。
+activePlaces:
+  - xinzheng
 title: 韩王，上党之变
 tags:
   - 韩国

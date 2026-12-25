@@ -16,6 +16,8 @@ polity:
 people:
   - hu-bi-lie
   - wang-wentong
+consequences:
+  - chaofa-baihuai
 sources:
   - work: 元史
     part: 卷004·世祖紀、卷206·王文統傳

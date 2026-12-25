@@ -32,6 +32,8 @@ partOf:
       - work: 资治通鉴
         part: 卷六
         kind: classic
+consequences:
+  - fanwu-zhizhan
 sources:
   - work: 史记
     part: 卷四十三·卷043）

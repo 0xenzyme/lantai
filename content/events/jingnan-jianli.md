@@ -15,6 +15,8 @@ polity:
 people:
   - gao-ji-xing
 result: 高季兴进封南平王，都江陵；据三州之地，史称荆南。
+consequences:
+  - ping-jinghu
 sources:
   - work: 资治通鉴
     part: 后唐纪·同光二年

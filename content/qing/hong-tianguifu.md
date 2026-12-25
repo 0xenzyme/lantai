@@ -50,6 +50,7 @@ experiences:
       - work: 清史稿
         part: 卷475·洪秀全传
         kind: classic
+    personalActivity: true
   - id: htf-shicheng-1864
     label: 石城被俘，南昌遇害
     year: 1864

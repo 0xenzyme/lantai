@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -651
 deathAccuracy: exact
 deathNote: 《春秋左傳正義》卷12僖公九年传记「冬，十月，里克殺奚齊於次」，僖公九年为前651；献公曾使荀息辅奚齐。
+activePlaces:
+  - quwo
 title: 献公所立
 sources:
   - work: 史记

@@ -79,6 +79,12 @@
         }
       ],
       "result": "晋军先败，周德威父子战死。晋军夺土山后反击梁军，双方伤亡甚重。",
+      "causes": [
+        "weibo-zhibian"
+      ],
+      "consequences": [
+        "houdang-mie-houliang"
+      ],
       "aliases": [
         "胡柳坡之战"
       ],
@@ -155,6 +161,10 @@
           "wudai"
         ],
         "gender": "male",
+        "activePlaces": [
+          "huliubei",
+          "kaifeng"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -167,7 +177,8 @@
         "鲁国公"
       ],
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "胡柳陂救贺瑰",
       "sampleYear": 919
@@ -239,7 +250,9 @@
         ],
         "gender": "male",
         "activePlaces": [
-          "beijing"
+          "beijing",
+          "luzhou",
+          "baixiang"
         ],
         "lane": ""
       },

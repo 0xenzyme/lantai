@@ -76,6 +76,7 @@ experiences:
       - work: 三国志
         part: 魏书·武帝纪
         kind: classic
+    personalActivity: true
   - id: guandu-zhizhan
     label: 官渡之战
     yearAccuracy: unknown
@@ -85,6 +86,7 @@ experiences:
       - work: 三国志
         part: 魏书·武帝纪
         kind: classic
+    personalActivity: true
   - id: bailangshan-zhizhan
     label: 白狼山之战
     yearAccuracy: unknown
@@ -94,6 +96,7 @@ experiences:
       - work: 三国志
         part: 魏书·武帝纪
         kind: classic
+    personalActivity: true
   - id: chibi-zhizhan
     label: 赤壁之战
     yearAccuracy: unknown
@@ -103,6 +106,7 @@ experiences:
       - work: 三国志
         part: 魏书·武帝纪
         kind: classic
+    personalActivity: true
   - id: caocao-jianweiguo
     label: 曹操建魏国
     yearAccuracy: unknown
@@ -112,6 +116,7 @@ experiences:
       - work: 三国志
         part: 魏书·武帝纪
         kind: classic
+    personalActivity: true
 ---
 
 曹操字孟德，沛国谯人，汉相国曹参之后，一名吉利，小字阿瞒；父曹嵩是中常侍曹腾的养子，官至太尉。他少时机警，有权数，而任侠放荡，不治行业，故世人未之奇也，惟梁国桥玄、南阳何颙异焉，桥玄说：「天下将乱，非命世之才不能济也，能安之者，其在君乎！」许子将答以「子治世之能臣，乱世之奸雄」。年二十举孝廉为郎，除洛阳北部尉，造五色棒悬门左右，不避豪强，棒杀灵帝幸宦蹇硕的叔父，京师敛迹；迁顿丘令，征拜议郎。光和末黄巾起，拜骑都尉讨颍川贼；迁济南相，奏免阿附贵戚长吏八人，禁断淫祀，郡界肃然。

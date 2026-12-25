@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -570
 deathAccuracy: exact
 deathNote: 《左传》鲁襄公三年（前570）记子重伐吴归后，楚人责其失师，子重忧病而卒。
+activePlaces:
+  - jiangling
 title: 楚令尹，伐吴失师
 sources:
   - work: 春秋左傳正義
@@ -37,6 +39,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十六年
         kind: classic
+    personalActivity: true
   - id: rescues-zheng-at-shouzhi
     label: 率军救郑、驻首止
     year: -574
@@ -46,6 +49,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十七年
         kind: classic
+    personalActivity: true
   - id: attacks-wu-and-loses-dengliao
     label: 伐吴后所遣邓廖遭截击
     year: -570
@@ -55,6 +59,7 @@ experiences:
       - work: 春秋左傳正義
         part: 襄公三年
         kind: classic
+    personalActivity: true
 ---
 
 子重是楚公子婴齐，庄王之弟。宣公十一年，《左传》称他为左尹，记他侵宋；楚先伐郑，郑从楚，楚与陈、郑在辰陵结盟后，子重又率军侵宋。到成公十六年，他已任令尹。楚子救郑时，司马子反将中军，子重率左军，右尹子辛将右军。几人的军职分别见于传文，不能混作一人统率。

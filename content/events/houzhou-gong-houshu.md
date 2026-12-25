@@ -22,6 +22,8 @@ commanders:
 people:
   - meng-chang
 result: 周取秦、凤、阶、成四州，蜀军退保剑门；后周西线侧翼巩固，为专力淮南创造条件。
+consequences:
+  - shizong-zheng-nantang
 aliases:
   - 周取秦凤
 sources:

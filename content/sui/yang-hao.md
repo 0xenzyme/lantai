@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: 618
 deathAccuracy: exact
 deathNote: 宇文化及败于黎阳，北走魏县，自僭伪号而鸩杀之。隋书本传书「因而害之」，不系月；资治通鉴·唐纪二系于武德元年九月条下，下接「冬，十月，壬申朔」，鸩杀在十月之前，月可考；「鸩杀秦王浩，即皇帝位于魏县」明书其事，系年作 618。
+activePlaces:
+  - yangzhou
 title: 秦王，受化及拥立为帝，后被鸩杀
 tags:
   - 隋
@@ -67,6 +69,7 @@ experiences:
       - work: 隋书
         part: 炀帝纪下
         kind: classic
+    personalActivity: true
   - id: jiangdu-zhibian
     label: 江都之变，被立为帝
     yearAccuracy: unknown

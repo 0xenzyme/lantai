@@ -14,6 +14,9 @@ birthNote: 原典不载生年。《旧唐书》卷56本传仅记「年十七便�
 death: 624
 deathAccuracy: approx
 deathNote: 資治通鑑·卷190 繫武德六年十二月「安撫使李大亮誘張善安，執之」（raw/通代/資治通鑑/卷190.md:291），被誅在輔公祏敗後；舊唐書·卷56 作「及公祏敗，搜得其書，與相往復，遂誅之」。被執（623 末）與被誅（624）兩說，取被誅之年 624。
+activePlaces:
+  - nanchang
+  - jiangxia
 title: 降而复叛的群雄
 tags:
   - 隋末
@@ -60,6 +63,7 @@ experiences:
       - work: 旧唐书
         part: 卷56·列传第六
         kind: classic
+    personalActivity: true
   - id: guitang-hongzhou
     label: 以五州降唐，拜洪州总管
     year: 622
@@ -74,6 +78,7 @@ experiences:
       - work: 旧唐书
         part: 卷56·列传第六
         kind: classic
+    personalActivity: true
   - id: fan-yinggongshi
     label: 复叛应辅公祏，据夏口杀周法明
     year: 623
@@ -88,6 +93,7 @@ experiences:
       - work: 旧唐书
         part: 卷56·列传第六
         kind: classic
+    personalActivity: true
   - id: daliang-youzhi
     label: 李大亮隔水谕降，诱执送长安
     year: 623
@@ -102,6 +108,7 @@ experiences:
       - work: 旧唐书
         part: 卷56·列传第六
         kind: classic
+    personalActivity: true
 ---
 
 张善安是兖州方与人，年十七便为劫盗，转掠淮南，有众百余人。恰逢孟让为王世充所破，其散卒稍归之，得八百人。义宁元年（617）十二月乙巳，善安袭陷庐江郡，因渡江，归附林士弘于豫章。

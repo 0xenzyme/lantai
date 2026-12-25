@@ -12,6 +12,9 @@ categories:
 primary: explorer
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - beijing
+  - zhancheng
 title: 畏兀儿使臣，屡使绝域
 sources:
   - work: 元史

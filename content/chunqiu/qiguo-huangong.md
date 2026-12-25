@@ -40,6 +40,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公五年
         kind: classic
+    personalActivity: true
   - id: bring-shuji-remains
     label: 赴鲁迎叔姬之丧
     year: -582
@@ -49,6 +50,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公九年
         kind: classic
+    personalActivity: true
   - id: visit-lu-jin
     label: 朝鲁后转朝晋
     year: -573
@@ -58,6 +60,7 @@ experiences:
       - work: 春秋左傳正義
         part: 成公十八年
         kind: classic
+    personalActivity: true
   - id: huangong-dies
     label: 姑容卒，鲁书其名
     year: -567

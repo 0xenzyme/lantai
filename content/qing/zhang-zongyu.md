@@ -13,6 +13,8 @@ primary: rebel
 birthAccuracy: unknown
 death: 1868
 deathAccuracy: exact
+activePlaces:
+  - yancheng
 title: 西捻首领，败没于直隶
 sources:
   - work: 清史稿
@@ -37,6 +39,7 @@ experiences:
       - work: 清史稿
         part: 卷21·穆宗本纪一
         kind: classic
+    personalActivity: true
   - id: zzy-henanchuan-1864
     label: 与赖任各匪合股，谕鄂豫夹击
     year: 1864
@@ -46,6 +49,7 @@ experiences:
       - work: 清史稿
         part: 卷21·穆宗本纪一
         kind: classic
+    personalActivity: true
   - id: zzy-jizhou-1865
     label: 曾国藩移军济宁督剿
     year: 1865
@@ -55,6 +59,7 @@ experiences:
       - work: 清史稿
         part: 卷21·穆宗本纪一
         kind: classic
+    personalActivity: true
   - id: zzy-dingzhou-1868
     label: 渡河北窜定州，京师大震
     year: 1868
@@ -67,6 +72,7 @@ experiences:
       - work: 清史稿
         part: 卷22·穆宗本纪二
         kind: classic
+    personalActivity: true
   - id: zzy-drowned-1868
     label: 赴水死，捻匪平
     year: 1868

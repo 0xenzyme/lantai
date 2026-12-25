@@ -52,6 +52,7 @@ experiences:
       - work: 旧唐书
         part: 史思明传
         kind: classic
+    personalActivity: true
   - id: anshi-zhiluan
     label: 奉命略定河北，转战常山抗李光弼
     yearAccuracy: unknown
@@ -61,6 +62,7 @@ experiences:
       - work: 旧唐书
         part: 史思明传
         kind: classic
+    personalActivity: true
   - id: xiangzhou-dapo
     label: 佯降复叛解相州之围，回师范阳僭称大燕
     year: 759
@@ -71,6 +73,7 @@ experiences:
       - work: 旧唐书
         part: 史思明传
         kind: classic
+    personalActivity: true
   - id: luo-bing-liuquan
     label: 邙山败光弼兵阻陕州，柳泉驿为子朝义缢杀
     year: 761

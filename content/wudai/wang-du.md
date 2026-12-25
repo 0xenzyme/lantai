@@ -37,6 +37,7 @@ experiences:
       - work: 新五代史
         part: 卷39·王处直传
         kind: classic
+    personalActivity: true
   - id: joins-later-tang
     label: 受庄宗任命义武军节度使
     year: 922
@@ -46,6 +47,7 @@ experiences:
       - work: 新五代史
         part: 卷39·王处直传
         kind: classic
+    personalActivity: true
   - id: rebels-against-mingzong
     label: 反明宗并招契丹援军
     year: 928
@@ -55,6 +57,7 @@ experiences:
       - work: 旧五代史
         part: 卷54·王处直传
         kind: classic
+    personalActivity: true
   - id: burns-in-dingzhou
     label: 城破自焚
     year: 929

@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 1759
 deathAccuracy: exact
 deathNote: 《清史稿》卷529记乾隆二十四年，博罗尼都与霍集占在巴达克山被杀。
+activePlaces:
+  - kashgar
 title: 大和卓，回部叛酋
 sources:
   - work: 清史稿

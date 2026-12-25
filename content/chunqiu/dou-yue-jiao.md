@@ -11,6 +11,8 @@ categories:
 primary: qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - jiangling
 title: 楚令尹，若敖氏之乱首领
 sources:
   - work: 春秋左傳正義

@@ -16,6 +16,12 @@
     "shiguo"
   ],
   "gender": "male",
+  "activePlaces": [
+    "jianzhou-fujian",
+    "fuzhou",
+    "poyanghu",
+    "nanjing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -67,7 +73,22 @@
           "part": "卷282·后晋纪三·天福五年",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true,
+      "proseLinks": {
+        "note": [
+          {
+            "text": "建州",
+            "kind": "place",
+            "id": "jianzhou-fujian"
+          },
+          {
+            "text": "福州",
+            "kind": "place",
+            "id": "fuzhou"
+          }
+        ]
+      }
     },
     {
       "id": "proclaims-yin",
@@ -87,7 +108,8 @@
           "part": "卷092·闽三·天德帝本纪·天德元年",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yields-to-southern-tang",
@@ -103,6 +125,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -125,7 +148,8 @@
           "part": "卷092·闽三·天德帝本纪·降南唐后",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -143,15 +167,14 @@
   "proseLinks": {
     "bio": [
       {
+        "text": "福州",
+        "kind": "place",
+        "id": "fuzhou"
+      },
+      {
         "text": "建州",
         "kind": "place",
         "id": "jianzhou-fujian"
-      },
-      {
-        "text": "福州",
-        "kind": "place",
-        "id": "fuzhou",
-        "occurrence": 2
       },
       {
         "text": "金陵",

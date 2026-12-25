@@ -13,6 +13,9 @@ birthAccuracy: unknown
 death: 950
 deathAccuracy: exact
 deathNote: 《资治通鉴》卷289系乾祐三年（950）十一月丙子伏甲诛史弘肇；《新五代史》卷30作十月十三日，月次有异而卒年一致。
+activePlaces:
+  - taiyuan
+  - kaifeng
 title: 后汉禁军统帅，顾命后遭隐帝伏杀
 tags:
   - 五代
@@ -40,6 +43,7 @@ experiences:
       - work: 新五代史
         part: 卷30·史弘肇传
         kind: classic
+    personalActivity: true
   - id: leads-vanguard
     label: 率前锋入河阳
     year: 947
@@ -49,6 +53,7 @@ experiences:
       - work: 旧五代史
         part: 卷107·史宏肇传
         kind: classic
+    personalActivity: true
   - id: joins-regency
     label: 与杨邠等同受顾命
     year: 948
@@ -58,6 +63,7 @@ experiences:
       - work: 旧五代史
         part: 卷107·史宏肇传
         kind: classic
+    personalActivity: true
   - id: killed-in-palace
     label: 入朝时遭伏甲诛杀
     year: 950

@@ -43,6 +43,18 @@
       "topicIds": [
         "tang"
       ]
+    },
+    {
+      "source": "chen-shu-da",
+      "target": "ouyang-xun",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "唐初欧阳询与裴矩、陈叔达等奉诏编撰《艺文类聚》一百卷。（《旧唐书·卷一百八十九上·欧阳询传》）"
+      ],
+      "topicIds": [
+        "tang"
+      ]
     }
   ],
   "events": [
@@ -71,7 +83,15 @@
           "part": "卷189上·儒学上·欧阳询",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈叔达",
+            "personId": "chen-shu-da"
+          }
+        ]
+      }
     },
     {
       "id": "kaiyuan-tongbao",
@@ -108,7 +128,15 @@
           "part": "卷189上·儒学上·欧阳询",
           "kind": "classic"
         }
-      ]
+      ],
+      "proseLinks": {
+        "note": [
+          {
+            "text": "陈叔达",
+            "personId": "chen-shu-da"
+          }
+        ]
+      }
     },
     {
       "id": "suojing-bei",

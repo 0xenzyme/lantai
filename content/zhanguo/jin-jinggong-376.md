@@ -11,6 +11,8 @@ categories:
 primary: vassal
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - quwo
 title: 晋末君主，三晋废为家人
 aliases:
   - 俱酒

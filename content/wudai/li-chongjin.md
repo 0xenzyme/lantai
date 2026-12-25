@@ -18,6 +18,7 @@ deathNote: 《宋史》卷1将扬州叛起与城破自焚系于建隆元年（96
 activePlaces:
   - shouchun
   - yangzhou
+  - gaoping
 title: 起兵扬州的周室懿亲
 tags:
   - 后周
@@ -46,6 +47,7 @@ experiences:
       - work: 資治通鑑
         part: 卷291·後周紀二·顯德元年
         kind: classic
+    personalActivity: true
   - id: shouzhou-zhizhan
     label: 寿州之战
     event: shouzhou-zhizhan
@@ -55,6 +57,7 @@ experiences:
       - work: 宋史
         part: 卷484·周三臣传·李重进
         kind: classic
+    personalActivity: true
   - id: yangzhou-qi-bing
     label: 扬州起兵与覆亡
     year: 960

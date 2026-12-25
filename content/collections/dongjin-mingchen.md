@@ -19,11 +19,11 @@ members:
   - id: xie-an
     order: 2
     featured: true
-    role: 淝水战前任用谢玄等将领，后出镇稳定朝局
+    role: 执掌朝政，淝水战前举荐谢玄等将领，战后避嫌出镇广陵新城
   - id: huan-wen
     order: 3
     featured: true
-    role: 三次北伐并灭成汉，晚年加九锡逼近帝位
+    role: 三次北伐并灭成汉，晚年专权废立，临终求加九锡未成而卒
   - id: zu-ti
     order: 4
     featured: false
@@ -39,11 +39,11 @@ members:
   - id: yu-liang
     order: 7
     featured: false
-    role: 外戚辅政，与陶侃等维系苏峻乱后朝局
+    role: 外戚辅政，召苏峻激变后奔合温峤、陶侃平叛，继陶侃出镇武昌
   - id: wen-qiao
     order: 8
     featured: false
-    role: 劝进司马睿，并与陶侃结盟平定王敦之乱
+    role: 奉表劝进司马睿，密奏破王敦之乱，后与陶侃结盟平定苏峻之乱
 relations:
   - source: xie-an
     target: xie-xuan
@@ -95,7 +95,7 @@ path:
     view: members
 sources:
   - work: 晋书
-    part: 卷六十五《王导传》、卷七十四《桓温传》、卷七十九《谢安传附谢玄传》
+    part: 卷六十五《王导传》、卷九十八《桓温传》、卷七十九《谢安传附谢玄传》
     kind: classic
   - work: 晋书
     part: 卷六十六《陶侃传》、卷六十二《祖逖传》、卷七十三《庾亮传》、卷六十七《温峤传》

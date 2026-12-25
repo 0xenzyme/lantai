@@ -367,30 +367,63 @@
   "events": [
     {
       "id": "beijing-qiandu",
+      "activityDate": {
+        "year": 1420,
+        "yearAccuracy": "exact",
+        "yearNote": "永乐十八年九月下诏，自明年改北京为京师。十一月诏天下。改称落在永乐十九年。",
+        "endYear": 1421,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "jingnan-zhiyi",
+      "activityDate": {
+        "year": 1399,
+        "yearAccuracy": "exact",
+        "yearNote": "建文元年七月举兵，建文四年六月金川门、即位。",
+        "endYear": 1402,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "yongle-beizheng",
+      "activityDate": {
+        "year": 1410,
+        "yearAccuracy": "exact",
+        "yearNote": "永乐八年二月亲征起，永乐二十二年七月崩于榆木川止。丘福败于永乐七年，是开战的原因。",
+        "endYear": 1424,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "commander"
       ]
     },
     {
       "id": "yongle-dadian",
+      "activityDate": {
+        "year": 1403,
+        "yearAccuracy": "exact",
+        "yearNote": "永乐元年七月，成祖命解缙等纂修，类为一书；至六年告成，凡二万二千八百七十七卷、目录六十卷，更名《永乐大典》。见《明史·成祖本纪》《解缙传》。",
+        "endYear": 1408,
+        "endYearAccuracy": "exact"
+      },
       "roles": [
         "person"
       ]
     },
     {
       "id": "zhenghe-xiayang",
+      "activityDate": {
+        "year": 1405,
+        "yearAccuracy": "exact",
+        "yearNote": "永乐三年六月初使。宣德五年六月再出。明史不写返回之年。"
+      },
       "roles": [
         "person"
       ]
@@ -452,7 +485,8 @@
           "part": "成祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "xiu-yongle-dadian",
@@ -467,6 +501,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -493,6 +528,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -515,6 +551,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -537,7 +574,8 @@
           "part": "成祖本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

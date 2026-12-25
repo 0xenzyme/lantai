@@ -24,7 +24,8 @@
   ],
   "gender": "male",
   "activePlaces": [
-    "taiyuan"
+    "taiyuan",
+    "mayi"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -88,7 +89,8 @@
           "part": "卷183·隋纪七",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "li-dingyang-khan-jianyuan-tianxing",
@@ -110,6 +112,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -144,6 +147,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -174,6 +178,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -220,6 +225,11 @@
             "text": "晋阳",
             "kind": "place",
             "id": "taiyuan"
+          },
+          {
+            "text": "马邑",
+            "kind": "place",
+            "id": "mayi"
           }
         ]
       }
@@ -260,6 +270,11 @@
   ],
   "proseLinks": {
     "bio": [
+      {
+        "text": "马邑",
+        "kind": "place",
+        "id": "mayi"
+      },
       {
         "text": "洛阳",
         "kind": "place",

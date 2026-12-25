@@ -19,6 +19,9 @@
     "yuan"
   ],
   "gender": "male",
+  "activePlaces": [
+    "beijing"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -36,6 +39,18 @@
       "directed": false,
       "notes": [
         "同还京师释安邦西王连坐者"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "a-nan-da",
+      "target": "a-sha-bu-hua",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "成宗崩后安西王阿难答谋继大统，阿沙不花与哈剌哈孙合谋先执阿难答送上都，遂赐死。（《元史·卷一百三十六·阿沙不花传》《卷二十二·武宗纪》）"
       ],
       "topicIds": [
         "yuan"
@@ -58,7 +73,8 @@
           "part": "卷136·列传第二十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "ye-ma-chuan-ying",
@@ -73,7 +89,8 @@
           "part": "卷136·列传第二十三",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "you-cheng-xiang-si",
@@ -104,6 +121,10 @@
     }
   ],
   "bioLinks": [
+    {
+      "text": "阿难答",
+      "personId": "a-nan-da"
+    },
     {
       "text": "塔思不花",
       "personId": "ta-si-bu-hua"

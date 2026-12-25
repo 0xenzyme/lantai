@@ -18,6 +18,8 @@ people:
   - yu-wen-huaji
   - yang-hao
 result: 炀帝被弑、秦王浩被立为傀儡，隋朝实际终结
+causes:
+  - yangdi-xingjiangdu
 consequences:
   - tang-jian-guo
 aliases:

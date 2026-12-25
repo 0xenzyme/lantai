@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: -694
 deathAccuracy: exact
 deathNote: 《春秋左传正义》卷06桓公十八年经「夏，四月，丙子，公薨於齊」，即前694年；《鲁周公世家》亦记桓公十八年如齐后遇害。
+activePlaces:
+  - qufu
 title: 鲁君，遇害于齐
 sources:
   - work: 史記
@@ -31,6 +33,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
   - id: luhuan-meet-cao
     label: 会曹伐郑
     year: -696
@@ -40,6 +43,7 @@ experiences:
       - work: 史記
         part: 魯周公世家
         kind: classic
+    personalActivity: true
   - id: luhuan-qi-death
     label: 与文姜赴齐后遇害
     year: -694

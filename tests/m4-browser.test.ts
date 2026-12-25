@@ -548,7 +548,7 @@ for (const mobile of [false, true]) {
     await activate(box);
     await choose('李太白', '李白');
     await located('li-bai', ['ruler-subject']);
-    assert.equal(await panel.locator('li[data-relation-person]:visible').count(), 42, '全部分类的列表保留周围关系条目');
+    assert.equal(await panel.locator('li[data-relation-person]:visible').count(), 45, '全部分类的列表保留周围关系条目');
     const rect = await rows.boundingBox();
     assert.ok(rect && rect.y >= 0 && rect.y < page.viewportSize()!.height, '列表应滚到李白');
     await screenshot('list');
@@ -571,7 +571,7 @@ for (const mobile of [false, true]) {
     await activate(graph);
     await activate(all);
     const originalBox = await overview.getAttribute('viewBox');
-    assert.equal(await overview.locator('[data-edge-type]').count(), 42);
+    assert.equal(await overview.locator('[data-edge-type]').count(), 45);
     const scopes = panel.getByRole('group', { name: '关系网范围' });
     const everyone = scopes.getByRole('button', { name: /全部人物/ });
     const court = scopes.getByRole('button', { name: '宫廷与边镇' });
@@ -580,11 +580,11 @@ for (const mobile of [false, true]) {
     const adoptionNote = '禄山拜贵妃为义母，极尽谄媚进出禁中无阻';
     async function expectFullNetwork() {
       await everyone.waitFor();
-      assert.deepEqual(await scopes.getByRole('button').allInnerTexts(), ['全部人物 41', '宫廷与边镇', '诗人交游']);
+      assert.deepEqual(await scopes.getByRole('button').allInnerTexts(), ['全部人物 42', '宫廷与边镇', '诗人交游']);
       assert.equal(await everyone.getAttribute('aria-pressed'), 'true');
       assert.ok(await overview.isVisible());
       await overview.getByRole('button', { name: adoption }).waitFor();
-      assert.equal(await overview.locator('[data-node-id]:not(.is-center):not(.is-hidden)').count(), 41);
+      assert.equal(await overview.locator('[data-node-id]:not(.is-center):not(.is-hidden)').count(), 42);
     }
     await expectFullNetwork();
     await screenshot('overview');
@@ -691,7 +691,7 @@ for (const mobile of [false, true]) {
     assert.equal(await kinship.isVisible(), false);
     assert.ok(Math.abs((await page.evaluate(() => window.scrollY)) - readingTop) <= 2, '清空后回到图上的阅读位置');
     assert.ok(await graph.evaluate((el) => el === document.activeElement), '清空后焦点回到视图切换');
-    assert.equal(await overview.locator('[data-edge-type]').count(), 42, '总览只画直接关系');
+    assert.equal(await overview.locator('[data-edge-type]').count(), 45, '总览只画直接关系');
     assert.equal(await explorer.isVisible(), false);
     await choose('杨太真', '杨贵妃');
     assert.equal(await box.inputValue(), '杨太真');
@@ -762,7 +762,7 @@ test('跨朝代人物关系图：多重关系、单一关系和稠密网在桌�
     assert.equal(await net.getAttribute('viewBox'), zoom, '清空查找保留取景');
     assert.deepEqual(await coveredNames(page), [], '放大后姓名仍然相安无事');
 
-    await open('a-nige');
+    await open('gan-ying');
     assert.equal(
       await panel.locator('output[aria-label="缩放比例"]').textContent(),
       '100%',
@@ -778,7 +778,7 @@ test('跨朝代人物关系图：多重关系、单一关系和稠密网在桌�
     });
     if (mobile) await page.touchscreen.tap(point.x, point.y);
     else await page.mouse.click(point.x, point.y);
-    assert.match(await panel.locator('.lt-network-reading').innerText(), /监建大都白塔/);
+    assert.match(await panel.locator('.lt-network-reading').innerText(), /遣掾甘英使大秦/);
 
     await open('an-qing-xu');
     await search.fill('大燕皇帝');

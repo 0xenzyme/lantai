@@ -18,8 +18,10 @@ people:
   - tai-zai-pi
 causes:
   - wuyue-zhanzheng
+  - ailing-zhizhan
 consequences:
   - yue-mie-wu
+  - yue-xi-wu-482
 aliases:
   - 吴晋争长
   - 吴王夫差会晋定公

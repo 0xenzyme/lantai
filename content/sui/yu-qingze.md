@@ -10,9 +10,12 @@ categories:
   - chancellor
 primary: chancellor
 birthAccuracy: unknown
+birthPlaceId: changan
 death: 597
 deathAccuracy: exact
 deathNote: 开皇十七年为桂州道行军总管平李贤，还至潭州临桂镇，坐妇弟赵什柱告谋反，伏诛（隋书·虞庆则传）。年月即在本传。
+activePlaces:
+  - changan
 title: 使突厥称臣的宰相
 tags:
   - 隋
@@ -39,6 +42,7 @@ experiences:
       - work: 隋书
         part: 卷40·列传第五 虞庆则传
         kind: classic
+    personalActivity: true
   - id: kaishuang-er-yuanshuai-tujue
     label: 开皇二年冬为元帅讨突厥
     year: 582
@@ -61,6 +65,7 @@ experiences:
       - work: 资治通鉴
         part: 卷176·陈纪十
         kind: classic
+    personalActivity: true
   - id: kaishuang-jiu-youwei
     label: 开皇九年转右卫大将军
     year: 589
@@ -70,6 +75,7 @@ experiences:
       - work: 隋书
         part: 卷40·列传第五 虞庆则传
         kind: classic
+    personalActivity: true
   - id: kaishuang-shiqi-guizhou-taolixian
     label: 开皇十七年讨李贤，还道伏诛
     year: 597

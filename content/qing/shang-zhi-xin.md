@@ -31,6 +31,7 @@ experiences:
       - work: 清史稿
         part: 卷474·列传二百六十一·逆臣传·尚之信
         kind: classic
+    personalActivity: true
   - id: shangzhixin-xiqing-xifan
     label: 疏请袭爵留镇与降吴叛父
     year: 1676
@@ -49,6 +50,7 @@ experiences:
       - work: 清史稿
         part: 卷474·列传二百六十一·逆臣传·尚之信
         kind: classic
+    personalActivity: true
   - id: shangzhixin-bufu-junming
     label: 命出兵屡不赴、请留镇广东
     year: 1678

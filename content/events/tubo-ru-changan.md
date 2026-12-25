@@ -24,6 +24,8 @@ people:
 result: 吐蕃军入长安，代宗出奔陕州，郭子仪设疑兵退敌
 causes:
   - anshi-zhiluan
+consequences:
+  - qingshui-zhimeng
 sources:
   - work: 旧唐书
     part: 代宗本纪、郭子仪传

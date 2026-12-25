@@ -11,6 +11,8 @@ categories:
 birthAccuracy: unknown
 deathAccuracy: unknown
 deathNote: 卒年不详。
+activePlaces:
+  - changan
 title: 芮伯、周大夫，谏厉王专利
 tags:
   - 谏诤

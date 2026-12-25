@@ -37,6 +37,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷30
         kind: classic
+    personalActivity: true
   - id: chenggong-song-meng
     label: 参加宋之盟
     year: -546
@@ -46,6 +47,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷38
         kind: classic
+    personalActivity: true
   - id: chenggong-lu-sang
     label: 会葬鲁襄公
     year: -542
@@ -55,6 +57,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷40
         kind: classic
+    personalActivity: true
 ---
 
 滕成公名原，是春秋后期的滕国君。《左传》记鲁襄公五年他来朝，特别说明这是首次朝见襄公。滕虽为小国，其君仍亲自参与邻国往来。此后史料中可见的滕国纪事，也多落在君主亲自朝聘、会盟的场合。从襄公五年至襄公三十一年，留下的几条个人记事分别是朝鲁、赴宋会盟与来鲁会葬，呈现出他作为滕君同邻国往来的轨迹。

@@ -35,6 +35,7 @@ experiences:
       - work: 南齐书
         part: 卷026·陈显达传
         kind: classic
+    personalActivity: true
   - id: chen-xianda-yingzi
     label: 永泰北伐鷹子山败
     year: 497

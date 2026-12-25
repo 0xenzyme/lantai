@@ -12,6 +12,9 @@ birthAccuracy: unknown
 death: 1764
 deathAccuracy: exact
 deathNote: 清史稿·卷313·兆惠传：乾隆二十九年（1764）十一月卒，上临其丧，赠太保，谥文襄。
+activePlaces:
+  - kashgar
+  - beijing
 title: 乾隆朝定边将军，平回部
 aliases:
   - 和甫
@@ -30,6 +33,7 @@ experiences:
       - work: 清史稿
         part: 卷313·兆惠传
         kind: classic
+    personalActivity: true
   - id: zhao-hui-zhuibu-amei-1756
     label: 解副将军印率五百人追剿
     year: 1756
@@ -39,6 +43,7 @@ experiences:
       - work: 清史稿
         part: 卷313·兆惠传
         kind: classic
+    personalActivity: true
   - id: zhao-hui-tenigeer-1757
     label: 特讷格尔被围封武毅伯
     year: 1757
@@ -48,6 +53,7 @@ experiences:
       - work: 清史稿
         part: 卷313·兆惠传
         kind: classic
+    personalActivity: true
   - id: zhao-hui-heishuiying-1758
     label: 黑水营之围
     year: 1758
@@ -57,6 +63,7 @@ experiences:
       - work: 清史稿
         part: 卷313·兆惠传
         kind: classic
+    personalActivity: true
   - id: zhao-hui-huermain-1759
     label: 呼尔璊解围回部平
     year: 1759
@@ -69,6 +76,7 @@ experiences:
       - work: 清史稿
         part: 卷12·高宗本纪
         kind: classic
+    personalActivity: true
   - id: zhao-hui-xieban-daxueshi-1764
     label: 协办大学士卒谥文襄
     year: 1764

@@ -12,6 +12,8 @@ primary: warlord
 birthAccuracy: unknown
 death: 624
 deathAccuracy: exact
+activePlaces:
+  - beijing
 title: 燕王反复，终于自经
 tags:
   - 隋末
@@ -60,6 +62,7 @@ experiences:
       - work: 新唐书
         part: 卷86·列传第十一·高开道
         kind: classic
+    personalActivity: true
   - id: yuan-yi-jiangtang
     label: 骑援幽州解围，因罗艺遣使降唐
     year: 620
@@ -74,6 +77,7 @@ experiences:
       - work: 资治通鉴
         part: 卷188·唐纪四
         kind: classic
+    personalActivity: true
   - id: jue-yi-lian-tujue
     label: 留粟绝罗艺复称燕，连突厥寇河北
     year: 621
@@ -88,6 +92,7 @@ experiences:
       - work: 资治通鉴
         part: 卷190·唐纪六
         kind: classic
+    personalActivity: true
   - id: jinjin-shubian
     label: 义儿弓绝变起肘腋，缢杀妻妾后自尽
     year: 624

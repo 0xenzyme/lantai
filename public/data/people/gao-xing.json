@@ -17,6 +17,11 @@
     "yuan"
   ],
   "gender": "male",
+  "birthPlaceId": "caizhou",
+  "activePlaces": [
+    "beijing",
+    "fuzhou"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -34,6 +39,18 @@
       "directed": false,
       "notes": [
         "征爪哇同隶福建行省，分三道攻葛郎"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "a-la-han",
+      "target": "gao-xing",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "入闽追宋嗣秀王赵与檡时，阿剌罕与高兴渡水交锋四十余里共擒之。（《元史·卷一百二十九·阿剌罕传》）"
       ],
       "topicIds": [
         "yuan"
@@ -56,7 +73,8 @@
           "part": "高兴传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "wu-zong-zuo-cheng",
@@ -71,7 +89,8 @@
           "part": "高兴传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     }
   ],
   "sources": [

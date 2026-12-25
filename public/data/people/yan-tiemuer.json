@@ -21,7 +21,8 @@
   ],
   "gender": "male",
   "activePlaces": [
-    "beijing"
+    "beijing",
+    "shangdu-yuan"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -77,6 +78,18 @@
       "directed": false,
       "notes": [
         "两都之变燕铁木儿手缚乌伯都剌，后弃市"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "da-na-shi-li",
+      "target": "yan-tiemuer",
+      "type": "kin",
+      "directed": false,
+      "notes": [
+        "答纳失里为太师太平王燕铁木儿之女。（《元史·卷一百一十四·后妃一》）"
       ],
       "topicIds": [
         "yuan"
@@ -141,6 +154,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -179,7 +193,8 @@
           "part": "燕铁木儿传",
           "kind": "classic"
         }
-      ]
+      ],
+      "personalActivity": true
     },
     {
       "id": "yuanshundi-jiwei",

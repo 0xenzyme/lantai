@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -800
 deathAccuracy: disputed
 deathNote: 《宋微子世家》记惠公三十年卒；《十二诸侯年表》前801年宋栏为惠公三十年，前800年宋栏为三十一年并记惠公薨。《今本竹书纪年》记宣王二十七年惠公薨；依年表换算为前801年。卒年取年表前800年，三种纪年未能吻合，故标异说。
+activePlaces:
+  - shangqiu
 title: 宋惠公
 tags:
   - 宋

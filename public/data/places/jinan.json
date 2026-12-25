@@ -14,7 +14,7 @@
   ],
   "summary": "齐鲁名城，汉济南国、唐宋齐州及李清照、辛弃疾故乡所在。",
   "eventCount": 5,
-  "personCount": 36,
+  "personCount": 38,
   "dynasties": [
     "spring-autumn",
     "song",
@@ -72,6 +72,9 @@
         }
       ],
       "result": "鲁军待齐三鼓而击，大败齐师，以弱胜强",
+      "causes": [
+        "qihuangong-jiwei"
+      ],
       "dynasties": [
         "spring-autumn"
       ],
@@ -191,6 +194,12 @@
         }
       ],
       "result": "吴鲁联军大败齐师，获主帅国书等卿佐，革车八百乘，齐军精锐尽丧",
+      "causes": [
+        "fujiao-zhizhan"
+      ],
+      "consequences": [
+        "huangchi-zhihui"
+      ],
       "dynasties": [
         "spring-autumn"
       ],
@@ -230,6 +239,9 @@
         "shi-tianze"
       ],
       "result": "李璮败死，世侯军政被收紧",
+      "causes": [
+        "menggu-hanwei-zhi-zheng"
+      ],
       "aliases": [
         "益都之变"
       ],
@@ -306,7 +318,10 @@
       "result": "燕王即皇帝位",
       "consequences": [
         "beijing-qiandu",
-        "zhenghe-xiayang"
+        "zhenghe-xiayang",
+        "yongle-dadian",
+        "jiaozhi-neishu",
+        "yongle-beizheng"
       ],
       "aliases": [
         "靖难"
@@ -357,6 +372,9 @@
           "lu"
         ],
         "gender": "male",
+        "activePlaces": [
+          "qufu"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -392,6 +410,9 @@
           "lu"
         ],
         "gender": "male",
+        "activePlaces": [
+          "qufu"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -428,6 +449,9 @@
           "qi"
         ],
         "gender": "male",
+        "activePlaces": [
+          "linzi"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -461,6 +485,9 @@
           "wu-guo"
         ],
         "gender": "male",
+        "activePlaces": [
+          "suzhou"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -911,6 +938,9 @@
           "bei"
         ],
         "gender": "male",
+        "activePlaces": [
+          "qingzhou"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -925,6 +955,48 @@
       ],
       "sampleNote": "略定青齐",
       "sampleYear": 469
+    },
+    {
+      "person": {
+        "id": "zhang-xu-tuo",
+        "name": "张须陀",
+        "display": "张须陀",
+        "birth": 565,
+        "birthAccuracy": "approx",
+        "death": 616,
+        "deathAccuracy": "exact",
+        "birthNote": "本传不书生年，据荥阳大海寺之败在大业十二年（616）、死时年五十二，按虚岁倒推，非精确生年",
+        "deathNote": "隋书·诚节传载其溃围复入力战而死，未系年号，传内最末纪年止于大业十年；大业十二年（616）荥阳大海寺之败见资治通鉴·隋纪，卒年以此为准。",
+        "title": "隋末劲将，破王薄诸部而殁于大海寺",
+        "bio": "张须陀，弘农阌乡人。性刚烈，有勇略。弱冠从史万岁讨西爨，以功授仪同，赐物三百段。隋炀帝即位，汉王杨谅作乱并州，从杨素击平之，加开府。大业年间出任齐郡丞。\n\n会辽东之役兴起，百姓失业，又逢岁饥，谷米踊贵。张须陀要开仓赈给，官属都说「须待诏敕，不可擅与」，他说：「今帝在远，遣使往来，必淹岁序。百姓有倒悬之急，如待报至，当委沟壑矣。吾若以此获罪，死无所恨。」先开仓而后上状，炀帝知之而不责。明年贼帅王薄聚结亡命数万人寇掠郡境，官军击之多不利；张须陀选精锐出其不意击之，大破王薄于岱山之下，乘胜斩首数千级，又追至临邑复破之。孙宣雅、石秪阇、郝孝德等十余万攻章丘，他遣舟师断其津济，亲率马步二万袭击，大破之，炀帝优诏褒扬，令使者图画其形容而奏之。裴长才、石子河众二万奄至城下，他未暇集兵，亲率五骑与战，被围百余重，身中数创，勇气弥厉，会城中兵至，督军复战，长才败走。秦君弘、郭方预合军围北海，他说「贼自恃强，谓我不能救，吾今速去，破之必矣」，简精兵倍道而进，大破之，斩数万级，获辎重三千两。历城罗士信年十四从军，每战须陀先登、士信为副。天下承平日久，人多不习兵，张须陀独勇决善战，又长于抚驭，得士卒心，论者号为名将。\n\n大业十年，左孝友众十万屯蹲狗山，张须陀列八风营以逼之，分兵扼其要害，孝友窘迫面缚来降，其党解象、王良等部悉讨平之，威振东夏，以功迁齐郡通守，领河南道十二郡黜陟讨捕大使。卢明月众十余万军祝阿，相持十余日粮尽将退，他以千人袭营之计问众，唯罗士信与历城秦叔宝请行，秦叔宝名琼，以字行，即出其麾下，二人焚其三十余栅，明月奔还，须陀回军奋击大破之，明月以数百骑遁去。吕明星、帅仁泰、霍小汉等众各万余扰济北，进军击走之。寻将兵拒东郡贼翟让，前后三十余战，每破走之，转荥阳通守。\n\n时李密说翟让取洛口仓，让惮须陀不敢进；密劝之，让遂与密率兵逼荥阳，须陀拒之。让惧而退，须陀乘之，逐北十余里。李密先伏兵于大海寺北林间，邀击须陀军，遂败绩，密与让合军围之。须陀溃围辄出，左右不能尽出，须陀跃马复入救之，来往数四，仰天曰「兵败如此，何面见天子乎」，下马战死，时年五十二。所部兵昼夜号哭，数日不止，河南郡县为之丧气，山东之势遂不可收拾。越王侗遣左光禄大夫裴仁基招抚其众，移镇武牢。《隋书》史臣称「须陀、善会有温序之风」，列之诚节传。",
+        "tags": [
+          "隋末",
+          "名将"
+        ],
+        "categories": [
+          "general"
+        ],
+        "primary": "general",
+        "polity": [
+          "sui"
+        ],
+        "gender": "male",
+        "activePlaces": [
+          "jinan",
+          "xingyang"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "northern-southern",
+        "sui"
+      ],
+      "aliases": [
+        "张须陀"
+      ],
+      "roles": [
+        "active"
+      ]
     },
     {
       "person": {
@@ -954,7 +1026,9 @@
         ],
         "gender": "male",
         "activePlaces": [
-          "nanjing"
+          "nanjing",
+          "yangzhou",
+          "changan"
         ],
         "lane": ""
       },
@@ -1501,7 +1575,8 @@
         ],
         "gender": "male",
         "activePlaces": [
-          "jinan"
+          "jinan",
+          "beijing"
         ],
         "lane": ""
       },
@@ -1537,7 +1612,8 @@
         ],
         "gender": "male",
         "activePlaces": [
-          "jinan"
+          "jinan",
+          "qingzhou"
         ],
         "lane": ""
       },
@@ -1578,7 +1654,13 @@
         ],
         "gender": "male",
         "activePlaces": [
-          "xiangyang"
+          "xiangyang",
+          "jinan",
+          "qingzhou",
+          "kaifeng",
+          "caizhou",
+          "diaoyucheng",
+          "beijing"
         ],
         "lane": ""
       },
@@ -1591,7 +1673,8 @@
       ],
       "roles": [
         "event",
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "李璮之乱",
       "sampleYear": 1262
@@ -1618,6 +1701,10 @@
           "yuan"
         ],
         "gender": "male",
+        "birthPlaceId": "qingzhou",
+        "activePlaces": [
+          "beijing"
+        ],
         "lane": ""
       },
       "eraIds": [
@@ -1659,7 +1746,13 @@
         "gender": "male",
         "activePlaces": [
           "xiangyang",
-          "yashan"
+          "yashan",
+          "jinan",
+          "weizhou",
+          "dingjiazhou",
+          "nanjing",
+          "yangzhou",
+          "beijing"
         ],
         "lane": ""
       },
@@ -1672,10 +1765,50 @@
         "张仲畴"
       ],
       "roles": [
-        "experience"
+        "experience",
+        "active"
       ],
       "sampleNote": "济南讨李璮，营险地设伏破其飞桥",
       "sampleYear": 1262
+    },
+    {
+      "person": {
+        "id": "zhang-yanghao",
+        "name": "张养浩",
+        "display": "张养浩",
+        "birth": 1270,
+        "birthAccuracy": "approx",
+        "death": 1329,
+        "deathAccuracy": "exact",
+        "birthNote": "天历二年到官四月后卒年六十，虚岁上推生年1270，非精确生年。依据「天曆二年，關中大旱，饑民相食，特拜陝西行臺中丞」（raw/元/元史/卷175.md:135）",
+        "title": "济南名臣，赈旱卒官",
+        "bio": "张养浩字希孟，济南人。幼有行义，尝出遇人遗楮币于途，其人已去，追而还之。年方十岁读书不辍，父母忧其过勤而止之，养浩昼则默诵，夜则闭户张灯窃读。山东按察使焦遂荐为东平学正，游京师献书于平章不忽木，辟为礼部令史，又荐入御史台；一日病，不忽木亲至其家问疾，叹曰此真台掾也。及为丞相掾，选授堂邑县尹，人言官舍不利，竟居之，首毁淫祠三十余所，罢旧盗之朔望参者，众盗感泣；有李虎尝杀人，其党暴戾为害，养浩尽置诸法，去官十年犹为立碑颂德。\n\n仁宗在东宫召为司经，改文学，拜监察御史。初议立尚书省，养浩言其不便；既立又言变法乱政将祸天下，疏时政万余言，目有赏赐太侈、刑禁太疏等十事，当国者不能容，除翰林待制复构以罪罢之，戒省台勿复用，养浩乃变姓名遁去。尚书省罢，始召为右司都事，迁翰林直学士、秘书少监；延祐初设进士科，以礼部侍郎知贡举，进士诣谒皆不纳；擢陜西行台治书侍御史，改礼部尚书。\n\n英宗即位命参议中书省事，会元夕帝欲于内庭张灯为鳌山，养浩上疏于拜住，言元世祖以来禁民间灯火，阙庭尤当戒慎，帝大怒既览而喜曰非张希孟不敢言，即罢之仍赐金织币。后以父老弃官归养，屡召吏部尚书、詹事丞兼经筵说书、淮东廉访使、翰林学士，皆不赴。\n\n天历二年关中大旱，饥民相食，特拜陕西行台中丞。既闻命即散其家所有与乡里贫乏者，登车就道，遇饿者则赈之，死者则葬之；道经华山祷雨于岳祠，泣拜不能起，天忽阴翳一雨二日。及到官复祷于社坛，大雨如注，禾黍自生。时斗米直十三缗，民持钞出籴稍昏即不用，养浩检库中未毁昏钞得一千八百余万缗，悉以印记其背，又给券散贫乏，令米商视印记出粜，吏弊不敢行；又率富民出粟，请行纳粟补官之令。到官四月未尝家居，止宿公署，终得疾不起，卒年六十，关中哀之如失父母；至顺二年赠滨国公，谥文忠。",
+        "categories": [
+          "official",
+          "drama"
+        ],
+        "primary": "official",
+        "polity": [
+          "yuan"
+        ],
+        "gender": "male",
+        "birthPlaceId": "jinan",
+        "activePlaces": [
+          "changan",
+          "beijing"
+        ],
+        "lane": ""
+      },
+      "eraIds": [
+        "song",
+        "mongol",
+        "yuan"
+      ],
+      "roles": [
+        "origin"
+      ],
+      "sampleNote": "天历二年到官四月后卒年六十，虚岁上推生年1270，非精确生年。依据「天曆二年，關中大旱，饑民相食，特拜陝西行臺中丞」（raw/元/元史/卷175.md:135）",
+      "sampleYear": 1270
     },
     {
       "person": {

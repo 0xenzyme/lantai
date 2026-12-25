@@ -12,6 +12,9 @@ primary: warlord
 birthAccuracy: unknown
 death: 622
 deathAccuracy: exact
+activePlaces:
+  - poyanghu
+  - nanchang
 title: 彭蠡湖畔的楚帝
 tags:
   - 隋末
@@ -67,6 +70,7 @@ experiences:
       - work: 资治通鉴
         part: 卷一百八十三
         kind: classic
+    personalActivity: true
   - id: yuzhang-shishou
     label: 张善安反袭，萧铣夺豫章，退保余干
     year: 617
@@ -83,6 +87,7 @@ experiences:
       - work: 新唐书
         part: 卷八十七·列传第十二·林士弘
         kind: classic
+    personalActivity: true
   - id: xiang-tang-bai-wang
     label: 兵败请降，走保安成山洞，其年卒
     year: 622

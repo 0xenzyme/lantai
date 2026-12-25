@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -296
 deathAccuracy: exact
 deathNote: 《史記·韓世家》记襄王十六年卒；《資治通鑑》赧王十九年（前296年）记韩襄王薨，子釐王咎立。
+activePlaces:
+  - xinzheng
 title: 韩王，宜阳与雍氏之世
 tags:
   - 韩国
@@ -87,6 +89,7 @@ experiences:
       - work: 資治通鑑
         part: 卷004
         kind: classic
+    personalActivity: true
 ---
 
 韩襄王名仓，韩宣惠王之子。赵武灵王元年（前325），《史记·赵世家》记「韩宣王与太子仓来朝信宫」，太子仓随父入赵，这是他最早的出场。宣惠王二十一年（前312），韩与秦共攻楚，败楚将屈丐，斩首八万于丹阳；同年宣惠王卒，仓继位，是为襄王。

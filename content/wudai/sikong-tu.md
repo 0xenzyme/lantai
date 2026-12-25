@@ -58,6 +58,7 @@ experiences:
       - work: 新唐书
         part: 卷194·司空图传
         kind: classic
+    personalActivity: true
   - id: retires-wangguan
     label: 隐居中条山王官谷
     yearAccuracy: unknown
@@ -75,6 +76,7 @@ experiences:
       - work: 新唐书
         part: 卷194·司空图传
         kind: classic
+    personalActivity: true
 ---
 
 司空图字表圣，河中虞乡人。咸通末年中进士，得到礼部侍郎王凝赏识。王凝贬商州，他感念知遇，追随赴任；王凝后来主宣歙，又聘他入幕。朝廷召他任殿中侍御史，他不愿离开王凝幕府，因此遭御史台弹劾，贬为光禄寺主簿。卢携也欣赏其操守，荐他入朝，历任礼部员外郎、郎中。其仕途早年并非一味远避政治，而是在知己幕府和朝官之间进退，重视个人所受的知遇与信任。

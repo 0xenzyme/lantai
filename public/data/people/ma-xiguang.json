@@ -16,6 +16,9 @@
     "shiguo"
   ],
   "gender": "male",
+  "activePlaces": [
+    "changsha"
+  ],
   "contractVersion": 1,
   "profile": "full",
   "topics": [
@@ -88,6 +91,7 @@
           "kind": "classic"
         }
       ],
+      "personalActivity": true,
       "proseLinks": {
         "note": [
           {
@@ -163,8 +167,7 @@
       {
         "text": "长沙",
         "kind": "place",
-        "id": "changsha",
-        "occurrence": 1
+        "id": "changsha"
       }
     ]
   }

@@ -17,6 +17,7 @@ deathAccuracy: exact
 deathNote: 卒年三书一致作武德二年（619）；月份有异，《隋书》本传作夏五月，《旧唐书》记五月己卯，《资治通鉴》卷187系于八月丁酉
 activePlaces:
   - changan
+  - taiyuan
 title: 隋末皇帝，禅唐封酅国公
 tags:
   - 隋
@@ -46,6 +47,7 @@ experiences:
       - work: 隋书
         part: 恭帝纪
         kind: classic
+    personalActivity: true
   - id: zong-liu-jingshi
     label: 拜太原太守，寻镇京师
     year: 615
@@ -55,6 +57,7 @@ experiences:
       - work: 隋书
         part: 恭帝纪
         kind: classic
+    personalActivity: true
   - id: yining-jihang
     label: 义兵入长安，即位改元义宁
     year: 617
@@ -64,6 +67,7 @@ experiences:
       - work: 隋书
         part: 恭帝纪
         kind: classic
+    personalActivity: true
   - id: shanwei-guigong
     label: 逊位于大唐，封酅国公
     year: 618
@@ -73,6 +77,7 @@ experiences:
       - work: 隋书
         part: 恭帝纪
         kind: classic
+    personalActivity: true
   - id: beng-nian-shiwu
     label: 武德二年崩，年十五
     year: 619

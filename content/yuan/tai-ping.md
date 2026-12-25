@@ -13,6 +13,8 @@ birthAccuracy: unknown
 death: 1363
 deathAccuracy: approx
 deathNote: 至正二十三年安置后寻逼令自裁，年六十三，不系卒之年月，取1363为约年，非确卒年。依据「十七年五月，召為中書左丞相」（raw/元/元史/卷140.md:41）
+activePlaces:
+  - beijing
 title: 元末贤相，力拒迁都
 sources:
   - work: 元史
@@ -32,6 +34,7 @@ experiences:
       - work: 元史
         part: 卷140·太平传
         kind: classic
+    personalActivity: true
   - id: tai-ping-death
     label: 东胜自裁
     year: 1363

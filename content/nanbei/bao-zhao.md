@@ -14,6 +14,9 @@ birthAccuracy: unknown
 death: 466
 deathAccuracy: exact
 deathNote: 「荊州治中宗景、土人姚儉等勒兵入城，殺道憲、道預、記室參軍鮑照」（宋书·邓琬传），承泰始二年荆州兵乱纪传系年。
+activePlaces:
+  - nanjing
+  - jiangling
 title: 拟乐府雄健，河清颂工，卒于子顼幕兵乱
 tags:
   - 南北朝
@@ -56,6 +59,7 @@ experiences:
       - work: 宋书
         part: 卷051·附鲍照
         kind: classic
+    personalActivity: true
   - id: bao-zhao-jingzhou
     label: 临海幕府
     year: 465
@@ -66,6 +70,7 @@ experiences:
       - work: 宋书
         part: 卷051·附鲍照
         kind: classic
+    personalActivity: true
   - id: bao-zhao-death
     label: 荆州兵乱遇害
     year: 466

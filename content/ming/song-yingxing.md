@@ -12,7 +12,8 @@ categories:
 primary: craft
 birth: 1587
 birthAccuracy: approx
-birthNote: 生年原典不载；1587 为后世推算之说。本地检索《明史》全书无宋应星传，艺文志亦不载《天工开物》，故按约略年处理。
+birthNote: 生年原典不载；1587 为后世推算之说。本地检索《明史》全书无宋应星传，艺文志亦不载《天工开物》，故按约略年处理。江西奉新人，明代奉新县属南昌府（《明史·地理志》卷43）。
+birthPlaceId: nanchang
 death: 1666
 deathAccuracy: approx
 deathNote: 卒年原典不载；1666 亦为后世推算之说。本地检索《明史》全书无宋应星传及散见记载，故按约略年处理，不作确年。
@@ -42,6 +43,7 @@ experiences:
       - work: 天工开物
         part: 自序
         kind: classic
+    personalActivity: true
 ---
 
 宋应星字长庚，江西奉新人，举人出身。崇祯间出任分宜县教谕，后官至知州。

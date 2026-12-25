@@ -13,6 +13,10 @@ birth: 1217
 birthAccuracy: exact
 death: 1278
 deathAccuracy: exact
+activePlaces:
+  - zhenjiang
+  - hangzhou
+  - beijing
 title: 藁城董氏，江南之役
 tags:
   - 元
@@ -31,6 +35,7 @@ experiences:
       - work: 元史
         part: 董文炳传
         kind: classic
+    personalActivity: true
   - id: dong-wenbing-linan
     label: 入临安掌行省
     year: 1276
@@ -41,6 +46,7 @@ experiences:
       - work: 元史
         part: 董文炳传
         kind: classic
+    personalActivity: true
   - id: dong-wenbing-nanfang
     label: 托以南方根本
     year: 1277
@@ -51,6 +57,7 @@ experiences:
       - work: 元史
         part: 董文炳传
         kind: classic
+    personalActivity: true
 ---
 
 董文炳字彦明，俊之长子，真定藁城人。父董俊卒时年始十六，率诸幼弟事母李夫人；以父任为藁城令，吏不敢仰视，以私谷数千石宽县、代偿军兴贷息，籍闲田与贫民为业。世祖在潜邸受命宪宗南征诏，文炳率义士四十六骑从行，人马道死殆尽，徒行取死马肉续食，世祖命文忠以尚厩五马迎之，由是日亲贵用事。己未伐宋至台山寨取之，请试锋于阳罗堡，与诸弟鼓棹疾趋，宋师大败。

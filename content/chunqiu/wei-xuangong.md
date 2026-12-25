@@ -37,6 +37,7 @@ experiences:
       - work: 史記三家註
         part: 卷014
         kind: classic
+    personalActivity: true
   - id: weixuangong-heirs
     label: 急子与寿被杀
     yearAccuracy: unknown

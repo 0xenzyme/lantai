@@ -63,6 +63,7 @@ experiences:
       - work: 汉书
         part: 卷006·武帝纪
         kind: classic
+    personalActivity: true
   - id: mayi-zhimou
     label: 马邑设伏谋击单于，汉匈全面开战
     yearAccuracy: unknown
@@ -72,6 +73,7 @@ experiences:
       - work: 汉书
         part: 卷006·武帝纪
         kind: classic
+    personalActivity: true
   - id: mobei-zhizhan
     label: 卫霍分道深入漠北，封狼居胥
     yearAccuracy: unknown
@@ -81,6 +83,7 @@ experiences:
       - work: 汉书
         part: 卷006·武帝纪
         kind: classic
+    personalActivity: true
   - id: wugu-zhihuo
     label: 巫蛊之祸起，太子兵败自杀
     yearAccuracy: unknown
@@ -99,6 +102,7 @@ experiences:
       - work: 汉书
         part: 卷006·武帝纪
         kind: classic
+    personalActivity: true
 ---
 
 刘彻，汉景帝中子，母王美人。年四岁立为胶东王，七岁为皇太子，十六岁即位。建元元年，诏举贤良方正直言极谏之士，董仲舒、公孙弘等应策而出。丞相卫绾奏罢治申、商、韩非、苏秦、张仪之言者，儒学渐居官学。武帝卓然罢黜百家，表章六经，兴太学，置五经博士，汉家取士与教化之制由此一变。元光元年，初令郡国举孝廉各一人。

@@ -403,6 +403,10 @@
         "yuan"
       ],
       "gender": "male",
+      "birthPlaceId": "taiyuan",
+      "activePlaces": [
+        "kaifeng"
+      ],
       "lane": ""
     }
   ],
@@ -500,7 +504,8 @@
         "mengan-mouke-zhi"
       ],
       "consequences": [
-        "hushibugang-zhizhan"
+        "hushibugang-zhizhan",
+        "nvzhen-wenzi"
       ],
       "dynasties": [
         "liao",
@@ -570,8 +575,12 @@
         "chong-shidao"
       ],
       "result": "金军两路攻入，开封陷落，徽钦二帝北迁，北宋灭亡。",
+      "causes": [
+        "fang-la-qiyi"
+      ],
       "consequences": [
-        "nansong-jianli"
+        "nansong-jianli",
+        "weiqi"
       ],
       "aliases": [
         "靖康之难",
@@ -633,7 +642,9 @@
       ],
       "result": "宋金以淮水中流为界，宋割唐、邓，岁奉银二十五万两、绢二十五万匹。金于次年册宋帝，并宣告宋为臣。",
       "causes": [
-        "shaoxing-shoubing"
+        "shaoxing-shoubing",
+        "shunchang-zhizhan",
+        "yancheng-zhizhan"
       ],
       "aliases": [
         "皇统和议",
@@ -693,6 +704,12 @@
         "wanyan-liang"
       ],
       "result": "海陵王迁都燕京、改号中都，金之政治重心由会宁移入华北",
+      "causes": [
+        "wanyan-liang-cuanwei"
+      ],
+      "consequences": [
+        "caishi-zhizhan"
+      ],
       "dynasties": [
         "song",
         "xixia",
@@ -756,7 +773,8 @@
       "result": "金亡",
       "parent": "mengjin-zhanzheng",
       "causes": [
-        "sanfengshan-zhizhan"
+        "sanfengshan-zhizhan",
+        "wokuotai-jiwei"
       ],
       "consequences": [
         "duanping-rulu"
@@ -1297,7 +1315,8 @@
           ],
           "gender": "male",
           "activePlaces": [
-            "changan"
+            "changan",
+            "renshou-gong"
           ],
           "lane": ""
         },

@@ -39,6 +39,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷14
         kind: classic
+    personalActivity: true
   - id: gongsungu-gao
     label: 赴晋告宋围急
     year: -633
@@ -48,6 +49,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷15
         kind: classic
+    personalActivity: true
   - id: gongsungu-meng
     label: 参与翟泉之盟
     year: -631
@@ -57,6 +59,7 @@ experiences:
       - work: 春秋左傳正義
         part: 卷16
         kind: classic
+    personalActivity: true
   - id: gongsungu-si
     label: 死于宋宫之乱
     year: -620

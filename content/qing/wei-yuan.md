@@ -45,6 +45,7 @@ experiences:
       - work: 清史稿
         part: 卷486·文苑传
         kind: classic
+    personalActivity: true
   - id: wei-yuan-jinshi
     label: 道光二十四年成进士
     year: 1844
@@ -54,6 +55,7 @@ experiences:
       - work: 清史稿
         part: 卷486·文苑传
         kind: classic
+    personalActivity: true
   - id: wei-yuan-xinghua-dashui
     label: 兴化大水亲击鼓制府护堤
     year: 1848
@@ -63,6 +65,7 @@ experiences:
       - work: 清史稿
         part: 卷486·文苑传
         kind: classic
+    personalActivity: true
   - id: wei-yuan-shengwu-haiguo
     label: 成圣武记、海国图志
     yearAccuracy: unknown

@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -296
 deathAccuracy: disputed
 deathNote: 《史記·魏世家》惠王三十六年卒承《六國年表》前335年，襄王次年前334年起元、十六年卒约前319年，子哀王立；《資治通鑑》卷004赧王十九年（前296年）直记襄王薨、子昭王立。《史記三家註》引《世本》无哀王。卒年与世系均有分歧，暂取《通鑑》直接绝对年之前296年作轴上展示位置，非无异议确年。
+activePlaces:
+  - kaifeng
 title: 魏王，徐州相王与雕阴失地
 tags:
   - 魏国

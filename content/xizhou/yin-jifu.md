@@ -10,6 +10,9 @@ categories:
   - qingshi
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - changan
+  - luoyang
 title: 宣王时帅师伐猃狁
 tags:
   - 伐猃狁
@@ -62,6 +65,7 @@ experiences:
       - work: 兮甲盘铭文
         part: 銘文全篇
         kind: classic
+    personalActivity: true
   - id: chengzhou-gongfu
     label: 奉命整饬成周四方贡赋
     yearAccuracy: unknown

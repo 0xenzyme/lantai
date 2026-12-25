@@ -22,7 +22,9 @@
   ],
   "gender": "male",
   "activePlaces": [
-    "suzhou"
+    "suzhou",
+    "yangzhou",
+    "hangzhou"
   ],
   "contractVersion": 1,
   "profile": "full",
@@ -73,6 +75,18 @@
       "directed": false,
       "notes": [
         "屡避张士诚"
+      ],
+      "topicIds": [
+        "yuan"
+      ]
+    },
+    {
+      "source": "da-shi-tie-mu-er",
+      "target": "zhang-shicheng",
+      "type": "rival",
+      "directed": false,
+      "notes": [
+        "至正十六年张士诚逼杭州，达识帖睦迩以江浙左丞相周旋羁縻，后为张士信夺印而死。（《元史·卷一百四十·达识帖睦迩传》）"
       ],
       "topicIds": [
         "yuan"
@@ -146,7 +160,7 @@
     {
       "id": "zhang-shicheng-gaoyou",
       "label": "据高邮称王",
-      "yearAccuracy": "unknown",
+      "yearAccuracy": "exact",
       "note": "陷泰州及兴化，遂陷高邮据之，僭国号大周，自称诚王，建元天祐。",
       "sources": [
         {
@@ -154,12 +168,15 @@
           "part": "顺帝本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "year": 1353,
+      "yearNote": "《元史》卷43《顺帝纪》系于至正十三年（1353）五月乙未。",
+      "personalActivity": true
     },
     {
       "id": "zhang-shicheng-jiangzhe",
       "label": "割据江浙",
-      "yearAccuracy": "unknown",
+      "yearAccuracy": "exact",
       "note": "陷平江、湖州、松江、常州、杭州，改平江为隆平府，据吴中富庶之地。",
       "sources": [
         {
@@ -167,7 +184,10 @@
           "part": "顺帝本纪",
           "kind": "classic"
         }
-      ]
+      ],
+      "year": 1356,
+      "yearNote": "《元史》卷44《顺帝纪》系其陷平江路于至正十六年（1356）二月。",
+      "personalActivity": true
     }
   ],
   "sources": [
@@ -176,5 +196,14 @@
       "part": "顺帝本纪",
       "kind": "classic"
     }
-  ]
+  ],
+  "proseLinks": {
+    "bio": [
+      {
+        "text": "扬州",
+        "kind": "place",
+        "id": "yangzhou"
+      }
+    ]
+  }
 }

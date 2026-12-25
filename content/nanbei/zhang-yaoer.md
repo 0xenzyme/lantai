@@ -36,6 +36,7 @@ experiences:
       - work: 陈书
         part: 高祖皇后章要儿传
         kind: classic
+    personalActivity: true
   - id: zhang-yaoer-guangda
     label: 光大黜废帝
     year: 566
@@ -46,6 +47,7 @@ experiences:
       - work: 陈书
         part: 高祖皇后章要儿传
         kind: classic
+    personalActivity: true
   - id: zhang-yaoer-taijian
     label: 太建崩于紫极殿
     year: 570

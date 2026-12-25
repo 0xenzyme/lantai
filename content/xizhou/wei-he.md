@@ -12,6 +12,8 @@ birthAccuracy: unknown
 death: -758
 deathAccuracy: exact
 deathNote: 《史记·卫康叔世家》记武公五十五年卒；《史記三家註·十二诸侯年表》在前758年卫栏列武公五十五年，次年前757年列庄公元年。卒年据年表所系前758年确定。
+activePlaces:
+  - changan
 title: 卫国国君，佐周平戎
 tags:
   - 卫
@@ -81,6 +83,7 @@ experiences:
       - work: 史記三家註
         part: 十二诸侯年表
         kind: classic
+    personalActivity: true
   - id: restore-kangshu-policy
     label: 修康叔之政
     yearAccuracy: unknown
@@ -101,6 +104,7 @@ experiences:
       - work: 史記三家註
         part: 十二诸侯年表
         kind: classic
+    personalActivity: true
   - id: self-admonition-at-95
     label: 九十五岁请群臣进谏
     yearAccuracy: unknown

@@ -12,6 +12,9 @@ categories:
 primary: monarch
 birthAccuracy: unknown
 deathAccuracy: unknown
+activePlaces:
+  - yinxu
+  - muye
 title: 商末君主，牧野败后死于鹿台
 aliases:
   - 帝辛

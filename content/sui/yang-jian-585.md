@@ -15,6 +15,9 @@ birthNote: 遇害时年三十四，自卒年逆推。
 death: 618
 deathAccuracy: exact
 deathNote: 炀帝第二子，封齐王，以储位嫌疑见疏忌。传文：「化及复令人捕暕……贼于是曳至街而斩之，及其二子亦遇害……时年三十四」（隋书·炀帝诸子传·齐王暕）；恭帝纪系江都之变于义宁二年三月，并点名「齐王暕……皆遇害」，纪传两证。id 用 yang-jian-585 避隋文帝杨坚（yang-jian）。
+activePlaces:
+  - yangzhou
+  - luoyang
 title: 齐王，储望所归，以厌胜事发见疏忌
 tags:
   - 隋
@@ -48,6 +51,7 @@ experiences:
       - work: 隋书
         part: 卷59·列传第二十四 炀三子·齐王暕
         kind: classic
+    personalActivity: true
   - id: yansheng-shiqu
     label: 厌胜事发，储望断绝
     year: 608
@@ -69,6 +73,7 @@ experiences:
       - work: 隋书
         part: 卷4·帝纪第四 炀帝纪下
         kind: classic
+    personalActivity: true
   - id: jiangdu-yuhai
     label: 江都之变遇害
     year: 618

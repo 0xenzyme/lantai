@@ -14,6 +14,8 @@ birthAccuracy: unknown
 death: -613
 deathAccuracy: exact
 deathNote: 《春秋左傳正義·文公十四年》经书齐侯潘五月乙亥卒；《史记》记昭公十九年卒，《十二诸侯年表》前613行作二十年，卒年相同而年次不同。
+activePlaces:
+  - linzi
 title: 齐孝公之弟，前613年卒
 tags:
   - 桓公之子

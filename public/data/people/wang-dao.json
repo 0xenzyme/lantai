@@ -180,6 +180,31 @@
       "topicIds": [
         "liangjin"
       ]
+    },
+    {
+      "source": "wang-dao",
+      "target": "zhou-zha",
+      "type": "peer",
+      "directed": false,
+      "notes": [
+        "王敦平后王导力辩周札死于为义，朝廷从导议追赠卫尉。（《晋书》卷五十八·周处附周札传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
+    },
+    {
+      "source": "wang-dao",
+      "target": "zhou-xie",
+      "type": "rival",
+      "directed": false,
+      "since": 315,
+      "notes": [
+        "建兴三年周勰受父周玘遗言，结徐馥以讨王导、刁协为名谋起兵。（《晋书》卷五十八·周处附周勰传）"
+      ],
+      "topicIds": [
+        "liangjin"
+      ]
     }
   ],
   "events": [
@@ -205,7 +230,9 @@
   "collections": [
     "lidai-fuzheng-dachen",
     "dongjin-mingchen",
-    "langya-wangshi"
+    "langya-wangshi",
+    "wujun-gushi",
+    "yixing-zhoushi"
   ],
   "aliases": [
     "王导",
@@ -321,6 +348,16 @@
     {
       "collectionId": "langya-wangshi",
       "kind": "member"
+    },
+    {
+      "collectionId": "wujun-gushi",
+      "kind": "related",
+      "role": "同朝：辟顾和为扬州从事，与顾和共辅东晋前期朝政"
+    },
+    {
+      "collectionId": "yixing-zhoushi",
+      "kind": "related",
+      "role": "政争与平反：周勰曾欲举兵讨导，王敦平后导力主追赠周札卫尉"
     }
   ],
   "bioLinks": [

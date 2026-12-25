@@ -15,6 +15,9 @@ polity:
 people:
   - zhao-guangyi
 result: 钱俶献十三州、一军，吴越国除。宋得八十六县、五十五万余户。
+causes:
+  - wuyue-jianli
+  - mie-nantang
 aliases:
   - 钱俶纳土
   - 献两浙

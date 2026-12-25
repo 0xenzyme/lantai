@@ -16,6 +16,8 @@ polity:
 people:
   - chang-qu
 result: 中国现存最早的地方志，纪地、纪传、纪事三体并用，开创史书分门立类之法
+causes:
+  - huanwen-mie-chenghan
 tags:
   - 史学
   - 地方志
