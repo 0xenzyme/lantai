@@ -309,3 +309,9 @@
 | [xue-ji](tang/xue-ji.md) | 薛稷 | 薛稷 | full |
 | [he-zhizhang](tang/he-zhizhang.md) | 贺知章 | 贺知章 | full |
 | [zhang-xu-tang](tang/zhang-xu-tang.md) | 张旭 | 张旭 | full |
+| [chen-ziang](tang/chen-ziang.md) | 陈子昂 | 陈子昂 | full |
+| [yuan-zhen](tang/yuan-zhen.md) | 元稹 | 元稹 | full |
+| [meng-jiao](tang/meng-jiao.md) | 孟郊 | 孟郊 | full |
+| [jia-dao](tang/jia-dao.md) | 贾岛 | 贾岛 | full |
+| [li-he](tang/li-he.md) | 李贺 | 李贺 | full |
+| [wen-tingyun](tang/wen-tingyun.md) | 温庭筠 | 温庭筠 | full |

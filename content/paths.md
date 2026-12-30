@@ -26,6 +26,7 @@
 | [shizu-menfa-keju](paths/shizu-menfa-keju.md) | 谁来决定一个读书人能不能做官？ | 5 | 5 |
 | [silu-yu-haihang](paths/silu-yu-haihang.md) | 丝路驼铃与海上航路 | 5 | 5 |
 | [tang-shizu-dengdi](paths/tang-shizu-dengdi.md) | 朝廷怎样给大族重新排座次？ | 5 | 4 |
+| [tangshi-dao-songci](paths/tangshi-dao-songci.md) | 从李白到辛弃疾：唐诗怎样流成宋词？ | 5 | 5 |
 | [wangmang-gaizhi-yu-kunyang](paths/wangmang-gaizhi-yu-kunyang.md) | 王莽托古改制，为什么反而加速了新朝崩溃？ | 5 | 5 |
 | [wudai-jinju-yu-gaige](paths/wudai-jinju-yu-gaige.md) | 从魏博骄兵到高平整军，五代枢密使与禁军怎样重塑中枢？ | 5 | 5 |
 | [wudai-shiguo-yu-houzhou](paths/wudai-shiguo-yu-houzhou.md) | 五十三年五个朝代，五代十国怎样走向北宋前夜？ | 5 | 5 |

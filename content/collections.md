@@ -99,11 +99,13 @@
 | [tang-song-ba-da-jia](collections/tang-song-ba-da-jia.md) | 唐宋八大家 | literature | 8 |
 | [tangchu-mingjiang](collections/tangchu-mingjiang.md) | 唐初名将 | military | 13 |
 | [tangdai-shufajia](collections/tangdai-shufajia.md) | 唐代书法大家 | literature | 8 |
+| [tangshi-songci](collections/tangshi-songci.md) | 唐诗宋词 | literature | 38 |
 | [tongcheng-fangshi](collections/tongcheng-fangshi.md) | 桐城方氏 | era | 4 |
 | [tongcheng-sanzu](collections/tongcheng-sanzu.md) | 桐城三祖 | literature | 3 |
 | [tongcheng-zhangshi](collections/tongcheng-zhangshi.md) | 桐城张氏 | era | 5 |
 | [wanqing-yangwu](collections/wanqing-yangwu.md) | 晚清洋务重臣 | politics | 11 |
 | [wenjing-zhizhi](collections/wenjing-zhizhi.md) | 文景之治 | politics | 12 |
+| [wudai-ci](collections/wudai-ci.md) | 晚唐五代词人 | literature | 5 |
 | [wudai-kaiguo-huangdi](collections/wudai-kaiguo-huangdi.md) | 五代开国皇帝 | politics | 5 |
 | [wujun-gushi](collections/wujun-gushi.md) | 吴郡顾氏 | era | 7 |
 | [wujun-lushi](collections/wujun-lushi.md) | 吴郡陆氏 | era | 5 |
@@ -134,5 +136,6 @@
 | [zhanguo-sigongzi](collections/zhanguo-sigongzi.md) | 战国四公子 | politics | 4 |
 | [zhaojun-lishi](collections/zhaojun-lishi.md) | 赵郡李氏 | era | 5 |
 | [zhen-guan-ming-chen](collections/zhen-guan-ming-chen.md) | 贞观名臣 | politics | 14 |
+| [zhongwantang-shiren](collections/zhongwantang-shiren.md) | 中晚唐诗人 | literature | 11 |
 | [zhulin-qixian](collections/zhulin-qixian.md) | 竹林七贤 | thought | 7 |
 | [zhuzi-baijia](collections/zhuzi-baijia.md) | 诸子百家 | thought | 19 |

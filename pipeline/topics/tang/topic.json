@@ -1295,6 +1295,30 @@
     {
       "id": "zhang-xu-tang",
       "lane": "literati"
+    },
+    {
+      "id": "chen-ziang",
+      "lane": "literati"
+    },
+    {
+      "id": "yuan-zhen",
+      "lane": "literati"
+    },
+    {
+      "id": "meng-jiao",
+      "lane": "literati"
+    },
+    {
+      "id": "jia-dao",
+      "lane": "literati"
+    },
+    {
+      "id": "li-he",
+      "lane": "literati"
+    },
+    {
+      "id": "wen-tingyun",
+      "lane": "literati"
     }
   ],
   "relationTypes": [
@@ -7559,6 +7583,48 @@
       "target": "wang-zhongrong",
       "type": "contact",
       "note": "司空图归隐王官谷时，河中节度使王重荣父子赠财物不受，尝为其作碑。（《新唐书·卷一百九十四·司空图传》）"
+    },
+    {
+      "source": "wu-zetian",
+      "target": "chen-ziang",
+      "type": "ruler-subject",
+      "note": "陈子昂上书谏高宗灵驾西迁受武则天赏识，授麟台正字、累迁右拾遗，屡上疏陈时政（旧唐书·卷190中、新唐书·卷107）"
+    },
+    {
+      "source": "yuan-zhen",
+      "target": "bai-ju-yi",
+      "type": "peer",
+      "note": "二人深交唱和，当时言诗者并称元白，其诗风号为「元和体」，贬谪通州、江州时犹万里赠答、江南纸贵（旧唐书·卷166·元稹传）"
+    },
+    {
+      "source": "yuan-zhen",
+      "target": "pei-du",
+      "type": "rival",
+      "note": "长庆二年二月元稹拜相，旋因奸人告其欲害裴度而不协，六月与裴度俱罢相（旧唐书·卷166、新唐书·卷8·穆宗本纪）"
+    },
+    {
+      "source": "han-yu",
+      "target": "meng-jiao",
+      "type": "peer",
+      "note": "孟郊性介少谐合，韩愈一见为忘形交，深赏其诗，世称韩孟（新唐书·卷176·韩愈传附孟郊）"
+    },
+    {
+      "source": "han-yu",
+      "target": "jia-dao",
+      "type": "mentor",
+      "note": "贾岛初为僧，洛阳赋诗自伤，韩愈怜而教其为文，岛遂还俗举进士，为韩门弟子（新唐书·卷176·韩愈传附贾岛）"
+    },
+    {
+      "source": "han-yu",
+      "target": "li-he",
+      "type": "mentor",
+      "note": "李贺七岁赋《高轩过》令韩愈大惊；贺以父名晋肃受阻进士试，韩愈特作《讳辩》力辨之（旧唐书·卷137、新唐书·卷203·李贺传）"
+    },
+    {
+      "source": "wen-tingyun",
+      "target": "li-shang-yin",
+      "type": "peer",
+      "note": "晚唐工于辞章，与李商隐齐名，世号「温李」（新唐书·卷91·温彦博传附廷筠）"
     }
   ],
   "events": [
