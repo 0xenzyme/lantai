@@ -1155,6 +1155,42 @@
     {
       "id": "fang-yizhi",
       "lane": "literati"
+    },
+    {
+      "id": "bian-gong",
+      "lane": "literati"
+    },
+    {
+      "id": "kang-hai",
+      "lane": "literati"
+    },
+    {
+      "id": "wang-jiusi",
+      "lane": "literati"
+    },
+    {
+      "id": "wang-tingxiang",
+      "lane": "chancellor"
+    },
+    {
+      "id": "xie-zhen",
+      "lane": "literati"
+    },
+    {
+      "id": "zong-chen",
+      "lane": "literati"
+    },
+    {
+      "id": "liang-youyu",
+      "lane": "literati"
+    },
+    {
+      "id": "xu-zhongxing",
+      "lane": "literati"
+    },
+    {
+      "id": "wu-guolun",
+      "lane": "literati"
     }
   ],
   "relationTypes": [
@@ -6505,6 +6541,126 @@
       "target": "fang-yizhi",
       "type": "rival",
       "note": "马士英、阮大铖乱政修怨欲杀方以智，以智遂流离岭表。（《清史稿》卷500）"
+    },
+    {
+      "source": "li-dongyang",
+      "target": "li-mengyang",
+      "type": "rival",
+      "note": "弘治时宰相李东阳主文柄，天下翕然宗之，李梦阳独讥其萎弱，倡言文必秦汉、诗必盛唐（明史·卷286·李梦阳传）"
+    },
+    {
+      "source": "li-dongyang",
+      "target": "he-jingming",
+      "type": "mentor",
+      "note": "刘瑾诛后，何景明用李东阳荐起故秩，直内阁制敕房（明史·卷286·何景明传）"
+    },
+    {
+      "source": "li-mengyang",
+      "target": "bian-gong",
+      "type": "peer",
+      "note": "同倡复古诗文，并称前七子，又与何景明、徐祯卿并称四杰（明史·卷286·李梦阳传、何景明传）"
+    },
+    {
+      "source": "he-jingming",
+      "target": "bian-gong",
+      "type": "peer",
+      "note": "同列前七子，又与李梦阳、徐祯卿并称弘治四杰（明史·卷286·何景明传）"
+    },
+    {
+      "source": "li-mengyang",
+      "target": "kang-hai",
+      "type": "peer",
+      "note": "同列前七子；梦阳为刘瑾下狱将死，书片纸「对山救我」，康海破例谒刘瑾救出梦阳，后坐瑾党落职（明史·卷286·李梦阳传附康海）"
+    },
+    {
+      "source": "kang-hai",
+      "target": "wang-jiusi",
+      "type": "peer",
+      "note": "同列前七子，同里同官，同以刘瑾党罢废，常相聚沜东鄠杜间酣饮制乐造曲（明史·卷286·李梦阳传附康海、王九思）"
+    },
+    {
+      "source": "li-mengyang",
+      "target": "wang-jiusi",
+      "type": "peer",
+      "note": "同倡复古诗文，并称前七子（明史·卷286·李梦阳传）"
+    },
+    {
+      "source": "li-mengyang",
+      "target": "wang-tingxiang",
+      "type": "peer",
+      "note": "同倡复古诗文，与何景明、徐祯卿、边贡、康海、王九思、王廷相号七才子（明史·卷286·李梦阳传）"
+    },
+    {
+      "source": "xie-zhen",
+      "target": "li-panlong",
+      "type": "peer",
+      "note": "嘉靖间京师结诗社，谢榛为长、李攀龙次之，后七子论诗指要发自谢榛；后二人论生平相镌责，攀龙贻书绝交（明史·卷287·谢榛传、李攀龙传）"
+    },
+    {
+      "source": "xie-zhen",
+      "target": "wang-shizhen",
+      "type": "rival",
+      "note": "初同结诗社称后七子，及李攀龙与谢榛绝交，王世贞辈右攀龙、力相排挤，削谢榛名于七子之列（明史·卷287·谢榛传）"
+    },
+    {
+      "source": "li-panlong",
+      "target": "zong-chen",
+      "type": "peer",
+      "note": "嘉靖间京师结诗社，宗臣与梁有誉入为五子，后改称后七子（明史·卷287·李攀龙传）"
+    },
+    {
+      "source": "li-panlong",
+      "target": "liang-youyu",
+      "type": "peer",
+      "note": "嘉靖间京师结诗社，宗臣与梁有誉入为五子，后改称后七子（明史·卷287·李攀龙传）"
+    },
+    {
+      "source": "li-panlong",
+      "target": "xu-zhongxing",
+      "type": "peer",
+      "note": "同列后七子；攀龙家居谢客而中行坐客恒满，二人相闻而交相得（明史·卷287·李攀龙传）"
+    },
+    {
+      "source": "li-panlong",
+      "target": "wu-guolun",
+      "type": "peer",
+      "note": "徐中行、吴国伦相继入社，改称后七子，共倡文必西京、诗必盛唐（明史·卷287·李攀龙传）"
+    },
+    {
+      "source": "wang-shizhen",
+      "target": "zong-chen",
+      "type": "peer",
+      "note": "京师倡和结社并称后七子，世贞标目中列为前五子之一（明史·卷287·王世贞传）"
+    },
+    {
+      "source": "wang-shizhen",
+      "target": "liang-youyu",
+      "type": "peer",
+      "note": "京师倡和结社并称后七子，世贞标目中列为前五子之一（明史·卷287·王世贞传）"
+    },
+    {
+      "source": "wang-shizhen",
+      "target": "xu-zhongxing",
+      "type": "peer",
+      "note": "京师倡和结社并称后七子，世贞标目中列为前五子之一（明史·卷287·王世贞传）"
+    },
+    {
+      "source": "wang-shizhen",
+      "target": "wu-guolun",
+      "type": "peer",
+      "note": "同列后七子，世贞标目中列为前五子之一；归田后天下求名之士「不东走太仓，则西走兴国」（明史·卷287·李攀龙传附吴国伦、王世贞传）"
+    },
+    {
+      "source": "zong-chen",
+      "target": "liang-youyu",
+      "type": "peer",
+      "note": "皆嘉靖二十九年进士，同入李攀龙、王世贞诗社称五子（明史·卷287·李攀龙传）"
+    },
+    {
+      "source": "xu-zhongxing",
+      "target": "wu-guolun",
+      "type": "peer",
+      "note": "皆嘉靖二十九年进士，同入诗社改称后七子（明史·卷287·李攀龙传）"
     }
   ],
   "events": [

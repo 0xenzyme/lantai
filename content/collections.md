@@ -50,15 +50,21 @@
 | [lidai-mingyi](collections/lidai-mingyi.md) | 历代名医 | thought | 7 |
 | [lidai-nvzuozhe](collections/lidai-nvzuozhe.md) | 历代女性作者 | literature | 10 |
 | [lidai-shijia](collections/lidai-shijia.md) | 历代史家 | thought | 20 |
+| [lidai-wentan-lingxiu](collections/lidai-wentan-lingxiu.md) | 历代文坛领袖 | literature | 38 |
 | [lidai-zhishui](collections/lidai-zhishui.md) | 历代治水名臣 | politics | 12 |
 | [linchao-taihou](collections/linchao-taihou.md) | 临朝太后 | politics | 11 |
 | [lingyange-ershisi-gongchen](collections/lingyange-ershisi-gongchen.md) | 凌烟阁二十四功臣 | era | 24 |
 | [longxi-lishi](collections/longxi-lishi.md) | 陇西李氏 | era | 10 |
 | [luoyang-lvshi](collections/luoyang-lvshi.md) | 洛阳吕氏 | era | 4 |
+| [mingchu-sanyang](collections/mingchu-sanyang.md) | 明初三杨 | literature | 3 |
+| [mingdai-houqizi](collections/mingdai-houqizi.md) | 明代后七子 | literature | 7 |
 | [mingdai-kangwo-mingjiang](collections/mingdai-kangwo-mingjiang.md) | 明代抗倭名将 | military | 7 |
 | [mingdai-neige-shoufu](collections/mingdai-neige-shoufu.md) | 明代内阁首辅 | politics | 19 |
+| [mingdai-qianqizi](collections/mingdai-qianqizi.md) | 明代前七子 | literature | 7 |
+| [mingdai-tangsongpai](collections/mingdai-tangsongpai.md) | 明代唐宋派 | literature | 4 |
 | [modai-huangdi](collections/modai-huangdi.md) | 末代皇帝 | politics | 15 |
 | [nanchao-kaiguo-huangdi](collections/nanchao-kaiguo-huangdi.md) | 南朝开国皇帝 | politics | 4 |
+| [nansong-zhongxing-sijia](collections/nansong-zhongxing-sijia.md) | 南宋中兴四大诗人 | literature | 4 |
 | [nansong-zhongxing-sijiang](collections/nansong-zhongxing-sijiang.md) | 南宋中兴四将 | military | 4 |
 | [nantang-junzhu](collections/nantang-junzhu.md) | 南唐三主 | politics | 3 |
 | [peiguo-caoshi](collections/peiguo-caoshi.md) | 沛国曹氏 | era | 9 |
@@ -84,6 +90,7 @@
 | [songci-mingjia](collections/songci-mingjia.md) | 宋词名家 | literature | 16 |
 | [songming-lixue](collections/songming-lixue.md) | 宋明理学 | thought | 22 |
 | [suichu-kaiguo-gongchen](collections/suichu-kaiguo-gongchen.md) | 隋初开国功臣 | politics | 9 |
+| [sumen-liujunzi](collections/sumen-liujunzi.md) | 苏门六君子 | literature | 6 |
 | [taicang-wangshi](collections/taicang-wangshi.md) | 太仓王氏 | era | 7 |
 | [taishan-yangshi](collections/taishan-yangshi.md) | 泰山羊氏 | era | 4 |
 | [taishanghuang](collections/taishanghuang.md) | 太上皇 | politics | 10 |
@@ -93,6 +100,7 @@
 | [tangchu-mingjiang](collections/tangchu-mingjiang.md) | 唐初名将 | military | 13 |
 | [tangdai-shufajia](collections/tangdai-shufajia.md) | 唐代书法大家 | literature | 8 |
 | [tongcheng-fangshi](collections/tongcheng-fangshi.md) | 桐城方氏 | era | 4 |
+| [tongcheng-sanzu](collections/tongcheng-sanzu.md) | 桐城三祖 | literature | 3 |
 | [tongcheng-zhangshi](collections/tongcheng-zhangshi.md) | 桐城张氏 | era | 5 |
 | [wanqing-yangwu](collections/wanqing-yangwu.md) | 晚清洋务重臣 | politics | 11 |
 | [wenjing-zhizhi](collections/wenjing-zhizhi.md) | 文景之治 | politics | 12 |
@@ -110,6 +118,7 @@
 | [yangdi-chushi](collections/yangdi-chushi.md) | 阳翟褚氏 | era | 4 |
 | [yangjiajiang](collections/yangjiajiang.md) | 杨家将 | literature | 3 |
 | [yangzhou-baguai](collections/yangzhou-baguai.md) | 扬州八怪 | literature | 8 |
+| [yidai-wenzong](collections/yidai-wenzong.md) | 一代文宗 | literature | 22 |
 | [yingchuan-xunshi](collections/yingchuan-xunshi.md) | 颍川荀氏 | era | 6 |
 | [yingchuan-yushi](collections/yingchuan-yushi.md) | 颍川庾氏 | era | 5 |
 | [yingchuan-zhongshi](collections/yingchuan-zhongshi.md) | 颍川钟氏 | era | 3 |
@@ -118,6 +127,7 @@
 | [yuanchu-mingchen](collections/yuanchu-mingchen.md) | 元代政治与治世名臣 | politics | 9 |
 | [yuanchu-mingjiang](collections/yuanchu-mingjiang.md) | 蒙元开国与平宋名将 | military | 9 |
 | [yuanqu-sidajia](collections/yuanqu-sidajia.md) | 元曲四大家 | literature | 4 |
+| [yuanshi-sidajia](collections/yuanshi-sidajia.md) | 元诗四大家 | literature | 4 |
 | [yuntai-ershiba-jiang](collections/yuntai-ershiba-jiang.md) | 云台二十八将 | military | 28 |
 | [zhanguo-bianfajia](collections/zhanguo-bianfajia.md) | 战国变法家 | thought | 7 |
 | [zhanguo-sida-mingjiang](collections/zhanguo-sida-mingjiang.md) | 战国四大名将 | military | 4 |

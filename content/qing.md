@@ -311,3 +311,4 @@
 | [zhang-tinglu](qing/zhang-tinglu.md) | 张廷璐 | 张廷璐 | full |
 | [zhang-ruoai](qing/zhang-ruoai.md) | 张若霭 | 张若霭 | full |
 | [zhang-ruocheng](qing/zhang-ruocheng.md) | 张若澄 | 张若澄 | full |
+| [liu-dakui](qing/liu-dakui.md) | 刘大櫆 | 刘大櫆 | full |

@@ -31,6 +31,7 @@
 | [wudai-shiguo-yu-houzhou](paths/wudai-shiguo-yu-houzhou.md) | 五十三年五个朝代，五代十国怎样走向北宋前夜？ | 5 | 5 |
 | [xiaowendi-qiandu-luoyang](paths/xiaowendi-qiandu-luoyang.md) | 拓跋宏迁都洛阳改了什么？ | 5 | 4 |
 | [xijin-shiliuguo-fenzhi](paths/xijin-shiliuguo-fenzhi.md) | 从八王之乱到淝水之战，西晋与十六国如何重组北方秩序？ | 5 | 6 |
+| [yidai-wenfeng](paths/yidai-wenfeng.md) | 从欧阳修到王世贞：谁来决定一代文风？ | 5 | 5 |
 | [yifa-zhizheng](paths/yifa-zhizheng.md) | 曾布与免役法之争 | 5 | 4 |
 | [yuan-dadu-zhili](paths/yuan-dadu-zhili.md) | 从江南到大都，元朝怎样连成一张治理网络？ | 5 | 5 |
 | [zhangjuzheng-yu-shoufu](paths/zhangjuzheng-yu-shoufu.md) | 张居正、内阁首辅与一条鞭法 | 5 | 4 |

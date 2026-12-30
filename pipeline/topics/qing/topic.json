@@ -1291,6 +1291,10 @@
     {
       "id": "zhang-ruocheng",
       "lane": "literati"
+    },
+    {
+      "id": "liu-dakui",
+      "lane": "literati"
     }
   ],
   "relationTypes": [
@@ -4819,6 +4823,18 @@
       "target": "zhang-ruocheng",
       "type": "ruler-subject",
       "note": "乾隆十一年命庶吉士张若澄直南书房扶掖父廷玉，累迁内阁学士。（《清史稿》卷288、卷11）"
+    },
+    {
+      "source": "fang-bao",
+      "target": "liu-dakui",
+      "type": "mentor",
+      "note": "刘大櫆年二十余入京师，方苞负海内重望、不轻许与，独奇赏大櫆；乾隆元年苞荐应博学鸿词科。本传称「大櫆虽游苞门，传其义法，而才调独出」（清史稿·卷485·刘大櫆传）"
+    },
+    {
+      "source": "liu-dakui",
+      "target": "yao-nai",
+      "type": "mentor",
+      "note": "桐城派中坚相承：姚鼐世父範与大櫆善，鼐本所闻于家庭师友间者益以自得；大櫆传称「姚鼐继起，其学说盛行于时，尤推服大櫆」（清史稿·卷485·刘大櫆传、姚鼐传）"
     }
   ],
   "events": [

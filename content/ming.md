@@ -272,3 +272,12 @@
 | [wang-shimao](ming/wang-shimao.md) | 王世懋 | 王世懋 | full |
 | [fang-kongzhao](ming/fang-kongzhao.md) | 方孔炤 | 方孔炤 | full |
 | [fang-yizhi](ming/fang-yizhi.md) | 方以智 | 方以智 | full |
+| [bian-gong](ming/bian-gong.md) | 边贡 | 边贡 | full |
+| [kang-hai](ming/kang-hai.md) | 康海 | 康海 | full |
+| [wang-jiusi](ming/wang-jiusi.md) | 王九思 | 王九思 | full |
+| [wang-tingxiang](ming/wang-tingxiang.md) | 王廷相 | 王廷相 | full |
+| [xie-zhen](ming/xie-zhen.md) | 谢榛 | 谢榛 | full |
+| [zong-chen](ming/zong-chen.md) | 宗臣 | 宗臣 | full |
+| [liang-youyu](ming/liang-youyu.md) | 梁有誉 | 梁有誉 | full |
+| [xu-zhongxing](ming/xu-zhongxing.md) | 徐中行 | 徐中行 | full |
+| [wu-guolun](ming/wu-guolun.md) | 吴国伦 | 吴国伦 | full |
